@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar tablas dinámicas de Excel con Aspose.Cells para .NET. Mejore sus habilidades de análisis de datos automatizando informes y configurando las propiedades de las tablas dinámicas."
-"title": "Dominar las tablas dinámicas en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Dominar las tablas dinámicas en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a calcular el factor de escala de una hoja de cálculo con Aspose.Cells para .NET. Siga esta guía paso a paso para garantizar que su contenido de Excel se ajuste perfectamente a las páginas impresas."
-"title": "Calcular el factor de escala de configuración de página en Aspose.Cells .NET&#58; una guía completa"
+"title": "Calcular el factor de escala de configuración de página en Aspose.Cells .NET: una guía completa"
 "url": "/es/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

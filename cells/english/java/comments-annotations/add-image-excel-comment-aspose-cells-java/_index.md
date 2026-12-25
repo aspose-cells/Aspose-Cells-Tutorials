@@ -1,5 +1,5 @@
 ---
-title: "Add Image to Excel Comment with Aspose.Cells for Java&#58; A Complete Guide"
+title: "Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to add images to Excel comments using Aspose.Cells for Java. This guide covers everything from setup to implementation, enhancing your spreadsheets effectively."
 date: "2025-04-08"
 weight: 1

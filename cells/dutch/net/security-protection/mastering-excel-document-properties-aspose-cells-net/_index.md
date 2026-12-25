@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u documenteigenschappen in Excel-bestanden kunt beheren en aanpassen met Aspose.Cells voor .NET. Deze handleiding behandelt alles, van installatie tot geavanceerd gebruik."
-"title": "Excel-documenteigenschappen onder de knie krijgen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-documenteigenschappen onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

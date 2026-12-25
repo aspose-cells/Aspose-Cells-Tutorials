@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come importare in modo efficiente oggetti personalizzati in celle unite in Excel utilizzando Aspose.Cells per Java. Gestisci i dati master con questa guida completa."
-"title": "Importare oggetti personalizzati in celle Excel unite utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Importare oggetti personalizzati in celle Excel unite utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

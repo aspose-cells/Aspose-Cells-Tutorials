@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách quản lý và thao tác dữ liệu Excel hiệu quả bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tải sổ làm việc, truy cập ô và lặp qua các tập dữ liệu."
-"title": "Quản lý dữ liệu Excel chuyên nghiệp bằng Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Quản lý dữ liệu Excel chuyên nghiệp bằng Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-manipulation/excel-data-management-java-aspose-cells/"
 "weight": 1
 ---

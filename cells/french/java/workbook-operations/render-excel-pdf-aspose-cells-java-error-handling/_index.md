@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à convertir des fichiers Excel en PDF avec Aspose.Cells pour Java, avec des stratégies de gestion des erreurs robustes. Idéal pour le traitement par lots et la création de rapports de données."
-"title": "Convertir Excel en PDF avec gestion des erreurs à l'aide d'Aspose.Cells pour Java &#58; un guide complet"
+"title": "Convertir Excel en PDF avec gestion des erreurs à l'aide d'Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/workbook-operations/render-excel-pdf-aspose-cells-java-error-handling/"
 "weight": 1
 ---

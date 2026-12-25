@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일에 디지털 서명을 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 통합 문서 로드, 보안 디지털 서명 생성 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel 파일에 디지털 서명 추가하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 파일에 디지털 서명 추가하기: 종합 가이드"
 "url": "/ko/java/security-protection/add-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

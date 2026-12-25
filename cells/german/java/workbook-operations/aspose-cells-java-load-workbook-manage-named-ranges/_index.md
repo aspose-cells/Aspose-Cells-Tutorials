@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben in Java mit Aspose.Cells automatisieren. Diese Anleitung behandelt das Laden von Arbeitsmappen und die effiziente Verwaltung benannter Bereiche."
-"title": "Arbeitsmappenoperationen in Java meistern&#58; Excel-Dateien laden und benannte Bereiche mit Aspose.Cells verwalten"
+"title": "Arbeitsmappenoperationen in Java meistern: Excel-Dateien laden und benannte Bereiche mit Aspose.Cells verwalten"
 "url": "/de/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

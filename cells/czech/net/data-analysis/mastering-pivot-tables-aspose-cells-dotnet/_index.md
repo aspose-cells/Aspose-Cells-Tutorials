@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se spravovat kontingenční tabulky v Excelu pomocí Aspose.Cells pro .NET. Zlepšete si dovednosti v analýze dat automatizací sestav a konfigurací vlastností kontingenčních tabulek."
-"title": "Zvládnutí pivotních tabulek v .NET s Aspose.Cells&#58; Komplexní průvodce"
+"title": "Zvládnutí pivotních tabulek v .NET s Aspose.Cells: Komplexní průvodce"
 "url": "/cs/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

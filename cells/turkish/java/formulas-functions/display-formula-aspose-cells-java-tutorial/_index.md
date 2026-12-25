@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Bu adım adım eğitimle Excel çalışma sayfalarında formülleri görüntülemek için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin. Excel görevlerini otomatikleştiren geliştiriciler için mükemmeldir."
-"title": "Java için Aspose.Cells Kullanarak Çalışma Sayfası Formüllerini Görüntüleme&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Cells Kullanarak Çalışma Sayfası Formüllerini Görüntüleme: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formulas-functions/display-formula-aspose-cells-java-tutorial/"
 "weight": 1
 ---

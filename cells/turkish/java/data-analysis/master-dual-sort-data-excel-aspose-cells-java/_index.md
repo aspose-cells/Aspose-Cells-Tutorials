@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile ikili ölçüt kullanarak Excel'de verileri verimli bir şekilde nasıl sıralayacağınızı öğrenin. Bu kapsamlı kılavuz, kurulumdan sıralanmış dosyaları kaydetmeye kadar her şeyi kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Verimli Çift Sıralama Verileri&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Verimli Çift Sıralama Verileri: Adım Adım Kılavuz"
 "url": "/tr/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/"
 "weight": 1
 ---

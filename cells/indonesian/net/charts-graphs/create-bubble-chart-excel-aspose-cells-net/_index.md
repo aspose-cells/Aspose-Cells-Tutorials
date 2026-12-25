@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menyesuaikan diagram gelembung di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, pengodean dengan C#, dan kiat pengoptimalan."
-"title": "Membuat Bagan Gelembung di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Bagan Gelembung di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u circulaire verwijzingen in Excel-bestanden kunt detecteren met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Circulaire verwijzingen in Excel detecteren met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Circulaire verwijzingen in Excel detecteren met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/calculation-engine/detect-circular-references-excel-aspose-cells-net/"
 "weight": 1
 ---

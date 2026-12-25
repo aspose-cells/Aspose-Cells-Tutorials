@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "掌握使用 Aspose.Cells .NET 建立和修改 Excel 工作簿。本指南涵蓋工作簿建立、儲存格操作、上標等文字效果以及高效保存。"
-"title": "Aspose.Cells .NET 教學&#58;如何輕鬆建立和修改 Excel 工作簿"
+"title": "Aspose.Cells .NET 教學:如何輕鬆建立和修改 Excel 工作簿"
 "url": "/zh-hant/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

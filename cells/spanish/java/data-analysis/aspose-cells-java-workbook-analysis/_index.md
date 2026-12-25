@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a analizar eficientemente libros de Excel con Aspose.Cells para Java. Esta guía explica cómo cargar libros, iterar hojas de cálculo y comprobar formas y celdas inicializadas."
-"title": "Domine el análisis de libros y hojas de trabajo en Java con Aspose.Cells&#58; una guía completa"
+"title": "Domine el análisis de libros y hojas de trabajo en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

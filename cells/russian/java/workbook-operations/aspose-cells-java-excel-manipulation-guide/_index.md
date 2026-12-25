@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как управлять рабочими книгами Excel в Java с помощью Aspose.Cells. Это руководство охватывает инициализацию рабочей книги, добавление рабочих листов и изображений, настройку позиций изображений и эффективное сохранение файлов."
-"title": "Aspose.Cells Java Guide&#58; Освоение работы с книгами Excel"
+"title": "Aspose.Cells Java Guide: Освоение работы с книгами Excel"
 "url": "/ru/java/workbook-operations/aspose-cells-java-excel-manipulation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come configurare e verificare una licenza Aspose.Cells per .NET, garantendo il funzionamento illimitato delle tue applicazioni. Segui questa guida completa con esempi pratici."
-"title": "Come impostare e verificare la licenza di Aspose.Cells in .NET&#58; una guida completa"
+"title": "Come impostare e verificare la licenza di Aspose.Cells in .NET: una guida completa"
 "url": "/it/net/getting-started/aspose-cells-license-setup-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как эффективно управлять и печатать книги Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается загрузка, рендеринг и печать листов с пользовательскими настройками."
-"title": "Освойте печать Excel в .NET с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте печать Excel в .NET с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tanuld meg, hogyan hozhatsz létre, kezelhetsz és manipulálhatsz elnevezett tartományokat az Aspose.Cells for Java használatával. Ez az oktatóanyag végigvezet a környezeted beállításán és a főbb funkciók elsajátításán kódpéldákkal."
-"title": "Aspose.Cells Java-ban&#58; Elnevezett tartományok létrehozása és kezelése Excel-fájlokban"
+"title": "Aspose.Cells Java-ban: Elnevezett tartományok létrehozása és kezelése Excel-fájlokban"
 "url": "/hu/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u specifieke cellen uit een Excel-werkblad kunt exporteren naar afbeeldingen met Aspose.Cells voor .NET, perfect voor presentaties en webtoepassingen."
-"title": "Excel-cellen exporteren naar een afbeelding met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Excel-cellen exporteren naar een afbeelding met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/import-export/export-excel-cells-to-image-aspose-dotnet/"
 "weight": 1
 ---

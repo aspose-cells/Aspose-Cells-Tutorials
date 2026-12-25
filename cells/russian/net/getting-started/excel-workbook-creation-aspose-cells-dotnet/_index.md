@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать и оформлять рабочие книги Excel с помощью Aspose.Cells for .NET. Это руководство охватывает создание рабочих книг, манипуляции с ячейками, методы оформления и многое другое."
-"title": "Создание и стилизация рабочих книг Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Создание и стилизация рабочих книг Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/getting-started/excel-workbook-creation-aspose-cells-dotnet/"
 "weight": 1
 ---

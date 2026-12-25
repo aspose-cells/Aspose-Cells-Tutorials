@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie Ihre Excel-Berichte mit Aspose.Cells für Java durch das Hinzufügen von Bogenformen mit Verlaufsfüllungen optimieren. Folgen Sie dieser umfassenden Anleitung, um optisch ansprechende Dokumente zu erstellen."
-"title": "Verbessern Sie Excel-Berichte&#58; Fügen Sie Bogenformen mit Farbverläufen hinzu, indem Sie Aspose.Cells für Java verwenden"
+"title": "Verbessern Sie Excel-Berichte: Fügen Sie Bogenformen mit Farbverläufen hinzu, indem Sie Aspose.Cells für Java verwenden"
 "url": "/de/java/images-shapes/aspose-cells-java-arc-shapes-gradients-excel/"
 "weight": 1
 ---

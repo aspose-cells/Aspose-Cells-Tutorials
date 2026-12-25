@@ -1,5 +1,5 @@
 ---
-title: "Extract XML Paths from Excel ListObjects Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Extract XML Paths from Excel ListObjects Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to extract XML paths from Excel ListObjects using Aspose.Cells for .NET. Master data manipulation and integration with this step-by-step tutorial."
 date: "2025-04-06"
 weight: 1

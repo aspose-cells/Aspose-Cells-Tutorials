@@ -1,5 +1,5 @@
 ---
-title: "Excel File Size Reduction&#58; Optimize Your Workbook with Aspose.Cells .NET Compression Levels"
+title: "Excel File Size Reduction: Optimize Your Workbook with Aspose.Cells .NET Compression Levels"
 description: "Learn how to reduce Excel file sizes using Aspose.Cells .NET. This guide covers setup, compression levels, and performance analysis for optimized data management."
 date: "2025-04-06"
 weight: 1

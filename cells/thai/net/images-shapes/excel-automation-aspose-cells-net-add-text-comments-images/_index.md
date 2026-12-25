@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "เรียนรู้วิธีการจัดการงาน Excel โดยอัตโนมัติด้วยการเพิ่มข้อความ ความคิดเห็น และรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงกระบวนการจัดการข้อมูลของคุณให้มีประสิทธิภาพ"
-"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells&#58; เพิ่มข้อความ คำอธิบาย และรูปภาพในเซลล์"
+"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells: เพิ่มข้อความ คำอธิบาย และรูปภาพในเซลล์"
 "url": "/th/net/images-shapes/excel-automation-aspose-cells-net-add-text-comments-images/"
 "weight": 1
 ---

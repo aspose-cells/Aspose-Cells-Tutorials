@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro Javu. Tento tutoriál se zabývá snadným vytvářením, úpravou a ukládáním sešitů."
-"title": "Automatizace Excelu s Aspose.Cells v Javě&#58; Bez námahy vytvářejte a upravujte sešity"
+"title": "Automatizace Excelu s Aspose.Cells v Javě: Bez námahy vytvářejte a upravujte sešity"
 "url": "/cs/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/"
 "weight": 1
 ---

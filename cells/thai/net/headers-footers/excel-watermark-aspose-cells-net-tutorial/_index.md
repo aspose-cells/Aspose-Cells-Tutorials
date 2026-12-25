@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการเพิ่มและปรับแต่งลายน้ำในแผ่นงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และคุณลักษณะด้านความปลอดภัย"
-"title": "วิธีการเพิ่มลายน้ำใน Excel โดยใช้ Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการเพิ่มลายน้ำใน Excel โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

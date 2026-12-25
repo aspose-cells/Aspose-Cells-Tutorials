@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u afbeeldingsvoorkeuren instelt tijdens HTML-conversie met Aspose.Cells voor Java. Deze handleiding zorgt voor hoogwaardige beelden bij het converteren van complexe Excel-bestanden."
-"title": "Aspose.Cells Java&#58; hoe u afbeeldingvoorkeuren instelt voor HTML-conversie van Excel-bestanden"
+"title": "Aspose.Cells Java: hoe u afbeeldingvoorkeuren instelt voor HTML-conversie van Excel-bestanden"
 "url": "/nl/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

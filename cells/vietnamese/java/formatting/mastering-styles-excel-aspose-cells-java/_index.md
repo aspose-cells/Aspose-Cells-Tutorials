@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo và áp dụng các kiểu tùy chỉnh theo chương trình cho các tệp Excel của bạn bằng Aspose.Cells for Java. Nâng cao khả năng đọc và tích hợp liền mạch vào quy trình quản lý dữ liệu của bạn."
-"title": "Làm chủ các kiểu Excel trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các kiểu Excel trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/mastering-styles-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come ottimizzare gli slicer di Excel con Aspose.Cells per .NET. Questa guida illustra il caricamento delle cartelle di lavoro, la configurazione delle proprietà dello slicer e il salvataggio dei file."
-"title": "Ottimizzare gli slicer di Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Ottimizzare gli slicer di Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

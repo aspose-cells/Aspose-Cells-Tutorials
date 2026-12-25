@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à imprimer des commentaires Excel dans un PDF avec Aspose.Cells pour .NET. Ce guide couvre les processus d'installation, de configuration et de conversion."
-"title": "Imprimer des commentaires Excel au format PDF à l'aide d'Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Imprimer des commentaires Excel au format PDF à l'aide d'Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/comments-annotations/print-excel-comments-pdf-aspose-cells-net/"
 "weight": 1
 ---

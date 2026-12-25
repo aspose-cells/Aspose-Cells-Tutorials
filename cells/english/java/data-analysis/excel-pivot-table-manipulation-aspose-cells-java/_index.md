@@ -1,5 +1,5 @@
 ---
-title: "Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to manipulate Excel pivot tables using Aspose.Cells for Java. This guide covers setup, workbook loading, and advanced configurations like subtotals and sorting."
 date: "2025-04-08"
 weight: 1

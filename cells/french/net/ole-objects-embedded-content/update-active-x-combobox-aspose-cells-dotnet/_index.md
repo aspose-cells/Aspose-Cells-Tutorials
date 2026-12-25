@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à mettre à jour un contrôle ComboBox ActiveX dans Excel avec Aspose.Cells pour .NET grâce à ce guide complet. Idéal pour les développeurs ayant besoin de solutions de données dynamiques."
-"title": "Mettre à jour la zone de liste déroulante ActiveX dans Excel avec Aspose.Cells pour .NET &#58; guide étape par étape"
+"title": "Mettre à jour la zone de liste déroulante ActiveX dans Excel avec Aspose.Cells pour .NET: guide étape par étape"
 "url": "/fr/net/ole-objects-embedded-content/update-active-x-combobox-aspose-cells-dotnet/"
 "weight": 1
 ---

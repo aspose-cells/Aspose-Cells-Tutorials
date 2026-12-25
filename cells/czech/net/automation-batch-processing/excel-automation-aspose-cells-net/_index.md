@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá efektivním vytvářením sešitů, naplňováním dat a nastavováním externích odkazů."
-"title": "Automatizace Excelu s Aspose.Cells .NET&#58; Vytvoření sešitu a nastavení externích odkazů"
+"title": "Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů"
 "url": "/cs/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

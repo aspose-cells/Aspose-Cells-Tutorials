@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自訂 Excel 列印設置，包括設定列印區域和管理標題。非常適合尋求高效 Excel 文件管理的開發人員。"
-"title": "使用 Aspose.Cells Java 掌握 Excel 列印設定&#58;開發人員綜合指南"
+"title": "使用 Aspose.Cells Java 掌握 Excel 列印設定:開發人員綜合指南"
 "url": "/zh-hant/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

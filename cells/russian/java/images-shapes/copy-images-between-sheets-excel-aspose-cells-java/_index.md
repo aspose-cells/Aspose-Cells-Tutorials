@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как легко копировать изображения между листами Excel с помощью библиотеки Aspose.Cells из этого подробного руководства по Java."
-"title": "Копирование изображений между листами в Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Копирование изображений между листами в Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

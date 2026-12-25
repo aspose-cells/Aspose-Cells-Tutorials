@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à appliquer des effets de réflexion aux formes dans Excel avec Aspose.Cells pour .NET. Suivez ce guide pour améliorer vos présentations Excel avec des visuels dynamiques."
-"title": "Améliorez les visuels Excel &#58; appliquez des effets de réflexion aux formes à l'aide d'Aspose.Cells pour .NET"
+"title": "Améliorez les visuels Excel: appliquez des effets de réflexion aux formes à l'aide d'Aspose.Cells pour .NET"
 "url": "/fr/net/images-shapes/apply-reflection-effects-excel-shapes-aspose-cells/"
 "weight": 1
 ---

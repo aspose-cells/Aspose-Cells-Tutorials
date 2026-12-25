@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak połączyć wiele arkuszy kalkulacyjnych w jeden za pomocą Aspose.Cells for .NET, usprawniając zarządzanie danymi i skutecznie automatyzując zadania w programie Excel."
-"title": "Jak scalać arkusze kalkulacyjne w programie Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Jak scalać arkusze kalkulacyjne w programie Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour gérer les requêtes Web dans les classeurs Excel. Améliorez votre traitement de données grâce à ce tutoriel détaillé."
-"title": "Maîtriser Aspose.Cells Java pour les requêtes Web dans Excel &#58; un guide complet"
+"title": "Maîtriser Aspose.Cells Java pour les requêtes Web dans Excel: un guide complet"
 "url": "/fr/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

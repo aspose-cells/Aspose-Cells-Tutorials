@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je JSON-gegevens efficiënt in Excel importeert met Aspose.Cells voor Java. Deze handleiding behandelt het naadloos instellen, parseren en exporteren van gegevens."
-"title": "Efficiënt JSON importeren naar Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Efficiënt JSON importeren naar Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/import-export/import-json-to-excel-aspose-cells-java/"
 "weight": 1
 ---

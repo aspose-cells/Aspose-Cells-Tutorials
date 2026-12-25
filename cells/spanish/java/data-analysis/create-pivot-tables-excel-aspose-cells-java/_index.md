@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a crear tablas dinámicas en Excel con Aspose.Cells para Java. Esta guía paso a paso explica la configuración, la preparación de datos y la personalización de tablas dinámicas."
-"title": "Cómo crear tablas dinámicas en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo crear tablas dinámicas en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à optimiser le rendu Excel avec Aspose.Cells pour Java. Améliorez les performances et la qualité des images, et découvrez les meilleures pratiques pour une manipulation fluide d'Excel."
-"title": "Optimiser le rendu Excel en Java avec Aspose.Cells &#58; conseils de performance et exemples de code"
+"title": "Optimiser le rendu Excel en Java avec Aspose.Cells: conseils de performance et exemples de code"
 "url": "/fr/java/performance-optimization/optimize-excel-rendering-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 有效管理 Excel 工作簿中的共用公式，包括顯示版本資訊和設定行限制。"
-"title": "掌握 Aspose.Cells for Java&#58;管理共享公式和版本信息"
+"title": "掌握 Aspose.Cells for Java:管理共享公式和版本信息"
 "url": "/zh-hant/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

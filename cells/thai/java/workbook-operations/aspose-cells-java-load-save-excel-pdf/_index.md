@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีการโหลดและบันทึกเวิร์กบุ๊ก Excel เป็น PDF แบบหน้าเดียวต่อแผ่นอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมการโหลดโดยไม่ใช้แผนภูมิ ตัวเลือกการบันทึก และเคล็ดลับประสิทธิภาพ"
-"title": "โหลดและบันทึก Excel เป็น PDF โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "โหลดและบันทึก Excel เป็น PDF โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

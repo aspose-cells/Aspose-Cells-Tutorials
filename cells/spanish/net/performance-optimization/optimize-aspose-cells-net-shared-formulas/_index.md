@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a configurar fórmulas compartidas en varias filas de forma eficiente con Aspose.Cells para .NET. Mejore el rendimiento y la facilidad de mantenimiento de sus operaciones en Excel."
-"title": "Optimice las operaciones de Excel en .NET con Aspose.Cells&#58; Domine las fórmulas compartidas"
+"title": "Optimice las operaciones de Excel en .NET con Aspose.Cells: Domine las fórmulas compartidas"
 "url": "/es/net/performance-optimization/optimize-aspose-cells-net-shared-formulas/"
 "weight": 1
 ---

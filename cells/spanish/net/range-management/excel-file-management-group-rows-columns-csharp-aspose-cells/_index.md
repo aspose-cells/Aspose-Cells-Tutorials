@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a agrupar y administrar filas y columnas de forma eficiente en archivos de Excel usando C# con Aspose.Cells. Mejore sus habilidades de análisis de datos hoy mismo."
-"title": "Agrupación de filas y columnas en archivos de Excel con C#&#58; una guía completa con Aspose.Cells"
+"title": "Agrupación de filas y columnas en archivos de Excel con C#: una guía completa con Aspose.Cells"
 "url": "/es/net/range-management/excel-file-management-group-rows-columns-csharp-aspose-cells/"
 "weight": 1
 ---

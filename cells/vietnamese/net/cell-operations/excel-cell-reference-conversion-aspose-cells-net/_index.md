@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi chỉ số ô thành tham chiếu Excel bằng Aspose.Cells cho .NET với hướng dẫn chi tiết này. Nâng cao ứng dụng bảng tính của bạn ngay hôm nay!"
-"title": "Chuyển đổi tham chiếu ô Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi tham chiếu ô Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/"
 "weight": 1
 ---

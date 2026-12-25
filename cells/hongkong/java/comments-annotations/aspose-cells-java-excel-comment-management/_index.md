@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "學習使用 Aspose.Cells for Java 管理和刪除 Excel 註解。透過我們關於評論管理的逐步指南實現資料處理自動化。"
-"title": "掌握 Aspose.Cells Java&#58;高效率的Excel註解管理"
+"title": "掌握 Aspose.Cells Java:高效率的Excel註解管理"
 "url": "/zh-hant/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

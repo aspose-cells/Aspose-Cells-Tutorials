@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come utilizzare Aspose.Cells per .NET per trovare e calcolare celle nei file Excel. Questa guida illustra come caricare cartelle di lavoro, cercare valori nelle celle e calcolare formule."
-"title": "Master Aspose.Cells per .NET&#58; operazioni Excel semplificate"
+"title": "Master Aspose.Cells per .NET: operazioni Excel semplificate"
 "url": "/it/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

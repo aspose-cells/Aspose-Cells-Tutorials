@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie dodawać hiperłącza w skoroszytach programu Excel przy użyciu Aspose.Cells .NET. Ten przewodnik obejmuje podstawowe kroki i techniki dla programistów."
-"title": "Dodawanie hiperłączy w programie Excel przy użyciu Aspose.Cells .NET&#58; Przewodnik krok po kroku dla programistów"
+"title": "Dodawanie hiperłączy w programie Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku dla programistów"
 "url": "/pl/net/advanced-features/aspose-cells-net-add-hyperlinks-excel/"
 "weight": 1
 ---

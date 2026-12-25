@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sao chép dữ liệu hiệu quả giữa các phạm vi trong Excel bằng Aspose.Cells cho .NET. Làm chủ thao tác dữ liệu mà không cần thay đổi định dạng nguồn."
-"title": "Sao chép dữ liệu trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Sao chép dữ liệu trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come gestire in modo efficiente i fogli di lavoro Excel utilizzando Aspose.Cells per .NET. Padroneggia l'apertura, l'accesso, lo spostamento e il salvataggio dei file Excel nelle tue applicazioni."
-"title": "Gestione dei fogli di lavoro Excel in .NET con Aspose.Cells&#58; una guida completa"
+"title": "Gestione dei fogli di lavoro Excel in .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/worksheet-management/excel-worksheet-management-aspose-cells-net/"
 "weight": 1
 ---

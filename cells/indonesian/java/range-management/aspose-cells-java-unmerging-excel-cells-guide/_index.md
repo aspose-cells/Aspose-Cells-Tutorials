@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memisahkan sel secara efisien di Excel menggunakan Aspose.Cells untuk Java dengan panduan lengkap ini. Ideal untuk persiapan data dan pembuatan laporan."
-"title": "Cara Memisahkan Sel di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memisahkan Sel di Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/range-management/aspose-cells-java-unmerging-excel-cells-guide/"
 "weight": 1
 ---

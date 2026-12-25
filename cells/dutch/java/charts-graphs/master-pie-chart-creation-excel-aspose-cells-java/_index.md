@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u cirkeldiagrammen in Excel kunt maken en aanpassen met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw vaardigheden in datavisualisatie te verbeteren."
-"title": "Maak cirkeldiagrammen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Maak cirkeldiagrammen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

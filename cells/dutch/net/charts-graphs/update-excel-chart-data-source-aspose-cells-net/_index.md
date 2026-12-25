@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-grafiekgegevensbron kunt bijwerken met Aspose.Cells voor .NET met deze gedetailleerde handleiding. Perfect voor het automatiseren van dynamische datasets."
-"title": "Gegevensbron van Excel-grafieken wijzigen met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Gegevensbron van Excel-grafieken wijzigen met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/update-excel-chart-data-source-aspose-cells-net/"
 "weight": 1
 ---

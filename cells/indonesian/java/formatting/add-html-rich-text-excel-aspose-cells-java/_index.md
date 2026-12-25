@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menyempurnakan lembar kerja Excel Anda dengan teks kaya HTML menggunakan Aspose.Cells untuk Java. Panduan ini menyediakan petunjuk langkah demi langkah, aplikasi praktis, dan kiat performa."
-"title": "Cara Menambahkan Teks Kaya HTML di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Teks Kaya HTML di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/add-html-rich-text-excel-aspose-cells-java/"
 "weight": 1
 ---

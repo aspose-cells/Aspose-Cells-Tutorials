@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u somberekeningen over meerdere Excel-sheets kunt automatiseren met behulp van benoemde bereiken en Aspose.Cells voor Java. Beheers efficiënte workflows voor gegevensverwerking."
-"title": "Waarden optellen met benoemde bereiken in Aspose.Cells Java&#58; een complete handleiding"
+"title": "Waarden optellen met benoemde bereiken in Aspose.Cells Java: een complete handleiding"
 "url": "/nl/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

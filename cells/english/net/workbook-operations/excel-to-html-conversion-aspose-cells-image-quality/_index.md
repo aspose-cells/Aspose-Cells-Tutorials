@@ -1,5 +1,5 @@
 ---
-title: "Excel to HTML Conversion&#58; Optimize Image Quality with Aspose.Cells"
+title: "Excel to HTML Conversion: Optimize Image Quality with Aspose.Cells"
 description: "A code tutorial for Aspose.Cells Net"
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come gestire il ripristino automatico delle cartelle di lavoro di Excel in Java utilizzando Aspose.Cells. Migliora la sicurezza dei dati e semplifica il flusso di lavoro."
-"title": "Ripristino automatico della cartella di lavoro Java&#58; gestione dei file Excel con Aspose.Cells"
+"title": "Ripristino automatico della cartella di lavoro Java: gestione dei file Excel con Aspose.Cells"
 "url": "/it/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

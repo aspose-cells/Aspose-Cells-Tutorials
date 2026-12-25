@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tải bảng tính Excel và xác minh mật khẩu bảng tính hiệu quả. Nắm vững bảo mật dữ liệu với hướng dẫn từng bước của chúng tôi."
-"title": "Aspose.Cells Java&#58; Tải và Xác minh Mật khẩu Bảng tính Excel một cách An toàn"
+"title": "Aspose.Cells Java: Tải và Xác minh Mật khẩu Bảng tính Excel một cách An toàn"
 "url": "/vi/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

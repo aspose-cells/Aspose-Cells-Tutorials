@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a estender classes em Java usando princípios de Programação Orientada a Objetos (POO) enquanto integra funcionalidades poderosas de planilhas com o Aspose.Cells para Java."
-"title": "Domine a extensão de classe Java com Aspose.Cells&#58; um guia para integração de POO e planilhas"
+"title": "Domine a extensão de classe Java com Aspose.Cells: um guia para integração de POO e planilhas"
 "url": "/pt/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

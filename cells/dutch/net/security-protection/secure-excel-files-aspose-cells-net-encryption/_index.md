@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw gevoelige gegevens in Excel-bestanden kunt beschermen met sterke encryptie met Aspose.Cells voor .NET. Beveilig uw documenten effectief."
-"title": "Beveilig Excel-bestanden met sterke encryptie met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Beveilig Excel-bestanden met sterke encryptie met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

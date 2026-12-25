@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Un tutoriel de code pour Aspose.Cells Net"
-"title": "Automatisation Excel avec Aspose.Cells &#58; création et fusion de plages"
+"title": "Automatisation Excel avec Aspose.Cells: création et fusion de plages"
 "url": "/fr/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie ukrywać wiersze i kolumny w arkuszach kalkulacyjnych programu Excel za pomocą Aspose.Cells z Javą. Popraw swoje umiejętności zarządzania danymi już dziś!"
-"title": "Ukryj wiersze i kolumny w programie Excel za pomocą Aspose.Cells dla języka Java&#58; Kompleksowy przewodnik"
+"title": "Ukryj wiersze i kolumny w programie Excel za pomocą Aspose.Cells dla języka Java: Kompleksowy przewodnik"
 "url": "/pl/java/worksheet-management/hide-rows-columns-aspose-cells-java/"
 "weight": 1
 ---

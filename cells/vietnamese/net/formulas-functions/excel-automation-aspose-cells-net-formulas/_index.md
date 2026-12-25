@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Tự động hóa Excel&#58; Aspose.Cells .NET cho Công thức"
+"title": "Tự động hóa Excel: Aspose.Cells .NET cho Công thức"
 "url": "/vi/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

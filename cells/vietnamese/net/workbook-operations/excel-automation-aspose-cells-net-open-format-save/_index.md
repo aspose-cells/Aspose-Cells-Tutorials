@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Hợp lý hóa quy trình làm việc của bạn bằng cách mở, định dạng và lưu tệp Excel một cách dễ dàng."
-"title": "Tự động hóa Excel với Aspose.Cells cho .NET&#58; Mở, Định dạng, Lưu & Quản lý Tệp Excel Hiệu quả"
+"title": "Tự động hóa Excel với Aspose.Cells cho .NET: Mở, Định dạng, Lưu & Quản lý Tệp Excel Hiệu quả"
 "url": "/vi/net/workbook-operations/excel-automation-aspose-cells-net-open-format-save/"
 "weight": 1
 ---

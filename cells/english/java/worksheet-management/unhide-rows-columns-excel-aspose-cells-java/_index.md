@@ -1,5 +1,5 @@
 ---
-title: "Unhide Rows & Columns in Excel Using Aspose.Cells Java&#58; A Step-by-Step Guide"
+title: "Unhide Rows & Columns in Excel Using Aspose.Cells Java: A Step-by-Step Guide"
 description: "Learn how to effortlessly unhide rows and columns in Excel files using Aspose.Cells for Java. Automate data management with this comprehensive guide."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल से सीमित पृष्ठों को रेंडर करने का तरीका जानें, जिसमें सेटअप और अनुकूलन युक्तियां शामिल हैं।"
-"title": "Excel में Aspose.Cells for Java के साथ विशिष्ट पृष्ठों को रेंडर करें&#58; एक व्यापक गाइड"
+"title": "Excel में Aspose.Cells for Java के साथ विशिष्ट पृष्ठों को रेंडर करें: एक व्यापक गाइड"
 "url": "/hi/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak vytvářet a upravovat textová pole v Excelu pomocí Aspose.Cells pro .NET, a jak vylepšit interaktivitu a funkčnost."
-"title": "Hlavní textová pole v Excelu s Aspose.Cells .NET&#58; Komplexní průvodce"
+"title": "Hlavní textová pole v Excelu s Aspose.Cells .NET: Komplexní průvodce"
 "url": "/cs/net/images-shapes/excel-text-boxes-aspose-cells-net/"
 "weight": 1
 ---

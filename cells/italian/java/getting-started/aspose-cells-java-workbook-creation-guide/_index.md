@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come automatizzare la creazione e la formattazione delle cartelle di lavoro di Excel in Java con Aspose.Cells. Questa guida illustra le tecniche di configurazione, manipolazione delle cartelle di lavoro e formattazione delle celle."
-"title": "Aspose.Cells per Java&#58; come creare e formattare cartelle di lavoro Excel in modo efficiente"
+"title": "Aspose.Cells per Java: come creare e formattare cartelle di lavoro Excel in modo efficiente"
 "url": "/it/java/getting-started/aspose-cells-java-workbook-creation-guide/"
 "weight": 1
 ---

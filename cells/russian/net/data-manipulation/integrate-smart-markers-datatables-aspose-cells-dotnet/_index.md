@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как динамически заполнять файлы Excel с помощью Aspose.Cells и DataTables в ваших приложениях .NET. Следуйте этому полному руководству, чтобы повысить эффективность обработки данных."
-"title": "Интеграция интеллектуальных маркеров с DataTables в Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Интеграция интеллектуальных маркеров с DataTables в Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/data-manipulation/integrate-smart-markers-datatables-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作表無縫呈現為圖片。本指南涵蓋了視覺吸引力演示的設定、配置和實作。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 工作表轉換為影像綜合指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 工作表轉換為影像綜合指南"
 "url": "/zh-hant/net/images-shapes/render-excel-sheets-images-aspose-cells-dotnet/"
 "weight": 1
 ---

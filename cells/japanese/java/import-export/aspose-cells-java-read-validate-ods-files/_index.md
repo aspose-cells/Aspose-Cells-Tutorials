@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java を使用して OpenDocument Spreadsheet (ODS) ファイルを効率的に読み取り、検証する方法を学びましょう。この包括的なガイドでは、セットアップ、ワークシートの読み取り、セルの検証などについて詳しく説明します。"
-"title": "Aspose.Cells Java チュートリアル&#58; ODS ファイルを効果的に読み取り、検証する方法"
+"title": "Aspose.Cells Java チュートリアル: ODS ファイルを効果的に読み取り、検証する方法"
 "url": "/ja/java/import-export/aspose-cells-java-read-validate-ods-files/"
 "weight": 1
 ---

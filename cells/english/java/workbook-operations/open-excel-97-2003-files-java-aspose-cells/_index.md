@@ -1,5 +1,5 @@
 ---
-title: "Open Excel 97/2003 Files in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Open Excel 97/2003 Files in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to seamlessly open legacy Microsoft Excel files using the powerful Aspose.Cells library in Java. Explore setup, usage, and real-world applications."
 date: "2025-04-07"
 weight: 1

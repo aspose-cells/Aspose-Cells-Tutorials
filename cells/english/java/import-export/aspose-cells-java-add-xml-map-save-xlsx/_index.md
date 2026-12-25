@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)"
+title: "Aspose.Cells Java: How to Add XML Maps and Save as XLSX (2023 Guide)"
 description: "Learn how to use Aspose.Cells Java for adding XML maps to Excel workbooks and saving them as XLSX files. This comprehensive guide covers setup, implementation, and best practices."
 date: "2025-04-08"
 weight: 1

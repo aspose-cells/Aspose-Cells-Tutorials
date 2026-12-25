@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się zarządzać danymi i wyodrębniać je z skoroszytów programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie, sprawdzanie i drukowanie szczegółów połączeń skoroszytów."
-"title": "Połączenia skoroszytu głównego z Aspose.Cells dla .NET&#58; Zaawansowana obsługa danych w programie Excel"
+"title": "Połączenia skoroszytu głównego z Aspose.Cells dla .NET: Zaawansowana obsługa danych w programie Excel"
 "url": "/pl/net/advanced-features/master-workbook-connections-aspose-cells-net/"
 "weight": 1
 ---

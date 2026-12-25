@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig optimera Excel-arbetsböcker i Java med Aspose.Cells för förbättrad prestanda och minskad minnesanvändning. Den här guiden behandlar arbetsbokskonfiguration, hantering av kalkylblad, cellsammanslagning, hyperlänkar och effektiva spartekniker."
-"title": "Optimera Excel-arbetsböcker i Java med hjälp av Aspose.Cells &#5; En prestandaguide"
+"title": "Optimera Excel-arbetsböcker i Java med hjälp av Aspose.Cells: En prestandaguide"
 "url": "/sv/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

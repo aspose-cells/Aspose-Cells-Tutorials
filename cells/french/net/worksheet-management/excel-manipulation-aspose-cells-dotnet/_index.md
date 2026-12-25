@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à copier et déplacer efficacement des feuilles de calcul au sein et entre des classeurs grâce à Aspose.Cells pour .NET. Simplifiez vos tâches de gestion de données grâce à ce guide complet."
-"title": "Maîtriser la manipulation des feuilles Excel &#58; copier et déplacer des feuilles avec Aspose.Cells .NET"
+"title": "Maîtriser la manipulation des feuilles Excel: copier et déplacer des feuilles avec Aspose.Cells .NET"
 "url": "/fr/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

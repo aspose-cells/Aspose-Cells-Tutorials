@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u aangepaste functies in Excel kunt maken en implementeren met Aspose.Cells voor .NET. Verbeter uw spreadsheets met berekeningen op maat."
-"title": "Hoe u aangepaste functies implementeert in Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u aangepaste functies implementeert in Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/formulas-functions/implement-custom-functions-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 的強加密來保護 Excel 檔案中的敏感資料。有效地保護您的文件。"
-"title": "使用 Aspose.Cells for .NET&#58; 對 Excel 檔案進行強加密保護綜合指南"
+"title": "使用 Aspose.Cells for .NET: 對 Excel 檔案進行強加密保護綜合指南"
 "url": "/zh-hant/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

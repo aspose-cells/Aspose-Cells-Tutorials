@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách quản lý tệp Excel dễ dàng bằng Aspose.Cells for Java, bao gồm tải sổ làm việc và đếm ô. Hoàn hảo để tự động hóa các tác vụ phân tích dữ liệu."
-"title": "Các thao tác Excel hiệu quả trong Java&#58; Tải sổ làm việc và đếm ô bằng Aspose.Cells"
+"title": "Các thao tác Excel hiệu quả trong Java: Tải sổ làm việc và đếm ô bằng Aspose.Cells"
 "url": "/vi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

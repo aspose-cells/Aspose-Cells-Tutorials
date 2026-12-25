@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 輕鬆設定 Excel 儲存格的樣式。本指南介紹如何在 C# 中建立和套用樣式，非常適合自動化您的 Excel 報表。"
-"title": "使用 Aspose.Cells .NET&#58; 輕鬆設計 Excel 單元格C# 開發人員完整指南"
+"title": "使用 Aspose.Cells .NET: 輕鬆設計 Excel 單元格C# 開發人員完整指南"
 "url": "/zh-hant/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

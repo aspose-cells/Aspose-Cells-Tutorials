@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Padroneggia la manipolazione delle cartelle di lavoro in Java con Aspose.Cells. Impara ad accedere, modificare e salvare file Excel senza problemi."
-"title": "Manipolazione di cartelle di lavoro Java Excel con Aspose.Cells&#58; una guida completa"
+"title": "Manipolazione di cartelle di lavoro Java Excel con Aspose.Cells: una guida completa"
 "url": "/it/java/workbook-operations/java-aspose-cells-workbook-manipulation/"
 "weight": 1
 ---

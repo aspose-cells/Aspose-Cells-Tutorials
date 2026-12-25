@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u gegevenssortering in Excel kunt automatiseren met Aspose.Cells voor Java. Deze uitgebreide handleiding behandelt de installatie, implementatie en geavanceerde sorteeropties."
-"title": "Automatiseer Excel-gegevenssortering in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Automatiseer Excel-gegevenssortering in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/excel-data-sorting-aspose-cells-java/"
 "weight": 1
 ---

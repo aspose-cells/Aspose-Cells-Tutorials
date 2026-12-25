@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak automatizovat vytváření a správu sešitů aplikace Excel pomocí Aspose.Cells pro Javu. Tato příručka se zabývá vytvářením instancí, ukládáním a nastavováním vlastností stránky."
-"title": "Aspose.Cells Java&#58; Vytváření a ukládání sešitů Excelu – Podrobný návod"
+"title": "Aspose.Cells Java: Vytváření a ukládání sešitů Excelu – Podrobný návod"
 "url": "/cs/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

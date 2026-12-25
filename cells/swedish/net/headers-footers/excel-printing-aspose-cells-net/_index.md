@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Bemästra avancerade utskriftsfunktioner i Excel med Aspose.Cells .NET. Aktivera rutnät, utskriftsrubriker och mer för att förbättra din datapresentation."
-"title": "Excel-utskrift med Aspose.Cells .NET &#5; Förbättra sidhuvuden och sidfot för förbättrad datapresentation"
+"title": "Excel-utskrift med Aspose.Cells .NET: Förbättra sidhuvuden och sidfot för förbättrad datapresentation"
 "url": "/sv/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

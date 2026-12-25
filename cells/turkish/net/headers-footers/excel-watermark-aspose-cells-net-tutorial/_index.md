@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel sayfalarına filigran eklemeyi ve özelleştirmeyi öğrenin. Bu kılavuz kurulum, uygulama ve güvenlik özelliklerini kapsar."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel'de Filigran Nasıl Eklenir Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel'de Filigran Nasıl Eklenir Kapsamlı Bir Kılavuz"
 "url": "/tr/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

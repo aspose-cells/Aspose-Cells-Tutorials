@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý hiệu quả sổ làm việc và bảng tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm khởi tạo sổ làm việc, hợp nhất ô, ngắt dòng văn bản và nhiều hơn nữa."
-"title": "Master Workbook Manipulation với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện về quản lý bảng tính"
+"title": "Master Workbook Manipulation với Aspose.Cells cho .NET: Hướng dẫn toàn diện về quản lý bảng tính"
 "url": "/vi/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

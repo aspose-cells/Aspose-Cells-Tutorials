@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Cells για .NET για να εφαρμόσετε προηγμένη μορφοποίηση υπό όρους στο Excel. Αυτός ο οδηγός καλύπτει τη δημιουργία βιβλίων εργασίας, την εφαρμογή κανόνων και τη βελτίωση της παρουσίασης δεδομένων."
-"title": "Master Aspose.Cells .NET για μορφοποίηση υπό όρους Excel&#58; Ένας πλήρης οδηγός"
+"title": "Master Aspose.Cells .NET για μορφοποίηση υπό όρους Excel: Ένας πλήρης οδηγός"
 "url": "/el/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

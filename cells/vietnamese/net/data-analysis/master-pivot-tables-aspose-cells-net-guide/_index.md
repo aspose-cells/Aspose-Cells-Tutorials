@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và cấu hình bảng trục với Aspose.Cells cho .NET. Thực hiện theo hướng dẫn thực tế này để phân tích dữ liệu hiệu quả."
-"title": "Làm chủ bảng Pivot trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ bảng Pivot trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/master-pivot-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

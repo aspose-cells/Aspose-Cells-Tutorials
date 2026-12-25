@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 確保 Excel 工作簿與自訂字體呈現一致。本指南涵蓋設定、配置和實際應用。"
-"title": "在 Aspose.Cells for Java 中實作自訂字體&#58;一致性工作簿渲染綜合指南"
+"title": "在 Aspose.Cells for Java 中實作自訂字體:一致性工作簿渲染綜合指南"
 "url": "/zh-hant/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour charger des classeurs Excel et identifier les types de feuilles de calcul. Maîtrisez les opérations des classeurs grâce à ce guide complet."
-"title": "Aspose.Cells Java &#58; Chargez et identifiez les types de feuilles de calcul Excel pour une gestion efficace des classeurs"
+"title": "Aspose.Cells Java: Chargez et identifiez les types de feuilles de calcul Excel pour une gestion efficace des classeurs"
 "url": "/fr/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

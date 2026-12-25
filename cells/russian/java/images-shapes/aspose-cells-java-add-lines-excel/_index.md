@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как добавлять и настраивать линии в таблицах Excel с помощью Aspose.Cells для Java. Улучшите свои отчеты с помощью профессиональных стилей линий и эффективно сохраняйте измененные файлы."
-"title": "Добавление строк в Excel с помощью Aspose.Cells Java&#58; Подробное руководство"
+"title": "Добавление строк в Excel с помощью Aspose.Cells Java: Подробное руководство"
 "url": "/ru/java/images-shapes/aspose-cells-java-add-lines-excel/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Secure Excel Workbooks with Aspose.Cells in Java&#58; Apply Write Protection and Authorship"
+title: "Secure Excel Workbooks with Aspose.Cells in Java: Apply Write Protection and Authorship"
 description: "Learn how to secure your Excel workbooks using Aspose.Cells in Java by applying write protection and setting an author. Follow this step-by-step guide for enhanced data security."
 date: "2025-04-09"
 weight: 1

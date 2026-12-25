@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar och manipulerar Excel-arbetsböcker med Aspose.Cells för .NET. Den här guiden behandlar skapande av arbetsböcker, anpassad cellformatering, formeltillämpning och mer."
-"title": "Automatisering av Excel-arbetsböcker med Aspose.Cells .NET&#50; Bemästra Excel-arbetsböcker i C#"
+"title": "Automatisering av Excel-arbetsböcker med Aspose.Cells .NET: Bemästra Excel-arbetsböcker i C#"
 "url": "/sv/net/automation-batch-processing/excel-workbook-automation-aspose-cells-net/"
 "weight": 1
 ---

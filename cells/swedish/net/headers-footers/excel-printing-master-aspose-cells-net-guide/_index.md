@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du skriver ut specifika sidor från en Excel-arbetsbok med Aspose.Cells för .NET. Den här guiden behandlar tekniker, konfigurationsinställningar och felsökningstips."
-"title": "Bemästra Excel-utskrift med Aspose.Cells för .NET &#5; En guide till att skriva ut specifika arbetsboks- och kalkylbladssidor"
+"title": "Bemästra Excel-utskrift med Aspose.Cells för .NET: En guide till att skriva ut specifika arbetsboks- och kalkylbladssidor"
 "url": "/sv/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

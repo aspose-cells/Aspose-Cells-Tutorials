@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-bestanden kunt laden zonder grafiekgegevens met Aspose.Cells voor .NET, waardoor de prestaties worden verbeterd en bronnen worden bespaard."
-"title": "Efficiënt Excel-bestandsbeheer&#58; bestanden laden zonder grafieken met Aspose.Cells .NET"
+"title": "Efficiënt Excel-bestandsbeheer: bestanden laden zonder grafieken met Aspose.Cells .NET"
 "url": "/nl/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

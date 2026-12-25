@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus archivos de Excel con temas personalizados usando Aspose.Cells para .NET. Esta guía abarca la configuración, la personalización de temas y sus aplicaciones prácticas."
-"title": "Personalice temas de Excel con Aspose.Cells .NET&#58; una guía completa para programadores"
+"title": "Personalice temas de Excel con Aspose.Cells .NET: una guía completa para programadores"
 "url": "/es/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

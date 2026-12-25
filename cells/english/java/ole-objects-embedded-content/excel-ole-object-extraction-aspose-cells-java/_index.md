@@ -1,5 +1,5 @@
 ---
-title: "Extracting OLE Objects from Excel Files Using Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Extracting OLE Objects from Excel Files Using Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to efficiently extract OLE objects from Excel files using Aspose.Cells for Java. This guide covers setup, extraction steps, and best practices."
 date: "2025-04-07"
 weight: 1

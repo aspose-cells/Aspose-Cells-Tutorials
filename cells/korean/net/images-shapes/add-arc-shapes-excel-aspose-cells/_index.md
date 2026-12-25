@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 사용자 지정 호 모양으로 Excel 통합 문서를 개선하는 방법을 알아보세요. 간편한 구현을 위한 종합 가이드를 참조하세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에 호 모양을 추가하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에 호 모양을 추가하는 방법: 단계별 가이드"
 "url": "/ko/net/images-shapes/add-arc-shapes-excel-aspose-cells/"
 "weight": 1
 ---

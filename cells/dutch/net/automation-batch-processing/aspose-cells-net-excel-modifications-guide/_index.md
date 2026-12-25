@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u wijzigingen in Excel-bestanden kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het efficiënt laden, invoegen van kolommen en opslaan van spreadsheets."
-"title": "Automatiseer Excel-wijzigingen met Aspose.Cells in .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer Excel-wijzigingen met Aspose.Cells in .NET: een uitgebreide handleiding"
 "url": "/nl/net/automation-batch-processing/aspose-cells-net-excel-modifications-guide/"
 "weight": 1
 ---

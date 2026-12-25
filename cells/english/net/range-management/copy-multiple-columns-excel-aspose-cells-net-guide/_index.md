@@ -1,5 +1,5 @@
 ---
-title: "Copy Multiple Columns in Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Copy Multiple Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to efficiently copy multiple columns in Excel using Aspose.Cells for .NET with this detailed guide. Enhance your data management tasks and improve productivity."
 date: "2025-04-05"
 weight: 1

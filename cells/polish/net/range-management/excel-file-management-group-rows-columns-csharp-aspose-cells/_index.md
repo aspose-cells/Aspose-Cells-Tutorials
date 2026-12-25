@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie grupować i zarządzać wierszami/kolumnami w plikach Excela, używając języka C# z Aspose.Cells. Popraw swoje umiejętności analizy danych już dziś."
-"title": "Grupowanie wierszy i kolumn w plikach Excela przy użyciu języka C#&#58; Kompleksowy przewodnik z Aspose.Cells"
+"title": "Grupowanie wierszy i kolumn w plikach Excela przy użyciu języka C#: Kompleksowy przewodnik z Aspose.Cells"
 "url": "/pl/net/range-management/excel-file-management-group-rows-columns-csharp-aspose-cells/"
 "weight": 1
 ---

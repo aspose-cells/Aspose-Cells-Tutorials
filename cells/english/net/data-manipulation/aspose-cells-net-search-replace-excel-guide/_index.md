@@ -1,5 +1,5 @@
 ---
-title: "Efficiently Search and Replace in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide"
+title: "Efficiently Search and Replace in Excel Using Aspose.Cells for .NET: A Developer's Guide"
 description: "Learn how to automate search and replace tasks in Excel with Aspose.Cells for .NET, enhancing data management efficiency."
 date: "2025-04-05"
 weight: 1

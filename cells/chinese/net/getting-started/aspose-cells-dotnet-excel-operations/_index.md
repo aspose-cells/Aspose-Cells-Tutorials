@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习如何使用 Aspose.Cells for .NET 在 Excel 文件中查找和计算单元格。本指南涵盖加载工作簿、搜索单元格值以及公式计算。"
-"title": "掌握 Aspose.Cells for .NET&#58; 轻松操作 Excel"
+"title": "掌握 Aspose.Cells for .NET: 轻松操作 Excel"
 "url": "/zh/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

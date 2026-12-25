@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar Excel-arbetsböcker med Aspose.Cells för .NET. Lägg enkelt till interaktiva diagram och former."
-"title": "Excel-automation med Aspose.Cells&#59; Skapa diagram och former i .NET"
+"title": "Excel-automation med Aspose.Cells: Skapa diagram och former i .NET"
 "url": "/sv/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

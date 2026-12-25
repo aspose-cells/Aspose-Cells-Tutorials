@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tạo các lát cắt tương tác trong bảng trục với Aspose.Cells cho .NET, nâng cao khả năng phân tích dữ liệu và ra quyết định."
-"title": "Tạo Slicer trong PivotTable bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo Slicer trong PivotTable bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/create-slicers-pivottable-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Découvrez comment sécuriser des colonnes spécifiques dans une feuille de calcul Excel avec Aspose.Cells pour .NET. Ce guide explique comment configurer votre environnement, verrouiller les colonnes et protéger les feuilles de calcul."
-"title": "Sécuriser les colonnes Excel dans .NET à l'aide d'Aspose.Cells &#58; un guide étape par étape"
+"title": "Sécuriser les colonnes Excel dans .NET à l'aide d'Aspose.Cells: un guide étape par étape"
 "url": "/fr/net/security-protection/secure-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

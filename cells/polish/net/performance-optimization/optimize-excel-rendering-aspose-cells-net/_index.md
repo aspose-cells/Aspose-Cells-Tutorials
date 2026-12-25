@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zoptymalizować renderowanie w programie Excel za pomocą Aspose.Cells dla platformy .NET. Zwiększ wyrównanie i precyzję tekstu w plikach PDF i obrazach dzięki funkcji TextCrossType."
-"title": "Optymalizacja renderowania w programie Excel za pomocą Aspose.Cells .NET&#58; Wyrównanie tekstu głównego i precyzja"
+"title": "Optymalizacja renderowania w programie Excel za pomocą Aspose.Cells .NET: Wyrównanie tekstu głównego i precyzja"
 "url": "/pl/net/performance-optimization/optimize-excel-rendering-aspose-cells-net/"
 "weight": 1
 ---

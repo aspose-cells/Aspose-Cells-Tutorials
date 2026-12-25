@@ -2,7 +2,7 @@
 "description": "Aprenda a eliminar una hoja de cálculo de Excel por índice en C# con Aspose.Cells. Siga este sencillo tutorial paso a paso para simplificar la gestión de sus libros."
 "linktitle": "Eliminar hoja de cálculo de Excel por índice"
 "second_title": "Referencia de la API de Aspose.Cells para .NET"
-"title": "Tutorial de C#&#58; Eliminar hoja de cálculo de Excel por índice"
+"title": "Tutorial de C#: Eliminar hoja de cálculo de Excel por índice"
 "url": "/es/net/excel-worksheet-csharp-tutorials/delete-excel-worksheet-by-index-csharp-tutorial/"
 "weight": 30
 ---

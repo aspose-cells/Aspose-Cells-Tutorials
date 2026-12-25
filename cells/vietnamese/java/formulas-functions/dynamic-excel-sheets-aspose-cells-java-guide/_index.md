@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel trong Java bằng Aspose.Cells. Hướng dẫn này bao gồm cách tạo sổ làm việc, định dạng ô và lưu tài liệu hiệu quả."
-"title": "Làm chủ các bảng tính Excel động trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các bảng tính Excel động trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

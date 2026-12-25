@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thiết lập và xác minh giấy phép Aspose.Cells cho .NET, đảm bảo ứng dụng của bạn chạy mà không có giới hạn. Thực hiện theo hướng dẫn toàn diện này với các ví dụ thực tế."
-"title": "Cách thiết lập và xác minh giấy phép Aspose.Cells trong .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập và xác minh giấy phép Aspose.Cells trong .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/getting-started/aspose-cells-license-setup-dotnet-guide/"
 "weight": 1
 ---

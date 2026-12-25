@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser la suppression des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour .NET. Optimisez l'analyse des données et améliorez votre productivité."
-"title": "Automatisation Excel avec Aspose.Cells &#58; supprimez efficacement les tableaux croisés dynamiques dans .NET"
+"title": "Automatisation Excel avec Aspose.Cells: supprimez efficacement les tableaux croisés dynamiques dans .NET"
 "url": "/fr/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

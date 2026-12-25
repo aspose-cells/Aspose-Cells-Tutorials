@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come manipolare le tabelle pivot nei file Excel utilizzando Java e Aspose.Cells. Questa guida illustra come caricare cartelle di lavoro, accedere ai fogli di lavoro, configurare i campi dati e applicare formati numerici."
-"title": "Padroneggia le tabelle pivot in Java con Aspose.Cells&#58; una guida completa"
+"title": "Padroneggia le tabelle pivot in Java con Aspose.Cells: una guida completa"
 "url": "/it/java/data-analysis/java-aspose-cells-pivot-tables-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-grafieken kunt verbeteren met WordArt-watermerken met Aspose.Cells voor .NET. Beveilig en voorzie uw gegevens effectief van uw merk."
-"title": "WordArt-watermerken toevoegen aan Excel-grafieken met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "WordArt-watermerken toevoegen aan Excel-grafieken met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

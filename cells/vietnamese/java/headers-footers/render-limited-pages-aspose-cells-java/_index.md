@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách hiển thị số trang giới hạn từ tệp Excel bằng Aspose.Cells cho Java, bao gồm các mẹo thiết lập và tối ưu hóa."
-"title": "Hiển thị các trang cụ thể trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Hiển thị các trang cụ thể trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

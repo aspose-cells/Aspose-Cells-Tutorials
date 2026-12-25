@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में मर्ज किए गए सेल में कस्टम ऑब्जेक्ट को कुशलतापूर्वक आयात करने का तरीका जानें। इस व्यापक गाइड के साथ डेटा हैंडलिंग में महारत हासिल करें।"
-"title": "Java के लिए Aspose.Cells का उपयोग करके मर्ज किए गए Excel कक्षों में कस्टम ऑब्जेक्ट्स आयात करें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.Cells का उपयोग करके मर्ज किए गए Excel कक्षों में कस्टम ऑब्जेक्ट्स आयात करें: एक व्यापक गाइड"
 "url": "/hi/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

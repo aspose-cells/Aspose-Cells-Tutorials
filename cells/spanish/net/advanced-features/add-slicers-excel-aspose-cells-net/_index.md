@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a agregar segmentaciones de datos dinámicamente a tablas de Excel con Aspose.Cells para .NET, transformando informes estáticos en paneles interactivos."
-"title": "Cómo agregar segmentaciones de datos a tablas de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo agregar segmentaciones de datos a tablas de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/advanced-features/add-slicers-excel-aspose-cells-net/"
 "weight": 1
 ---

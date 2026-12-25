@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u randen toevoegt aan Excel-cellen met Aspose.Cells voor .NET, met behulp van C#. Verbeter de visuele aantrekkingskracht en leesbaarheid van uw spreadsheets."
-"title": "Randen toevoegen aan Excel-cellen met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Randen toevoegen aan Excel-cellen met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

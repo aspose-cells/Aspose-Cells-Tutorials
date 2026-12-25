@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Styling Excel Sheets and Adding Radio Buttons"
+title: "Mastering Aspose.Cells Java: Styling Excel Sheets and Adding Radio Buttons"
 description: "Learn how to style Excel sheets and add interactive radio buttons using Aspose.Cells for Java. Perfect for creating dynamic, user-friendly spreadsheets."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-werkmappen naadloos kunt converteren naar schaalbare SVG-bestanden met deze stapsgewijze handleiding over het gebruik van Aspose.Cells voor Java, perfect voor webapplicaties en presentaties."
-"title": "Converteer Excel-sheets naar SVG met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Converteer Excel-sheets naar SVG met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

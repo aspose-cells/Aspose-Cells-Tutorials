@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour appliquer une mise en forme conditionnelle dynamique dans Excel. Améliorez vos feuilles de calcul grâce à des tutoriels et des exemples de code faciles à suivre."
-"title": "Maîtriser la mise en forme conditionnelle dans Aspose.Cells Java &#58; un guide complet"
+"title": "Maîtriser la mise en forme conditionnelle dans Aspose.Cells Java: un guide complet"
 "url": "/fr/java/formatting/aspose-cells-java-conditional-formatting-guide/"
 "weight": 1
 ---

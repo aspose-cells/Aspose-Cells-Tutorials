@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak uzyskać dostęp i manipulować danymi tabeli przestawnej w plikach Excela za pomocą Aspose.Cells z Javą. Ten przewodnik obejmuje konfigurację, ładowanie skoroszytów, dostęp do arkuszy kalkulacyjnych i wiele więcej."
-"title": "Opanowanie Aspose.Cells dla Java&#58; Dostęp do danych tabeli przestawnej w plikach Excel"
+"title": "Opanowanie Aspose.Cells dla Java: Dostęp do danych tabeli przestawnej w plikach Excel"
 "url": "/pl/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

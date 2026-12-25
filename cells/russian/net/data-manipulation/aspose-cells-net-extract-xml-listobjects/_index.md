@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как извлекать пути XML из Excel ListObjects с помощью Aspose.Cells для .NET. Освойте манипуляцию данными и интеграцию с помощью этого пошагового руководства."
-"title": "Извлечение XML-путей из списков Excel ListObjects с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Извлечение XML-путей из списков Excel ListObjects с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/data-manipulation/aspose-cells-net-extract-xml-listobjects/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naučte se, jak zabezpečit sešity aplikace Excel pomocí ochrany proti zápisu a uvedení autora pomocí nástroje Aspose.Cells pro .NET. Zvyšte zabezpečení dat a zároveň si zachovejte odpovědnost."
-"title": "Zabezpečené sešity aplikace Excel v .NET&#58; Implementace ochrany proti zápisu a uvedení autora pomocí Aspose.Cells"
+"title": "Zabezpečené sešity aplikace Excel v .NET: Implementace ochrany proti zápisu a uvedení autora pomocí Aspose.Cells"
 "url": "/cs/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

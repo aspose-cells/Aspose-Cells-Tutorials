@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a configurar y recuperar tamaños de papel como A4, A3, A2 y Carta con Aspose.Cells para Java. Esta guía abarca todo, desde la configuración hasta las configuraciones avanzadas."
-"title": "Configuración del tamaño del papel en Aspose.Cells Java&#58; Configure encabezados y pies de página fácilmente"
+"title": "Configuración del tamaño del papel en Aspose.Cells Java: Configure encabezados y pies de página fácilmente"
 "url": "/es/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 페이지 여백을 설정하고, 콘텐츠를 가운데 정렬하고, 머리글/바닥글을 조정하는 방법을 알아보세요. 전문적인 보고서 작성에 적합합니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 페이지 여백 설정하기&#58; 포괄적인 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 페이지 여백 설정하기: 포괄적인 가이드"
 "url": "/ko/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

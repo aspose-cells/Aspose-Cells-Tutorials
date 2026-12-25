@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как использовать Aspose.Cells для Java для автоматической настройки высоты строк в книгах Excel, обеспечивая аккуратное и читабельное представление данных."
-"title": "Автоматическая подгонка строк в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Автоматическая подгонка строк в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/aspose-cells-java-auto-fit-rows-excel/"
 "weight": 1
 ---

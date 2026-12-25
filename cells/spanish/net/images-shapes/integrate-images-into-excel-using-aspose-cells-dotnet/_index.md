@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a integrar imágenes en Excel sin problemas con Aspose.Cells para .NET. Esta guía completa explica cómo cargar imágenes, crear tablas de datos y usar marcadores inteligentes."
-"title": "Cómo integrar imágenes en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo integrar imágenes en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/images-shapes/integrate-images-into-excel-using-aspose-cells-dotnet/"
 "weight": 1
 ---

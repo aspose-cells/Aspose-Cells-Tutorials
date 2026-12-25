@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zabezpieczyć arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki dotyczące ochrony hasłem."
-"title": "Chroń arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Chroń arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/security-protection/secure-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用具有自訂載入選項的 Aspose.Cells for Java 高效載入 Excel 工作簿。提高效能並有效管理大型資料集。"
-"title": "Aspose.Cells Java 中的高效能工作簿載入&#58;掌握自訂載入選項"
+"title": "Aspose.Cells Java 中的高效能工作簿載入:掌握自訂載入選項"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-options-efficiency/"
 "weight": 1
 ---

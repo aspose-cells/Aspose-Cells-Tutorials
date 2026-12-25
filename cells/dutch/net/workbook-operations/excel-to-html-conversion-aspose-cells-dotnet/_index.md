@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-bestanden naar HTML converteert met Aspose.Cells voor .NET, met aangepaste opties. Verbeter de gegevensuitwisseling in uw applicaties."
-"title": "Excel naar HTML-conversie met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Excel naar HTML-conversie met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/excel-to-html-conversion-aspose-cells-dotnet/"
 "weight": 1
 ---

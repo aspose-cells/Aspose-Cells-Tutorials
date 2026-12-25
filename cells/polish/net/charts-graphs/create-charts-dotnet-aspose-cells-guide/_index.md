@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wykresy w aplikacjach .NET przy użyciu Aspose.Cells. Ten przewodnik krok po kroku obejmuje wszystko, od konfiguracji po dostosowywanie do wizualizacji danych."
-"title": "Tworzenie wykresów w .NET za pomocą Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Tworzenie wykresów w .NET za pomocą Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/create-charts-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

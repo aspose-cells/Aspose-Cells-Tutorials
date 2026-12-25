@@ -1,5 +1,5 @@
 ---
-title: "Create Excel Scenarios Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Create Excel Scenarios Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn to automate and manage data scenarios in Excel with Aspose.Cells for Java. This guide provides step-by-step instructions for creating, managing, and saving Excel scenarios programmatically."
 date: "2025-04-08"
 weight: 1

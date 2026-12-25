@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何透過使用 Aspose.Cells for .NET 自動格式化資料透視表來增強您的 Excel 報表。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中自動格式化資料透視表&#58;完整指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中自動格式化資料透視表:完整指南"
 "url": "/zh-hant/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

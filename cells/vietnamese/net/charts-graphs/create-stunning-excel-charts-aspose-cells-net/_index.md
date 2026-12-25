@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ Excel tuyệt đẹp bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tạo biểu đồ, tùy chỉnh lưới và lưu sổ làm việc."
-"title": "Làm chủ việc tạo biểu đồ Excel với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc tạo biểu đồ Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/create-stunning-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

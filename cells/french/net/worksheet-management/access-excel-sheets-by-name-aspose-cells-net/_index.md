@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à gérer et à accéder aux feuilles de calcul Excel par nom avec Aspose.Cells pour .NET. Optimisez vos applications .NET grâce à ce guide détaillé sur la gestion efficace des feuilles de calcul."
-"title": "Accéder aux feuilles Excel par nom dans .NET à l'aide d'Aspose.Cells &#58; un guide complet"
+"title": "Accéder aux feuilles Excel par nom dans .NET à l'aide d'Aspose.Cells: un guide complet"
 "url": "/fr/net/worksheet-management/access-excel-sheets-by-name-aspose-cells-net/"
 "weight": 1
 ---

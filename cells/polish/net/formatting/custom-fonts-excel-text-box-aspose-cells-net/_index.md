@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ustawić niestandardowe czcionki w polach tekstowych programu Excel przy użyciu Aspose.Cells dla platformy .NET. Opanuj stylizację czcionek i popraw atrakcyjność wizualną swoich raportów w programie Excel."
-"title": "Korzystanie z niestandardowych czcionek w polach tekstowych programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Korzystanie z niestandardowych czcionek w polach tekstowych programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

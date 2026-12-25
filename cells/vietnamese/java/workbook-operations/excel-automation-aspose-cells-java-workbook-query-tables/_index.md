@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tự động hóa Excel với Aspose.Cells for Java bằng cách tải sổ làm việc và lấy kết quả bảng truy vấn. Tăng năng suất trong xử lý dữ liệu, báo cáo và tích hợp."
-"title": "Tự động hóa Excel&#58; Tải sổ làm việc và bảng truy vấn bằng Aspose.Cells Java để quản lý dữ liệu hiệu quả"
+"title": "Tự động hóa Excel: Tải sổ làm việc và bảng truy vấn bằng Aspose.Cells Java để quản lý dữ liệu hiệu quả"
 "url": "/vi/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/"
 "weight": 1
 ---

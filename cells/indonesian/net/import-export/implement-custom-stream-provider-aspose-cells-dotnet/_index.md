@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengelola sumber daya eksternal di buku kerja Excel dengan Aspose.Cells menggunakan penyedia aliran kustom. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Menerapkan Penyedia Aliran Kustom di Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan Penyedia Aliran Kustom di Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/import-export/implement-custom-stream-provider-aspose-cells-dotnet/"
 "weight": 1
 ---

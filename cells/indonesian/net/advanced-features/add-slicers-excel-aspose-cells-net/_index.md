@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan pemotong secara dinamis ke tabel Excel dengan Aspose.Cells untuk .NET, mengubah laporan statis menjadi dasbor interaktif."
-"title": "Cara Menambahkan Slicer ke Tabel Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Slicer ke Tabel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/advanced-features/add-slicers-excel-aspose-cells-net/"
 "weight": 1
 ---

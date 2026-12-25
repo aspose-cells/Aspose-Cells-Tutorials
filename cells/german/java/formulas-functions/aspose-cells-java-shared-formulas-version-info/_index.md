@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java gemeinsam genutzte Formeln in Excel-Arbeitsmappen effizient verwalten, einschließlich der Anzeige von Versionsinformationen und der Festlegung von Zeilenlimits."
-"title": "Master Aspose.Cells für Java&#58; Verwalten gemeinsam genutzter Formeln und Versionsinformationen"
+"title": "Master Aspose.Cells für Java: Verwalten gemeinsam genutzter Formeln und Versionsinformationen"
 "url": "/de/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

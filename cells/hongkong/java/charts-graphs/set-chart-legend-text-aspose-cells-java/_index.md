@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自訂圖表圖例。本指南涵蓋設定圖例文字、整合庫以及優化資料視覺化。"
-"title": "如何在 Aspose.Cells Java 中設定圖表圖例文字&#58;綜合指南"
+"title": "如何在 Aspose.Cells Java 中設定圖表圖例文字:綜合指南"
 "url": "/zh-hant/java/charts-graphs/set-chart-legend-text-aspose-cells-java/"
 "weight": 1
 ---

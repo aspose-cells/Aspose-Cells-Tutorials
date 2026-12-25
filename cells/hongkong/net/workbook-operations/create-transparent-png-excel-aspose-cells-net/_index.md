@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 電子表格轉換為透明 PNG 影像，從而增強您的資料呈現能力。"
-"title": "使用 Aspose.Cells .NET 從 Excel 建立透明 PNG&#58;逐步指南"
+"title": "使用 Aspose.Cells .NET 從 Excel 建立透明 PNG:逐步指南"
 "url": "/zh-hant/net/workbook-operations/create-transparent-png-excel-aspose-cells-net/"
 "weight": 1
 ---

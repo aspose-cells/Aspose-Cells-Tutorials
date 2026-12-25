@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tùy chỉnh nhãn bảng trục với Aspose.Cells cho .NET. Hướng dẫn này bao gồm ghi đè cài đặt mặc định, triển khai các tính năng toàn cầu hóa và lưu dưới dạng PDF."
-"title": "Tùy chỉnh nhãn bảng Pivot trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tùy chỉnh nhãn bảng Pivot trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/customize-pivot-table-labels-aspose-cells-net/"
 "weight": 1
 ---

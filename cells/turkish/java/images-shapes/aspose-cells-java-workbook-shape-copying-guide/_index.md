@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java için Aspose.Cells ile çalışma kitabı düzenleme ve sayfalar arası şekil kopyalamada ustalaşın. Excel görevlerinin nasıl verimli bir şekilde otomatikleştirileceğini öğrenin."
-"title": "Aspose.Cells Java&#58; Çalışma Kitabı ve Şekil Kopyalama İçin Kapsamlı Kılavuz"
+"title": "Aspose.Cells Java: Çalışma Kitabı ve Şekil Kopyalama İçin Kapsamlı Kılavuz"
 "url": "/tr/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u grote datasets in Excel-bestanden efficiënt kunt sorteren op celkleur met Aspose.Cells voor Java. Deze handleiding behandelt het eenvoudig laden, sorteren en opslaan van uw gegevens."
-"title": "Hoe Excel-bestanden sorteren op celkleur met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Hoe Excel-bestanden sorteren op celkleur met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/excel-file-sorting-aspose-cells-java/"
 "weight": 1
 ---

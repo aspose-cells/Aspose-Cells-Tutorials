@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как использовать Aspose.Cells для .NET для эффективного автоматического подгонки строк в Excel. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Автоматическая подгонка строк в Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Автоматическая подгонка строк в Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/cell-operations/auto-fit-rows-excel-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีเพิ่มประสิทธิภาพการสร้างเวิร์กบุ๊กและกำหนดค่าตัวเลือก PDF ด้วย Aspose.Cells สำหรับ Java ปรับปรุงการจัดการไฟล์ Excel ของคุณวันนี้"
-"title": "เพิ่มประสิทธิภาพเวิร์กบุ๊ก Excel และ PDF โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "เพิ่มประสิทธิภาพเวิร์กบุ๊ก Excel และ PDF โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

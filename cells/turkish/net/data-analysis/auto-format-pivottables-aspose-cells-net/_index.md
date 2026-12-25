@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak PivotTable'ları otomatik biçimlendirerek Excel raporlarınızı nasıl geliştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": ".NET için Aspose.Cells Kullanarak Excel'de PivotTable'ları Otomatik Biçimlendirme&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak Excel'de PivotTable'ları Otomatik Biçimlendirme: Tam Bir Kılavuz"
 "url": "/tr/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

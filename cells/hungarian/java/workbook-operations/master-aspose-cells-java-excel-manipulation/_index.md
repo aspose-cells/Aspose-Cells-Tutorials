@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan hozhatsz létre, módosíthatsz és menthetsz hatékonyan Excel-munkafüzeteket az Aspose.Cells for Java segítségével. Tökéletes jelentések és adatfeldolgozás automatizálásához."
-"title": "Aspose.Cells elsajátítása Java-ban&#58; Hatékony Excel munkafüzet-manipulációs technikák"
+"title": "Aspose.Cells elsajátítása Java-ban: Hatékony Excel munkafüzet-manipulációs technikák"
 "url": "/hu/java/workbook-operations/master-aspose-cells-java-excel-manipulation/"
 "weight": 1
 ---

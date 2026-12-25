@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET Zellen zusammenführen und Formatvorlagen anwenden. Verbessern Sie Ihre Excel-Automatisierung mit benutzerdefinierten Schriftarten, Farben und Funktionen für zusammengeführte Zellen."
-"title": "Aspose.Cells für .NET&#58; Zellenzusammenführung und -formatierung in Excel-Arbeitsmappen meistern"
+"title": "Aspose.Cells für .NET: Zellenzusammenführung und -formatierung in Excel-Arbeitsmappen meistern"
 "url": "/de/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

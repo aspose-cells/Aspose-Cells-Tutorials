@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u de VBA-projecten in uw Excel-werkmap kunt beveiligen en beheren met Aspose.Cells voor .NET. Zorg effectief voor gegevensintegriteit en -beveiliging."
-"title": "Beveilig Excel VBA-projecten met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Beveilig Excel VBA-projecten met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/protect-excel-vba-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 工作簿轉換為符合 PDFA-1a 標準的 PDF。請遵循本分步合規指南。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 轉換為 PDF PDFA-1a 合規指南"
+"title": "使用 Aspose.Cells Java: 將 Excel 轉換為 PDF PDFA-1a 合規指南"
 "url": "/zh-hant/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

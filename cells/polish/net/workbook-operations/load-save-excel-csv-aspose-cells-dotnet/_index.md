@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie konwertować skoroszyty programu Excel do plików CSV za pomocą Aspose.Cells dla platformy .NET, łącznie z przycinaniem początkowych spacji."
-"title": "Konwersja Excela do CSV przy użyciu Aspose.Cells .NET&#58; Kompletny przewodnik"
+"title": "Konwersja Excela do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik"
 "url": "/pl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/"
 "weight": 1
 ---

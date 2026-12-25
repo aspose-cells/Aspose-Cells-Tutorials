@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du hanterar externa kopplingar i XLSB-filer med hjälp av Aspose.Cells för .NET. Den här guiden beskriver hur du läser, ändrar och sparar databaskopplingar effektivt."
-"title": "Hantera externa anslutningar i XLSB-filer med Aspose.Cells .NET&#58; En omfattande guide"
+"title": "Hantera externa anslutningar i XLSB-filer med Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

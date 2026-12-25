@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जटिल कार्यपुस्तिकाओं के सुचारू प्रसंस्करण को सुनिश्चित करते हुए, चेतावनी कॉलबैक के साथ Excel फ़ाइलों को लोड करने के लिए Java के लिए Aspose.Cells का उपयोग करना सीखें।"
-"title": "Aspose.Cells Java&#58; Excel कार्यपुस्तिकाओं को लोड करने के लिए चेतावनी कॉलबैक लागू करता है"
+"title": "Aspose.Cells Java: Excel कार्यपुस्तिकाओं को लोड करने के लिए चेतावनी कॉलबैक लागू करता है"
 "url": "/hi/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak wyodrębnić szczegóły OData za pomocą Aspose.Cells dla .NET przy użyciu języka C#. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak wyodrębnić szczegóły OData za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wyodrębnić szczegóły OData za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/import-export/extract-odata-details-aspose-cells-dotnet/"
 "weight": 1
 ---

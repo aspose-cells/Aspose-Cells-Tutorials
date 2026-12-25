@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно вставлять и удалять строки в файлах Excel с помощью Aspose.Cells для .NET. Это руководство содержит пошаговые инструкции, примеры кода и передовые практики."
-"title": "Как вставлять и удалять строки в Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Как вставлять и удалять строки в Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/"
 "weight": 1
 ---

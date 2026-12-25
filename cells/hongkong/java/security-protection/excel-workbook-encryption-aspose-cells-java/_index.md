@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 透過密碼保護和加密來保護 Excel 檔案。輕鬆保護敏感資料。"
-"title": "使用 Aspose.Cells Java&#58; 對 Excel 工作簿進行加密和保護綜合指南"
+"title": "使用 Aspose.Cells Java: 對 Excel 工作簿進行加密和保護綜合指南"
 "url": "/zh-hant/java/security-protection/excel-workbook-encryption-aspose-cells-java/"
 "weight": 1
 ---

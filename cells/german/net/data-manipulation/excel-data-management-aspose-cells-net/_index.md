@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Meistern Sie die Excel-Datenverwaltung mit Aspose.Cells für .NET. Lernen Sie, ODS-Dateien effizient in Ihren .NET-Anwendungen zu laden, darauf zuzugreifen und sie zu validieren."
-"title": "Effizientes Excel-Datenmanagement mit Aspose.Cells .NET&#58; Laden, Zugreifen und Validieren von Daten in ODS-Dateien"
+"title": "Effizientes Excel-Datenmanagement mit Aspose.Cells .NET: Laden, Zugreifen und Validieren von Daten in ODS-Dateien"
 "url": "/de/net/data-manipulation/excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

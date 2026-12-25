@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menyesuaikan diagram Excel menggunakan Aspose.Cells for .NET. Tingkatkan keterampilan visualisasi data Anda dengan tutorial langkah demi langkah ini."
-"title": "Menguasai Bagan Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Bagan Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/excel-charts-aspose-cells-net-tutorial/"
 "weight": 1
 ---

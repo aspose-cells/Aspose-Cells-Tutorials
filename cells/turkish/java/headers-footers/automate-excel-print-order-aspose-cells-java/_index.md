@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Bu ayrıntılı eğitimle Aspose.Cells for Java kullanarak Excel dosyalarında baskı sırası yapılandırmasını nasıl otomatikleştireceğinizi öğrenin. İş akışınızı verimli bir şekilde kolaylaştırın."
-"title": "Aspose.Cells for Java Kullanarak Excel Yazdırma Sırasını Otomatikleştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel Yazdırma Sırasını Otomatikleştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

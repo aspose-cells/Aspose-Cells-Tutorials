@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 Aspose.Cells for .NET 管理和自動化 Excel 中的超連結。本指南有效地涵蓋了超連結的設定、檢索、修改和刪除。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 超連結管理綜合指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 超連結管理綜合指南"
 "url": "/zh-hant/net/advanced-features/excel-hyperlink-management-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động nhập dữ liệu từ mảng vào Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và lưu sổ làm việc của bạn một cách hiệu quả."
-"title": "Cách nhập mảng vào Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách nhập mảng vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/import-export/import-arrays-excel-aspose-cells-net/"
 "weight": 1
 ---

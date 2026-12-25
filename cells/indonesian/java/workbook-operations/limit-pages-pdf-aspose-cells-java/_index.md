@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara membatasi jumlah halaman dalam PDF yang dibuat dari file Excel menggunakan Aspose.Cells untuk Java. Panduan ini menyediakan petunjuk langkah demi langkah dan aplikasi praktis."
-"title": "Cara Membatasi Halaman PDF di Java Menggunakan Aspose.Cells&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membatasi Halaman PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah"
 "url": "/id/java/workbook-operations/limit-pages-pdf-aspose-cells-java/"
 "weight": 1
 ---

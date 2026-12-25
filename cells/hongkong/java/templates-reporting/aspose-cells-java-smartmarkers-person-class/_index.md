@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Java 中的 Aspose.Cells 實作 SmartMarkers 並使用 Person 類別自動執行動態資料報告。逐步指南，簡化您的 Excel 自動化。"
-"title": "Aspose.Cells Java 教學&#58;使用 Person 類別實作動態 Excel 報表的智慧標記"
+"title": "Aspose.Cells Java 教學:使用 Person 類別實作動態 Excel 報表的智慧標記"
 "url": "/zh-hant/java/templates-reporting/aspose-cells-java-smartmarkers-person-class/"
 "weight": 1
 ---

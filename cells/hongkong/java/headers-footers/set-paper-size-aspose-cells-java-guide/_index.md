@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 設定和檢索紙張尺寸，如 A4、A3、A2 和 Letter。本指南涵蓋了從設定到進階配置的所有內容。"
-"title": "在 Aspose.Cells Java 中掌握紙張尺寸設定&#58;輕鬆配置頁首和頁腳"
+"title": "在 Aspose.Cells Java 中掌握紙張尺寸設定:輕鬆配置頁首和頁腳"
 "url": "/zh-hant/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

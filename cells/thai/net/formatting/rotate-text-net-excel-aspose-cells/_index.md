@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีหมุนข้อความในเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "หมุนข้อความในเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "หมุนข้อความในเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Change HTML Link Targets Using Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Change HTML Link Targets Using Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to change hyperlink targets in Excel files exported as HTML using Aspose.Cells for Java. Enhance SEO and user experience."
 date: "2025-04-08"
 weight: 1

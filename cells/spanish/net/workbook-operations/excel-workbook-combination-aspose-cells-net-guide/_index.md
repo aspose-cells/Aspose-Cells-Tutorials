@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a combinar eficientemente varios libros de Excel en uno solo con Aspose.Cells para .NET. Siga esta guía completa para una integración y automatización fluidas."
-"title": "Cómo combinar libros de Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo combinar libros de Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/workbook-operations/excel-workbook-combination-aspose-cells-net-guide/"
 "weight": 1
 ---

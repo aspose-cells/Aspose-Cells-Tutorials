@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการแปลงเวิร์กบุ๊ก Excel เป็นไฟล์ CSV อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET รวมถึงการตัดช่องว่างด้านหน้า"
-"title": "แปลง Excel เป็น CSV โดยใช้ Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "แปลง Excel เป็น CSV โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/"
 "weight": 1
 ---

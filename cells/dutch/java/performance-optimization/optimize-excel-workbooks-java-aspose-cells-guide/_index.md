@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-werkmappen in Java optimaliseert met Aspose.Cells voor betere prestaties en minder geheugengebruik. Deze handleiding behandelt de configuratie van werkmappen, werkbladbeheer, het samenvoegen van cellen, hyperlinks en efficiënte opslagtechnieken."
-"title": "Excel-werkmappen optimaliseren in Java met Aspose.Cells&#58; een prestatiegids"
+"title": "Excel-werkmappen optimaliseren in Java met Aspose.Cells: een prestatiegids"
 "url": "/nl/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

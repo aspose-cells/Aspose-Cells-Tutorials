@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je teksteffecten en schaduwen toevoegt aan vormen en tekstvakken in Excel met Aspose.Cells voor Java. Verbeter je spreadsheets met dynamische visuele elementen."
-"title": "Teksteffecten en schaduwen in Excel beheersen met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Teksteffecten en schaduwen in Excel beheersen met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

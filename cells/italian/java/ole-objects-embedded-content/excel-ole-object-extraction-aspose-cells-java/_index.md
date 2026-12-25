@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come estrarre in modo efficiente oggetti OLE da file Excel utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, i passaggi di estrazione e le best practice."
-"title": "Estrazione di oggetti OLE da file Excel utilizzando Aspose.Cells in Java&#58; una guida completa"
+"title": "Estrazione di oggetti OLE da file Excel utilizzando Aspose.Cells in Java: una guida completa"
 "url": "/it/java/ole-objects-embedded-content/excel-ole-object-extraction-aspose-cells-java/"
 "weight": 1
 ---

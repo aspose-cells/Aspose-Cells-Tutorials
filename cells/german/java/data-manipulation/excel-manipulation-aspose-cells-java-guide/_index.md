@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java Formen in Excel-Dateien effizient laden, speichern und bearbeiten. Dieses Tutorial behandelt alles von der Einrichtung Ihrer Umgebung bis hin zur erweiterten Formenverwaltung."
-"title": "Excel-Manipulation mit Aspose.Cells in Java meistern&#58; Formen laden, speichern und verwalten"
+"title": "Excel-Manipulation mit Aspose.Cells in Java meistern: Formen laden, speichern und verwalten"
 "url": "/de/java/data-manipulation/excel-manipulation-aspose-cells-java-guide/"
 "weight": 1
 ---

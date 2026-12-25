@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do znajdowania komórek ze wzorcami regex w programie Excel. Udoskonal swoje umiejętności manipulowania danymi dzięki temu kompleksowemu przewodnikowi."
-"title": "Opanowanie Aspose.Cells Java&#58; Znajdowanie komórek za pomocą wyrażeń regularnych w programie Excel"
+"title": "Opanowanie Aspose.Cells Java: Znajdowanie komórek za pomocą wyrażeń regularnych w programie Excel"
 "url": "/pl/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

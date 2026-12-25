@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u het maken van subtotalen in Excel kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Subtotalen maken in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Subtotalen maken in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/create-subtotals-excel-aspose-cells-java/"
 "weight": 1
 ---

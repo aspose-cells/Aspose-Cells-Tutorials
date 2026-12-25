@@ -1,5 +1,5 @@
 ---
-title: "How to Exclude VBA Macros from Excel Workbooks Using Aspose.Cells for Java&#58; A Security Guide"
+title: "How to Exclude VBA Macros from Excel Workbooks Using Aspose.Cells for Java: A Security Guide"
 description: "Learn how to enhance security and performance by excluding VBA macros from Excel workbooks using Aspose.Cells for Java. Follow this comprehensive guide with step-by-step instructions."
 date: "2025-04-09"
 weight: 1

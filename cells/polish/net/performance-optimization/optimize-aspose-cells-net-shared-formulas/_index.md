@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie ustawiać współdzielone formuły w wielu wierszach, korzystając z Aspose.Cells dla .NET. Zwiększ wydajność i łatwość obsługi operacji w programie Excel."
-"title": "Optymalizacja operacji programu Excel w środowisku .NET za pomocą Aspose.Cells&#58; Opanowanie współdzielonych formuł"
+"title": "Optymalizacja operacji programu Excel w środowisku .NET za pomocą Aspose.Cells: Opanowanie współdzielonych formuł"
 "url": "/pl/net/performance-optimization/optimize-aspose-cells-net-shared-formulas/"
 "weight": 1
 ---

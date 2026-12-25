@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách bảo mật tài liệu Excel của bạn bằng chữ ký số XAdES bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Triển khai chữ ký số XAdES trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Triển khai chữ ký số XAdES trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/xades-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

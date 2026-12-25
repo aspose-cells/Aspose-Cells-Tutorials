@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à utiliser Aspose.Cells pour .NET pour ajuster automatiquement les lignes dans Excel de manière efficace. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Ajuster automatiquement les lignes dans Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Ajuster automatiquement les lignes dans Excel à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/cell-operations/auto-fit-rows-excel-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

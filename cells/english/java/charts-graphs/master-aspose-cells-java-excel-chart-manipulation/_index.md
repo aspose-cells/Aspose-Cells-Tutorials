@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Simplify Excel Chart Manipulation for Developers and Analysts"
+title: "Mastering Aspose.Cells Java: Simplify Excel Chart Manipulation for Developers and Analysts"
 description: "Learn how to automate Excel chart manipulation with Aspose.Cells for Java. This guide covers loading, modifying, and saving charts efficiently."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 透過數位簽章保護您的 Excel 檔案。本指南涵蓋簽名、驗證和最佳實踐。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 簽署和驗證 Excel 檔案完整指南"
+"title": "如何使用 Aspose.Cells for .NET: 簽署和驗證 Excel 檔案完整指南"
 "url": "/zh-hant/net/security-protection/aspose-cells-dotnet-sign-excel-files/"
 "weight": 1
 ---

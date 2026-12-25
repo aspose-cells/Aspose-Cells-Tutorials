@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak dostosować czcionki programu Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje dostęp, modyfikację i aktualizację ustawień czcionek w określonych częściach komórek."
-"title": "Dostosowywanie czcionek w programie Excel za pomocą Aspose.Cells Java&#58; Dostęp i aktualizacja części komórek"
+"title": "Dostosowywanie czcionek w programie Excel za pomocą Aspose.Cells Java: Dostęp i aktualizacja części komórek"
 "url": "/pl/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak bir Excel çalışma sayfasının iletişim kutusu sayfası olup olmadığını nasıl kontrol edeceğinizi öğrenin. Bu ayrıntılı kılavuzla otomasyonunuzu artırın."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de İletişim Sayfalarını Nasıl Tanımlayabilirsiniz? Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de İletişim Sayfalarını Nasıl Tanımlayabilirsiniz? Kapsamlı Bir Kılavuz"
 "url": "/tr/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

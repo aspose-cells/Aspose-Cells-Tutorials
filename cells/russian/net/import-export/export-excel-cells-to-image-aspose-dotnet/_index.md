@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как экспортировать определенные ячейки из листа Excel в изображения с помощью Aspose.Cells для .NET, идеально подходящего для презентаций и веб-приложений."
-"title": "Экспорт ячеек Excel в изображение с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Экспорт ячеек Excel в изображение с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/import-export/export-excel-cells-to-image-aspose-dotnet/"
 "weight": 1
 ---

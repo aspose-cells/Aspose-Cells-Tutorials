@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chuyển đổi sổ làm việc Excel thành PDF tuân thủ PDFA-1a bằng Aspose.Cells for Java. Làm theo hướng dẫn tuân thủ từng bước này."
-"title": "Chuyển đổi Excel sang PDF bằng Aspose.Cells Java&#58; Hướng dẫn tuân thủ cho PDFA-1a"
+"title": "Chuyển đổi Excel sang PDF bằng Aspose.Cells Java: Hướng dẫn tuân thủ cho PDFA-1a"
 "url": "/vi/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

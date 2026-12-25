@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Gelişmiş Excel veri sunumu için Aspose.Cells Java kullanarak aralıkları nasıl biçimlendireceğinizi ve kopyalayacağınızı öğrenin. Finansal raporlar ve bilimsel veri kümeleri için mükemmeldir."
-"title": "Ana Veri Sunumu&#58; Aspose.Cells Java'da Aralıkları Biçimlendirme ve Kopyalama"
+"title": "Ana Veri Sunumu: Aspose.Cells Java'da Aralıkları Biçimlendirme ve Kopyalama"
 "url": "/tr/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

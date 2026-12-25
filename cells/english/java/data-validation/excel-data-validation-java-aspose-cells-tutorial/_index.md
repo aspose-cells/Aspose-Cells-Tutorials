@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Data Validation in Java Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Master Excel Data Validation in Java Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to automate data validation in Excel using Aspose.Cells with Java. This guide covers workbook creation, data validation setup, and best practices for ensuring data integrity."
 date: "2025-04-07"
 weight: 1

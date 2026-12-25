@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как визуализировать ограниченное количество страниц из файла Excel с помощью Aspose.Cells для Java, включая советы по настройке и оптимизации."
-"title": "Отображение определенных страниц в Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Отображение определенных страниц в Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

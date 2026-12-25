@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel mit Aspose.Cells für .NET automatisieren, indem Sie Arbeitsmappen erstellen, ListBoxen hinzufügen und Dateien speichern. Perfekt für die Optimierung Ihrer Datenverarbeitungsaufgaben."
-"title": "Excel-Automatisierung&#58; Erstellen einer Arbeitsmappe und Hinzufügen einer ListBox mit Aspose.Cells für .NET"
+"title": "Excel-Automatisierung: Erstellen einer Arbeitsmappe und Hinzufügen einer ListBox mit Aspose.Cells für .NET"
 "url": "/de/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

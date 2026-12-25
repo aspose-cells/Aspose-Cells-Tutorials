@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevens efficiënt kunt maken, opmaken en analyseren met draaitabellen met Aspose.Cells voor .NET. Deze handleiding behandelt alles, van installatie tot geavanceerde functies."
-"title": "Draaitabellen maken en opmaken met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Draaitabellen maken en opmaken met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

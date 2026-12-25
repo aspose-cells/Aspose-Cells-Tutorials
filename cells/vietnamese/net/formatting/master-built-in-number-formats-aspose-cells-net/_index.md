@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách áp dụng định dạng số tích hợp bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm định dạng ngày, phần trăm và tiền tệ trong tệp Excel bằng C#, đảm bảo trình bày dữ liệu chính xác."
-"title": "Làm chủ các định dạng số tích hợp trong Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện về định dạng Excel bằng C#"
+"title": "Làm chủ các định dạng số tích hợp trong Aspose.Cells cho .NET: Hướng dẫn toàn diện về định dạng Excel bằng C#"
 "url": "/vi/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan dan mengelola skenario data di Excel dengan Aspose.Cells untuk Java. Panduan ini menyediakan petunjuk langkah demi langkah untuk membuat, mengelola, dan menyimpan skenario Excel secara terprogram."
-"title": "Membuat Skenario Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Membuat Skenario Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

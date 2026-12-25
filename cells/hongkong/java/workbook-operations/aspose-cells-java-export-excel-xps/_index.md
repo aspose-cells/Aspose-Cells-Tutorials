@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 有效地將 Excel 檔案匯出為 XPS 格式。本綜合指南涵蓋了載入、設定選項和渲染工作簿。"
-"title": "使用 Aspose.Cells for Java&#58; 將 Excel 匯出為 XPS逐步指南"
+"title": "使用 Aspose.Cells for Java: 將 Excel 匯出為 XPS逐步指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-export-excel-xps/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tạo, quản lý và tự động hóa sổ làm việc Excel bằng Aspose.Cells cho .NET. Hoàn hảo cho người dùng nâng cao cần xử lý dữ liệu hiệu quả."
-"title": "Làm chủ Aspose.Cells cho .NET&#58; Sổ làm việc Excel nâng cao và Quản lý ô"
+"title": "Làm chủ Aspose.Cells cho .NET: Sổ làm việc Excel nâng cao và Quản lý ô"
 "url": "/vi/net/advanced-features/excel-aspose-cells-net-create-manage/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "依照本指南使用 Aspose.Cells for Java 應用內建樣式，增強 Excel 報表的視覺吸引力。非常適合希望改善電子表格演示的開發人員。"
-"title": "掌握 Aspose.Cells for Java 中內建的樣式&#58;綜合指南"
+"title": "掌握 Aspose.Cells for Java 中內建的樣式:綜合指南"
 "url": "/zh-hant/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

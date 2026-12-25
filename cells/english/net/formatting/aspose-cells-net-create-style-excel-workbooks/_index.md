@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically"
+title: "Aspose.Cells .NET: How to Create & Style Excel Workbooks Programmatically"
 description: "Learn how to create and style Excel workbooks using Aspose.Cells for .NET. Master automated workbook generation with this step-by-step guide."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как реализовать интеллектуальные маркеры и формулы в Aspose.Cells для Java, расширяя возможности автоматизации Excel с помощью надежных функций электронных таблиц."
-"title": "Освоение Aspose.Cells Java&#58; Внедрение интеллектуальных маркеров и формул для автоматизации Excel"
+"title": "Освоение Aspose.Cells Java: Внедрение интеллектуальных маркеров и формул для автоматизации Excel"
 "url": "/ru/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

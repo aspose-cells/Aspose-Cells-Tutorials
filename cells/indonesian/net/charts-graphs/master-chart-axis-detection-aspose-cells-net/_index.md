@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mendeteksi sumbu grafik dengan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, identifikasi sumbu primer dan sekunder dalam C#, dan praktik terbaik."
-"title": "Deteksi Sumbu Bagan Utama Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Deteksi Sumbu Bagan Utama Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

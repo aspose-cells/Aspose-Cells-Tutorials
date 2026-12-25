@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как расширить вычислительный движок с помощью Aspose.Cells для Java, настроив функцию SUM в Excel, добавив постоянное значение. Идеально подходит для уникальных бизнес-вычислений."
-"title": "Пользовательская функция SUM в Excel с использованием Aspose.Cells Java&#58; Улучшите свои вычисления"
+"title": "Пользовательская функция SUM в Excel с использованием Aspose.Cells Java: Улучшите свои вычисления"
 "url": "/ru/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

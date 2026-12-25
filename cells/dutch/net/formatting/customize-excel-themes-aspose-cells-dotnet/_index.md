@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-bestanden kunt verbeteren met aangepaste thema's met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, thema-aanpassing en praktische toepassingen."
-"title": "Pas Excel-thema's aan met Aspose.Cells .NET&#58; een uitgebreide handleiding voor programmeurs"
+"title": "Pas Excel-thema's aan met Aspose.Cells .NET: een uitgebreide handleiding voor programmeurs"
 "url": "/nl/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

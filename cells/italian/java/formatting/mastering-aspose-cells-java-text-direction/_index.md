@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come impostare la direzione del testo nelle celle di Excel utilizzando Aspose.Cells per Java. Questa guida illustra la creazione di cartelle di lavoro, l'impostazione dei valori delle celle e il salvataggio dei file."
-"title": "Padroneggiare l'orientamento del testo nelle celle di Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Padroneggiare l'orientamento del testo nelle celle di Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/mastering-aspose-cells-java-text-direction/"
 "weight": 1
 ---

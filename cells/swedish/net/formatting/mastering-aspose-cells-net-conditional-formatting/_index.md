@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig att tillämpa dynamisk villkorsstyrd formatering i Excel med Aspose.Cells för .NET. Förbättra datapresentation och analys med hjälp av färgskalor, ikonuppsättningar och de tio viktigaste reglerna."
-"title": "Bemästra villkorsstyrd formatering i Excel med hjälp av Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Bemästra villkorsstyrd formatering i Excel med hjälp av Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

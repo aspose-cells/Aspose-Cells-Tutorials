@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u digitale handtekeningen in .NET veilig kunt implementeren en valideren met Aspose.Cells. Deze handleiding behandelt installatie, ondertekening, validatie en best practices."
-"title": "Implementeer en valideer digitale handtekeningen in .NET met behulp van Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Implementeer en valideer digitale handtekeningen in .NET met behulp van Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/implement-validate-digital-signatures-aspose-cells-net/"
 "weight": 1
 ---

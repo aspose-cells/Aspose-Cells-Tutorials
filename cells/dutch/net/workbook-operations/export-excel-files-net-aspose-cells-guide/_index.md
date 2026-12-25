@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-bestanden efficiënt kunt exporteren met Aspose.Cells voor .NET, inclusief installatie, configuratie en integratie in webapplicaties."
-"title": "Excel-bestanden exporteren in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Excel-bestanden exporteren in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/export-excel-files-net-aspose-cells-guide/"
 "weight": 1
 ---

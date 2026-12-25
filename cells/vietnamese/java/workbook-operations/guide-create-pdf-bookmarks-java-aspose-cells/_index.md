@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo và quản lý dấu trang PDF bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tải sổ làm việc, cấu hình dấu trang và xuất dưới dạng PDF."
-"title": "Cách tạo dấu trang PDF trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo dấu trang PDF trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/guide-create-pdf-bookmarks-java-aspose-cells/"
 "weight": 1
 ---

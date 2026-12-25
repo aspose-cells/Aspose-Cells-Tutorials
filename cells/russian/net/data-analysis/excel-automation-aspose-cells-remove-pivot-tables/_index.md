@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать удаление сводных таблиц в Excel с помощью Aspose.Cells для .NET. Оптимизируйте анализ данных и повысьте производительность."
-"title": "Автоматизация Excel с помощью Aspose.Cells&#58; эффективно удаляет сводные таблицы в .NET"
+"title": "Автоматизация Excel с помощью Aspose.Cells: эффективно удаляет сводные таблицы в .NET"
 "url": "/ru/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

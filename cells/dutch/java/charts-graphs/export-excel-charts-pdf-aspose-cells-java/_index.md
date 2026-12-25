@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-grafieken exporteert als hoogwaardige PDF's met aangepaste paginaformaten met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw documentpresentaties te verbeteren."
-"title": "Excel-grafieken exporteren naar PDF met Aspose.Cells voor Java&#58; handleiding voor aangepaste paginaformaten"
+"title": "Excel-grafieken exporteren naar PDF met Aspose.Cells voor Java: handleiding voor aangepaste paginaformaten"
 "url": "/nl/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/"
 "weight": 1
 ---

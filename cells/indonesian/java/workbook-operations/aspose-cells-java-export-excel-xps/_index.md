@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengekspor file Excel ke format XPS secara efisien menggunakan Aspose.Cells untuk Java. Panduan lengkap ini mencakup pemuatan, pengaturan opsi, dan rendering buku kerja."
-"title": "Ekspor Excel ke XPS dengan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Ekspor Excel ke XPS dengan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/workbook-operations/aspose-cells-java-export-excel-xps/"
 "weight": 1
 ---

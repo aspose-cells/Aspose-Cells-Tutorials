@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách quản lý xác thực dữ liệu Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, thao tác sổ làm việc và lưu thay đổi hiệu quả."
-"title": "Xác thực dữ liệu Excel trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Xác thực dữ liệu Excel trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-validation/excel-validations-aspose-cells-java/"
 "weight": 1
 ---

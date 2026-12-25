@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Akıllı İşaretleyicileri uygulamak ve Excel raporlarındaki etiketleri özelleştirmek için Aspose.Cells for .NET'i nasıl kullanacağınızı öğrenin. Dinamik veri bağlama ile rapor oluşturmayı kolaylaştırın."
-"title": "Aspose.Cells .NET&#58;te Ustalaşma Dinamik Excel Raporları için Akıllı İşaretleyiciler ve Özel Etiketler Uygulama"
+"title": "Aspose.Cells .NET:te Ustalaşma Dinamik Excel Raporları için Akıllı İşaretleyiciler ve Özel Etiketler Uygulama"
 "url": "/tr/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

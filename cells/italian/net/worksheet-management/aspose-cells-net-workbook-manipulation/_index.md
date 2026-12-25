@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come gestire in modo efficiente cartelle di lavoro e fogli di lavoro di Excel utilizzando Aspose.Cells per .NET. Questo tutorial illustra l'istanziazione delle cartelle di lavoro, l'unione delle celle, il ritorno a capo automatico del testo e altro ancora."
-"title": "Manipolazione di cartelle di lavoro con Aspose.Cells per .NET&#58; una guida completa alla gestione dei fogli di lavoro"
+"title": "Manipolazione di cartelle di lavoro con Aspose.Cells per .NET: una guida completa alla gestione dei fogli di lavoro"
 "url": "/it/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel za pomocą .NET i Aspose.Cells. Ten przewodnik obejmuje otwieranie, pisanie i zapisywanie skoroszytów w sposób wydajny."
-"title": "Automatyzacja programu Excel w środowisku .NET&#58; otwieranie, pisanie i zapisywanie skoroszytów za pomocą Aspose.Cells"
+"title": "Automatyzacja programu Excel w środowisku .NET: otwieranie, pisanie i zapisywanie skoroszytów za pomocą Aspose.Cells"
 "url": "/pl/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

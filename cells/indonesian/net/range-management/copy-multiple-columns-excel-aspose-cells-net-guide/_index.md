@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyalin beberapa kolom di Excel secara efisien menggunakan Aspose.Cells for .NET dengan panduan terperinci ini. Tingkatkan tugas pengelolaan data Anda dan tingkatkan produktivitas."
-"title": "Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

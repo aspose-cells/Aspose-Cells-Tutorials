@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel çalışma sayfaları arasında şekilleri etkili bir şekilde nasıl kopyalayacağınızı öğrenin. Veri görselleştirme görevlerinizi kolaylaştırın ve tekrarlayan süreçleri otomatikleştirin."
-"title": ".NET için Aspose.Cells Kullanarak Excel Sayfaları Arasında Şekilleri Kopyalama&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak Excel Sayfaları Arasında Şekilleri Kopyalama: Tam Bir Kılavuz"
 "url": "/tr/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

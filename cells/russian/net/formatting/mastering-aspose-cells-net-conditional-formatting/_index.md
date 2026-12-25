@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь применять динамическое условное форматирование в Excel с Aspose.Cells для .NET. Улучшите представление и анализ данных с помощью цветовых шкал, наборов значков и десяти правил."
-"title": "Освойте условное форматирование в Excel с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Освойте условное форматирование в Excel с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

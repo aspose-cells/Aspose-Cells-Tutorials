@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить файлы Excel с помощью пользовательских тем с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, настройку тем и практические приложения."
-"title": "Настройка тем Excel с помощью Aspose.Cells .NET&#58; Полное руководство для программистов"
+"title": "Настройка тем Excel с помощью Aspose.Cells .NET: Полное руководство для программистов"
 "url": "/ru/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

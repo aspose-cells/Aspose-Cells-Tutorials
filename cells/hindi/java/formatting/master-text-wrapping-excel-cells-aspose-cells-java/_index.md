@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells के साथ Excel सेल में टेक्स्ट रैपिंग में महारत हासिल करें। जानें कि टेक्स्ट रैप स्टाइल कैसे सेट करें, लागू करें और सेल प्रेजेंटेशन को ऑप्टिमाइज़ करें।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel कक्षों में टेक्स्ट कैसे लपेटें&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel कक्षों में टेक्स्ट कैसे लपेटें: एक संपूर्ण गाइड"
 "url": "/hi/java/formatting/master-text-wrapping-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

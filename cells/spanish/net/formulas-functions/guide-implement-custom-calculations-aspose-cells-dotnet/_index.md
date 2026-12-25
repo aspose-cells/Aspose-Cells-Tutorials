@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus cálculos similares a los de Excel con lógica personalizada usando Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Implementación de cálculos personalizados en Aspose.Cells para .NET&#58; una guía completa"
+"title": "Implementación de cálculos personalizados en Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

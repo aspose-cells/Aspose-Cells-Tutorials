@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Zvládněte vytváření a úpravy sešitů aplikace Excel pomocí Aspose.Cells .NET. Tato příručka se zabývá vytvářením sešitů, manipulací s buňkami, textovými efekty, jako je horní index, a efektivním ukládáním."
-"title": "Výukový program Aspose.Cells .NET&#58; Jak snadno vytvářet a upravovat sešity aplikace Excel"
+"title": "Výukový program Aspose.Cells .NET: Jak snadno vytvářet a upravovat sešity aplikace Excel"
 "url": "/cs/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

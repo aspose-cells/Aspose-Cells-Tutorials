@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách quản lý hiệu quả các bảng truy vấn Excel bằng Aspose.Cells for Java, bao gồm đọc, sửa đổi và lưu dữ liệu. Hợp lý hóa quy trình làm việc dữ liệu của bạn."
-"title": "Quản lý bảng truy vấn Excel chuyên nghiệp bằng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý bảng truy vấn Excel chuyên nghiệp bằng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables-structured-references/excel-query-table-management-aspose-cells-java/"
 "weight": 1
 ---

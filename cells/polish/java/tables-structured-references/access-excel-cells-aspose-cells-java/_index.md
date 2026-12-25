@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak uzyskać dostęp i manipulować komórkami Excela według nazwy za pomocą Aspose.Cells dla Java, zwiększając czytelność kodu i łatwość utrzymania. Idealne dla programistów pracujących z dużymi zestawami danych."
-"title": "Dostęp do komórek programu Excel według nazwy za pomocą Aspose.Cells dla języka Java&#58; Kompleksowy przewodnik"
+"title": "Dostęp do komórek programu Excel według nazwy za pomocą Aspose.Cells dla języka Java: Kompleksowy przewodnik"
 "url": "/pl/java/tables-structured-references/access-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

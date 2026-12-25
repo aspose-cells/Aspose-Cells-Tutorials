@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как заблокировать ячейки в книгах Excel с помощью Aspose.Cells для Java. Защитите свои данные с помощью пошаговых инструкций и лучших практик."
-"title": "Блокировка ячеек в Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Блокировка ячеек в Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

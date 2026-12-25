@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Domine la creación de gráficos en Excel con Aspose.Cells para Java. Aprenda a configurar, crear libros, introducir datos, agregar gráficos, darles formato y guardar sus libros eficazmente."
-"title": "Aspose.Cells para Java&#58; Guía completa para crear y formatear gráficos"
+"title": "Aspose.Cells para Java: Guía completa para crear y formatear gráficos"
 "url": "/es/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

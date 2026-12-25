@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
-"title": "Aspose.Cells .NET beherrschen&#58; Blätter entfernen und Streams verarbeiten"
+"title": "Aspose.Cells .NET beherrschen: Blätter entfernen und Streams verarbeiten"
 "url": "/de/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Domine el ajuste de texto en celdas de Excel con Aspose.Cells para Java. Aprenda a configurar e implementar estilos de ajuste de texto y a optimizar la presentación de celdas."
-"title": "Cómo ajustar texto en celdas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo ajustar texto en celdas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/master-text-wrapping-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 更新 Excel 中的資料透視表來源數據，同時保持配置不變。本指南涵蓋設定、程式碼範例和最佳實踐。"
-"title": "如何使用 Aspose.Cells for Java 更新 Excel 資料透視表來源&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 更新 Excel 資料透視表來源:綜合指南"
 "url": "/zh-hant/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/"
 "weight": 1
 ---

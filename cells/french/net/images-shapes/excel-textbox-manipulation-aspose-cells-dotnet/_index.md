@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à manipuler les zones de texte dans les fichiers Excel avec Aspose.Cells pour .NET. Ce guide explique comment charger des classeurs, accéder aux feuilles de calcul et modifier efficacement le contenu des zones de texte."
-"title": "Manipulation de zones de texte Excel avec Aspose.Cells pour .NET &#58; guide étape par étape"
+"title": "Manipulation de zones de texte Excel avec Aspose.Cells pour .NET: guide étape par étape"
 "url": "/fr/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

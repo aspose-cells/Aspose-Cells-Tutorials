@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak przekształcać ciągi HTML w ustrukturyzowane skoroszyty programu Excel za pomocą Aspose.Cells Java. Usprawnij analizę danych dzięki łatwym do wykonania krokom."
-"title": "Konwertuj HTML do Excela za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Konwertuj HTML do Excela za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách trích xuất đường dẫn XML từ bảng Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế để tích hợp dữ liệu liền mạch."
-"title": "Trích xuất đường dẫn XML từ Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Trích xuất đường dẫn XML từ Excel bằng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

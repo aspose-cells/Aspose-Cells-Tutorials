@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la ordenación de datos en Excel con Aspose.Cells para Java. Esta guía completa abarca la configuración, la implementación y las opciones avanzadas de ordenación."
-"title": "Automatizar la ordenación de datos de Excel en Java con Aspose.Cells&#58; una guía completa"
+"title": "Automatizar la ordenación de datos de Excel en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/data-analysis/excel-data-sorting-aspose-cells-java/"
 "weight": 1
 ---

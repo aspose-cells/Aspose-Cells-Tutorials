@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć swoje dokumenty Excela, dodając groty strzałek za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Jak dodać groty strzałek w programie Excel za pomocą Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać groty strzałek w programie Excel za pomocą Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-shapes/add-arrowheads-excel-aspose-cells-net/"
 "weight": 1
 ---

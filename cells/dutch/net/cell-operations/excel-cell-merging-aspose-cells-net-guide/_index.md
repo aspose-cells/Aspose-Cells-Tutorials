@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u cellen in Excel samenvoegt met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures voor een effectieve gegevenspresentatie."
-"title": "Excel-cellen samenvoegen met Aspose.Cells .NET&#58; handleiding voor ontwikkelaars"
+"title": "Excel-cellen samenvoegen met Aspose.Cells .NET: handleiding voor ontwikkelaars"
 "url": "/nl/net/cell-operations/excel-cell-merging-aspose-cells-net-guide/"
 "weight": 1
 ---

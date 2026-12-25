@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá efektivním načítáním sešitů a používáním sdílených vzorců."
-"title": "Automatizace Excelu v Javě&#58; Načítání sešitů a používání sdílených vzorců pomocí Aspose.Cells"
+"title": "Automatizace Excelu v Javě: Načítání sešitů a používání sdílených vzorců pomocí Aspose.Cells"
 "url": "/cs/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

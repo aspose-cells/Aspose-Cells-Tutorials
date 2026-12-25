@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare e migliorare i tuoi flussi di lavoro Excel con Aspose.Cells per .NET. Questa guida illustra l'inizializzazione delle cartelle di lavoro, la modifica dei fogli di lavoro e altro ancora."
-"title": "Padroneggia la manipolazione di Excel in .NET usando Aspose.Cells&#58; una guida passo passo"
+"title": "Padroneggia la manipolazione di Excel in .NET usando Aspose.Cells: una guida passo passo"
 "url": "/it/net/data-manipulation/excel-manipulation-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

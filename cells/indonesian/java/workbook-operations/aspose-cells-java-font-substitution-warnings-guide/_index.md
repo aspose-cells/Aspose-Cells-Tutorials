@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengelola peringatan penggantian font saat mengonversi file Excel dengan Aspose.Cells untuk Java, memastikan integritas dokumen dan konsistensi tata letak."
-"title": "Mengelola Peringatan Penggantian Font di Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Mengelola Peringatan Penggantian Font di Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

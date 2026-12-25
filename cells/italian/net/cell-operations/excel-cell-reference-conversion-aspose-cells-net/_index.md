@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire gli indici di cella in riferimenti Excel utilizzando Aspose.Cells per .NET con questo tutorial dettagliato. Migliora le tue applicazioni per fogli di calcolo oggi stesso!"
-"title": "Conversione dei riferimenti di cella di Excel tramite Aspose.Cells .NET&#58; una guida completa"
+"title": "Conversione dei riferimenti di cella di Excel tramite Aspose.Cells .NET: una guida completa"
 "url": "/it/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/"
 "weight": 1
 ---

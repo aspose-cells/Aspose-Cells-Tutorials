@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как преобразовать электронные таблицы Apple Numbers в PDF-файлы с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, реализация и передовые методы."
-"title": "Конвертируйте Apple Numbers в PDF с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Конвертируйте Apple Numbers в PDF с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/workbook-operations/convert-apple-numbers-pdf-aspose-cells-java/"
 "weight": 1
 ---

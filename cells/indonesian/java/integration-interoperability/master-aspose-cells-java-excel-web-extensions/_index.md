@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java guna mengelola ekstensi web Excel dengan mudah. Ikuti panduan ini untuk meningkatkan keterampilan manajemen data dan otomatisasi Anda."
-"title": "Kuasai Aspose.Cells Java&#58; Kelola Ekstensi Web Excel Secara Efisien"
+"title": "Kuasai Aspose.Cells Java: Kelola Ekstensi Web Excel Secara Efisien"
 "url": "/id/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a garantizar la representación uniforme de libros de Excel con fuentes personalizadas usando Aspose.Cells para Java. Esta guía abarca la configuración y sus aplicaciones prácticas."
-"title": "Implementación de fuentes personalizadas en Aspose.Cells para Java&#58; una guía completa para la representación consistente de libros de trabajo"
+"title": "Implementación de fuentes personalizadas en Aspose.Cells para Java: una guía completa para la representación consistente de libros de trabajo"
 "url": "/es/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

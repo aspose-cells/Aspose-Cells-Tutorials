@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất các bảng tính ẩn từ tệp Excel sang HTML bằng Aspose.Cells cho .NET. Đảm bảo khả năng hiển thị dữ liệu hoàn chỉnh với hướng dẫn chi tiết này."
-"title": "Xuất các bảng tính ẩn sang HTML bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xuất các bảng tính ẩn sang HTML bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/export-hidden-worksheets-aspose-cells-html/"
 "weight": 1
 ---

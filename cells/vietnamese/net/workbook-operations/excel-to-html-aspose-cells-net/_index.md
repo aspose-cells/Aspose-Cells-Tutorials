@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ việc chuyển đổi tệp Excel sang HTML với Aspose.Cells cho .NET. Tìm hiểu cách triển khai từng bước, các phương pháp hay nhất và các ứng dụng thực tế trong hướng dẫn chi tiết này."
-"title": "Chuyển đổi Excel sang HTML bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi Excel sang HTML bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/excel-to-html-aspose-cells-net/"
 "weight": 1
 ---

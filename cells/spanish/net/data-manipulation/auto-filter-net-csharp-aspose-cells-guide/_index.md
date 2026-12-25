@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar el filtrado de datos en archivos de Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Implementación de Autofiltro en .NET C# con Aspose.Cells&#58; una guía completa"
+"title": "Implementación de Autofiltro en .NET C# con Aspose.Cells: una guía completa"
 "url": "/es/net/data-manipulation/auto-filter-net-csharp-aspose-cells-guide/"
 "weight": 1
 ---

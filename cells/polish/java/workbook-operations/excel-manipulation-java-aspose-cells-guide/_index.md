@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak automatyzować i usprawniać zadania w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje tworzenie skoroszytów, stylizowanie komórek i efektywne zapisywanie skoroszytów."
-"title": "Opanuj manipulację programem Excel w Javie, używając Aspose.Cells&#58; Kompleksowy przewodnik po operacjach skoroszytu"
+"title": "Opanuj manipulację programem Excel w Javie, używając Aspose.Cells: Kompleksowy przewodnik po operacjach skoroszytu"
 "url": "/pl/java/workbook-operations/excel-manipulation-java-aspose-cells-guide/"
 "weight": 1
 ---

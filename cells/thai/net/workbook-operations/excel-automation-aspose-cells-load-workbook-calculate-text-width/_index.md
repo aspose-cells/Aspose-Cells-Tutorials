@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการทำงานอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการโหลดเวิร์กบุ๊กและการคำนวณความกว้างของข้อความในเซลล์"
-"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET&#58; โหลดเวิร์กบุ๊กและคำนวณความกว้างของข้อความ"
+"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET: โหลดเวิร์กบุ๊กและคำนวณความกว้างของข้อความ"
 "url": "/th/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

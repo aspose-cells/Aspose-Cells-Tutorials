@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách bảo mật sổ làm việc Excel của bạn bằng cách khóa hoặc mở khóa các ô bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tạo, sửa đổi và bảo vệ các trang tính một cách dễ dàng."
-"title": "Mở khóa và khóa ô Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Mở khóa và khóa ô Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

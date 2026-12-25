@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come creare e manipolare cartelle di lavoro Excel e tabelle pivot con Aspose.Cells per Java. Semplifica le tue attività di analisi dati senza sforzo."
-"title": "Padroneggiare Aspose.Cells per Java&#58; creare cartelle di lavoro Excel e tabelle pivot in modo efficiente"
+"title": "Padroneggiare Aspose.Cells per Java: creare cartelle di lavoro Excel e tabelle pivot in modo efficiente"
 "url": "/it/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

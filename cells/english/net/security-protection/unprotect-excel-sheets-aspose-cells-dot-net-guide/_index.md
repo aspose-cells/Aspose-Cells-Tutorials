@@ -1,5 +1,5 @@
 ---
-title: "How to Unprotect Excel Worksheets Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Unprotect Excel Worksheets Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to unprotect and manage Excel worksheets using Aspose.Cells for .NET. Follow our step-by-step guide to streamline data access and processing."
 date: "2025-04-06"
 weight: 1

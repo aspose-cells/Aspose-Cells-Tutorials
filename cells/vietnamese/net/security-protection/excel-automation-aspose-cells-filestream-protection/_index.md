@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel với Aspose.Cells trong .NET bằng cách tạo luồng tệp và áp dụng bảo vệ bảng tính. Hoàn hảo cho các nhà phát triển đang tìm kiếm giải pháp quản lý dữ liệu hiệu quả."
-"title": "Tự động hóa Excel trong .NET&#58; Sử dụng Aspose.Cells để tạo FileStream và bảo vệ bảng tính"
+"title": "Tự động hóa Excel trong .NET: Sử dụng Aspose.Cells để tạo FileStream và bảo vệ bảng tính"
 "url": "/vi/net/security-protection/excel-automation-aspose-cells-filestream-protection/"
 "weight": 1
 ---

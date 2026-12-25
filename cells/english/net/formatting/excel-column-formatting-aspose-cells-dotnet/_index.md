@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Column Formatting with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Automate Excel Column Formatting with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to automate and enhance Excel column formatting using Aspose.Cells for .NET, ensuring consistency and efficiency in your spreadsheets."
 date: "2025-04-05"
 weight: 1

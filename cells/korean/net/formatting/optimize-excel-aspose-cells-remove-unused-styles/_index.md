@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 사용하지 않는 스타일을 제거하고, 파일 크기를 줄이고, 애플리케이션 성능을 개선하여 Excel 통합 문서를 최적화하는 방법을 알아보세요. 데이터 분석, 재무 보고 및 자동화된 워크플로에 적합합니다."
-"title": "Aspose.Cells를 사용하여 Excel 성능 최적화&#58; 사용하지 않는 스타일 제거 및 효율성 향상"
+"title": "Aspose.Cells를 사용하여 Excel 성능 최적화: 사용하지 않는 스타일 제거 및 효율성 향상"
 "url": "/ko/net/formatting/optimize-excel-aspose-cells-remove-unused-styles/"
 "weight": 1
 ---

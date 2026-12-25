@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách mở các tệp Microsoft Excel cũ một cách liền mạch bằng thư viện Aspose.Cells mạnh mẽ trong Java. Khám phá thiết lập, cách sử dụng và các ứng dụng thực tế."
-"title": "Mở các tệp Excel 97/2003 trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Mở các tệp Excel 97/2003 trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/open-excel-97-2003-files-java-aspose-cells/"
 "weight": 1
 ---

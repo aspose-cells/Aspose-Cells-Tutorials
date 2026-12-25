@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a importar datos con fórmulas a hojas de cálculo de Excel de forma eficiente con Aspose.Cells para .NET. Esta guía abarca la configuración, los objetos personalizados en C# y la integración de fórmulas."
-"title": "Importar datos con fórmulas a Excel usando Aspose.Cells .NET&#58; una guía completa"
+"title": "Importar datos con fórmulas a Excel usando Aspose.Cells .NET: una guía completa"
 "url": "/es/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

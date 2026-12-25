@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation&#58; Configure Workbook and Worksheet Pages with Aspose.Cells Java"
+title: "Excel Automation: Configure Workbook and Worksheet Pages with Aspose.Cells Java"
 description: "Learn how to automate Excel tasks by configuring workbook and worksheet pages using Aspose.Cells for Java. Streamline your data processing workflows efficiently."
 date: "2025-04-09"
 weight: 1

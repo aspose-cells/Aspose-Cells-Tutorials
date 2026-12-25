@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как управлять рабочими книгами Excel в Java с помощью Aspose.Cells. В этом руководстве рассматривается создание, переименование рабочих листов и эффективное сохранение изменений."
-"title": "Мастер обработки книг Excel на Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Мастер обработки книг Excel на Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/workbook-operations/master-excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

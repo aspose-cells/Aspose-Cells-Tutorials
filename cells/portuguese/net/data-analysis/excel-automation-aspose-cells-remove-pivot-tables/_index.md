@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar a remoção de tabelas dinâmicas no Excel usando o Aspose.Cells para .NET. Simplifique a análise de dados e aumente sua produtividade."
-"title": "Automação do Excel com Aspose.Cells&#58; remova tabelas dinâmicas com eficiência no .NET"
+"title": "Automação do Excel com Aspose.Cells: remova tabelas dinâmicas com eficiência no .NET"
 "url": "/pt/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

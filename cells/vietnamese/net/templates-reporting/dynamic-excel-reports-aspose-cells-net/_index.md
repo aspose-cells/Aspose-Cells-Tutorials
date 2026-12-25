@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các báo cáo Excel động bằng Aspose.Cells cho .NET, có các dấu hiệu thông minh và biểu đồ mạnh mẽ."
-"title": "Làm chủ Báo cáo Excel động&#58; Đánh dấu thông minh & Biểu đồ với Aspose.Cells cho .NET"
+"title": "Làm chủ Báo cáo Excel động: Đánh dấu thông minh & Biểu đồ với Aspose.Cells cho .NET"
 "url": "/vi/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

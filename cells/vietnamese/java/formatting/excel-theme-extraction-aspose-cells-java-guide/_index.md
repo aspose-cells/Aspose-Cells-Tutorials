@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách trích xuất và quản lý chủ đề từ sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Trích xuất chủ đề Excel trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất chủ đề Excel trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

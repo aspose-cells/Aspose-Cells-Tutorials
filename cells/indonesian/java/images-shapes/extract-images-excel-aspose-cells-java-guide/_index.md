@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengekstrak gambar dari file Excel menggunakan Aspose.Cells di Java dengan panduan pengembang terperinci ini. Termasuk penyiapan, contoh kode, dan kiat pengoptimalan."
-"title": "Cara Mengekstrak Gambar dari Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap untuk Pengembang"
+"title": "Cara Mengekstrak Gambar dari Excel Menggunakan Aspose.Cells Java: Panduan Lengkap untuk Pengembang"
 "url": "/id/java/images-shapes/extract-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u de kolomopmaak in Excel kunt automatiseren en verbeteren met Aspose.Cells voor .NET. Zo zorgt u voor consistentie en efficiëntie in uw spreadsheets."
-"title": "Automatiseer Excel-kolomopmaak met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer Excel-kolomopmaak met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/formatting/excel-column-formatting-aspose-cells-dotnet/"
 "weight": 1
 ---

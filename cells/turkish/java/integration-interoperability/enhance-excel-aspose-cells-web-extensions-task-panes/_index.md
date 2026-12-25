@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java ile web uzantıları ve görev bölmeleri ekleyerek Excel çalışma kitaplarınızı nasıl daha üst seviyeye çıkaracağınızı öğrenin, üretkenliği ve veri etkileşimini artırın."
-"title": "Aspose.Cells ile Excel'i Geliştirin&#58; Java'yı Kullanarak Web Uzantılarını ve Görev Bölmelerini Entegre Edin"
+"title": "Aspose.Cells ile Excel'i Geliştirin: Java'yı Kullanarak Web Uzantılarını ve Görev Bölmelerini Entegre Edin"
 "url": "/tr/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

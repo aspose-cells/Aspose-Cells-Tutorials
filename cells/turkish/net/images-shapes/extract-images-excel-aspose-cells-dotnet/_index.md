@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel dosyalarından görüntüleri etkili bir şekilde nasıl çıkaracağınızı öğrenin. Görüntü çıkarmayla ilgili bu ayrıntılı kılavuzla iş akışınızı otomatikleştirin ve zamandan tasarruf edin."
-"title": "Aspose.Cells for .NET&#58; kullanarak Excel'den Görüntüleri Çıkarma Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET: kullanarak Excel'den Görüntüleri Çıkarma Adım Adım Kılavuz"
 "url": "/tr/net/images-shapes/extract-images-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

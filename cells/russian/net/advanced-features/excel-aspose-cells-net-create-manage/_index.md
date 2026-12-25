@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь создавать, управлять и автоматизировать книги Excel с помощью Aspose.Cells для .NET. Идеально подходит для продвинутых пользователей, которым нужна эффективная обработка данных."
-"title": "Мастер Aspose.Cells для .NET&#58; Расширенная рабочая книга Excel и управление ячейками"
+"title": "Мастер Aspose.Cells для .NET: Расширенная рабочая книга Excel и управление ячейками"
 "url": "/ru/net/advanced-features/excel-aspose-cells-net-create-manage/"
 "weight": 1
 ---

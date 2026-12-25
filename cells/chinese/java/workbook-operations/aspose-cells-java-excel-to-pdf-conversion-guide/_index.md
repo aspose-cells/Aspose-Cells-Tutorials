@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells for Java 高效地将 Excel 工作簿转换为 PDF。本指南涵盖设置、公式计算和转换步骤。"
-"title": "Aspose.Cells Java&#58; Excel 工作簿转换为 PDF 的综合指南"
+"title": "Aspose.Cells Java: Excel 工作簿转换为 PDF 的综合指南"
 "url": "/zh/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/"
 "weight": 1
 ---

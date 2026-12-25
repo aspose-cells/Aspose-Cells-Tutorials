@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe je gegevensopmaak in Java onder de knie krijgt met Aspose.Cells. Deze handleiding behandelt installatie, aangepaste stijlen, voorwaardelijke opmaak en meer."
-"title": "Mastergegevensopmaak in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Mastergegevensopmaak in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/formatting/mastering-data-formatting-java-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 保護您的 Excel VBA 專案免遭未經授權的存取。本指南涵蓋整合、實施和最佳實務。"
-"title": "使用 Aspose.Cells for .NET&#58; 保護 Excel VBA 專案綜合指南"
+"title": "使用 Aspose.Cells for .NET: 保護 Excel VBA 專案綜合指南"
 "url": "/zh-hant/net/security-protection/protect-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

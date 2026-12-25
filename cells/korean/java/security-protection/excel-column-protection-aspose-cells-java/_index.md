@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 Excel 열 보호를 관리하는 방법을 알아보세요. 열 잠금 및 해제, 워크시트 보호, 데이터 보안 강화 등의 기능을 제공합니다."
-"title": "Aspose.Cells for Java를 활용한 Excel 열 보호 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 활용한 Excel 열 보호 마스터하기: 종합 가이드"
 "url": "/ko/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

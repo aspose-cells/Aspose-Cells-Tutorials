@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Bu ayrıntılı kılavuzla Aspose.Cells for .NET kullanarak Excel'de birden fazla sütunu nasıl verimli bir şekilde kopyalayacağınızı öğrenin. Veri yönetimi görevlerinizi geliştirin ve üretkenliği artırın."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de Birden Fazla Sütunu Kopyalayın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de Birden Fazla Sütunu Kopyalayın Kapsamlı Bir Kılavuz"
 "url": "/tr/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tutorial kode untuk Aspose.Words Java"
-"title": "Aspose.Cells Java&#58; Menampilkan Versi & Membuat Buku Kerja Bersama"
+"title": "Aspose.Cells Java: Menampilkan Versi & Membuat Buku Kerja Bersama"
 "url": "/id/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

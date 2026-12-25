@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come migliorare i tuoi report Excel con le frecce utilizzando Aspose.Cells per Java. Perfetto per la visualizzazione dei dati e le rappresentazioni diagrammatiche."
-"title": "Padroneggiare i report di Excel&#58; aggiunta di frecce in Aspose.Cells per Java"
+"title": "Padroneggiare i report di Excel: aggiunta di frecce in Aspose.Cells per Java"
 "url": "/it/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

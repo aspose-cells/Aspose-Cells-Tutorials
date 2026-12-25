@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u XLSB-bestanden converteert naar XLSM-werkmappen met macro's met Aspose.Cells voor Java. Volg deze uitgebreide handleiding met codevoorbeelden en best practices."
-"title": "Converteer XLSB naar XLSM met Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Converteer XLSB naar XLSM met Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-java/"
 "weight": 1
 ---

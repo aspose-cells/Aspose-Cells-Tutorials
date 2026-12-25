@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak automatizovat sešity aplikace Excel a stylovat buňky pomocí Aspose.Cells v Javě. Tato příručka se zabývá vytvářením sešitů, správou pracovních listů a stylováním buněk."
-"title": "Automatizace Excelu s Aspose.Cells pro Javu&#58; Průvodce sešitem a stylováním buněk"
+"title": "Automatizace Excelu s Aspose.Cells pro Javu: Průvodce sešitem a stylováním buněk"
 "url": "/cs/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Detect Circular References in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Detect Circular References in Excel Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to detect circular references in Excel files with Aspose.Cells for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-05"
 weight: 1

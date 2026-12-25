@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java에서 Aspose.Cells를 사용하여 피벗 테이블 옵션을 구성하는 방법(NULL 값 표시 및 변경 사항 저장 포함)을 알아보세요. 지금 바로 데이터 분석 역량을 향상시켜 보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 옵션 구성하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 옵션 구성하기: 완벽한 가이드"
 "url": "/ko/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

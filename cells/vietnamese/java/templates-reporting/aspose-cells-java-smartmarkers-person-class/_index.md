@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells trong Java để triển khai SmartMarkers và tự động hóa báo cáo dữ liệu động bằng lớp Person. Hướng dẫn từng bước để hợp lý hóa tự động hóa Excel của bạn."
-"title": "Hướng dẫn sử dụng Java Aspose.Cells&#58; Triển khai SmartMarkers với lớp Person cho báo cáo Excel động"
+"title": "Hướng dẫn sử dụng Java Aspose.Cells: Triển khai SmartMarkers với lớp Person cho báo cáo Excel động"
 "url": "/vi/java/templates-reporting/aspose-cells-java-smartmarkers-person-class/"
 "weight": 1
 ---

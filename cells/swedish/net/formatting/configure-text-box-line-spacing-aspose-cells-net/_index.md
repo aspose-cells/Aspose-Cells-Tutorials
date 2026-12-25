@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du konfigurerar radavstånd för textrutor i Excel med Aspose.Cells .NET. Den här guiden beskriver hur du konfigurerar, formaterar text och sparar dina ändringar."
-"title": "Konfigurera radavstånd i textrutor i Excel med Aspose.Cells .NET &#5; En steg-för-steg-guide"
+"title": "Konfigurera radavstånd i textrutor i Excel med Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

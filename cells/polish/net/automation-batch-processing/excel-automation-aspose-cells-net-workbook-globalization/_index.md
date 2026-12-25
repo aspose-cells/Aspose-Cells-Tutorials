@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się automatyzować operacje w programie Excel za pomocą Aspose.Cells for .NET, obejmujące zarządzanie skoroszytami, ustawienia globalizacji i obliczenia dynamiczne."
-"title": "Automatyzacja programu Excel z Aspose.Cells .NET&#58; Operacje skoroszytu głównego i globalizacja"
+"title": "Automatyzacja programu Excel z Aspose.Cells .NET: Operacje skoroszytu głównego i globalizacja"
 "url": "/pl/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

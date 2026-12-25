@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tải, định dạng và tạo kiểu cho Excel PivotTables bằng Aspose.Cells trong Java. Hướng dẫn toàn diện này bao gồm mọi thứ từ thiết lập môi trường của bạn đến áp dụng các kiểu nâng cao."
-"title": "Làm chủ Excel PivotTables với Aspose.Cells trong Java&#58; Hướng dẫn toàn diện về phân tích dữ liệu"
+"title": "Làm chủ Excel PivotTables với Aspose.Cells trong Java: Hướng dẫn toàn diện về phân tích dữ liệu"
 "url": "/vi/java/data-analysis/excel-pivottables-aspose-cells-java-guide/"
 "weight": 1
 ---

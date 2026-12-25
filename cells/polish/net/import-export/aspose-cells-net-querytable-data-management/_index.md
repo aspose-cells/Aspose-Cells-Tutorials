@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Zarządzanie danymi QueryTable w programie Excel"
+"title": "Aspose.Cells .NET: Zarządzanie danymi QueryTable w programie Excel"
 "url": "/pl/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

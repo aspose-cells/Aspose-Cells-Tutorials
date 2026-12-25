@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt meerdere kolommen in Excel kunt kopiëren met Aspose.Cells voor .NET met deze gedetailleerde handleiding. Verbeter uw gegevensbeheertaken en verbeter uw productiviteit."
-"title": "Meerdere kolommen kopiëren in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Meerdere kolommen kopiëren in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

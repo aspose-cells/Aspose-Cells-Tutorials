@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memuat dan memproses file Excel secara efisien sambil mengecualikan grafik menggunakan Aspose.Cells untuk Java. Optimalkan kinerja dan kelola memori secara efektif."
-"title": "Cara Memuat File Excel Tanpa Grafik Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Memuat File Excel Tanpa Grafik Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/efficient-excel-loading-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chuyển đổi đồ họa SmartArt thành hình nhóm trong tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Chuyển đổi SmartArt thành Group Shapes trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi SmartArt thành Group Shapes trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/images-shapes/convert-smartart-group-shapes-java/"
 "weight": 1
 ---

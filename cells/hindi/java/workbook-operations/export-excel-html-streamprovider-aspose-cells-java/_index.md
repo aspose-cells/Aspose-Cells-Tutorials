@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells के साथ IStreamProvider इंटरफ़ेस का उपयोग करके जावा में एक्सेल फ़ाइलों को HTML में कुशलतापूर्वक निर्यात करना सीखें। यह मार्गदर्शिका सेटअप, कॉन्फ़िगरेशन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "IStreamProvider और Aspose.Cells for Java का उपयोग करके Excel को HTML में निर्यात करें&#58; एक व्यापक गाइड"
+"title": "IStreamProvider और Aspose.Cells for Java का उपयोग करके Excel को HTML में निर्यात करें: एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/"
 "weight": 1
 ---

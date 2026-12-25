@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u toegang krijgt tot en beheert van webextensie-informatie in Excel met Aspose.Cells voor .NET. Verbeter uw Excel-toepassingen met krachtige automatiseringsfuncties."
-"title": "Master Aspose.Cells .NET voor Excel Web Extensions&#58; een uitgebreide handleiding"
+"title": "Master Aspose.Cells .NET voor Excel Web Extensions: een uitgebreide handleiding"
 "url": "/nl/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

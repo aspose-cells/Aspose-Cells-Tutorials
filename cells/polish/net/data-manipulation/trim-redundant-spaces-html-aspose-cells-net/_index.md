@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie usuwać zbędne spacje z danych HTML za pomocą Aspose.Cells dla platformy .NET, co pozwoli Ci udoskonalić umiejętności importowania i przetwarzania danych w programie Excel."
-"title": "Przycinanie zbędnych spacji z HTML za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Przycinanie zbędnych spacji z HTML za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

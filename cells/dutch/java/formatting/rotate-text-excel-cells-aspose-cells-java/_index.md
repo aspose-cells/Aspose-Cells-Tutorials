@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je tekst in Excel-cellen roteert met Aspose.Cells voor Java. Verbeter je spreadsheets met verbeterde leesbaarheid en vormgeving."
-"title": "Tekst roteren in Excel-cellen met Aspose.Cells Java&#58; een complete handleiding"
+"title": "Tekst roteren in Excel-cellen met Aspose.Cells Java: een complete handleiding"
 "url": "/nl/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

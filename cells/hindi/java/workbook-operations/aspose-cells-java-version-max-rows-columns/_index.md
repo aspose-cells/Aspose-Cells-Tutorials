@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा संस्करण के लिए Aspose.Cells की जाँच करना सीखें और XLS/XLSX प्रारूपों में अधिकतम पंक्तियाँ/स्तंभ निर्धारित करें। Maven/Gradle सेटअप के साथ कार्यपुस्तिका संचालन में महारत हासिल करें।"
-"title": "Aspose.Cells for Java&#58; संस्करण और एक्सेल सीमा की जाँच करें (XLS/XLSX)"
+"title": "Aspose.Cells for Java: संस्करण और एक्सेल सीमा की जाँच करें (XLS/XLSX)"
 "url": "/hi/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

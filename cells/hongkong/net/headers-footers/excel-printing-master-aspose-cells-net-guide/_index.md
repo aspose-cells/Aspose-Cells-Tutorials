@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 從 Excel 工作簿列印特定頁面。本指南涵蓋技術、配置設定和故障排除技巧。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 列印列印特定工作簿和工作表頁面的指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 列印列印特定工作簿和工作表頁面的指南"
 "url": "/zh-hant/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

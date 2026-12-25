@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tanuld meg, hogyan használható az Aspose.Cells Java-ban az Excel-táblázatokban elnevezett tartományokon belüli cellák hatékony azonosításához és kezeléséhez."
-"title": "Aspose.Cells Java elsajátítása&#58; Cellák azonosítása elnevezett tartományban Excel adatkezeléshez"
+"title": "Aspose.Cells Java elsajátítása: Cellák azonosítása elnevezett tartományban Excel adatkezeléshez"
 "url": "/hu/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

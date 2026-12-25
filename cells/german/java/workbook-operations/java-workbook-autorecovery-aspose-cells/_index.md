@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie die automatische Wiederherstellung von Excel-Arbeitsmappen in Java mit Aspose.Cells verwalten. Verbessern Sie die Datensicherheit und optimieren Sie Ihren Workflow."
-"title": "Java Workbook AutoRecovery&#58; Verwalten von Excel-Dateien mit Aspose.Cells"
+"title": "Java Workbook AutoRecovery: Verwalten von Excel-Dateien mit Aspose.Cells"
 "url": "/de/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

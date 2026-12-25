@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak tworzyć i stylizować skoroszyty programu Excel przy użyciu Aspose.Cells for Java. Ten przewodnik obejmuje tworzenie skoroszytów, stylizowanie komórek i eksportowanie plików PDF."
-"title": "Tworzenie i stylizowanie skoroszytów programu Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i stylizowanie skoroszytów programu Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/getting-started/aspose-cells-java-create-style-workbooks/"
 "weight": 1
 ---

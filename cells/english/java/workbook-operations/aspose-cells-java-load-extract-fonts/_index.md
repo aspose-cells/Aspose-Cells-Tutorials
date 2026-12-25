@@ -1,5 +1,5 @@
 ---
-title: "How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide"
+title: "How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide"
 description: "Learn how to use Aspose.Cells for Java to load Excel workbooks and extract font information. Master workbook operations for design consistency and document analysis."
 date: "2025-04-08"
 weight: 1

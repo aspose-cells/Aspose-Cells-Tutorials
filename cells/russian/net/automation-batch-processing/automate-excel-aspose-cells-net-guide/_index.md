@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать создание и стилизацию книги Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются установка, использование и расширенные функции."
-"title": "Автоматизируйте рабочие книги Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Автоматизируйте рабочие книги Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/automation-batch-processing/automate-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

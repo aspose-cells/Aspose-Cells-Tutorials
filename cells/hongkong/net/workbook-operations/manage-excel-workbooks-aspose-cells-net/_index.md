@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells 在 .NET 中管理 Excel 工作簿。本指南涵蓋實例化、儲存格修改、設定活動工作表以及儲存為 SVG。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 工作簿管理逐步指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 工作簿管理逐步指南"
 "url": "/zh-hant/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

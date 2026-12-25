@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tối ưu hóa sổ làm việc Excel bằng Aspose.Cells cho .NET bằng cách xóa các kiểu không sử dụng, giảm kích thước tệp và cải thiện hiệu suất ứng dụng. Hoàn hảo cho phân tích dữ liệu, báo cáo tài chính và quy trình làm việc tự động."
-"title": "Tối ưu hóa hiệu suất Excel với Aspose.Cells&#58; Loại bỏ các kiểu không sử dụng và nâng cao hiệu quả"
+"title": "Tối ưu hóa hiệu suất Excel với Aspose.Cells: Loại bỏ các kiểu không sử dụng và nâng cao hiệu quả"
 "url": "/vi/net/formatting/optimize-excel-aspose-cells-remove-unused-styles/"
 "weight": 1
 ---

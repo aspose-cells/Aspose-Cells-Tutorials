@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习如何使用 Aspose.Cells for .NET 管理和提取 Excel 工作簿中的数据。本指南涵盖了加载、检查和打印工作簿连接的详细信息。"
-"title": "使用 Aspose.Cells for .NET 掌握工作簿连接&#58; Excel 中的高级数据处理"
+"title": "使用 Aspose.Cells for .NET 掌握工作簿连接: Excel 中的高级数据处理"
 "url": "/zh/net/advanced-features/master-workbook-connections-aspose-cells-net/"
 "weight": 1
 ---

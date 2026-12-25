@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt hanterar Excel-arbetsböcker och -kalkylblad med Aspose.Cells för .NET. Den här handledningen behandlar instansiering av arbetsböcker, cellsammanslagning, textbrytning och mer."
-"title": "Bemästra arbetsboksmanipulation med Aspose.Cells för .NET &#5; En omfattande guide till kalkylbladshantering"
+"title": "Bemästra arbetsboksmanipulation med Aspose.Cells för .NET: En omfattande guide till kalkylbladshantering"
 "url": "/sv/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

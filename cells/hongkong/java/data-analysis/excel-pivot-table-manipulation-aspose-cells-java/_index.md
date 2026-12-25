@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 操作 Excel 資料透視表。本指南涵蓋設定、工作簿載入以及小計和排序等進階配置。"
-"title": "使用 Aspose.Cells Java&#58; 操作 Excel 資料透視表綜合指南"
+"title": "使用 Aspose.Cells Java: 操作 Excel 資料透視表綜合指南"
 "url": "/zh-hant/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/"
 "weight": 1
 ---

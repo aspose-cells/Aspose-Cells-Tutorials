@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 有效地變更 Excel 檔案中的字體顏色。本逐步教程涵蓋了從設定到實施的所有內容。"
-"title": "如何使用 Aspose.Cells for Java 更改 Excel 中的字體顏色&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 更改 Excel 中的字體顏色:完整指南"
 "url": "/zh-hant/java/formatting/change-font-color-aspose-cells-java-tutorial/"
 "weight": 1
 ---

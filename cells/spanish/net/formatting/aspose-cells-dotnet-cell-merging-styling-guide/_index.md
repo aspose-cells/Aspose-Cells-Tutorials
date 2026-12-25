@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a combinar celdas y aplicar estilos con Aspose.Cells para .NET. Mejore su automatización de Excel con fuentes, colores y funciones de combinación de celdas personalizados."
-"title": "Aspose.Cells para .NET&#58; Domina la combinación y el estilo de celdas en libros de Excel"
+"title": "Aspose.Cells para .NET: Domina la combinación y el estilo de celdas en libros de Excel"
 "url": "/es/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

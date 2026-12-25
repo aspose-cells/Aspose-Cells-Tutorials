@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как загружать HTML-файлы в книги Excel с помощью Aspose.Cells для .NET, обеспечивая точность данных и правильность преобразований."
-"title": "Как загрузить HTML в Excel с помощью Aspose.Cells for .NET&#58; A Precision Guide"
+"title": "Как загрузить HTML в Excel с помощью Aspose.Cells for .NET: A Precision Guide"
 "url": "/ru/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/"
 "weight": 1
 ---

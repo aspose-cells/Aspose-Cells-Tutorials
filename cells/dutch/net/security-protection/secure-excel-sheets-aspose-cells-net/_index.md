@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u uw Excel-werkbladen kunt beveiligen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures voor wachtwoordbeveiliging."
-"title": "Excel-werkbladen beveiligen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-werkbladen beveiligen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/secure-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

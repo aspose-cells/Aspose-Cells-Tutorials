@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách đọc hiệu quả các chú thích theo luồng từ các tệp Excel bằng Aspose.Cells cho .NET, nâng cao kỹ năng quản lý dữ liệu và cộng tác của bạn."
-"title": "Đọc các bình luận có luồng trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Đọc các bình luận có luồng trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

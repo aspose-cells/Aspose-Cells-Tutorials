@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir des feuilles de calcul Excel en graphiques vectoriels évolutifs (SVG) avec Aspose.Cells pour .NET. Suivez ce guide étape par étape pour optimiser vos outils d'automatisation de documents."
-"title": "Convertir Excel en SVG avec Aspose.Cells pour .NET &#58; guide étape par étape"
+"title": "Convertir Excel en SVG avec Aspose.Cells pour .NET: guide étape par étape"
 "url": "/fr/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/"
 "weight": 1
 ---

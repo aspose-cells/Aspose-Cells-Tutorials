@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как создавать и настраивать динамические списочные объекты в Excel с помощью Aspose.Cells для .NET. Следуйте этому пошаговому руководству, чтобы улучшить анализ данных и отчетность."
-"title": "Создание объектов списка Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Создание объектов списка Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/"
 "weight": 1
 ---

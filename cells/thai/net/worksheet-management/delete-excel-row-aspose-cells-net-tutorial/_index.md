@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการลบแถวในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนนี้ครอบคลุมถึงการตั้งค่า การนำโค้ดไปใช้งาน และการใช้งานจริง"
-"title": "วิธีการลบแถว Excel โดยใช้ Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการลบแถว Excel โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/"
 "weight": 1
 ---

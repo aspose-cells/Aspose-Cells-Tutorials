@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser les opérations Excel avec Aspose.Cells pour .NET, couvrant la gestion des classeurs, les paramètres de globalisation et les calculs dynamiques."
-"title": "Automatisation Excel avec Aspose.Cells .NET &#58; opérations et globalisation du classeur principal"
+"title": "Automatisation Excel avec Aspose.Cells .NET: opérations et globalisation du classeur principal"
 "url": "/fr/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

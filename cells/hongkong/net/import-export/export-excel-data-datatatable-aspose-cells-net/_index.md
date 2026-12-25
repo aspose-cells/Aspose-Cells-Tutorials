@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將資料從 Excel 匯出到 DataTable。本指南提供了逐步說明和最佳實踐。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 資料匯出到 DataTable完整指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 資料匯出到 DataTable完整指南"
 "url": "/zh-hant/net/import-export/export-excel-data-datatatable-aspose-cells-net/"
 "weight": 1
 ---

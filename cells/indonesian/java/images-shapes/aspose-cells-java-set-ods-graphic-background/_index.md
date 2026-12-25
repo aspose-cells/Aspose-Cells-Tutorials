@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengatur latar belakang grafis dalam file ODS menggunakan Aspose.Cells untuk Java. Sempurnakan spreadsheet Anda dengan visual profesional dan tingkatkan daya tariknya."
-"title": "Mengatur Latar Belakang Grafis dalam File ODS Menggunakan Aspose.Cells Java&#58; Panduan Langkah demi Langkah"
+"title": "Mengatur Latar Belakang Grafis dalam File ODS Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah"
 "url": "/id/java/images-shapes/aspose-cells-java-set-ods-graphic-background/"
 "weight": 1
 ---

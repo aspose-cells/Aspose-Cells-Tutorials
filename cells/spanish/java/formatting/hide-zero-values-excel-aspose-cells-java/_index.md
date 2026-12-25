@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a ocultar valores cero en Excel usando Aspose.Cells para Java, mejorando la claridad y la presentación de los datos en sus hojas de cálculo."
-"title": "Ocultar valores cero en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Ocultar valores cero en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/hide-zero-values-excel-aspose-cells-java/"
 "weight": 1
 ---

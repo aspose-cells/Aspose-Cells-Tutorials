@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a configurar fondos gráficos en archivos ODS con Aspose.Cells para Java. Mejore sus hojas de cálculo con imágenes profesionales y mejore su atractivo."
-"title": "Establecer fondos gráficos en archivos ODS con Aspose.Cells Java&#58; guía paso a paso"
+"title": "Establecer fondos gráficos en archivos ODS con Aspose.Cells Java: guía paso a paso"
 "url": "/es/java/images-shapes/aspose-cells-java-set-ods-graphic-background/"
 "weight": 1
 ---

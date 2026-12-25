@@ -1,5 +1,5 @@
 ---
-title: "Master Workbook & Worksheet Analysis in Java using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Master Workbook & Worksheet Analysis in Java using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to efficiently analyze Excel workbooks with Aspose.Cells for Java. This guide covers loading workbooks, iterating worksheets, and checking for shapes and initialized cells."
 date: "2025-04-08"
 weight: 1

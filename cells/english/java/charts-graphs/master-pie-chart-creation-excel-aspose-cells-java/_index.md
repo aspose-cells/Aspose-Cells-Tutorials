@@ -1,5 +1,5 @@
 ---
-title: "Create Pie Charts in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Create Pie Charts in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to create and customize pie charts in Excel with Aspose.Cells for Java. Follow this step-by-step guide to enhance your data visualization skills."
 date: "2025-04-07"
 weight: 1

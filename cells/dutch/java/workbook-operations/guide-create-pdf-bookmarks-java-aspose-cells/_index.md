@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u PDF-bladwijzers kunt maken en beheren met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen, het configureren van bladwijzers en het exporteren als PDF."
-"title": "PDF-bladwijzers maken in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "PDF-bladwijzers maken in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/guide-create-pdf-bookmarks-java-aspose-cells/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Extract Images from Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Extract Images from Excel using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently extract images from Excel files using Aspose.Cells for .NET. Automate your workflow with this detailed guide on image extraction and save time."
 date: "2025-04-05"
 weight: 1

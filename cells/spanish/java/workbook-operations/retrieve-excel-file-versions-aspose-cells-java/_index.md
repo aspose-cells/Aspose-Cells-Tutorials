@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a recuperar versiones de archivos de Excel mediante programación con Aspose.Cells para Java. Esta guía abarca todos los pasos, desde la configuración hasta la implementación, garantizando la compatibilidad con diferentes formatos de Excel."
-"title": "Cómo recuperar versiones de archivos de Excel con Aspose.Cells para Java&#58; Guía para desarrolladores"
+"title": "Cómo recuperar versiones de archivos de Excel con Aspose.Cells para Java: Guía para desarrolladores"
 "url": "/es/java/workbook-operations/retrieve-excel-file-versions-aspose-cells-java/"
 "weight": 1
 ---

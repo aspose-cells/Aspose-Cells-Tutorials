@@ -1,5 +1,5 @@
 ---
-title: "AutoFit Excel Columns Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "AutoFit Excel Columns Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to automatically fit Excel columns using Aspose.Cells for .NET. This guide covers setup, code implementation in C#, and practical applications."
 date: "2025-04-05"
 weight: 1

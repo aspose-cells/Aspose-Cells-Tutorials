@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la copia de varias columnas en una hoja de cálculo de Excel con Aspose.Cells para Java. Esta guía abarca la configuración, la implementación y la resolución de problemas."
-"title": "Cómo copiar varias columnas en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Cómo copiar varias columnas en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

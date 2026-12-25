@@ -1,5 +1,5 @@
 ---
-title: "How to Read Shape Glow Effects in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "How to Read Shape Glow Effects in Excel with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to read shape glow effects in Excel using Aspose.Cells for .NET. Master the art of manipulating visual properties programmatically with this detailed C# tutorial."
 date: "2025-04-05"
 weight: 1

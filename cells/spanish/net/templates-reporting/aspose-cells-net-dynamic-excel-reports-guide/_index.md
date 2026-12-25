@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aprenda a crear informes dinámicos de Excel con Aspose.Cells para .NET. Esta guía abarca la inicialización de libros, la entrada de datos, los iconos condicionales y cómo guardar su trabajo eficazmente."
-"title": "Domine los informes dinámicos de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Domine los informes dinámicos de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/templates-reporting/aspose-cells-net-dynamic-excel-reports-guide/"
 "weight": 1
 ---

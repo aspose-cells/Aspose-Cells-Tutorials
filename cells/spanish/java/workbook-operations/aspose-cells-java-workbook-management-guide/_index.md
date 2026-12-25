@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a administrar versiones y formatos de libros de Excel con Aspose.Cells para Java. Obtenga información de versiones, configure la compatibilidad con Open XML y mucho más."
-"title": "Domine la gestión de libros de trabajo en Aspose.Cells para Java&#58; administre versiones y formatos de Excel de forma eficiente"
+"title": "Domine la gestión de libros de trabajo en Aspose.Cells para Java: administre versiones y formatos de Excel de forma eficiente"
 "url": "/es/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i stylizować skoroszyty programu Excel przy użyciu Aspose.Cells dla .NET. Opanuj automatyczne generowanie skoroszytów dzięki temu przewodnikowi krok po kroku."
-"title": "Aspose.Cells .NET&#58; Jak programowo tworzyć i stylizować skoroszyty programu Excel"
+"title": "Aspose.Cells .NET: Jak programowo tworzyć i stylizować skoroszyty programu Excel"
 "url": "/pl/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a usar Aspose.Cells para Java para cargar un libro de Excel y verificar las contraseñas de las hojas de cálculo de forma eficiente. Domine la seguridad de datos con nuestra guía paso a paso."
-"title": "Aspose.Cells Java&#58; Carga y verifica de forma segura las contraseñas de hojas de Excel"
+"title": "Aspose.Cells Java: Carga y verifica de forma segura las contraseñas de hojas de Excel"
 "url": "/es/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

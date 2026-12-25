@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bez wysiłku stylizować komórki Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje tworzenie i stosowanie stylów w C#, idealnych do automatyzacji raportów Excela."
-"title": "Łatwe stylizowanie komórek programu Excel za pomocą Aspose.Cells .NET&#58; Kompletny przewodnik dla programistów C#"
+"title": "Łatwe stylizowanie komórek programu Excel za pomocą Aspose.Cells .NET: Kompletny przewodnik dla programistów C#"
 "url": "/pl/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

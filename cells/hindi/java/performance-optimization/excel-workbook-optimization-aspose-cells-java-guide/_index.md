@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं को अनुकूलित करना सीखें। यह मार्गदर्शिका प्रदर्शन संवर्द्धन, VBA प्रोजेक्ट एकीकरण और पंजीकृत संदर्भ जोड़ने को कवर करती है।"
-"title": "Aspose.Cells Java&#58; प्रदर्शन और VBA संवर्द्धन के साथ Excel कार्यपुस्तिका अनुकूलन में महारत हासिल करें"
+"title": "Aspose.Cells Java: प्रदर्शन और VBA संवर्द्धन के साथ Excel कार्यपुस्तिका अनुकूलन में महारत हासिल करें"
 "url": "/hi/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/"
 "weight": 1
 ---

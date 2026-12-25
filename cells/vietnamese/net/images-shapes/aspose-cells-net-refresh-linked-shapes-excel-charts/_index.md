@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách làm mới các hình dạng được liên kết trong biểu đồ Excel bằng Aspose.Cells cho .NET và C#. Hoàn thiện kỹ năng biểu diễn dữ liệu động của bạn."
-"title": "Aspose.Cells .NET&#58; Làm mới biểu đồ Excel, hình dạng được liên kết hiệu quả với C#"
+"title": "Aspose.Cells .NET: Làm mới biểu đồ Excel, hình dạng được liên kết hiệu quả với C#"
 "url": "/vi/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

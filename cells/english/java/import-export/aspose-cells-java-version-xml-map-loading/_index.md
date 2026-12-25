@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; How to Check Version & Load XML Maps in Excel Files"
+title: "Aspose.Cells Java: How to Check Version & Load XML Maps in Excel Files"
 description: "Learn how to check the Aspose.Cells for Java version and load Excel files with embedded XML maps. This guide provides step-by-step instructions for seamless data management."
 date: "2025-04-09"
 weight: 1

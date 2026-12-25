@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan tema pada bagan Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, penerapan tema, dan penyimpanan perubahan."
-"title": "Cara Menerapkan Tema ke Bagan Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan Tema ke Bagan Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

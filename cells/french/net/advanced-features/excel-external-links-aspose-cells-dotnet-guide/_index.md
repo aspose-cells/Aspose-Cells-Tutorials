@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer et afficher les liens externes dans les classeurs Excel avec Aspose.Cells pour .NET. Ce guide couvre la configuration, le chargement des classeurs et l'itération des liens."
-"title": "Maîtriser les liens externes Excel avec Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Maîtriser les liens externes Excel avec Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

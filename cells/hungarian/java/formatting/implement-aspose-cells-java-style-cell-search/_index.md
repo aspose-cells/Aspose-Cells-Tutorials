@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan automatizálhatja a stílusalapú cellakeresést Excelben az Aspose.Cells for Java használatával. Ez az útmutató a cellák programozott beállítását, stílus szerinti keresését és módosítását ismerteti."
-"title": "Aspose.Cells implementálása Java-hoz&#50; Stílusalapú cellakeresés elsajátítása Excelben"
+"title": "Aspose.Cells implementálása Java-hoz: Stílusalapú cellakeresés elsajátítása Excelben"
 "url": "/hu/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

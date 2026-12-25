@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sắp xếp và ẩn các hàng bảng trục bằng Aspose.Cells cho .NET. Nâng cao kỹ năng phân tích dữ liệu của bạn với hướng dẫn từng bước này."
-"title": "Sắp xếp và ẩn bảng Pivot trong Excel với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Sắp xếp và ẩn bảng Pivot trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

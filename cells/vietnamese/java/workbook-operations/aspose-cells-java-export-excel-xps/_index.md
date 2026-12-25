@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách xuất tệp Excel sang định dạng XPS hiệu quả bằng Aspose.Cells for Java. Hướng dẫn toàn diện này bao gồm tải, thiết lập tùy chọn và hiển thị sổ làm việc."
-"title": "Xuất Excel sang XPS bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Xuất Excel sang XPS bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/aspose-cells-java-export-excel-xps/"
 "weight": 1
 ---

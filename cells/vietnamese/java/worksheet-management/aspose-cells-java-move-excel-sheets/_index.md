@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách di chuyển, truy cập và quản lý các trang tính Excel một cách liền mạch bằng Aspose.Cells for Java. Làm chủ thao tác bảng tính với hướng dẫn từng bước của chúng tôi."
-"title": "Di chuyển các trang tính Excel trong Java một cách dễ dàng với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Di chuyển các trang tính Excel trong Java một cách dễ dàng với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

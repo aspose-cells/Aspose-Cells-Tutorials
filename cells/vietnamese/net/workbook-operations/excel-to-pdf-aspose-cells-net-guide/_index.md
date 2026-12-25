@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tự động chuyển đổi sổ làm việc Excel sang PDF bằng Aspose.Cells cho .NET, bao gồm cả việc tạo sổ làm việc và quản lý gián đoạn."
-"title": "Chuyển đổi Excel sang PDF bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi Excel sang PDF bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/excel-to-pdf-aspose-cells-net-guide/"
 "weight": 1
 ---

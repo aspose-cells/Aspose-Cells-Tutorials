@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Beheers Excel-bestandsmanipulatie met Aspose.Cells voor .NET. Leer moeiteloos vormen in Excel-bestanden laden, opslaan en wijzigen."
-"title": "Excel-bestandsmanipulatie met Aspose.Cells .NET&#58; vormen laden, opslaan en wijzigen"
+"title": "Excel-bestandsmanipulatie met Aspose.Cells .NET: vormen laden, opslaan en wijzigen"
 "url": "/nl/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

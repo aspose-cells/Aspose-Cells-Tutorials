@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memperluas mesin kalkulasi dengan Aspose.Cells untuk Java, menyesuaikan fungsi SUM Excel dengan menambahkan nilai konstan. Sempurna untuk kalkulasi bisnis yang unik."
-"title": "Fungsi SUM Kustom di Excel menggunakan Aspose.Cells Java&#58; Tingkatkan Perhitungan Anda"
+"title": "Fungsi SUM Kustom di Excel menggunakan Aspose.Cells Java: Tingkatkan Perhitungan Anda"
 "url": "/id/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

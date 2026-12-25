@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells 在 .NET 中實作自訂數位格式以實現精確的 Excel 資料呈現。本指南涵蓋設定、格式化日期、百分比和貨幣。"
-"title": "如何在 .NET 中使用 Aspose.Cells&#58; 自訂數字格式逐步指南"
+"title": "如何在 .NET 中使用 Aspose.Cells: 自訂數字格式逐步指南"
 "url": "/zh-hant/net/formatting/custom-number-formats-net-aspose-cells-guide/"
 "weight": 1
 ---

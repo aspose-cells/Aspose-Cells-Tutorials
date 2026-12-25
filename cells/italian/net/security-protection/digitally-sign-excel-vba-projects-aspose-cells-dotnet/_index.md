@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come migliorare la sicurezza dei tuoi file Excel firmando digitalmente i progetti VBA con Aspose.Cells per .NET. Segui questa guida dettagliata per file Excel sicuri e autenticati."
-"title": "Come firmare digitalmente progetti Excel VBA utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come firmare digitalmente progetti Excel VBA utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/security-protection/digitally-sign-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

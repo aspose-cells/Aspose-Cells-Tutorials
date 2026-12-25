@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak efektivně načítat, přistupovat k textu a extrahovat ho z excelových sešitů pomocí nástroje Aspose.Cells pro Javu. Tato příručka zahrnuje vše od nastavení až po pokročilé funkce."
-"title": "Zvládnutí Aspose.Cells pro Javu&#58; Efektivní načítání a extrakce textu ze sešitů aplikace Excel"
+"title": "Zvládnutí Aspose.Cells pro Javu: Efektivní načítání a extrakce textu ze sešitů aplikace Excel"
 "url": "/cs/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

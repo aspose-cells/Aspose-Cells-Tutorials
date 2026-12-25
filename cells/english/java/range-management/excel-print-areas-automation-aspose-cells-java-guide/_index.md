@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Print Areas Using Aspose.Cells for Java&#58; A Step-by-Step Guide"
+title: "Automate Excel Print Areas Using Aspose.Cells for Java: A Step-by-Step Guide"
 description: "Learn how to automate Excel print areas with Aspose.Cells for Java. Master workbook manipulation and streamline your reporting tasks efficiently."
 date: "2025-04-09"
 weight: 1

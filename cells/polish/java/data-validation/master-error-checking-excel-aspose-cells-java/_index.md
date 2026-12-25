@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zarządzać opcjami sprawdzania błędów w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje tworzenie skoroszytów, dostęp do arkuszy kalkulacyjnych i efektywne zapisywanie zmian."
-"title": "Sprawdzanie błędów głównych w programie Excel przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Sprawdzanie błędów głównych w programie Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

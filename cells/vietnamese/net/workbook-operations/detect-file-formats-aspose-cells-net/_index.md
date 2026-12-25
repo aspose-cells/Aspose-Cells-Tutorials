@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Phát hiện định dạng tệp chính trên Excel, Word và PowerPoint bằng Aspose.Cells cho .NET. Tìm hiểu cách tự động xử lý tài liệu hiệu quả."
-"title": "Phát hiện định dạng tệp với Aspose.Cells .NET&#58; Hướng dẫn toàn diện về hoạt động của sổ làm việc"
+"title": "Phát hiện định dạng tệp với Aspose.Cells .NET: Hướng dẫn toàn diện về hoạt động của sổ làm việc"
 "url": "/vi/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

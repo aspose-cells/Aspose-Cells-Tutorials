@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengubah warna tema dalam berkas Excel secara terprogram menggunakan Aspose.Cells untuk Java. Ikuti panduan langkah demi langkah ini untuk menyempurnakan tampilan lembar kerja Anda dan menjaga konsistensi merek."
-"title": "Cara Mengubah Warna Tema Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengubah Warna Tema Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/change-excel-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

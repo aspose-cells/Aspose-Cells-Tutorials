@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir libros de Excel en imágenes TIFF de alta calidad con Aspose.Cells para .NET. Siga esta guía paso a paso para una integración perfecta."
-"title": "Convertir Excel a TIFF con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Convertir Excel a TIFF con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/workbook-operations/convert-excel-to-tiff-aspose-cells-dotnet/"
 "weight": 1
 ---

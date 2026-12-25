@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar cálculos de suma en varias hojas de Excel usando rangos con nombre y Aspose.Cells para Java. Domine flujos de trabajo eficientes de procesamiento de datos."
-"title": "Sumar valores con rangos con nombre en Aspose.Cells Java&#58; una guía completa"
+"title": "Sumar valores con rangos con nombre en Aspose.Cells Java: una guía completa"
 "url": "/es/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

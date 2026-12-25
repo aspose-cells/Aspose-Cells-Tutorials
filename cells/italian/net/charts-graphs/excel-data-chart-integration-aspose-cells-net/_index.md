@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come semplificare la gestione dei dati e la creazione di grafici in Excel utilizzando Aspose.Cells per .NET. Questa guida fornisce istruzioni dettagliate per integrare dati e grafici in modo efficiente."
-"title": "Integrazione di dati master e grafici in Excel con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Integrazione di dati master e grafici in Excel con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

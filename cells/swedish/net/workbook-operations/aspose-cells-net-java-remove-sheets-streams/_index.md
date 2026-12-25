@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "En kodhandledning för Aspose.Cells Net"
-"title": "Bemästra Aspose.Cells .NET &#50; Ta bort ark och hantera strömmar"
+"title": "Bemästra Aspose.Cells .NET: Ta bort ark och hantera strömmar"
 "url": "/sv/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

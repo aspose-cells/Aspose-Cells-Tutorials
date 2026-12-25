@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-bestanden efficiënt naar TIFF-afbeeldingen kunt converteren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, het conversieproces en de voortgangscallbacks."
-"title": "Uitgebreide handleiding&#58; Excel naar TIFF converteren met Aspose.Cells Java"
+"title": "Uitgebreide handleiding: Excel naar TIFF converteren met Aspose.Cells Java"
 "url": "/nl/java/workbook-operations/convert-excel-to-tiff-aspose-cells-java/"
 "weight": 1
 ---

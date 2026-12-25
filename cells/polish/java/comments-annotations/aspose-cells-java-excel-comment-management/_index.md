@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naucz się zarządzać komentarzami w programie Excel i usuwać je za pomocą Aspose.Cells for Java. Zautomatyzuj przetwarzanie danych dzięki naszemu przewodnikowi krok po kroku dotyczącemu zarządzania komentarzami."
-"title": "Master Aspose.Cells Java&#58; Efektywne zarządzanie komentarzami w programie Excel"
+"title": "Master Aspose.Cells Java: Efektywne zarządzanie komentarzami w programie Excel"
 "url": "/pl/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells Java를 사용하여 Excel 파일에서 사용되지 않는 스타일을 효율적으로 제거하고, 성능을 향상시키고, 파일 크기를 줄이는 방법을 알아보세요."
-"title": "Aspose.Cells Java를 사용하여 Excel 파일 최적화&#58; 더 나은 성능을 위해 사용하지 않는 스타일 제거"
+"title": "Aspose.Cells Java를 사용하여 Excel 파일 최적화: 더 나은 성능을 위해 사용하지 않는 스타일 제거"
 "url": "/ko/java/performance-optimization/optimize-excel-aspose-cells-java-remove-styles/"
 "weight": 1
 ---

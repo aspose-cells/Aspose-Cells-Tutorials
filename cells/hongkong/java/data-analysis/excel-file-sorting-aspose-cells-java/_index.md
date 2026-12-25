@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 按儲存格顏色對 Excel 檔案中的大型資料集進行有效排序。本指南介紹如何輕鬆載入、排序和保存資料。"
-"title": "如何使用 Aspose.Cells Java&#58; 以儲存格顏色對 Excel 檔案進行排序綜合指南"
+"title": "如何使用 Aspose.Cells Java: 以儲存格顏色對 Excel 檔案進行排序綜合指南"
 "url": "/zh-hant/java/data-analysis/excel-file-sorting-aspose-cells-java/"
 "weight": 1
 ---

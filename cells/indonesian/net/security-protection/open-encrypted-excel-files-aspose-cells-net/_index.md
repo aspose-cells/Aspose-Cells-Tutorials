@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuka file Excel terenkripsi dengan aman menggunakan Aspose.Cells for .NET. Panduan langkah demi langkah ini mencakup kiat penyiapan, penerapan, dan performa."
-"title": "Cara Membuka File Excel Terenkripsi Menggunakan Aspose.Cells untuk .NET&#58; Panduan Aman"
+"title": "Cara Membuka File Excel Terenkripsi Menggunakan Aspose.Cells untuk .NET: Panduan Aman"
 "url": "/id/net/security-protection/open-encrypted-excel-files-aspose-cells-net/"
 "weight": 1
 ---

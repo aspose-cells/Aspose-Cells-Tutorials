@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare e personalizzare grafici Excel utilizzando Aspose.Cells per .NET. Migliora le tue competenze di visualizzazione dei dati con questo tutorial passo passo."
-"title": "Padroneggia i grafici Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggia i grafici Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/charts-graphs/excel-charts-aspose-cells-net-tutorial/"
 "weight": 1
 ---

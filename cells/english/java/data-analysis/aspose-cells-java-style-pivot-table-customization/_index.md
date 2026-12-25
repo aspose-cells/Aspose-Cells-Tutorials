@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells for Java&#58; Style & Pivot Table Customization Guide"
+title: "Master Aspose.Cells for Java: Style & Pivot Table Customization Guide"
 description: "Learn how to enhance Excel reports using Aspose.Cells for Java by customizing styles and pivot tables. Elevate your data presentation with this comprehensive guide."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de grafik etiketlerini nasıl özelleştireceğinizi öğrenin. Grafikleri farklı kültürel bağlamlara göre uyarlayarak veri sunumlarınızı geliştirin."
-"title": ".NET için Aspose.Cells ile Excel Grafik Etiketlerini Özelleştirin&#58; Eksiksiz Bir Kılavuz"
+"title": ".NET için Aspose.Cells ile Excel Grafik Etiketlerini Özelleştirin: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/charts-graphs/customize-chart-labels-aspose-cells-dotnet/"
 "weight": 1
 ---

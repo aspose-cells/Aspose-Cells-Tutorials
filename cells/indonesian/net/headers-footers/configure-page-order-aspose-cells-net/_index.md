@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengatur urutan halaman untuk mencetak dokumen Excel dengan Aspose.Cells .NET. Ikuti panduan langkah demi langkah ini untuk kontrol yang tepat atas tata letak cetak buku kerja Anda."
-"title": "Cara Mengonfigurasi Urutan Halaman di Excel menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Cara Mengonfigurasi Urutan Halaman di Excel menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

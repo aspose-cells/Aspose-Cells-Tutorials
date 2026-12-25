@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa tác vụ tìm kiếm và thay thế trong Excel bằng Aspose.Cells cho .NET, nâng cao hiệu quả quản lý dữ liệu."
-"title": "Tìm kiếm và thay thế hiệu quả trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tìm kiếm và thay thế hiệu quả trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/data-manipulation/aspose-cells-net-search-replace-excel-guide/"
 "weight": 1
 ---

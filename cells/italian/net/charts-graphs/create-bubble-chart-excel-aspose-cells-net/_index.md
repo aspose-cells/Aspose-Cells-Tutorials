@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare e personalizzare grafici a bolle in Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, la programmazione in C# e suggerimenti per l'ottimizzazione."
-"title": "Creare un grafico a bolle in Excel utilizzando Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Creare un grafico a bolle in Excel utilizzando Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

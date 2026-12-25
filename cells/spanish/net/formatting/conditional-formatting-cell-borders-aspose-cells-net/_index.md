@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a establecer bordes de celda condicionalmente con Aspose.Cells para .NET. Mejore la presentación de sus datos aplicando bordes discontinuos según criterios específicos."
-"title": "Establecer bordes de celda condicionales en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Establecer bordes de celda condicionales en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

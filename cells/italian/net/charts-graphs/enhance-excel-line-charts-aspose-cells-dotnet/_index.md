@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come migliorare e personalizzare i grafici a linee di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come aggiungere serie, personalizzare elementi e applicazioni pratiche."
-"title": "Migliora i grafici a linee di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Migliora i grafici a linee di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/charts-graphs/enhance-excel-line-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

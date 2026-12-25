@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Çalışma kitabı oluşturmayı nasıl optimize edeceğinizi ve Aspose.Cells for Java ile PDF seçeneklerini nasıl yapılandıracağınızı öğrenin. Excel dosya yönetiminizi bugün kolaylaştırın."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Çalışma Kitaplarını ve PDF'leri Optimize Edin Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Çalışma Kitaplarını ve PDF'leri Optimize Edin Tam Bir Kılavuz"
 "url": "/tr/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

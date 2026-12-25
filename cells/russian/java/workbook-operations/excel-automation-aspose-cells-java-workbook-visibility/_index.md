@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как автоматизировать задачи Excel с помощью Aspose.Cells для Java. Создавайте, изменяйте рабочие книги и эффективно контролируйте видимость столбцов/строк."
-"title": "Автоматизация Excel с помощью Aspose.Cells Java&#58; Создание главной рабочей книги и видимость столбцов/строк"
+"title": "Автоматизация Excel с помощью Aspose.Cells Java: Создание главной рабочей книги и видимость столбцов/строк"
 "url": "/ru/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/"
 "weight": 1
 ---

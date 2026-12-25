@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à optimiser le rendu Excel avec Aspose.Cells pour .NET. Améliorez l'alignement et la précision du texte dans les PDF et les images avec TextCrossType."
-"title": "Optimisez le rendu Excel avec Aspose.Cells .NET &#58; maîtrisez l'alignement et la précision du texte"
+"title": "Optimisez le rendu Excel avec Aspose.Cells .NET: maîtrisez l'alignement et la précision du texte"
 "url": "/fr/net/performance-optimization/optimize-excel-rendering-aspose-cells-net/"
 "weight": 1
 ---

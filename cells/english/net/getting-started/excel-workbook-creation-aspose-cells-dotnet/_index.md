@@ -1,5 +1,5 @@
 ---
-title: "Creating and Styling Excel Workbooks with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Creating and Styling Excel Workbooks with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to create and style Excel workbooks using Aspose.Cells for .NET. This guide covers workbook creation, cell manipulation, styling techniques, and more."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer et personnaliser les propriétés des documents Excel avec Aspose.Cells pour .NET. Ce guide couvre tous les aspects, de la configuration à l'utilisation avancée."
-"title": "Maîtriser les propriétés des documents Excel avec Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Maîtriser les propriétés des documents Excel avec Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

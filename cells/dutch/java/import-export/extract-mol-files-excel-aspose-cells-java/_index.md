@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe je efficiënt ingebedde molecuulbestanden (.mol) uit Excel kunt extraheren met Aspose.Cells voor Java. Stroomlijn je chemische data-analyse met deze gedetailleerde stapsgewijze handleiding."
-"title": ".mol-bestanden uit Excel extraheren met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": ".mol-bestanden uit Excel extraheren met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/import-export/extract-mol-files-excel-aspose-cells-java/"
 "weight": 1
 ---

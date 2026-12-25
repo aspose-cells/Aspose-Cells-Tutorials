@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a copiar imágenes sin esfuerzo entre hojas en Excel usando la biblioteca Aspose.Cells con esta guía detallada de Java."
-"title": "Copiar imágenes entre hojas de cálculo en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Copiar imágenes entre hojas de cálculo en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

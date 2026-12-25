@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Освойте манипуляции с файлами Excel с помощью Aspose.Cells для .NET. Научитесь загружать, сохранять и изменять фигуры в файлах Excel без усилий."
-"title": "Обработка файлов Excel с помощью Aspose.Cells .NET&#58; Загрузка, сохранение и изменение фигур"
+"title": "Обработка файлов Excel с помощью Aspose.Cells .NET: Загрузка, сохранение и изменение фигур"
 "url": "/ru/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

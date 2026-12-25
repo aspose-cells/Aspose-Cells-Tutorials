@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Výukový program pro Aspose.Words v Javě"
-"title": "Průvodce&#58; Aspose.Cells – licence Java a úkoly v Excelu"
+"title": "Průvodce: Aspose.Cells – licence Java a úkoly v Excelu"
 "url": "/cs/java/getting-started/aspose-cells-java-license-excel-operations-guide/"
 "weight": 1
 ---

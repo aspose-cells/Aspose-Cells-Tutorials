@@ -1,5 +1,5 @@
 ---
-title: "Unlock and Lock Excel Cells Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Unlock and Lock Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to secure your Excel workbooks by locking or unlocking cells using Aspose.Cells for Java. This guide covers creating, modifying, and protecting worksheets with ease."
 date: "2025-04-09"
 weight: 1

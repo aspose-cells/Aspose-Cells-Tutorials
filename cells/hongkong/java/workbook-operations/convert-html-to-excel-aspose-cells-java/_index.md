@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells Java 將 HTML 字串轉換為結構化的 Excel 工作簿。透過簡單易行的步驟簡化您的資料分析。"
-"title": "使用 Aspose.Cells Java&#58; 將 HTML 轉換為 Excel綜合指南"
+"title": "使用 Aspose.Cells Java: 將 HTML 轉換為 Excel綜合指南"
 "url": "/zh-hant/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

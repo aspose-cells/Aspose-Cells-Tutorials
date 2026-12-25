@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak chronić wiersze w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurowanie, techniki odblokowywania i blokowania, ochronę arkusza kalkulacyjnego i zastosowania w świecie rzeczywistym."
-"title": "Jak chronić wiersze w programie Excel za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Jak chronić wiersze w programie Excel za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

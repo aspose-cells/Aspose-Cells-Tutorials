@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u een Aspose.Cells-licentie voor .NET instelt en verifieert, zodat uw applicaties zonder beperkingen werken. Volg deze uitgebreide handleiding met praktische voorbeelden."
-"title": "Hoe u de Aspose.Cells-licentie in .NET instelt en verifieert&#58; een complete handleiding"
+"title": "Hoe u de Aspose.Cells-licentie in .NET instelt en verifieert: een complete handleiding"
 "url": "/nl/net/getting-started/aspose-cells-license-setup-dotnet-guide/"
 "weight": 1
 ---

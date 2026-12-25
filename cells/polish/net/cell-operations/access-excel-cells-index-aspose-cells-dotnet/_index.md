@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Poznaj sposoby efektywnego uzyskiwania dostępu do komórek programu Excel i manipulowania nimi według indeksu za pomocą pakietu Aspose.Cells dla platformy .NET, korzystając z przykładów kodu krok po kroku."
-"title": "Dostęp do komórek programu Excel według indeksu przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Dostęp do komórek programu Excel według indeksu przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

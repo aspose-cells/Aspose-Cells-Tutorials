@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a optimizar libros de Excel en Java con Aspose.Cells para mejorar el rendimiento y reducir el uso de memoria. Esta guía abarca la configuración de libros, la gestión de hojas de cálculo, la combinación de celdas, los hipervínculos y técnicas de guardado eficientes."
-"title": "Optimice libros de Excel en Java con Aspose.Cells&#58; una guía de rendimiento"
+"title": "Optimice libros de Excel en Java con Aspose.Cells: una guía de rendimiento"
 "url": "/es/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

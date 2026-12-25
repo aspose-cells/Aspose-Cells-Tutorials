@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการปรับเปลี่ยนและตรวจสอบป้ายชื่อวัตถุ OLE ใน Excel โดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่า ตัวอย่างการเขียนโค้ด และการใช้งานจริง"
-"title": "ปรับเปลี่ยนและตรวจสอบป้ายชื่อวัตถุ OLE ใน Excel ด้วย Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "ปรับเปลี่ยนและตรวจสอบป้ายชื่อวัตถุ OLE ใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

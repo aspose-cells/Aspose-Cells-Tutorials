@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Kuasai inisialisasi dan penataan buku kerja Excel dengan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan buku kerja, modifikasi sel, dan teknik penataan."
-"title": "Inisialisasi Buku Kerja Excel & Penataan Sel menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Inisialisasi Buku Kerja Excel & Penataan Sel menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

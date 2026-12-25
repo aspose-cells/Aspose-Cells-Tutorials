@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как автоматизировать объединение данных в Excel с помощью Aspose.Cells для Java, дополненного уведомлениями в реальном времени и интеграцией Smart Marker."
-"title": "Объединение данных в Excel с уведомлениями с помощью Aspose.Cells Java&#58; Подробное руководство"
+"title": "Объединение данных в Excel с уведомлениями с помощью Aspose.Cells Java: Подробное руководство"
 "url": "/ru/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

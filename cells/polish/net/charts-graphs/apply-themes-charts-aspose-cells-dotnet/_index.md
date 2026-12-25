@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak stosować motywy do wykresów Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, stosowanie motywu i zapisywanie zmian."
-"title": "Jak stosować motywy do wykresów programu Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Jak stosować motywy do wykresów programu Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tanulja meg, hogyan automatizálhatja az összegzési számításokat több Excel-lapon elnevezett tartományok és az Aspose.Cells for Java használatával. Sajátítsa el a hatékony adatfeldolgozási munkafolyamatokat."
-"title": "Értékek összegzése elnevezett tartományokkal az Aspose.Cells Java-ban&#58; Teljes útmutató"
+"title": "Értékek összegzése elnevezett tartományokkal az Aspose.Cells Java-ban: Teljes útmutató"
 "url": "/hu/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

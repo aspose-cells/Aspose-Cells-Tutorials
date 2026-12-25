@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola tabel pivot Excel menggunakan Aspose.Cells untuk .NET. Tingkatkan keterampilan analisis data Anda dengan mengotomatiskan laporan dan mengonfigurasi properti tabel pivot."
-"title": "Menguasai Tabel Pivot di .NET dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Tabel Pivot di .NET dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

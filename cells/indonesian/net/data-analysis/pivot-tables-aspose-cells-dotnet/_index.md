@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat, memformat, dan menganalisis data secara efisien dengan PivotTable menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga fitur lanjutan."
-"title": "Cara Membuat dan Memformat PivotTable Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat dan Memformat PivotTable Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-analysis/pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile PivotTable'larda özel sıralamayı nasıl uygulayacağınızı öğrenin. Gelişmiş veri analizi ve karar alma için bu kapsamlı kılavuzu izleyin."
-"title": ".NET için Aspose.Cells Kullanarak PivotTable'larda Özel Sıralama&#58; Adım Adım Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak PivotTable'larda Özel Sıralama: Adım Adım Kılavuz"
 "url": "/tr/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

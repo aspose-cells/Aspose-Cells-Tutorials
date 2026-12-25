@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a optimizar el estilo y la manipulación de datos de sus libros de Excel con Aspose.Cells Java. Esta guía abarca la inicialización, las técnicas de estilo y la gestión eficiente de datos."
-"title": "Domine el estilo de libros de trabajo en Excel con Aspose.Cells Java&#58; una guía completa para desarrolladores"
+"title": "Domine el estilo de libros de trabajo en Excel con Aspose.Cells Java: una guía completa para desarrolladores"
 "url": "/es/java/formatting/excel-workbook-styling-aspose-cells-java/"
 "weight": 1
 ---

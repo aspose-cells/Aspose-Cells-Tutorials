@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membaca efek cahaya bentuk di Excel menggunakan Aspose.Cells for .NET. Kuasai seni memanipulasi properti visual secara terprogram dengan tutorial C# terperinci ini."
-"title": "Cara Membaca Efek Shape Glow di Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Cara Membaca Efek Shape Glow di Excel dengan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

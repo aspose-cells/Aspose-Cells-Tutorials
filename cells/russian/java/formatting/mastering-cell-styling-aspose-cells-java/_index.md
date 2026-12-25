@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как стилизовать ячейки Excel с помощью Aspose.Cells для Java. Это руководство охватывает создание рабочей книги, стили ячеек и сохранение файлов с подробными примерами кода."
-"title": "Освойте стили ячеек Excel на Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте стили ячеек Excel на Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/formatting/mastering-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

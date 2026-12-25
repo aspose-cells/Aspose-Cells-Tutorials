@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng thư viện Aspose.Cells trong Java để xử lý và thao tác Bảng tính OpenDocument (ODS). Hướng dẫn này bao gồm thiết lập, tải bảng tính, trích xuất cài đặt nền và lưu hình ảnh."
-"title": "Master Aspose.Cells Java cho các tệp ODS&#58; Hướng dẫn toàn diện về các hoạt động của sổ làm việc"
+"title": "Master Aspose.Cells Java cho các tệp ODS: Hướng dẫn toàn diện về các hoạt động của sổ làm việc"
 "url": "/vi/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

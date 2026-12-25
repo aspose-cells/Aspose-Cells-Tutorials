@@ -1,5 +1,5 @@
 ---
-title: "Extracting Excel Themes in Java Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Extracting Excel Themes in Java Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to extract and manage themes from Excel workbooks using Aspose.Cells for Java. This guide covers setup, code examples, and best practices."
 date: "2025-04-08"
 weight: 1

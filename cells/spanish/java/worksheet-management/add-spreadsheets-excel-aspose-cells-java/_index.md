@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a agregar hojas de cálculo a un archivo de Excel mediante programación con Aspose.Cells para Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo agregar hojas de cálculo en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo agregar hojas de cálculo en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/"
 "weight": 1
 ---

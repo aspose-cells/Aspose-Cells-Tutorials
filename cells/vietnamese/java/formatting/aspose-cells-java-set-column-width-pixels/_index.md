@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách đặt chiều rộng cột theo pixel với Aspose.Cells cho Java. Hướng dẫn này bao gồm cài đặt, ví dụ mã và ứng dụng thực tế."
-"title": "Đặt chiều rộng cột theo pixel bằng cách sử dụng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Đặt chiều rộng cột theo pixel bằng cách sử dụng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

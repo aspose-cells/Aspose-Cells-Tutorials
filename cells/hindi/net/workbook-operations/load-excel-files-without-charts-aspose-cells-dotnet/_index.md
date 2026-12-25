@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET के लिए Aspose.Cells का उपयोग करके चार्ट डेटा के बिना Excel फ़ाइलों को लोड करना सीखें, प्रदर्शन को बढ़ाएं और संसाधनों की बचत करें।"
-"title": "कुशल Excel फ़ाइल हैंडलिंग&#58; Aspose.Cells .NET का उपयोग करके चार्ट के बिना फ़ाइलें लोड करें"
+"title": "कुशल Excel फ़ाइल हैंडलिंग: Aspose.Cells .NET का उपयोग करके चार्ट के बिना फ़ाइलें लोड करें"
 "url": "/hi/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

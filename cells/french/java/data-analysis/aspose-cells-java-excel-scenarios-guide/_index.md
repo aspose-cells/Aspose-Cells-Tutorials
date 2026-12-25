@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser et gérer des scénarios de données dans Excel avec Aspose.Cells pour Java. Ce guide fournit des instructions étape par étape pour créer, gérer et enregistrer des scénarios Excel par programmation."
-"title": "Créer des scénarios Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Créer des scénarios Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

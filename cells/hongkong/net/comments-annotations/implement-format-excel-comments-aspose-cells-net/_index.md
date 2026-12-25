@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "掌握使用 Aspose.Cells for .NET 在 Excel 檔案中新增和格式化註解。請按照我們的綜合指南以程式設計方式增強您的電子表格。"
-"title": "如何使用 Aspose.Cells for .NET 實作和格式化 Excel 註解&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 實作和格式化 Excel 註解:逐步指南"
 "url": "/zh-hant/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/"
 "weight": 1
 ---

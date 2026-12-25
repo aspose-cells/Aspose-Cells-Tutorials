@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells for Java. Tạo, sửa đổi sổ làm việc và kiểm soát khả năng hiển thị cột/hàng hiệu quả."
-"title": "Tự động hóa Excel với Aspose.Cells Java&#58; Tạo sổ làm việc chính và khả năng hiển thị cột/hàng"
+"title": "Tự động hóa Excel với Aspose.Cells Java: Tạo sổ làm việc chính và khả năng hiển thị cột/hàng"
 "url": "/vi/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/"
 "weight": 1
 ---

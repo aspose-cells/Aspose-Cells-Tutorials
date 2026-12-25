@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear y personalizar gráficos de burbujas en Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la programación con C# y consejos de optimización."
-"title": "Cree un gráfico de burbujas en Excel con Aspose.Cells .NET&#58; una guía paso a paso"
+"title": "Cree un gráfico de burbujas en Excel con Aspose.Cells .NET: una guía paso a paso"
 "url": "/es/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

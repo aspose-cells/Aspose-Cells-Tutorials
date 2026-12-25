@@ -1,6 +1,6 @@
 ---
 "description": "Leer hoe u Excel-tabellen, benoemde bereiken en gestructureerde verwijzingen kunt maken en beheren met deze Aspose.Cells Java-zelfstudies."
-"title": "Excel-tabellen en gestructureerde verwijzingen&#58; tutorials voor Aspose.Cells Java"
+"title": "Excel-tabellen en gestructureerde verwijzingen: tutorials voor Aspose.Cells Java"
 "url": "/nl/java/tables-structured-references/"
 "weight": 11
 ---

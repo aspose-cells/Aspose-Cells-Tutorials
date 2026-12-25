@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan format pola kustom menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup contoh dan teknik praktis untuk pelaporan keuangan dan pembuatan laporan otomatis."
-"title": "Kuasai Pemformatan Pola Kustom di Aspose.Cells untuk .NET&#58; Tingkatkan Laporan Excel"
+"title": "Kuasai Pemformatan Pola Kustom di Aspose.Cells untuk .NET: Tingkatkan Laporan Excel"
 "url": "/id/net/formatting/master-custom-pattern-formatting-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java guna menemukan sel dengan pola regex di Excel. Tingkatkan keterampilan manipulasi data Anda dengan panduan lengkap ini."
-"title": "Menguasai Aspose.Cells Java&#58; Menemukan Sel Menggunakan Ekspresi Reguler di Excel"
+"title": "Menguasai Aspose.Cells Java: Menemukan Sel Menggunakan Ekspresi Reguler di Excel"
 "url": "/id/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xoay văn bản trong ô Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Xoay văn bản trong ô Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xoay văn bản trong ô Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

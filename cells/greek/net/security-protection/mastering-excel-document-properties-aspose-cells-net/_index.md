@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Μάθετε πώς να διαχειρίζεστε και να προσαρμόζετε τις ιδιότητες εγγράφων σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET. Αυτός ο οδηγός καλύπτει τα πάντα, από την εγκατάσταση έως τη χρήση για προχωρημένους."
-"title": "Κατανόηση των ιδιοτήτων ενός εγγράφου Excel με το Aspose.Cells για .NET™&#58; Ένας πλήρης οδηγός"
+"title": "Κατανόηση των ιδιοτήτων ενός εγγράφου Excel με το Aspose.Cells για .NET™: Ένας πλήρης οδηγός"
 "url": "/el/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

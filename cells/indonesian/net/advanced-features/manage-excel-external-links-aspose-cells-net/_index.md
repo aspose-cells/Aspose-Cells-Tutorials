@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Pelajari cara mengelola tautan eksternal di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pemuatan, modifikasi, dan pembaruan sumber data secara efisien."
-"title": "Menguasai Tautan Eksternal di Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap untuk Pengembang"
+"title": "Menguasai Tautan Eksternal di Excel dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

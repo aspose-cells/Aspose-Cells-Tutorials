@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Meistern Sie die Bearbeitung von Excel-Dateien mit Aspose.Cells für .NET. Lernen Sie, Formen in Excel-Dateien mühelos zu laden, zu speichern und zu ändern."
-"title": "Excel-Dateimanipulation mit Aspose.Cells .NET&#58; Formen laden, speichern und ändern"
+"title": "Excel-Dateimanipulation mit Aspose.Cells .NET: Formen laden, speichern und ändern"
 "url": "/de/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

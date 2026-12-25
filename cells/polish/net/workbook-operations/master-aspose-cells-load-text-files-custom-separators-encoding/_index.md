@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się efektywnie ładować pliki tekstowe z niestandardowymi separatorami i kodowaniem w .NET przy użyciu Aspose.Cells. Idealne do obsługi plików CSV i innych formatów rozdzielonych."
-"title": "Ładowanie plików tekstowych z niestandardowymi separatorami przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ładowanie plików tekstowych z niestandardowymi separatorami przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/master-aspose-cells-load-text-files-custom-separators-encoding/"
 "weight": 1
 ---

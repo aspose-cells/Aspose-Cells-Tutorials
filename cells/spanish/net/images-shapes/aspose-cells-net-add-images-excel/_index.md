@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a optimizar sus libros de Excel añadiendo y posicionando imágenes con Aspose.Cells para .NET. Siga esta guía paso a paso para una integración perfecta."
-"title": "Agregar y posicionar imágenes en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Agregar y posicionar imágenes en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/images-shapes/aspose-cells-net-add-images-excel/"
 "weight": 1
 ---

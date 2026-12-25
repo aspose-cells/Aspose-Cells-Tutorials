@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET automatisieren. Fügen Sie mühelos interaktive Diagramme und Formen hinzu."
-"title": "Excel-Automatisierung mit Aspose.Cells&#58; Erstellen Sie Diagramme und Formen in .NET"
+"title": "Excel-Automatisierung mit Aspose.Cells: Erstellen Sie Diagramme und Formen in .NET"
 "url": "/de/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

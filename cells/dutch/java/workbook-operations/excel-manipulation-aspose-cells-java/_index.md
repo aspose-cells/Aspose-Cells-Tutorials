@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u efficiënt rijen in een Excel-bestand kunt laden en erover kunt itereren met Aspose.Cells voor Java, ideaal voor taken op het gebied van gegevensanalyse en automatisering."
-"title": "Laad en herhaal Excel-rijen met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Laad en herhaal Excel-rijen met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/excel-manipulation-aspose-cells-java/"
 "weight": 1
 ---

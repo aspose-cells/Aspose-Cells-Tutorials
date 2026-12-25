@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengintegrasikan Aspose.Cells for .NET ke dalam proyek Anda untuk membuat pratinjau cetak buku kerja dan lembar kerja, yang meningkatkan kualitas presentasi dalam aplikasi Anda."
-"title": "Aspose.Cells .NET&#58; Menerapkan Pratinjau Cetak untuk Buku Kerja dan Lembar Kerja Excel"
+"title": "Aspose.Cells .NET: Menerapkan Pratinjau Cetak untuk Buku Kerja dan Lembar Kerja Excel"
 "url": "/id/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

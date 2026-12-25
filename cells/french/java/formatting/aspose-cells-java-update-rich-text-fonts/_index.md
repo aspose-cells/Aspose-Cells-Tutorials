@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à mettre à jour efficacement les cellules de texte enrichi et les paramètres de police avec Aspose.Cells pour Java. Améliorez la gestion de vos fichiers Excel grâce à des techniques de mise en forme précises."
-"title": "Aspose.Cells Java &#58; Mise à jour des paramètres de texte enrichi et de police dans les cellules Excel"
+"title": "Aspose.Cells Java: Mise à jour des paramètres de texte enrichi et de police dans les cellules Excel"
 "url": "/fr/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

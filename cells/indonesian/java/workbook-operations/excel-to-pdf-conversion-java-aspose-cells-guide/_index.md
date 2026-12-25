@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Kuasai konversi file Excel ke PDF menggunakan pustaka Aspose.Cells yang canggih di Java. Ikuti panduan lengkap ini untuk konversi dokumen yang lancar."
-"title": "Konversi Excel ke PDF yang Efisien di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Konversi Excel ke PDF yang Efisien di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/workbook-operations/excel-to-pdf-conversion-java-aspose-cells-guide/"
 "weight": 1
 ---

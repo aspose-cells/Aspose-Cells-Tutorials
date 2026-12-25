@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come automatizzare e semplificare le tue attività in Excel utilizzando Aspose.Cells per Java. Questa guida illustra la creazione di cartelle di lavoro, la formattazione delle celle e il salvataggio efficiente delle cartelle di lavoro."
-"title": "Padroneggia la manipolazione di Excel in Java usando Aspose.Cells&#58; una guida completa alle operazioni della cartella di lavoro"
+"title": "Padroneggia la manipolazione di Excel in Java usando Aspose.Cells: una guida completa alle operazioni della cartella di lavoro"
 "url": "/it/java/workbook-operations/excel-manipulation-java-aspose-cells-guide/"
 "weight": 1
 ---

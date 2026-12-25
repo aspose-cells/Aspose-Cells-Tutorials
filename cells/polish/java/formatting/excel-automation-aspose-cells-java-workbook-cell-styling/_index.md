@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak automatyzować skoroszyty programu Excel i stylizować komórki za pomocą Aspose.Cells w Javie. Ten przewodnik obejmuje tworzenie skoroszytów, zarządzanie arkuszami i stylizowanie komórek."
-"title": "Automatyzacja programu Excel z Aspose.Cells for Java&#58; Skoroszyt i przewodnik po stylach komórek"
+"title": "Automatyzacja programu Excel z Aspose.Cells for Java: Skoroszyt i przewodnik po stylach komórek"
 "url": "/pl/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

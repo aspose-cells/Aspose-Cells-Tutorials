@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u diagramlegenda's kunt aanpassen met Aspose.Cells voor Java. Deze handleiding behandelt het instellen van legendatekst, het integreren van de bibliotheek en het optimaliseren van uw datavisualisaties."
-"title": "Hoe u de legendatekst van een grafiek in Aspose.Cells Java instelt&#58; een uitgebreide handleiding"
+"title": "Hoe u de legendatekst van een grafiek in Aspose.Cells Java instelt: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/set-chart-legend-text-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tìm kiếm và trích xuất dữ liệu hiệu quả trong các tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các kỹ thuật nâng cao."
-"title": "Làm chủ tìm kiếm ô trong Excel với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ tìm kiếm ô trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

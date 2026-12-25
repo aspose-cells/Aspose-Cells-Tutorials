@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно копировать фигуры между листами Excel с помощью Aspose.Cells для .NET. Оптимизируйте свои задачи визуализации данных и автоматизируйте повторяющиеся процессы."
-"title": "Копирование фигур между листами Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Копирование фигур между листами Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

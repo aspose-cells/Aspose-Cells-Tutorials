@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách bảo mật sổ làm việc Excel của bạn bằng Aspose.Cells trong Java bằng cách áp dụng bảo vệ ghi và thiết lập tác giả. Làm theo hướng dẫn từng bước này để tăng cường bảo mật dữ liệu."
-"title": "Bảo mật sổ làm việc Excel với Aspose.Cells trong Java&#58; Áp dụng bảo vệ ghi và quyền tác giả"
+"title": "Bảo mật sổ làm việc Excel với Aspose.Cells trong Java: Áp dụng bảo vệ ghi và quyền tác giả"
 "url": "/vi/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

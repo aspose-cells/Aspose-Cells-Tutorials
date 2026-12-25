@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a ordenar eficientemente grandes conjuntos de datos en archivos de Excel por color de celda con Aspose.Cells para Java. Esta guía explica cómo cargar, ordenar y guardar sus datos fácilmente."
-"title": "Cómo ordenar archivos de Excel por color de celda usando Aspose.Cells Java&#58; una guía completa"
+"title": "Cómo ordenar archivos de Excel por color de celda usando Aspose.Cells Java: una guía completa"
 "url": "/es/java/data-analysis/excel-file-sorting-aspose-cells-java/"
 "weight": 1
 ---

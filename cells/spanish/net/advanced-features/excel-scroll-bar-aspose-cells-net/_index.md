@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a administrar la visibilidad de la barra de desplazamiento en archivos de Excel con Aspose.Cells para .NET. Mejore la experiencia del usuario y optimice el rendimiento con nuestra guía paso a paso."
-"title": "Controlar las barras de desplazamiento de Excel con Aspose.Cells .NET&#58; una guía completa para desarrolladores"
+"title": "Controlar las barras de desplazamiento de Excel con Aspose.Cells .NET: una guía completa para desarrolladores"
 "url": "/es/net/advanced-features/excel-scroll-bar-aspose-cells-net/"
 "weight": 1
 ---

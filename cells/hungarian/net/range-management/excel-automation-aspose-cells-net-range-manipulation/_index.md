@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Sajátítsa el az Excel tartománykezelést az Aspose.Cells for .NET segítségével. Ez az útmutató a tartományok hatékony létrehozását, elérését és kezelését ismerteti."
-"title": "Excel Automation&#5; Aspose.Cells .NET a hatékony tartománymanipulációhoz Excel-munkafüzetekben"
+"title": "Excel Automation: Aspose.Cells .NET a hatékony tartománymanipulációhoz Excel-munkafüzetekben"
 "url": "/hu/net/range-management/excel-automation-aspose-cells-net-range-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 透過 XAdES 數位簽章保護您的 Excel 文件。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中實現 XAdES 數位簽章&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中實現 XAdES 數位簽章:綜合指南"
 "url": "/zh-hant/java/security-protection/xades-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

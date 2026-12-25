@@ -1,5 +1,5 @@
 ---
-title: "Efficient Excel File Handling&#58; Load Files Without Charts Using Aspose.Cells .NET"
+title: "Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET"
 description: "Learn to load Excel files without chart data using Aspose.Cells for .NET, enhancing performance and saving resources."
 date: "2025-04-05"
 weight: 1

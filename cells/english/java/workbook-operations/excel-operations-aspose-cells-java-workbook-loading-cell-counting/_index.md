@@ -1,5 +1,5 @@
 ---
-title: "Efficient Excel Operations in Java&#58; Loading Workbooks and Counting Cells with Aspose.Cells"
+title: "Efficient Excel Operations in Java: Loading Workbooks and Counting Cells with Aspose.Cells"
 description: "Learn how to effortlessly manage Excel files using Aspose.Cells for Java, including loading workbooks and counting cells. Perfect for automating data analysis tasks."
 date: "2025-04-09"
 weight: 1

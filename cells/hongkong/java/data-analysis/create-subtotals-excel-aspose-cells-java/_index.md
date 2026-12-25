@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中自動建立小計。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中建立小計&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中建立小計:綜合指南"
 "url": "/zh-hant/java/data-analysis/create-subtotals-excel-aspose-cells-java/"
 "weight": 1
 ---

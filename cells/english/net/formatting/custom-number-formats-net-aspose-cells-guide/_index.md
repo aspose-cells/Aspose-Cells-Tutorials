@@ -1,5 +1,5 @@
 ---
-title: "How to Use Custom Number Formats in .NET with Aspose.Cells&#58; A Step-by-Step Guide"
+title: "How to Use Custom Number Formats in .NET with Aspose.Cells: A Step-by-Step Guide"
 description: "Learn how to implement custom number formats in .NET using Aspose.Cells for precise Excel data presentation. This guide covers setting up, formatting dates, percentages, and currencies."
 date: "2025-04-05"
 weight: 1

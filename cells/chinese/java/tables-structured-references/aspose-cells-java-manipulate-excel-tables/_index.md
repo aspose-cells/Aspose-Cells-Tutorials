@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells for Java 操作 Excel 表格。本指南涵盖设置、访问、修改和高效保存表格数据。"
-"title": "Aspose.Cells Java&#58; 掌握通过单元格操作 Excel 表格"
+"title": "Aspose.Cells Java: 掌握通过单元格操作 Excel 表格"
 "url": "/zh/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak precyzyjnie pozycjonować wykresy w plikach Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, manipulację wykresami i skuteczne zapisywanie zmian."
-"title": "Zmiana położenia wykresów programu Excel przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Zmiana położenia wykresów programu Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

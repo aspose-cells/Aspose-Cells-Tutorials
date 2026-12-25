@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyesuaikan label tabel pivot dengan Aspose.Cells untuk .NET. Panduan ini mencakup penggantian pengaturan default, penerapan fitur globalisasi, dan penyimpanan sebagai PDF."
-"title": "Menyesuaikan Label Tabel Pivot di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menyesuaikan Label Tabel Pivot di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/data-analysis/customize-pivot-table-labels-aspose-cells-net/"
 "weight": 1
 ---

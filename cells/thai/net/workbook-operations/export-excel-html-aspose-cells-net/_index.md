@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการแปลงไฟล์ Excel เป็น HTML แบบโต้ตอบได้อย่างราบรื่นโดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือที่ครอบคลุมนี้ เหมาะสำหรับการเผยแพร่ทางเว็บและการแชร์ข้อมูล"
-"title": "การส่งออก Excel เป็น HTML โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การส่งออก Excel เป็น HTML โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/workbook-operations/export-excel-html-aspose-cells-net/"
 "weight": 1
 ---

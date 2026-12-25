@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как экспортировать диаграмму среза Excel в PDF с помощью Aspose.Cells для Java. Это руководство включает в себя настройку, пошаговые инструкции и практические приложения."
-"title": "Экспорт среза Excel в PDF с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Экспорт среза Excel в PDF с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

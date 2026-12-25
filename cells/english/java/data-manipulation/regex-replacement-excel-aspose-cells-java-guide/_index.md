@@ -1,5 +1,5 @@
 ---
-title: "How to Perform Regex Replacement in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Perform Regex Replacement in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to automate text replacements in Excel files using regex with Aspose.Cells for Java. This step-by-step guide covers initialization, configuration, and practical applications."
 date: "2025-04-09"
 weight: 1

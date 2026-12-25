@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tải sổ làm việc, truy cập ô và theo dõi tiền lệ ô hiệu quả bằng Aspose.Cells cho .NET. Nâng cao kỹ năng thao tác dữ liệu của bạn với hướng dẫn toàn diện của chúng tôi."
-"title": "Master Workbook Operations trong Aspose.Cells .NET&#58; Tải tệp Excel và theo dõi tiền lệ ô hiệu quả"
+"title": "Master Workbook Operations trong Aspose.Cells .NET: Tải tệp Excel và theo dõi tiền lệ ô hiệu quả"
 "url": "/vi/net/workbook-operations/aspose-cells-net-master-workbook-operations/"
 "weight": 1
 ---

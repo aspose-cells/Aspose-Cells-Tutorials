@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak rozšířit výpočetní engine pomocí Aspose.Cells pro Javu a přizpůsobit funkci SUM v Excelu přidáním konstantní hodnoty. Ideální pro unikátní obchodní výpočty."
-"title": "Vlastní funkce SUM v Excelu pomocí Aspose.Cells v Javě&#58; Vylepšete své výpočty"
+"title": "Vlastní funkce SUM v Excelu pomocí Aspose.Cells v Javě: Vylepšete své výpočty"
 "url": "/cs/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

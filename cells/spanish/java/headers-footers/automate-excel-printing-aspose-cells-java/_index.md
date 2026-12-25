@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la impresión en Excel con Aspose.Cells para Java. Esta guía abarca la creación de libros, el acceso a hojas de cálculo y la automatización de la impresión para optimizar sus flujos de trabajo de documentos."
-"title": "Automatizar la impresión en Excel en Java&#58; Guía completa con Aspose.Cells para encabezados y pies de página"
+"title": "Automatizar la impresión en Excel en Java: Guía completa con Aspose.Cells para encabezados y pies de página"
 "url": "/es/java/headers-footers/automate-excel-printing-aspose-cells-java/"
 "weight": 1
 ---

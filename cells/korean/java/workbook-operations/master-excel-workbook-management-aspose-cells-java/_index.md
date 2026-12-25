@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells를 사용하여 Excel 작업을 효율적으로 만들고, 스타일을 지정하고, 자동화하는 방법에 대한 포괄적인 가이드를 통해 Java로 Excel 통합 문서 관리를 마스터하세요."
-"title": "Java에서 Excel 통합 문서 관리&#58; Aspose.Cells를 사용한 완벽한 가이드"
+"title": "Java에서 Excel 통합 문서 관리: Aspose.Cells를 사용한 완벽한 가이드"
 "url": "/ko/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно загружать и перебирать строки в файле Excel с помощью Aspose.Cells для Java, идеально подходящего для задач анализа данных и автоматизации."
-"title": "Загрузка и итерация строк Excel с помощью Aspose.Cells в Java&#58; Подробное руководство"
+"title": "Загрузка и итерация строк Excel с помощью Aspose.Cells в Java: Подробное руководство"
 "url": "/ru/java/workbook-operations/excel-manipulation-aspose-cells-java/"
 "weight": 1
 ---

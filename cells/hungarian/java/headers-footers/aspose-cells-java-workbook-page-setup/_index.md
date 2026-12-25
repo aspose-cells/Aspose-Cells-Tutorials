@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Cells for Java-t munkafüzetek létrehozásához, munkalapok hozzáadásához és az oldalszámok hatékony testreszabásához."
-"title": "Aspose.Cells Java-ban&#58; Munkafüzet létrehozása és oldalszámozás beállítása munkalapokon"
+"title": "Aspose.Cells Java-ban: Munkafüzet létrehozása és oldalszámozás beállítása munkalapokon"
 "url": "/hu/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

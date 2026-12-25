@@ -1,5 +1,5 @@
 ---
-title: "Using Custom Fonts in Excel Text Boxes with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Using Custom Fonts in Excel Text Boxes with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to set custom fonts in Excel text boxes using Aspose.Cells for .NET. Master font styling and enhance your Excel reports' visual appeal."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak extrahovat obrázky ze souborů Excelu pomocí Aspose.Cells v Javě, v této podrobné příručce pro vývojáře. Zahrnuje nastavení, příklady kódu a tipy pro optimalizaci."
-"title": "Jak extrahovat obrázky z Excelu pomocí Aspose.Cells v Javě&#58; Komplexní průvodce pro vývojáře"
+"title": "Jak extrahovat obrázky z Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce pro vývojáře"
 "url": "/cs/java/images-shapes/extract-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

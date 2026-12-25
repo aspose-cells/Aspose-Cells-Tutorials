@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET ile Excel çalışma kitaplarının PDF'lere dönüştürülmesini otomatikleştirmeyi, çalışma kitabı oluşturma ve kesinti yönetimini öğrenin."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'i PDF'ye Dönüştürme Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'i PDF'ye Dönüştürme Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/excel-to-pdf-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak skutecznie ukrywać lub wyświetlać karty w programie Excel za pomocą Aspose.Cells dla platformy .NET. Udoskonal swoje umiejętności zarządzania arkuszami kalkulacyjnymi i popraw ich użyteczność."
-"title": "Ukrywanie lub pokazywanie kart programu Excel za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ukrywanie lub pokazywanie kart programu Excel za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear gráficos impactantes con Aspose.Cells para .NET. Esta guía explica paso a paso la creación de libros, el llenado de datos y la personalización de gráficos."
-"title": "Domine Aspose.Cells .NET para la creación de gráficos&#58; una guía completa para crear gráficos de Excel en C#"
+"title": "Domine Aspose.Cells .NET para la creación de gráficos: una guía completa para crear gráficos de Excel en C#"
 "url": "/es/net/charts-graphs/create-charts-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

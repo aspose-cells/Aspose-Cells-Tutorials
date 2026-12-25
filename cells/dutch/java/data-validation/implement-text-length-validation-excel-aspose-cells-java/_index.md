@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om tekstlengtevalidatie in Excel te implementeren, waardoor de gegevensintegriteit wordt gewaarborgd en fouten worden verminderd. Volg deze stapsgewijze handleiding voor naadloze integratie."
-"title": "Hoe u tekstlengtevalidatie implementeert in Excel met behulp van Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u tekstlengtevalidatie implementeert in Excel met behulp van Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/data-validation/implement-text-length-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

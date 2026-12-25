@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Kuasai manajemen buku kerja Excel di Java dengan panduan lengkap untuk menggunakan Aspose.Cells untuk membuat, menata gaya, dan mengotomatiskan tugas Excel secara efisien."
-"title": "Manajemen Buku Kerja Excel di Java&#58; Panduan Lengkap Menggunakan Aspose.Cells"
+"title": "Manajemen Buku Kerja Excel di Java: Panduan Lengkap Menggunakan Aspose.Cells"
 "url": "/id/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

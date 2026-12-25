@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à afficher facilement les lignes et les colonnes masquées dans vos fichiers Excel grâce à Aspose.Cells pour Java. Automatisez la gestion des données grâce à ce guide complet."
-"title": "Afficher les lignes et les colonnes dans Excel à l'aide d'Aspose.Cells Java &#58; un guide étape par étape"
+"title": "Afficher les lignes et les colonnes dans Excel à l'aide d'Aspose.Cells Java: un guide étape par étape"
 "url": "/fr/java/worksheet-management/unhide-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

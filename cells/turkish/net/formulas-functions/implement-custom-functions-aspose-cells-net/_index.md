@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de özel işlevler oluşturmayı ve uygulamayı öğrenin. Özelleştirilmiş hesaplamalarla elektronik tablolarınızı geliştirin."
-"title": "Aspose.Cells for .NET'te Özel Fonksiyonlar Nasıl Uygulanır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET'te Özel Fonksiyonlar Nasıl Uygulanır: Adım Adım Kılavuz"
 "url": "/tr/net/formulas-functions/implement-custom-functions-aspose-cells-net/"
 "weight": 1
 ---

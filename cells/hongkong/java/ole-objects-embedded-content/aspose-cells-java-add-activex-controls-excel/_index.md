@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 ActiveX 控制項整合到 Excel 檔案中。請按照本逐步指南使用動態元素增強您的電子表格。"
-"title": "如何使用 Aspose.Cells Java 為 Excel 新增 ActiveX 控制項&#58;完整指南"
+"title": "如何使用 Aspose.Cells Java 為 Excel 新增 ActiveX 控制項:完整指南"
 "url": "/zh-hant/java/ole-objects-embedded-content/aspose-cells-java-add-activex-controls-excel/"
 "weight": 1
 ---

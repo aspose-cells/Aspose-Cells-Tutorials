@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells for .NET&#58; Open, Format, Save & Manage Excel Files Efficiently"
+title: "Excel Automation with Aspose.Cells for .NET: Open, Format, Save & Manage Excel Files Efficiently"
 description: "Learn how to automate Excel tasks using Aspose.Cells for .NET. Streamline your workflow by opening, formatting, and saving Excel files effortlessly."
 date: "2025-04-05"
 weight: 1

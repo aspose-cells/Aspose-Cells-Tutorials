@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du sömlöst integrerar dynamiska XML-data i Excel med hjälp av Aspose.Cells för .NET. Den här handledningen täcker installation, länkningstekniker och praktiska tillämpningar."
-"title": "Länka Excel-celler till XML-data med hjälp av Aspose.Cells .NET &#58; En omfattande guide"
+"title": "Länka Excel-celler till XML-data med hjälp av Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

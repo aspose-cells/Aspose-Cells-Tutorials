@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 保護 Excel 中的行。本指南涵蓋設定、解鎖和鎖定技術、工作表保護和實際應用。"
-"title": "如何使用 Aspose.Cells for .NET 保護 Excel 中的行&#58;完整指南"
+"title": "如何使用 Aspose.Cells for .NET 保護 Excel 中的行:完整指南"
 "url": "/zh-hant/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

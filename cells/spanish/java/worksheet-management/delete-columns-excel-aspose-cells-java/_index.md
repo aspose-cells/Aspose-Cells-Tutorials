@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a eliminar columnas de un libro de Excel con Aspose.Cells para Java. Esta guía completa explica cómo cargar, modificar y guardar libros con ejemplos de código detallados."
-"title": "Cómo eliminar columnas en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo eliminar columnas en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

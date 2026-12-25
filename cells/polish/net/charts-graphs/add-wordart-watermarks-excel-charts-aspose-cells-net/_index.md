@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć wykresy programu Excel za pomocą znaków wodnych WordArt przy użyciu Aspose.Cells dla .NET. Zabezpiecz i skutecznie oznacz swoje dane."
-"title": "Dodawanie znaków wodnych WordArt do wykresów programu Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Dodawanie znaków wodnych WordArt do wykresów programu Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

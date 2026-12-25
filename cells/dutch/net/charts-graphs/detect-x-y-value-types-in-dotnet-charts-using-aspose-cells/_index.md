@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u X- en Y-waardetypen in Excel-grafieken kunt identificeren met Aspose.Cells voor .NET. Verbeter uw vaardigheden in data-analyse met deze stapsgewijze handleiding."
-"title": "X- en Y-waardetypen detecteren in .NET-grafieken met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "X- en Y-waardetypen detecteren in .NET-grafieken met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/detect-x-y-value-types-in-dotnet-charts-using-aspose-cells/"
 "weight": 1
 ---

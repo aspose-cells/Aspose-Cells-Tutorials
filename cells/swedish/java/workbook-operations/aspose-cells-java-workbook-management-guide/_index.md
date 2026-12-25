@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hantera versioner och format av Excel-arbetsböcker med Aspose.Cells för Java. Hämta versionsinformation, konfigurera Open XML-kompatibilitet och mer."
-"title": "Bemästra arbetsbokshantering i Aspose.Cells för Java &#56; Hantera Excel-versioner och format effektivt"
+"title": "Bemästra arbetsbokshantering i Aspose.Cells för Java: Hantera Excel-versioner och format effektivt"
 "url": "/sv/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

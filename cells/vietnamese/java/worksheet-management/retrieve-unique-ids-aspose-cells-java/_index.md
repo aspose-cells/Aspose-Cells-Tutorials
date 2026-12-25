@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách lấy ID duy nhất của bảng tính một cách hiệu quả bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, sử dụng và ứng dụng thực tế."
-"title": "Lấy ID duy nhất của bảng tính với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Lấy ID duy nhất của bảng tính với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

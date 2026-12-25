@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a manipular libros de Excel en Java con Aspose.Cells. Esta guía explica cómo crear, renombrar hojas de cálculo y guardar cambios de forma eficiente."
-"title": "Domine la manipulación de libros de Excel en Java con Aspose.Cells&#58; una guía completa"
+"title": "Domine la manipulación de libros de Excel en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/workbook-operations/master-excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

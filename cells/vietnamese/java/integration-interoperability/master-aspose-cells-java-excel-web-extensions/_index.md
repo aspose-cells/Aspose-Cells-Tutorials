@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để quản lý tiện ích mở rộng web Excel một cách dễ dàng. Thực hiện theo hướng dẫn này để nâng cao kỹ năng quản lý dữ liệu và tự động hóa của bạn."
-"title": "Làm chủ Aspose.Cells Java&#58; Quản lý tiện ích mở rộng web Excel hiệu quả"
+"title": "Làm chủ Aspose.Cells Java: Quản lý tiện ích mở rộng web Excel hiệu quả"
 "url": "/vi/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

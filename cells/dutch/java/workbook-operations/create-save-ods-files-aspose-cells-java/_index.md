@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je eenvoudig ODS-bestanden kunt maken en opslaan met Aspose.Cells voor Java. Deze handleiding behandelt alles van installatie tot het opslaan met schema-opties."
-"title": "ODS-bestanden maken en opslaan met Aspose.Cells voor Java&#58; een handleiding voor ontwikkelaars"
+"title": "ODS-bestanden maken en opslaan met Aspose.Cells voor Java: een handleiding voor ontwikkelaars"
 "url": "/nl/java/workbook-operations/create-save-ods-files-aspose-cells-java/"
 "weight": 1
 ---

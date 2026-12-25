@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tải và thao tác liền mạch các tệp SXC cũ bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến truy cập bảng tính và ô."
-"title": "Cách tải và truy cập tệp SXC bằng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tải và truy cập tệp SXC bằng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-access-sxc-files/"
 "weight": 1
 ---

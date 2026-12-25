@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách ẩn đường lưới trong bảng tính Excel bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để cải thiện cách trình bày dữ liệu của bạn."
-"title": "Ẩn Gridlines trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Ẩn Gridlines trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/formatting/hide-gridlines-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

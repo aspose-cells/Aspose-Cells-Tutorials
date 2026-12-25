@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie zarządzać skoroszytami i arkuszami kalkulacyjnymi programu Excel przy użyciu Aspose.Cells dla .NET. Ten samouczek obejmuje tworzenie instancji skoroszytu, scalanie komórek, zawijanie tekstu i wiele więcej."
-"title": "Opanuj manipulację skoroszytem za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik po zarządzaniu arkuszami kalkulacyjnymi"
+"title": "Opanuj manipulację skoroszytem za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik po zarządzaniu arkuszami kalkulacyjnymi"
 "url": "/pl/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

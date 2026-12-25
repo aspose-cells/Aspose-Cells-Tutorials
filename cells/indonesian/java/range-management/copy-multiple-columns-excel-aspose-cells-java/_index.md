@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan penyalinan beberapa kolom dalam lembar kerja Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

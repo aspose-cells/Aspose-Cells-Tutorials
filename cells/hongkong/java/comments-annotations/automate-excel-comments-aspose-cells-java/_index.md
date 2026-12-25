@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自動在 Excel 檔案中新增註解。簡化您的工作流程並有效地增強資料管理任務。"
-"title": "使用 Aspose.Cells Java 自動化 Excel 註解&#58;開發人員完整指南"
+"title": "使用 Aspose.Cells Java 自動化 Excel 註解:開發人員完整指南"
 "url": "/zh-hant/java/comments-annotations/automate-excel-comments-aspose-cells-java/"
 "weight": 1
 ---

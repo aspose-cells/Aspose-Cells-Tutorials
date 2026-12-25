@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tải tệp văn bản hiệu quả với các dấu phân cách tùy chỉnh và mã hóa trong .NET bằng Aspose.Cells. Hoàn hảo để xử lý CSV và các định dạng phân cách khác."
-"title": "Tải tệp văn bản với bộ phân cách tùy chỉnh bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tải tệp văn bản với bộ phân cách tùy chỉnh bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/master-aspose-cells-load-text-files-custom-separators-encoding/"
 "weight": 1
 ---

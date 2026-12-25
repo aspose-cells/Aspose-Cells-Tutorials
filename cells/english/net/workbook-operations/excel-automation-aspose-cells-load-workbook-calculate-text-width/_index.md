@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells for .NET&#58; Load Workbook and Calculate Text Width"
+title: "Excel Automation with Aspose.Cells for .NET: Load Workbook and Calculate Text Width"
 description: "Learn how to automate Excel tasks using Aspose.Cells for .NET. This guide covers loading workbooks and calculating text width in cells."
 date: "2025-04-05"
 weight: 1

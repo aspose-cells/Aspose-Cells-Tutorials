@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-werkmappen efficiënt kunt laden en opslaan als PDF's met één pagina per vel met Aspose.Cells voor Java. Deze handleiding behandelt het laden zonder grafieken, opslagopties en prestatietips."
-"title": "Excel laden en opslaan als PDF met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Excel laden en opslaan als PDF met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

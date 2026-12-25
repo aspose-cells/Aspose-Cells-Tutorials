@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naučte se, jak automatizovat a zefektivnit manipulaci s Excelovými soubory pomocí Aspose.Cells pro .NET. Tato příručka se zabývá efektivním čtením, otevíráním a přidáváním pracovních listů."
-"title": "Zvládnutí manipulace s Excelem v .NET s Aspose.Cells&#58; Komplexní průvodce"
+"title": "Zvládnutí manipulace s Excelem v .NET s Aspose.Cells: Komplexní průvodce"
 "url": "/cs/net/data-manipulation/excel-manipulation-dotnet-aspose-cells-tutorial/"
 "weight": 1
 ---

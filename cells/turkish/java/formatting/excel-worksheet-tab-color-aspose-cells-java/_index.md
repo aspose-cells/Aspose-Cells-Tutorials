@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel'de çalışma sayfası sekme renklerinin Aspose.Cells for Java ile nasıl özelleştirileceğini öğrenin. Bu kılavuz kurulum, kodlama ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel Çalışma Sayfası Sekme Rengi Ayarlama&#58; Tam Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel Çalışma Sayfası Sekme Rengi Ayarlama: Tam Kılavuz"
 "url": "/tr/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

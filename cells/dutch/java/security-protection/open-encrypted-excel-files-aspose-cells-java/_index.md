@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u versleutelde Excel-bestanden opent met Aspose.Cells voor Java. Deze handleiding biedt stapsgewijze instructies, tips en praktische toepassingen voor het beheren van beveiligde werkmappen."
-"title": "Ontgrendel gecodeerde Excel-bestanden met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Ontgrendel gecodeerde Excel-bestanden met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/open-encrypted-excel-files-aspose-cells-java/"
 "weight": 1
 ---

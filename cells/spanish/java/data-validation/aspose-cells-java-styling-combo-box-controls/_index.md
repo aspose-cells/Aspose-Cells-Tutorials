@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para Java. Esta guía explica cómo aplicar estilos a las celdas y agregar controles de cuadro combinado para optimizar sus hojas de cálculo."
-"title": "Dominando Aspose.Cells Java&#58; Estilizando celdas y agregando controles ComboBox para la automatización de Excel"
+"title": "Dominando Aspose.Cells Java: Estilizando celdas y agregando controles ComboBox para la automatización de Excel"
 "url": "/es/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

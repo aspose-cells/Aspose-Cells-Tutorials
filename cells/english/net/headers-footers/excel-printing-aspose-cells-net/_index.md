@@ -1,5 +1,5 @@
 ---
-title: "Excel Printing with Aspose.Cells .NET&#58; Enhance Headers & Footers for Improved Data Presentation"
+title: "Excel Printing with Aspose.Cells .NET: Enhance Headers & Footers for Improved Data Presentation"
 description: "Master advanced Excel printing features using Aspose.Cells .NET. Enable gridlines, print headings, and more to improve your data presentation."
 date: "2025-04-06"
 weight: 1

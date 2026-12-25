@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 사용자 정의 옵션과 강력한 문서 변환 기능을 활용하여 Excel 파일을 HTML로 내보내는 방법을 알아보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel을 HTML로 내보내기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel을 HTML로 내보내기: 완벽한 가이드"
 "url": "/ko/java/workbook-operations/export-excel-to-html-aspose-cells-java/"
 "weight": 1
 ---

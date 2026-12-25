@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wypełniać dane w komórkach programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i wskazówki dotyczące wydajności."
-"title": "Jak wypełnić komórki programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wypełnić komórki programu Excel za pomocą Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/cell-operations/aspose-cells-dotnet-populate-excel-data/"
 "weight": 1
 ---

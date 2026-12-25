@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java için Aspose.Cells'de akıllı işaretleyicileri ve formülleri nasıl uygulayacağınızı öğrenin ve güçlü elektronik tablo işlevleriyle Excel otomasyonunu geliştirin."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Excel Otomasyonu için Akıllı İşaretleyiciler ve Formüller Uygulama"
+"title": "Aspose.Cells Java:da Ustalaşma Excel Otomasyonu için Akıllı İşaretleyiciler ve Formüller Uygulama"
 "url": "/tr/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

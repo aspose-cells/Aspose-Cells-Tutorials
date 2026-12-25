@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET을 사용하여 차트가 포함된 통합 문서를 만들고 구성하는 방법을 알아보고, 데이터 시각화 기능을 원활하게 향상시켜 보세요."
-"title": "Aspose.Cells .NET&#58; Excel 자동화를 위한 통합 문서 및 차트 만들기"
+"title": "Aspose.Cells .NET: Excel 자동화를 위한 통합 문서 및 차트 만들기"
 "url": "/ko/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

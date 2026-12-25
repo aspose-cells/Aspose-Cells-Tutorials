@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 建立動態工作簿和表單。使用公式傳播等進階功能自動執行 Excel 任務。"
-"title": "使用 Aspose.Cells .NET&#58; 的動態 Excel 工作簿自動化和批次指南"
+"title": "使用 Aspose.Cells .NET: 的動態 Excel 工作簿自動化和批次指南"
 "url": "/zh-hant/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

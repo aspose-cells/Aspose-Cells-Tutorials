@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se konfigurovat a používat Aspose.Cells v Javě pro efektivní zpracování dat v Excelu s inteligentními značkami. Vylepšete své Java aplikace zvládnutím technik dynamického vkládání dat."
-"title": "Zvládněte Aspose.Cells&#58; Vytváření instancí sešitů v Javě a využití inteligentních markerů pro manipulaci s daty"
+"title": "Zvládněte Aspose.Cells: Vytváření instancí sešitů v Javě a využití inteligentních markerů pro manipulaci s daty"
 "url": "/cs/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/"
 "weight": 1
 ---

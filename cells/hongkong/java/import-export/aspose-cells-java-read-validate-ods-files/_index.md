@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 高效讀取和驗證 OpenDocument 電子表格 (ODS) 檔案。本綜合指南涵蓋設定、閱讀工作表、儲存格驗證等。"
-"title": "Aspose.Cells Java 教學&#58;如何有效地讀取和驗證ODS文件"
+"title": "Aspose.Cells Java 教學:如何有效地讀取和驗證ODS文件"
 "url": "/zh-hant/java/import-export/aspose-cells-java-read-validate-ods-files/"
 "weight": 1
 ---

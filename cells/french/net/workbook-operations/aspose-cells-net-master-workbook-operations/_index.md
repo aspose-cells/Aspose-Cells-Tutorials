@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à charger efficacement des classeurs, à accéder aux cellules et à tracer les précédents de cellules avec Aspose.Cells pour .NET. Améliorez vos compétences en manipulation de données grâce à notre guide complet."
-"title": "Maîtrisez les opérations du classeur dans Aspose.Cells .NET &#58; chargez des fichiers Excel et suivez efficacement les précédents des cellules"
+"title": "Maîtrisez les opérations du classeur dans Aspose.Cells .NET: chargez des fichiers Excel et suivez efficacement les précédents des cellules"
 "url": "/fr/net/workbook-operations/aspose-cells-net-master-workbook-operations/"
 "weight": 1
 ---

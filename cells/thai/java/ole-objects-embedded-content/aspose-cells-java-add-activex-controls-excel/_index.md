@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีการผสานรวมตัวควบคุม ActiveX ลงในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อปรับปรุงสเปรดชีตของคุณด้วยองค์ประกอบแบบไดนามิก"
-"title": "วิธีการเพิ่มตัวควบคุม ActiveX ลงใน Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการเพิ่มตัวควบคุม ActiveX ลงใน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/ole-objects-embedded-content/aspose-cells-java-add-activex-controls-excel/"
 "weight": 1
 ---

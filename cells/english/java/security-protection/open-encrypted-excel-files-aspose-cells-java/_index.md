@@ -1,5 +1,5 @@
 ---
-title: "Unlock Encrypted Excel Files with Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Unlock Encrypted Excel Files with Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to open encrypted Excel files using Aspose.Cells for Java. This guide provides step-by-step instructions, tips, and real-world applications for managing secured workbooks."
 date: "2025-04-07"
 weight: 1

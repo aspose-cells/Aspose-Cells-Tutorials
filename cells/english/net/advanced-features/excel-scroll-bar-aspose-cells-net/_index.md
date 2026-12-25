@@ -1,5 +1,5 @@
 ---
-title: "Control Excel Scroll Bars with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers"
+title: "Control Excel Scroll Bars with Aspose.Cells .NET: A Comprehensive Guide for Developers"
 description: "Learn how to manage scroll bar visibility in Excel files using Aspose.Cells for .NET. Enhance user experience and optimize performance with our step-by-step guide."
 date: "2025-04-06"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyegarkan tabel pivot bersarang secara efisien menggunakan Aspose.Cells untuk .NET. Sederhanakan alur kerja analisis data Anda dan tingkatkan produktivitas dengan panduan langkah demi langkah kami."
-"title": "Cara Menyegarkan PivotTable Bersarang Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menyegarkan PivotTable Bersarang Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

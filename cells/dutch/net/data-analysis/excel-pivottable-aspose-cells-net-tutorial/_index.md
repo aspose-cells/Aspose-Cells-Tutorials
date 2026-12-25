@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u draaitabellen in Excel kunt automatiseren en beheersen met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen, het configureren van totalen, sorteeropties en het efficiënt opslaan van wijzigingen."
-"title": "Excel-draaitabellen beheren met Aspose.Cells in .NET&#58; laden, sorteren en opslaan"
+"title": "Excel-draaitabellen beheren met Aspose.Cells in .NET: laden, sorteren en opslaan"
 "url": "/nl/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

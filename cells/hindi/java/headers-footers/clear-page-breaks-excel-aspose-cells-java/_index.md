@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells के साथ Excel में क्षैतिज और ऊर्ध्वाधर पृष्ठ विराम को हटाने का तरीका जानें। इस विस्तृत गाइड के साथ अपने दस्तावेज़ तैयार करना आसान बनाएँ।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पृष्ठ विराम साफ़ करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पृष्ठ विराम साफ़ करें: एक व्यापक गाइड"
 "url": "/hi/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

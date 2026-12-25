@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo, tùy chỉnh và lưu sổ làm việc Excel theo chương trình bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến lưu sổ làm việc của bạn."
-"title": "Tạo và lưu sổ làm việc Excel với Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tạo và lưu sổ làm việc Excel với Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/workbook-operations/create-save-workbook-aspose-cells-dotnet/"
 "weight": 1
 ---

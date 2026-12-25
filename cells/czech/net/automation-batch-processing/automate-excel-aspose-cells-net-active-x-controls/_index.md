@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Naučte se, jak automatizovat vytváření sešitů aplikace Excel, přidávat interaktivní ovládací prvky ActiveX a ukládat je pomocí Aspose.Cells pro .NET. Ideální pro zvýšení produktivity v datově řízených prostředích."
-"title": "Automatizujte sešity aplikace Excel pomocí nástroje Aspose.Cells pro .NET&#58; Vytváření a správa ovládacích prvků ActiveX"
+"title": "Automatizujte sešity aplikace Excel pomocí nástroje Aspose.Cells pro .NET: Vytváření a správa ovládacích prvků ActiveX"
 "url": "/cs/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar la importación de datos de matrices a Excel con Aspose.Cells para .NET. Esta guía explica la configuración, la implementación y el almacenamiento eficiente de sus libros de trabajo."
-"title": "Cómo importar matrices a Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo importar matrices a Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/import-export/import-arrays-excel-aspose-cells-net/"
 "weight": 1
 ---

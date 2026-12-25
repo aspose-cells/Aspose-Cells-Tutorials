@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come caricare, accedere ed estrarre testo in modo efficiente dalle cartelle di lavoro di Excel utilizzando Aspose.Cells per Java. Questa guida copre tutto, dalla configurazione alle funzionalità avanzate."
-"title": "Padroneggiare Aspose.Cells per Java&#58; caricare ed estrarre in modo efficiente il testo dalle cartelle di lavoro di Excel"
+"title": "Padroneggiare Aspose.Cells per Java: caricare ed estrarre in modo efficiente il testo dalle cartelle di lavoro di Excel"
 "url": "/it/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

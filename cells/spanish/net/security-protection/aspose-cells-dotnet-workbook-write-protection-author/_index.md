@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a proteger sus libros de Excel con protección contra escritura y atribución de autor usando Aspose.Cells para .NET. Mejore la seguridad de sus datos y mantenga la responsabilidad."
-"title": "Proteger libros de Excel en .NET&#58; Implementar protección contra escritura y atribución de autor mediante Aspose.Cells"
+"title": "Proteger libros de Excel en .NET: Implementar protección contra escritura y atribución de autor mediante Aspose.Cells"
 "url": "/es/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

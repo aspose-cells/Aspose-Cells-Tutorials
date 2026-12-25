@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u draaitabellen in Excel-bestanden optimaliseert met Aspose.Cells voor Java. Deze handleiding behandelt alles, van het instellen van uw omgeving tot het wijzigen en vernieuwen van gegevensvelden."
-"title": "Optimaliseer draaitabellen in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Optimaliseer draaitabellen in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/optimize-pivot-tables-java-aspose-cells/"
 "weight": 1
 ---

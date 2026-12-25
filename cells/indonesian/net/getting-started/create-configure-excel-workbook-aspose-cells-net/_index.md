@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat, mengonfigurasi, dan mengelola buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penginstalan, pembuatan buku kerja, entri data, kustomisasi font, dan manajemen direktori."
-"title": "Cara Membuat dan Mengonfigurasi Buku Kerja Excel dengan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Mengonfigurasi Buku Kerja Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/getting-started/create-configure-excel-workbook-aspose-cells-net/"
 "weight": 1
 ---

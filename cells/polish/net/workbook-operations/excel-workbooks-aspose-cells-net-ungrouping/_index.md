@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie zarządzać skoroszytami programu Excel za pomocą Aspose.Cells dla .NET. Ten samouczek obejmuje otwieranie plików, rozgrupowywanie wierszy/kolumn i optymalizację środowiska."
-"title": "Opracuj skoroszyty programu Excel w środowisku .NET&nbsp;Otwieraj i rozgrupowuj wiersze i kolumny za pomocą Aspose.Cells"
+"title": "Opracuj skoroszyty programu Excel w środowisku .NET Otwieraj i rozgrupowuj wiersze i kolumny za pomocą Aspose.Cells"
 "url": "/pl/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

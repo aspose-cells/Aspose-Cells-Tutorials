@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a otimizar o gerenciamento de arquivos do Excel usando o Aspose.Cells para Java. Este tutorial aborda como carregar, modificar e salvar pastas de trabalho com eficiência."
-"title": "Gerenciamento eficiente do Excel em Java com Aspose.Cells&#58; um guia completo"
+"title": "Gerenciamento eficiente do Excel em Java com Aspose.Cells: um guia completo"
 "url": "/pt/java/performance-optimization/master-aspose-cells-java-excel-management/"
 "weight": 1
 ---

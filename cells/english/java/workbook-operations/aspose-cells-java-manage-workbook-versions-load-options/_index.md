@@ -1,5 +1,5 @@
 ---
-title: "Manage Workbook Versions & Load Options in Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Manage Workbook Versions & Load Options in Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to manage Excel workbook versions and load options using Aspose.Cells for Java. Follow this step-by-step guide to enhance your data handling capabilities with practical examples."
 date: "2025-04-09"
 weight: 1

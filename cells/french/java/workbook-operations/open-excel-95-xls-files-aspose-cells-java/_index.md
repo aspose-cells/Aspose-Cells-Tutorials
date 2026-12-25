@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à ouvrir et à gérer les fichiers XLS Excel 95/5.0 sans effort avec Aspose.Cells pour Java, garantissant une intégration et une migration transparentes des données."
-"title": "Ouvrir des fichiers Excel 95/5.0 en Java à l'aide d'Aspose.Cells &#58; un guide complet"
+"title": "Ouvrir des fichiers Excel 95/5.0 en Java à l'aide d'Aspose.Cells: un guide complet"
 "url": "/fr/java/workbook-operations/open-excel-95-xls-files-aspose-cells-java/"
 "weight": 1
 ---

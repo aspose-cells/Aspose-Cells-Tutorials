@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zintegrować Aspose.Cells for .NET ze swoim projektem, aby tworzyć podglądy wydruku skoroszytów i arkuszy kalkulacyjnych, zwiększając jakość prezentacji w swoich aplikacjach."
-"title": "Aspose.Cells .NET&#58; Implementacja podglądu wydruku dla skoroszytów i arkuszy kalkulacyjnych programu Excel"
+"title": "Aspose.Cells .NET: Implementacja podglądu wydruku dla skoroszytów i arkuszy kalkulacyjnych programu Excel"
 "url": "/pl/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

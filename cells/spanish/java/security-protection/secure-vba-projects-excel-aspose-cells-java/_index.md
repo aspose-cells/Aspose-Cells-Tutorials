@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a cargar, acceder y proteger proyectos de VBA en Excel con Aspose.Cells para Java. Esta guía abarca todo, desde la configuración hasta la protección de sus libros."
-"title": "Proyectos seguros de Excel VBA con Aspose.Cells en Java&#58; una guía completa"
+"title": "Proyectos seguros de Excel VBA con Aspose.Cells en Java: una guía completa"
 "url": "/es/java/security-protection/secure-vba-projects-excel-aspose-cells-java/"
 "weight": 1
 ---

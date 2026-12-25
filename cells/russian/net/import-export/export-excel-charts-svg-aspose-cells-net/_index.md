@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как экспортировать диаграммы Excel в виде масштабируемой векторной графики с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, конфигурацию и практические приложения."
-"title": "Экспорт диаграмм Excel в SVG с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Экспорт диаграмм Excel в SVG с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/import-export/export-excel-charts-svg-aspose-cells-net/"
 "weight": 1
 ---

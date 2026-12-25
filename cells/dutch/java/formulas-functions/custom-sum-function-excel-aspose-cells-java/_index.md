@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u de rekenengine kunt uitbreiden met Aspose.Cells voor Java en de SOM-functie van Excel kunt aanpassen door een constante waarde toe te voegen. Perfect voor unieke zakelijke berekeningen."
-"title": "Aangepaste SOM-functie in Excel met Aspose.Cells Java&#58; verbeter uw berekeningen"
+"title": "Aangepaste SOM-functie in Excel met Aspose.Cells Java: verbeter uw berekeningen"
 "url": "/nl/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menambahkan gambar ke komentar Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semuanya mulai dari penyiapan hingga penerapan, untuk menyempurnakan lembar kerja Anda secara efektif."
-"title": "Menambahkan Gambar ke Komentar Excel dengan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Menambahkan Gambar ke Komentar Excel dengan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Protect Specific Cells in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Protect Specific Cells in Excel Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to secure specific cells in Excel using Aspose.Cells for .NET. This guide covers setup, locking cells, and protecting worksheets with a password."
 date: "2025-04-06"
 weight: 1

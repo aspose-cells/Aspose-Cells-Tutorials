@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mudah menata sel Excel menggunakan Aspose.Cells for .NET. Panduan ini membahas pembuatan dan penerapan gaya dalam C#, cocok untuk mengotomatiskan laporan Excel Anda."
-"title": "Menata Sel Excel dengan Mudah dengan Aspose.Cells .NET&#58; Panduan Lengkap untuk Pengembang C#"
+"title": "Menata Sel Excel dengan Mudah dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang C#"
 "url": "/id/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

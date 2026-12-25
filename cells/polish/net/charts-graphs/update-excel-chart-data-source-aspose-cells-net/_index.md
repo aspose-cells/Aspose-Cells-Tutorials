@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zaktualizować źródło danych wykresu Excela za pomocą Aspose.Cells dla .NET dzięki temu szczegółowemu przewodnikowi. Idealne do automatyzacji dynamicznych zestawów danych."
-"title": "Zmiana źródła danych wykresu programu Excel przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Zmiana źródła danych wykresu programu Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/update-excel-chart-data-source-aspose-cells-net/"
 "weight": 1
 ---

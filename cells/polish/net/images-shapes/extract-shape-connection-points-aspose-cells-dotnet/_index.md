@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wyodrębnić punkty połączeń kształtów w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Wyodrębnij punkty połączeń kształtów za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij punkty połączeń kształtów za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-shapes/extract-shape-connection-points-aspose-cells-dotnet/"
 "weight": 1
 ---

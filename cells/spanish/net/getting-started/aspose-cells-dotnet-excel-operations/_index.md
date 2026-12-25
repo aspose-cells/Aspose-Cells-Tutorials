@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a usar Aspose.Cells para .NET para buscar y calcular celdas en archivos de Excel. Esta guía explica cómo cargar libros, buscar valores de celdas y calcular fórmulas."
-"title": "Domine Aspose.Cells para .NET&#58; operaciones de Excel simplificadas"
+"title": "Domine Aspose.Cells para .NET: operaciones de Excel simplificadas"
 "url": "/es/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

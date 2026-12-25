@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET için Aspose.Cells'i kullanarak CSV dosyalarını nasıl etkin bir şekilde açıp yöneteceğinizi öğrenin. Bu kılavuz kurulum, kullanım ve performans optimizasyonunu kapsar."
-"title": ".NET için Aspose.Cells Kullanarak CSV Dosyaları Nasıl Açılır&#58; Adım Adım Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak CSV Dosyaları Nasıl Açılır: Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/open-csv-files-aspose-cells-net/"
 "weight": 1
 ---

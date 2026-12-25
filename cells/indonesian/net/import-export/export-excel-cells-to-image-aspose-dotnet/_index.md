@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengekspor sel tertentu dari lembar kerja Excel ke gambar menggunakan Aspose.Cells untuk .NET, cocok untuk presentasi dan aplikasi web."
-"title": "Mengekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/import-export/export-excel-cells-to-image-aspose-dotnet/"
 "weight": 1
 ---

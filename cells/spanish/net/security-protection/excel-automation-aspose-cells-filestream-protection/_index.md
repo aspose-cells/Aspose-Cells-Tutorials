@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells en .NET mediante la creación de secuencias de archivos y la protección de hojas de cálculo. Ideal para desarrolladores que buscan soluciones eficientes de gestión de datos."
-"title": "Automatización de Excel en .NET&#58; uso de Aspose.Cells para la creación de secuencias de archivos y la protección de hojas de cálculo"
+"title": "Automatización de Excel en .NET: uso de Aspose.Cells para la creación de secuencias de archivos y la protección de hojas de cálculo"
 "url": "/es/net/security-protection/excel-automation-aspose-cells-filestream-protection/"
 "weight": 1
 ---

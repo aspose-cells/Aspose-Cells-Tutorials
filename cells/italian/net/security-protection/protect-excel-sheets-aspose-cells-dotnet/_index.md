@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come proteggere i tuoi fogli Excel utilizzando Aspose.Cells per .NET. Questa guida fornisce istruzioni dettagliate su come configurare le impostazioni di protezione dei fogli di lavoro, garantendo l'integrità e la sicurezza dei dati."
-"title": "Come proteggere i fogli Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come proteggere i fogli Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/security-protection/protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

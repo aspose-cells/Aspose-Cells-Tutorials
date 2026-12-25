@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中自訂圖表標籤。根據不同的文化背景客製化圖表，增強數據呈現效果。"
-"title": "使用 Aspose.Cells for .NET&#58; 自訂 Excel 圖表標籤完整指南"
+"title": "使用 Aspose.Cells for .NET: 自訂 Excel 圖表標籤完整指南"
 "url": "/zh-hant/net/charts-graphs/customize-chart-labels-aspose-cells-dotnet/"
 "weight": 1
 ---

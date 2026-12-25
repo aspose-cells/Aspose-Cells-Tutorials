@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zabezpieczyć pliki Excela za pomocą podpisów cyfrowych przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje podpisywanie, walidację i najlepsze praktyki."
-"title": "Jak podpisywać i weryfikować pliki Excela za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Jak podpisywać i weryfikować pliki Excela za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/security-protection/aspose-cells-dotnet-sign-excel-files/"
 "weight": 1
 ---

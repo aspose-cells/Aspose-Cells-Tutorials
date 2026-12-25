@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как легко перемещать, получать доступ и управлять листами Excel с помощью Aspose.Cells для Java. Освойте манипуляции с книгами с помощью нашего пошагового руководства."
-"title": "Легко перемещайте таблицы Excel в Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Легко перемещайте таблицы Excel в Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

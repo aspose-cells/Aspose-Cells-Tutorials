@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u specifieke kolommen in een Excel-werkblad kunt beveiligen met Aspose.Cells voor .NET. Deze handleiding behandelt het instellen van uw omgeving, het vergrendelen van kolommen en het beveiligen van werkbladen."
-"title": "Beveiligde Excel-kolommen in .NET met Aspose.Cells&#58; een stapsgewijze handleiding"
+"title": "Beveiligde Excel-kolommen in .NET met Aspose.Cells: een stapsgewijze handleiding"
 "url": "/nl/net/security-protection/secure-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

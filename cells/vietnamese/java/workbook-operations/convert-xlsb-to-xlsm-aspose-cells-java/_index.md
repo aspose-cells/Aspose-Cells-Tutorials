@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi tệp XLSB thành sổ làm việc XLSM hỗ trợ macro bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn toàn diện này với các ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi XLSB sang XLSM bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi XLSB sang XLSM bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-java/"
 "weight": 1
 ---

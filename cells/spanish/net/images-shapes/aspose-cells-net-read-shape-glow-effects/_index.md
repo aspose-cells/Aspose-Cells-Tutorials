@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a leer efectos de brillo de formas en Excel con Aspose.Cells para .NET. Domine la manipulación programática de propiedades visuales con este detallado tutorial de C#."
-"title": "Cómo leer efectos de brillo de formas en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Cómo leer efectos de brillo de formas en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

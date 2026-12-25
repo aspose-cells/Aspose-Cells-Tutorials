@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να ελέγχετε την έκδοση Aspose.Cells για Java και να φορτώνετε αρχεία Excel με ενσωματωμένες αντιστοιχίσεις XML. Αυτός ο οδηγός παρέχει οδηγίες βήμα προς βήμα για απρόσκοπτη διαχείριση δεδομένων."
-"title": "Aspose.Cells Java&#58; Πώς να ελέγξετε την έκδοση και να φορτώσετε χάρτες XML σε αρχεία Excel"
+"title": "Aspose.Cells Java: Πώς να ελέγξετε την έκδοση και να φορτώσετε χάρτες XML σε αρχεία Excel"
 "url": "/el/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

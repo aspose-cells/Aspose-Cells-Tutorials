@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Excel में उन्नत सशर्त स्वरूपण को लागू करने के लिए .NET के लिए Aspose.Cells का उपयोग करना सीखें। यह मार्गदर्शिका कार्यपुस्तिकाएँ बनाना, नियम लागू करना और डेटा प्रस्तुति को बेहतर बनाना सिखाती है।"
-"title": "मास्टर Aspose.Cells .NET for Excel सशर्त स्वरूपण&#58; एक व्यापक गाइड"
+"title": "मास्टर Aspose.Cells .NET for Excel सशर्त स्वरूपण: एक व्यापक गाइड"
 "url": "/hi/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

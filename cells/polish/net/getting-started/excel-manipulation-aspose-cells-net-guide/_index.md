@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zautomatyzować i udoskonalić obsługę plików Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje wydajne ładowanie, modyfikowanie i zapisywanie skoroszytów."
-"title": "Opanuj manipulację programem Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj manipulację programem Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/excel-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

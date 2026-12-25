@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come gestire le impostazioni di ripristino automatico di Excel utilizzando Aspose.Cells per .NET, garantendo l'integrità dei dati e l'ottimizzazione delle prestazioni nelle tue applicazioni C#."
-"title": "Ottimizza le impostazioni di ripristino automatico di Excel con Aspose.Cells per .NET&#58; migliora l'integrità dei dati e le prestazioni"
+"title": "Ottimizza le impostazioni di ripristino automatico di Excel con Aspose.Cells per .NET: migliora l'integrità dei dati e le prestazioni"
 "url": "/it/net/performance-optimization/optimize-excel-autorecovery-aspose-cells-net/"
 "weight": 1
 ---

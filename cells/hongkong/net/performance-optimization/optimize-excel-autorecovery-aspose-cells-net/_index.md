@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 管理 Excel 自動復原設置，確保 C# 應用程式中的資料完整性和效能最佳化。"
-"title": "使用 Aspose.Cells for .NET&#58; 最佳化 Excel 自動復原設定增強資料完整性和效能"
+"title": "使用 Aspose.Cells for .NET: 最佳化 Excel 自動復原設定增強資料完整性和效能"
 "url": "/zh-hant/net/performance-optimization/optimize-excel-autorecovery-aspose-cells-net/"
 "weight": 1
 ---

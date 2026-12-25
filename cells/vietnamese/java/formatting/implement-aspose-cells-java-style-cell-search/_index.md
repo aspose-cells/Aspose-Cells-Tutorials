@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động tìm kiếm ô theo kiểu trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, tìm kiếm theo kiểu và sửa đổi ô theo chương trình."
-"title": "Triển khai Aspose.Cells cho Java&#58; Làm chủ tìm kiếm ô dựa trên kiểu trong Excel"
+"title": "Triển khai Aspose.Cells cho Java: Làm chủ tìm kiếm ô dựa trên kiểu trong Excel"
 "url": "/vi/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

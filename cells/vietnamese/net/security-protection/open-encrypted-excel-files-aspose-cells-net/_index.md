@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách mở tệp Excel được mã hóa an toàn bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này bao gồm các mẹo thiết lập, triển khai và hiệu suất."
-"title": "Cách mở tệp Excel được mã hóa bằng Aspose.Cells cho .NET&#58; Hướng dẫn an toàn"
+"title": "Cách mở tệp Excel được mã hóa bằng Aspose.Cells cho .NET: Hướng dẫn an toàn"
 "url": "/vi/net/security-protection/open-encrypted-excel-files-aspose-cells-net/"
 "weight": 1
 ---

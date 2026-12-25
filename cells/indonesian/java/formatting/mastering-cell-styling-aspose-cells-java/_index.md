@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menata sel Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pembuatan buku kerja, penataan sel, dan penyimpanan file dengan contoh kode terperinci."
-"title": "Kuasai Gaya Sel Excel di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Kuasai Gaya Sel Excel di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/formatting/mastering-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

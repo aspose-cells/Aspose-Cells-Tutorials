@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Découvrez comment garantir un rendu cohérent de vos classeurs Excel avec des polices personnalisées grâce à Aspose.Cells pour Java. Ce guide couvre l'installation, la configuration et les applications pratiques."
-"title": "Implémentation de polices personnalisées dans Aspose.Cells pour Java &#58; un guide complet pour un rendu cohérent des classeurs"
+"title": "Implémentation de polices personnalisées dans Aspose.Cells pour Java: un guide complet pour un rendu cohérent des classeurs"
 "url": "/fr/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

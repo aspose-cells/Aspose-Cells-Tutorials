@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells .NET 來縮小 Excel 檔案大小。本指南涵蓋優化資料管理的設定、壓縮等級和效能分析。"
-"title": "Excel 檔案大小縮減&#58;使用 Aspose.Cells .NET 壓縮等級優化您的工作簿"
+"title": "Excel 檔案大小縮減:使用 Aspose.Cells .NET 壓縮等級優化您的工作簿"
 "url": "/zh-hant/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

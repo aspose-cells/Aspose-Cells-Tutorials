@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak načítat soubory Excelu a nastavovat vlastní časy vytváření PDF pomocí Aspose.Cells v .NET. Efektivně vylepšete své pracovní postupy správy dokumentů."
-"title": "Zvládnutí Aspose.Cells&#58; Načítání souborů Excelu a nastavení času vytvoření PDF v .NET"
+"title": "Zvládnutí Aspose.Cells: Načítání souborů Excelu a nastavení času vytvoření PDF v .NET"
 "url": "/cs/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

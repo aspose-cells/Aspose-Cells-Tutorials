@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java के लिए Aspose.Cells के साथ Excel कार्यों को स्वचालित करने का तरीका जानें। SmartMarkers का उपयोग करके अपनी डेटा-संचालित रिपोर्ट को सुव्यवस्थित करें और प्रदर्शन को अनुकूलित करें।"
-"title": "Aspose.Cells जावा गाइड&#58; मास्टर वर्कबुक डिजाइन और स्मार्टमार्कर ऑटोमेशन"
+"title": "Aspose.Cells जावा गाइड: मास्टर वर्कबुक डिजाइन और स्मार्टमार्कर ऑटोमेशन"
 "url": "/hi/java/templates-reporting/aspose-cells-java-workbook-design-smartmarker-guide/"
 "weight": 1
 ---

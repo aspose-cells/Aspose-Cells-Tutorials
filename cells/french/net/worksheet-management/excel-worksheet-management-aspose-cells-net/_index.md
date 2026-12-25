@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à gérer efficacement vos feuilles de calcul Excel avec Aspose.Cells pour .NET. Maîtrisez l'ouverture, l'accès, le déplacement et l'enregistrement de fichiers Excel dans vos applications."
-"title": "Gestion des feuilles de calcul Excel dans .NET avec Aspose.Cells &#58; un guide complet"
+"title": "Gestion des feuilles de calcul Excel dans .NET avec Aspose.Cells: un guide complet"
 "url": "/fr/net/worksheet-management/excel-worksheet-management-aspose-cells-net/"
 "weight": 1
 ---

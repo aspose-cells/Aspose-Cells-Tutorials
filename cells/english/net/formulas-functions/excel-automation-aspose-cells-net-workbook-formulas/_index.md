@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations"
+title: "Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations"
 description: "Learn how to automate Excel tasks using Aspose.Cells for .NET. Create workbooks, apply formulas like IFNA and VLOOKUP, and streamline your data processes efficiently."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 檔案中精確定位圖表。本指南涵蓋設定、圖表操作和有效儲存變更。"
-"title": "使用 Aspose.Cells Java 重新定位 Excel 圖表&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 重新定位 Excel 圖表:綜合指南"
 "url": "/zh-hant/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

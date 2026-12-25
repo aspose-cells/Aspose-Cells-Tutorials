@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak automatyzować zadania w programie Excel za pomocą Aspose.Cells for Java. Usprawnij raporty oparte na danych za pomocą SmartMarkers i zoptymalizuj wydajność."
-"title": "Aspose.Cells Java Guide&#58; Główny projekt skoroszytu i automatyzacja SmartMarker"
+"title": "Aspose.Cells Java Guide: Główny projekt skoroszytu i automatyzacja SmartMarker"
 "url": "/pl/java/templates-reporting/aspose-cells-java-workbook-design-smartmarker-guide/"
 "weight": 1
 ---

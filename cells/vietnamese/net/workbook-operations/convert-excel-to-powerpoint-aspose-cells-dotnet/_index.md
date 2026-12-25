@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tự động chuyển đổi tệp Excel sang bản trình bày PowerPoint bằng Aspose.Cells cho .NET, tiết kiệm thời gian và đảm bảo độ chính xác."
-"title": "Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/"
 "weight": 1
 ---

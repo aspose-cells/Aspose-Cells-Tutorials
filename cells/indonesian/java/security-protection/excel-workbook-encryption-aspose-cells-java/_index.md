@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengamankan file Excel dengan perlindungan kata sandi dan enkripsi menggunakan Aspose.Cells untuk Java. Lindungi data sensitif dengan mudah."
-"title": "Enkripsi dan Proteksi Buku Kerja Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Enkripsi dan Proteksi Buku Kerja Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/security-protection/excel-workbook-encryption-aspose-cells-java/"
 "weight": 1
 ---

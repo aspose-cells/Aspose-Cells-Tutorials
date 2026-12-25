@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Workbooks with Aspose.Cells for .NET&#58; Creating and Managing ActiveX Controls"
+title: "Automate Excel Workbooks with Aspose.Cells for .NET: Creating and Managing ActiveX Controls"
 description: "Learn how to automate the creation of Excel workbooks, add interactive ActiveX controls, and save them using Aspose.Cells for .NET. Perfect for enhancing productivity in data-driven environments."
 date: "2025-04-04"
 weight: 1

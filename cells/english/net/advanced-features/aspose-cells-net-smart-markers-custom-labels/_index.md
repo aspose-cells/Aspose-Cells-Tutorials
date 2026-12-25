@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells .NET&#58; Implement Smart Markers and Custom Labels for Dynamic Excel Reports"
+title: "Mastering Aspose.Cells .NET: Implement Smart Markers and Custom Labels for Dynamic Excel Reports"
 description: "Learn how to use Aspose.Cells for .NET to implement Smart Markers and customize labels in Excel reports. Streamline report generation with dynamic data binding."
 date: "2025-04-05"
 weight: 1

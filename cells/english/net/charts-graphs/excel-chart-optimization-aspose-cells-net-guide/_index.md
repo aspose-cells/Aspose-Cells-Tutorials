@@ -1,5 +1,5 @@
 ---
-title: "Excel Chart Optimization with Aspose.Cells .NET&#58; A Complete Guide"
+title: "Excel Chart Optimization with Aspose.Cells .NET: A Complete Guide"
 description: "Master Excel chart optimization using Aspose.Cells .NET to resize data labels, improve workbook management, and enhance presentations."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Apprenez à automatiser la création de classeurs Excel, à ajouter des contrôles ActiveX interactifs et à les enregistrer avec Aspose.Cells pour .NET. Idéal pour améliorer la productivité dans les environnements axés sur les données."
-"title": "Automatisez les classeurs Excel avec Aspose.Cells pour .NET &#58; création et gestion des contrôles ActiveX"
+"title": "Automatisez les classeurs Excel avec Aspose.Cells pour .NET: création et gestion des contrôles ActiveX"
 "url": "/fr/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

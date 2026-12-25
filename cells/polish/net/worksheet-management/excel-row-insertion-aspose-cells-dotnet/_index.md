@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie wstawiać i wypełniać wiersze w programie Excel za pomocą Aspose.Cells dla platformy .NET, rozwijając w ten sposób swoje umiejętności manipulowania danymi."
-"title": "Jak wstawiać i wypełniać wiersze w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wstawiać i wypełniać wiersze w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/excel-row-insertion-aspose-cells-dotnet/"
 "weight": 1
 ---

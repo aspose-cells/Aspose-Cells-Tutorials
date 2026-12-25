@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "学习如何使用 Aspose.Cells for Java 在 Excel 中添加和设置文本框样式。使用自定义注释、超链接等功能增强您的报表。"
-"title": "Aspose.Cells Java 教程&#58;在 Excel 中添加和设置文本框样式"
+"title": "Aspose.Cells Java 教程:在 Excel 中添加和设置文本框样式"
 "url": "/zh/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

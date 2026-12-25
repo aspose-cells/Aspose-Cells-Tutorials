@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-werkmappen beheert met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, toegang tot werkbladen, pagina-instellingen, afdruktitels en meer."
-"title": "Master Aspose.Cells Java&#58; uitgebreide handleiding voor werkmap- en werkbladbeheer"
+"title": "Master Aspose.Cells Java: uitgebreide handleiding voor werkmap- en werkbladbeheer"
 "url": "/nl/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie Excel-Arbeitsmappen automatisieren und Zellen mit Aspose.Cells in Java formatieren. Diese Anleitung behandelt die Erstellung von Arbeitsmappen, die Verwaltung von Arbeitsblättern und die Formatierung von Zellen."
-"title": "Excel-Automatisierung mit Aspose.Cells für Java&#58; Leitfaden zur Arbeitsmappen- und Zellengestaltung"
+"title": "Excel-Automatisierung mit Aspose.Cells für Java: Leitfaden zur Arbeitsmappen- und Zellengestaltung"
 "url": "/de/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

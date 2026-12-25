@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Научитесь управлять и удалять комментарии Excel с помощью Aspose.Cells для Java. Автоматизируйте обработку данных с помощью нашего пошагового руководства по управлению комментариями."
-"title": "Мастер Aspose.Cells Java&#58; Эффективное управление комментариями Excel"
+"title": "Мастер Aspose.Cells Java: Эффективное управление комментариями Excel"
 "url": "/ru/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

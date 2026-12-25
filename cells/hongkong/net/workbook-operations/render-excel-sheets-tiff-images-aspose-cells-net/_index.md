@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作表轉換為高品質的 TIFF 影像。本指南涵蓋 LZW 壓縮的設定、配置和渲染。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 工作表轉換為 TIFF 影像逐步指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 工作表轉換為 TIFF 影像逐步指南"
 "url": "/zh-hant/net/workbook-operations/render-excel-sheets-tiff-images-aspose-cells-net/"
 "weight": 1
 ---

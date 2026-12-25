@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách hợp lý hóa quy trình làm việc Excel của bạn bằng Aspose.Cells for Java bằng cách triển khai các bộ lọc tải tùy chỉnh và xuất các trang tính dưới dạng hình ảnh chất lượng cao. Lý tưởng để xử lý các tập dữ liệu lớn một cách hiệu quả."
-"title": "Aspose.Cells Java&#58; Triển khai Bộ lọc Tải tùy chỉnh và Xuất Bảng tính Excel dưới dạng Hình ảnh"
+"title": "Aspose.Cells Java: Triển khai Bộ lọc Tải tùy chỉnh và Xuất Bảng tính Excel dưới dạng Hình ảnh"
 "url": "/vi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

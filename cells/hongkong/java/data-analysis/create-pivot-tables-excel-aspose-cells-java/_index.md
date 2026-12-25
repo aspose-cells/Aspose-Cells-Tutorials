@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中建立資料透視表。本逐步指南涵蓋資料透視表的設定、資料準備和自訂。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 中建立資料透視表&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 中建立資料透視表:綜合指南"
 "url": "/zh-hant/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/"
 "weight": 1
 ---

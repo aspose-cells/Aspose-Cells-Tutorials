@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा में Aspose.Cells के साथ PivotTable विकल्पों को कॉन्फ़िगर करना सीखें, जिसमें शून्य मान प्रदर्शित करना और परिवर्तन सहेजना शामिल है। आज ही अपने डेटा विश्लेषण कौशल को बेहतर बनाएँ।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में PivotTable विकल्प कॉन्फ़िगर करें&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में PivotTable विकल्प कॉन्फ़िगर करें: एक संपूर्ण गाइड"
 "url": "/hi/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET doppelte Spalten in Excel behandeln. Automatisieren Sie die Erstellung von Arbeitsmappen, verwalten Sie Daten und exportieren Sie nahtlos."
-"title": "Aspose.Cells .NET&#58; Effiziente Verwaltung doppelter Spalten in Excel-Arbeitsmappen"
+"title": "Aspose.Cells .NET: Effiziente Verwaltung doppelter Spalten in Excel-Arbeitsmappen"
 "url": "/de/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

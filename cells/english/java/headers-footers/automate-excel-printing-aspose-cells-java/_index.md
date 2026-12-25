@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Printing in Java&#58; Comprehensive Guide Using Aspose.Cells for Headers & Footers"
+title: "Automate Excel Printing in Java: Comprehensive Guide Using Aspose.Cells for Headers & Footers"
 description: "Learn to automate Excel printing with Aspose.Cells for Java. This guide covers workbook creation, worksheet access, and print automation to streamline your document workflows."
 date: "2025-04-08"
 weight: 1

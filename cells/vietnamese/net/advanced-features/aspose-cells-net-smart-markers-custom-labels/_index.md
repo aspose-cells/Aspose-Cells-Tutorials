@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells cho .NET để triển khai Smart Markers và tùy chỉnh nhãn trong báo cáo Excel. Đơn giản hóa việc tạo báo cáo với liên kết dữ liệu động."
-"title": "Làm chủ Aspose.Cells .NET&#58; Triển khai các điểm đánh dấu thông minh và nhãn tùy chỉnh cho báo cáo Excel động"
+"title": "Làm chủ Aspose.Cells .NET: Triển khai các điểm đánh dấu thông minh và nhãn tùy chỉnh cho báo cáo Excel động"
 "url": "/vi/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

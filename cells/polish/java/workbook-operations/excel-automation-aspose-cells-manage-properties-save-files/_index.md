@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie plikami Excela za pomocą Aspose.Cells for Java. Zarządzaj właściwościami dokumentu, ustawiaj języki i zapisuj pliki w różnych formatach."
-"title": "Automatyzacja programu Excel z Aspose.Cells Java&#58; Zarządzanie właściwościami skoroszytu i efektywne zapisywanie plików"
+"title": "Automatyzacja programu Excel z Aspose.Cells Java: Zarządzanie właściwościami skoroszytu i efektywne zapisywanie plików"
 "url": "/pl/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

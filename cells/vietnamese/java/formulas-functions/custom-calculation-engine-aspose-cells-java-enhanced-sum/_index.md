@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Hướng dẫn mã cho Aspose.Words Java"
-"title": "Tính toán tùy chỉnh trong Aspose.Cells Java&#58; Nâng cao chức năng SUM"
+"title": "Tính toán tùy chỉnh trong Aspose.Cells Java: Nâng cao chức năng SUM"
 "url": "/vi/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

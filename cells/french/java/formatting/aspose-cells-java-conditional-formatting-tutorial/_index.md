@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à appliquer la mise en forme conditionnelle à l’aide d’Aspose.Cells pour Java pour améliorer la visualisation des données et créer des rapports Excel professionnels."
-"title": "Maîtriser la mise en forme conditionnelle dans Aspose.Cells Java &#58; un guide complet"
+"title": "Maîtriser la mise en forme conditionnelle dans Aspose.Cells Java: un guide complet"
 "url": "/fr/java/formatting/aspose-cells-java-conditional-formatting-tutorial/"
 "weight": 1
 ---

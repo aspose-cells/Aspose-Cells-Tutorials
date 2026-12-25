@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作簿有效率地轉換為 CSV 文件，包括修剪前導空白。"
-"title": "使用 Aspose.Cells .NET&#58; 將 Excel 轉換為 CSV完整指南"
+"title": "使用 Aspose.Cells .NET: 將 Excel 轉換為 CSV完整指南"
 "url": "/zh-hant/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/"
 "weight": 1
 ---

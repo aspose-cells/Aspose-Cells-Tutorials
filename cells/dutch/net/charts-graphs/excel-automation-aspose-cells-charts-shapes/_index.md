@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen kunt automatiseren met Aspose.Cells voor .NET. Voeg moeiteloos interactieve grafieken en vormen toe."
-"title": "Excel-automatisering met Aspose.Cells&#58; grafieken en vormen maken in .NET"
+"title": "Excel-automatisering met Aspose.Cells: grafieken en vormen maken in .NET"
 "url": "/nl/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel'deki birleştirilmiş hücrelere özel nesneleri nasıl etkili bir şekilde içe aktaracağınızı öğrenin. Bu kapsamlı kılavuzla veri işleme konusunda ustalaşın."
-"title": "Java için Aspose.Cells Kullanarak Birleştirilmiş Excel Hücrelerine Özel Nesneleri Aktarın&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Cells Kullanarak Birleştirilmiş Excel Hücrelerine Özel Nesneleri Aktarın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

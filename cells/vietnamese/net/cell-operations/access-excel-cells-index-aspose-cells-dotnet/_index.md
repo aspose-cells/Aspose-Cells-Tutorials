@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách truy cập và thao tác hiệu quả các ô Excel theo chỉ mục bằng Aspose.Cells cho .NET, với các ví dụ mã từng bước."
-"title": "Truy cập các ô Excel theo chỉ mục bằng cách sử dụng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Truy cập các ô Excel theo chỉ mục bằng cách sử dụng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

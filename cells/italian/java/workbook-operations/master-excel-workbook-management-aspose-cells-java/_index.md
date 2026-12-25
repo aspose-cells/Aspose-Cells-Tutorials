@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Padroneggia la gestione delle cartelle di lavoro di Excel in Java con questa guida completa all'uso di Aspose.Cells per creare, definire stili e automatizzare in modo efficiente le attività di Excel."
-"title": "Gestione delle cartelle di lavoro di Excel in Java&#58; una guida completa all'utilizzo di Aspose.Cells"
+"title": "Gestione delle cartelle di lavoro di Excel in Java: una guida completa all'utilizzo di Aspose.Cells"
 "url": "/it/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

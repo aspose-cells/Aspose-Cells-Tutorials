@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động hóa sổ làm việc Excel và định dạng ô bằng Aspose.Cells trong Java. Hướng dẫn này bao gồm cách tạo sổ làm việc, quản lý bảng tính và định dạng ô."
-"title": "Tự động hóa Excel với Aspose.Cells cho Java&#58; Sổ làm việc & Hướng dẫn định dạng ô"
+"title": "Tự động hóa Excel với Aspose.Cells cho Java: Sổ làm việc & Hướng dẫn định dạng ô"
 "url": "/vi/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

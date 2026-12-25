@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Printing with Aspose.Cells for .NET&#58; A Guide to Printing Specific Workbook and Worksheet Pages"
+title: "Master Excel Printing with Aspose.Cells for .NET: A Guide to Printing Specific Workbook and Worksheet Pages"
 description: "Learn how to print specific pages from an Excel workbook using Aspose.Cells for .NET. This guide covers techniques, configuration settings, and troubleshooting tips."
 date: "2025-04-05"
 weight: 1

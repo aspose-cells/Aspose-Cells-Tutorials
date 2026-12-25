@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động thêm hộp kiểm trong Excel bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để nâng cao năng suất và hợp lý hóa các tác vụ xác thực dữ liệu của bạn."
-"title": "Cách thêm hộp kiểm trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách thêm hộp kiểm trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/data-validation/add-checkbox-excel-aspose-cells-java/"
 "weight": 1
 ---

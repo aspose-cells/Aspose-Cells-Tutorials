@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में चार्ट बनाना सीखें। जानें कि कैसे सेट अप करें, कार्यपुस्तिकाएँ बनाएँ, डेटा दर्ज करें, चार्ट जोड़ें, उन्हें फ़ॉर्मेट करें और अपनी कार्यपुस्तिका को प्रभावी ढंग से सहेजें।"
-"title": "Aspose.Cells for Java&#58; चार्ट बनाने और प्रारूपित करने के लिए व्यापक गाइड"
+"title": "Aspose.Cells for Java: चार्ट बनाने और प्रारूपित करने के लिए व्यापक गाइड"
 "url": "/hi/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

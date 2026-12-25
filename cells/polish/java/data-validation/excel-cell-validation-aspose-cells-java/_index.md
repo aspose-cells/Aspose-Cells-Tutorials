@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zaimplementować walidację komórek Excela za pomocą Aspose.Cells w Javie. Ten przewodnik obejmuje ładowanie skoroszytów, stosowanie reguł danych i zapewnianie dokładności."
-"title": "Walidacja komórek Excela przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Walidacja komórek Excela przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

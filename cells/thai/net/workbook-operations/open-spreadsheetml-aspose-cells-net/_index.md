@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีเปิดและจัดการไฟล์ SpreadsheetML ได้อย่างง่ายดายด้วย Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงเคล็ดลับการตั้งค่า การใช้งาน และการแก้ไขปัญหา"
-"title": "วิธีการเปิดไฟล์ SpreadsheetML โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการเปิดไฟล์ SpreadsheetML โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/workbook-operations/open-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

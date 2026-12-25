@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel elektronik tablolarınızı nasıl otomatikleştireceğinizi ve geliştireceğinizi öğrenin. Bu adım adım kılavuz biçimlendirme, koşullu stil ve performans ipuçlarını kapsar."
-"title": "Aspose.Cells .NET&#58; ile Veri Sunumunda Ustalaşma Excel Hücrelerini C# ile Biçimlendirmeye Yönelik Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET: ile Veri Sunumunda Ustalaşma Excel Hücrelerini C# ile Biçimlendirmeye Yönelik Adım Adım Kılavuz"
 "url": "/tr/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

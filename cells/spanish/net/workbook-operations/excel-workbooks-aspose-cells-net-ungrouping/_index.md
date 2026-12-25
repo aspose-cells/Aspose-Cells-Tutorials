@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar eficientemente libros de Excel con Aspose.Cells para .NET. Este tutorial explica cómo abrir archivos, desagrupar filas y columnas y optimizar su entorno."
-"title": "Domine los libros de trabajo de Excel en .NET&#58; abra y desagrupa filas y columnas con Aspose.Cells"
+"title": "Domine los libros de trabajo de Excel en .NET: abra y desagrupa filas y columnas con Aspose.Cells"
 "url": "/es/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

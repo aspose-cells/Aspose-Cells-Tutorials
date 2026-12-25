@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak obsługiwać zduplikowane kolumny w programie Excel za pomocą Aspose.Cells dla .NET. Zautomatyzuj tworzenie skoroszytów, zarządzaj danymi i eksportuj bezproblemowo."
-"title": "Aspose.Cells .NET&#58; Efektywne zarządzanie duplikatami kolumn w skoroszytach programu Excel"
+"title": "Aspose.Cells .NET: Efektywne zarządzanie duplikatami kolumn w skoroszytach programu Excel"
 "url": "/pl/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

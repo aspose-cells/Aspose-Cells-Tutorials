@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách lập trình thêm bảng tính vào tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách thêm trang tính vào Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách thêm trang tính vào Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/"
 "weight": 1
 ---

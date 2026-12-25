@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีนำการตรวจสอบเซลล์ Excel ไปใช้กับ Aspose.Cells ใน Java คู่มือนี้ครอบคลุมถึงการโหลดเวิร์กบุ๊ก การใช้กฎข้อมูล และการรับรองความถูกต้อง"
-"title": "การตรวจสอบเซลล์ Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "การตรวจสอบเซลล์ Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

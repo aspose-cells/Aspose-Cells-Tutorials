@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come estrarre i punti di connessione delle forme in Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione del codice e le applicazioni pratiche."
-"title": "Estrarre i punti di connessione delle forme utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Estrarre i punti di connessione delle forme utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/images-shapes/extract-shape-connection-points-aspose-cells-dotnet/"
 "weight": 1
 ---

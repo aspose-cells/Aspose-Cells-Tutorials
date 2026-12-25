@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak skutecznie konwertować tabele Excela na zakresy przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, techniki konwersji i praktyczne zastosowania."
-"title": "Konwertuj tabele Excela na zakresy za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj tabele Excela na zakresy za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables-structured-references/excel-table-to-range-conversion-aspose-cells-net/"
 "weight": 1
 ---

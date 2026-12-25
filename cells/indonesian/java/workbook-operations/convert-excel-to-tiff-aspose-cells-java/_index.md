@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengonversi file Excel menjadi gambar TIFF secara efisien dengan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, proses konversi, dan panggilan balik progres."
-"title": "Panduan Lengkap&#58; Konversi Excel ke TIFF menggunakan Aspose.Cells Java"
+"title": "Panduan Lengkap: Konversi Excel ke TIFF menggunakan Aspose.Cells Java"
 "url": "/id/java/workbook-operations/convert-excel-to-tiff-aspose-cells-java/"
 "weight": 1
 ---

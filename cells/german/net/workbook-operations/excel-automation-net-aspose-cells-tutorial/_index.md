@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben mit .NET und Aspose.Cells automatisieren. Diese Anleitung beschreibt das effiziente Öffnen, Erstellen und Speichern von Arbeitsmappen."
-"title": "Excel-Automatisierung in .NET&#58; Öffnen, Schreiben und Speichern von Arbeitsmappen mit Aspose.Cells"
+"title": "Excel-Automatisierung in .NET: Öffnen, Schreiben und Speichern von Arbeitsmappen mit Aspose.Cells"
 "url": "/de/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

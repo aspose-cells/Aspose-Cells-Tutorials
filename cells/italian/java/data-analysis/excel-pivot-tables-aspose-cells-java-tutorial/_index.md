@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come caricare, modificare e salvare tabelle pivot in Excel con Aspose.Cells per Java. Ideale per analisi dati, reporting automatizzato e dashboard di BI."
-"title": "Padroneggiare le tabelle pivot in Excel utilizzando Aspose.Cells per Java&#58; una guida completa all'analisi dei dati"
+"title": "Padroneggiare le tabelle pivot in Excel utilizzando Aspose.Cells per Java: una guida completa all'analisi dei dati"
 "url": "/it/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/"
 "weight": 1
 ---

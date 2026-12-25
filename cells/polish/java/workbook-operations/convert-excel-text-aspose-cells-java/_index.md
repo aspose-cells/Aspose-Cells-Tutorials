@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak bezproblemowo konwertować arkusze Excela na tekst za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje instalację, konfigurację i praktyczne zastosowania."
-"title": "Konwersja Excela do tekstu za pomocą Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Konwersja Excela do tekstu za pomocą Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile Excel grafik düzenlemesini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, grafikleri verimli bir şekilde yüklemeyi, değiştirmeyi ve kaydetmeyi kapsar."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Geliştiriciler ve Analistler için Excel Grafik İşlemeyi Basitleştirin"
+"title": "Aspose.Cells Java:da Ustalaşma Geliştiriciler ve Analistler için Excel Grafik İşlemeyi Basitleştirin"
 "url": "/tr/java/charts-graphs/master-aspose-cells-java-excel-chart-manipulation/"
 "weight": 1
 ---

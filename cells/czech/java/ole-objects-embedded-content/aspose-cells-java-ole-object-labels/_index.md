@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak upravovat a ověřovat popisky objektů OLE v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, příklady kódování a praktickými aplikacemi."
-"title": "Úprava a ověření popisků objektů OLE v Excelu pomocí Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Úprava a ověření popisků objektů OLE v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 사용자 지정 스트림 공급자를 설정하고 관리하는 방법을 알아보세요. Java 애플리케이션에서 파일 출력 경로 관리를 강화해 보세요."
-"title": "Aspose.Cells Java&#58; 효율적인 파일 관리를 위한 사용자 정의 스트림 공급자 초기화 방법"
+"title": "Aspose.Cells Java: 효율적인 파일 관리를 위한 사용자 정의 스트림 공급자 초기화 방법"
 "url": "/ko/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

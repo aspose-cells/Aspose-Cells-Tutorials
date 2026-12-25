@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a crear y personalizar gráficos circulares en Excel con Aspose.Cells para Java. Siga esta guía paso a paso para mejorar sus habilidades de visualización de datos."
-"title": "Cree gráficos circulares en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cree gráficos circulares en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

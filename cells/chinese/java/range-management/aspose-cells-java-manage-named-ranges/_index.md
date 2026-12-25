@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "学习如何使用 Aspose.Cells for Java 创建、管理和操作命名范围。本教程将通过代码示例指导您设置环境并掌握关键功能。"
-"title": "Aspose.Cells Java&#58; 在 Excel 文件中创建和管理命名范围"
+"title": "Aspose.Cells Java: 在 Excel 文件中创建和管理命名范围"
 "url": "/zh/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

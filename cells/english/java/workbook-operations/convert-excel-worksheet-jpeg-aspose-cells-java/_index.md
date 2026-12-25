@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Worksheet to JPEG in Java Using Aspose.Cells&#58; A Step-by-Step Guide"
+title: "Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step-by-Step Guide"
 description: "Learn how to convert an Excel worksheet to a JPEG image using Aspose.Cells for Java. This guide covers loading workbooks, converting sheets to images, and optimizing performance."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "使用 Aspose.Cells for Java 掌握工作簿 XML 部分。了解如何在 Excel 工作簿中新增、管理和搜尋自訂 XML 資料。"
-"title": "如何使用 Aspose.Cells for Java 管理工作簿 XML 部分&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 管理工作簿 XML 部分:綜合指南"
 "url": "/zh-hant/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

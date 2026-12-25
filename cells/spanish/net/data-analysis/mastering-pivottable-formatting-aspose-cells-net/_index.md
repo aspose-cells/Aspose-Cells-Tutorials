@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a formatear eficazmente tablas dinámicas en Excel con Aspose.Cells para .NET. Descubra las funciones clave, ejemplos prácticos y consejos de optimización."
-"title": "Domine el formato de tablas dinámicas con Aspose.Cells .NET&#58; una guía completa para analistas de datos"
+"title": "Domine el formato de tablas dinámicas con Aspose.Cells .NET: una guía completa para analistas de datos"
 "url": "/es/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chèn và xóa hàng hiệu quả trong tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách chèn và xóa hàng trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách chèn và xóa hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Export Excel to HTML in .NET with Aspose.Cells&#58; A Step-by-Step Guide"
+title: "Export Excel to HTML in .NET with Aspose.Cells: A Step-by-Step Guide"
 description: "Master exporting Excel sheets to HTML using Aspose.Cells for .NET. Learn how to set up licenses, optimize performance, and maintain hyperlinks seamlessly."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengonversi indeks sel menjadi referensi Excel menggunakan Aspose.Cells for .NET dengan tutorial terperinci ini. Sempurnakan aplikasi spreadsheet Anda hari ini!"
-"title": "Konversi Referensi Sel Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Konversi Referensi Sel Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/"
 "weight": 1
 ---

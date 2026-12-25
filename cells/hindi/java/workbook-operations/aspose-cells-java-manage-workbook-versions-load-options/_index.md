@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक संस्करणों को प्रबंधित करना और विकल्प लोड करना सीखें। व्यावहारिक उदाहरणों के साथ अपनी डेटा हैंडलिंग क्षमताओं को बढ़ाने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Cells for Java में कार्यपुस्तिका संस्करण और लोड विकल्प प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Cells for Java में कार्यपुस्तिका संस्करण और लोड विकल्प प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je gegevens in Excel efficiënt kunt sorteren met behulp van dubbele criteria met Aspose.Cells voor Java. Deze uitgebreide handleiding behandelt alles, van de installatie tot het opslaan van gesorteerde bestanden."
-"title": "Efficiënt dubbel sorteren van gegevens in Excel met Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Efficiënt dubbel sorteren van gegevens in Excel met Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/"
 "weight": 1
 ---

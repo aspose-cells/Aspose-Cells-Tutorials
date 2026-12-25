@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u zichtbare rijen efficiënt exporteert uit een Excel-werkmap met Aspose.Cells voor .NET. Stroomlijn uw gegevensverwerking in C# met deze uitgebreide handleiding."
-"title": "Zichtbare Excel-rijen exporteren met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Zichtbare Excel-rijen exporteren met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/"
 "weight": 1
 ---

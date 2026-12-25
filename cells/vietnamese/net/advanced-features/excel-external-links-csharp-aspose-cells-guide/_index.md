@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Học cách quản lý liên kết ngoài trong Excel bằng C# sử dụng Aspose.Cells. Hướng dẫn này bao gồm thiết lập, truy xuất phạm vi liên kết và tối ưu hóa hiệu suất."
-"title": "Làm chủ liên kết ngoài Excel bằng C# và Aspose.Cells&#58; Hướng dẫn đầy đủ cho nhà phát triển .NET"
+"title": "Làm chủ liên kết ngoài Excel bằng C# và Aspose.Cells: Hướng dẫn đầy đủ cho nhà phát triển .NET"
 "url": "/vi/net/advanced-features/excel-external-links-csharp-aspose-cells-guide/"
 "weight": 1
 ---

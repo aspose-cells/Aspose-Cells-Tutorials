@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 Apple Numbers 試算表轉換為 PDF。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.Cells for Java 將 Apple Numbers 轉換為 PDF&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 將 Apple Numbers 轉換為 PDF:綜合指南"
 "url": "/zh-hant/java/workbook-operations/convert-apple-numbers-pdf-aspose-cells-java/"
 "weight": 1
 ---

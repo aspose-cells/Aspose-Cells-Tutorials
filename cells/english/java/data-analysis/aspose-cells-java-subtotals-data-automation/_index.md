@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Subtotals in Java Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Automate Excel Subtotals in Java Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to automate applying subtotals in Excel using Aspose.Cells for Java, enhancing your data analysis tasks with ease."
 date: "2025-04-08"
 weight: 1

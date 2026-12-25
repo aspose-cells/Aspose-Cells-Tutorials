@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer Aspose.Cells voor Java onder de knie te krijgen met deze stapsgewijze tutorial over het bewerken van Excel-werkmappen. Leer hoe u licenties toepast en werkmappen efficiënt maakt en wijzigt."
-"title": "Aspose.Cells voor Java&#58; uitgebreide handleiding voor het manipuleren van Excel-werkmappen"
+"title": "Aspose.Cells voor Java: uitgebreide handleiding voor het manipuleren van Excel-werkmappen"
 "url": "/nl/java/workbook-operations/mastering-aspose-cells-java-excel-manipulation/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Read Large Excel Files Efficiently with Aspose.Cells .NET&#58; A Guide to Performance Optimization"
+title: "Read Large Excel Files Efficiently with Aspose.Cells .NET: A Guide to Performance Optimization"
 description: "Learn how to efficiently read large Excel files using Aspose.Cells for .NET, optimizing memory usage and improving performance in your applications."
 date: "2025-04-05"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Query Table Results Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Retrieve Query Table Results Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently retrieve query table results from Excel files using Aspose.Cells for .NET with this comprehensive guide."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a implementar la validación de celdas de Excel con Aspose.Cells en Java. Esta guía explica cómo cargar libros, aplicar reglas de datos y garantizar la precisión."
-"title": "Validación de celdas de Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Validación de celdas de Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

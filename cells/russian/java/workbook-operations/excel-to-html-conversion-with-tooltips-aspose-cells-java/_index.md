@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как преобразовать таблицы Excel в интерактивные HTML-страницы с подсказками с помощью Aspose.Cells для Java. Улучшите доступность и представление данных в Интернете."
-"title": "Преобразование Excel в HTML с подсказками с помощью Aspose.Cells Java&#58; Подробное руководство"
+"title": "Преобразование Excel в HTML с подсказками с помощью Aspose.Cells Java: Подробное руководство"
 "url": "/ru/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/"
 "weight": 1
 ---

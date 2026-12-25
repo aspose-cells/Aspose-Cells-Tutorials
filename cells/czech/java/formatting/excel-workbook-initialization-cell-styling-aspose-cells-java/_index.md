@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Zvládněte inicializaci a stylování sešitů aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Tato příručka se zabývá nastavením sešitů, úpravou buněk a technikami stylování."
-"title": "Inicializace sešitu Excelu a stylování buněk pomocí Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Inicializace sešitu Excelu a stylování buněk pomocí Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

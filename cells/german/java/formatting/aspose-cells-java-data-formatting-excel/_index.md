@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java Zahlenformate und benutzerdefinierte Datumsstile anwenden und so die Datendarstellung in Excel-Tabellen verbessern."
-"title": "Datenpräsentation in Excel meistern&#58; Zahlen- und benutzerdefinierte Datumsformatierung mit Aspose.Cells für Java"
+"title": "Datenpräsentation in Excel meistern: Zahlen- und benutzerdefinierte Datumsformatierung mit Aspose.Cells für Java"
 "url": "/de/java/formatting/aspose-cells-java-data-formatting-excel/"
 "weight": 1
 ---

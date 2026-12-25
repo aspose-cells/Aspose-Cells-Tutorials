@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara memeriksa versi Aspose.Cells untuk Java dan memuat file Excel dengan peta XML tertanam. Panduan ini menyediakan petunjuk langkah demi langkah untuk manajemen data yang lancar."
-"title": "Aspose.Cells Java&#58; Cara Memeriksa Versi & Memuat Peta XML dalam File Excel"
+"title": "Aspose.Cells Java: Cara Memeriksa Versi & Memuat Peta XML dalam File Excel"
 "url": "/id/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

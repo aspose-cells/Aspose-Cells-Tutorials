@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi các trang tính Excel thành hình ảnh chất lượng cao với khả năng kiểm soát pixel chính xác bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các kỹ thuật thiết lập, cấu hình và kết xuất."
-"title": "Kết xuất hình ảnh chính trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Kết xuất hình ảnh chính trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-shapes/master-image-rendering-excel-aspose-cells-net/"
 "weight": 1
 ---

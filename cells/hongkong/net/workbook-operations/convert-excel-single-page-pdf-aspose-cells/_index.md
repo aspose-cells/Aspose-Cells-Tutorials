@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為單頁 PDF。透過這個簡單易懂的指南簡化您的資料呈現。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 轉換為單頁 PDF逐步指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 轉換為單頁 PDF逐步指南"
 "url": "/zh-hant/net/workbook-operations/convert-excel-single-page-pdf-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-bestandsbeheer kunt automatiseren met Aspose.Cells voor Java. Beheer documenteigenschappen, stel talen in en sla bestanden op in verschillende formaten."
-"title": "Excel-automatisering met Aspose.Cells Java&#58; werkmapeigenschappen beheren en bestanden efficiënt opslaan"
+"title": "Excel-automatisering met Aspose.Cells Java: werkmapeigenschappen beheren en bestanden efficiënt opslaan"
 "url": "/nl/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

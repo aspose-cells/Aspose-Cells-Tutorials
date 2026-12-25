@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как применять условное форматирование для альтернативных строк с помощью Aspose.Cells для .NET. Улучшите свои отчеты Excel с помощью этого простого руководства."
-"title": "Мастер Aspose.Cells .NET&#58; Применение условного форматирования к альтернативным строкам в Excel"
+"title": "Мастер Aspose.Cells .NET: Применение условного форматирования к альтернативным строкам в Excel"
 "url": "/ru/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

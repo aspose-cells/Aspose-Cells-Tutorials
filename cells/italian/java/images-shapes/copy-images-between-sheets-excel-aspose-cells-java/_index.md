@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come copiare facilmente le immagini tra i fogli di Excel utilizzando la libreria Aspose.Cells con questa guida Java dettagliata."
-"title": "Copiare immagini tra fogli in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Copiare immagini tra fogli in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как проверить версию Aspose.Cells for Java и загрузить файлы Excel со встроенными картами XML. Это руководство содержит пошаговые инструкции для бесперебойного управления данными."
-"title": "Aspose.Cells Java&#58; Как проверить версию и загрузить карты XML в файлы Excel"
+"title": "Aspose.Cells Java: Как проверить версию и загрузить карты XML в файлы Excel"
 "url": "/ru/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

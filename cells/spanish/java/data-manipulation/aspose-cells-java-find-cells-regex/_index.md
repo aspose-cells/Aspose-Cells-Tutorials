@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a usar Aspose.Cells para Java para encontrar celdas con patrones de expresiones regulares en Excel. Mejore sus habilidades de manipulación de datos con esta guía completa."
-"title": "Dominando Aspose.Cells Java&#58; Buscar celdas usando expresiones regulares en Excel"
+"title": "Dominando Aspose.Cells Java: Buscar celdas usando expresiones regulares en Excel"
 "url": "/es/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

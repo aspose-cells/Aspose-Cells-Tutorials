@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java を使用して Web 拡張機能とタスク ペインを追加し、生産性とデータ操作を改善して Excel ブックを強化する方法を学習します。"
-"title": "Aspose.Cells で Excel を強化&#58; Java を使用して Web 拡張機能とタスク ペインを統合"
+"title": "Aspose.Cells で Excel を強化: Java を使用して Web 拡張機能とタスク ペインを統合"
 "url": "/ja/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

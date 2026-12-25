@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u de kleuren van werkbladtabbladen in Excel kunt aanpassen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, codering en praktische toepassingen."
-"title": "Tabbladkleur van Excel-werkblad instellen met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Tabbladkleur van Excel-werkblad instellen met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

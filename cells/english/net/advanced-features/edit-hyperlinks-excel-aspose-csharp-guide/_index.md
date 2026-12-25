@@ -1,5 +1,5 @@
 ---
-title: "Edit Workbook Hyperlinks Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Edit Workbook Hyperlinks Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently edit hyperlinks in Excel workbooks with Aspose.Cells for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-05"
 weight: 1

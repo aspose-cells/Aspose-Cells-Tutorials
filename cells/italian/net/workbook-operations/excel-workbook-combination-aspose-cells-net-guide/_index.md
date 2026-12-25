@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come combinare in modo efficiente più cartelle di lavoro Excel in una sola utilizzando Aspose.Cells per .NET. Segui questa guida completa per un'integrazione e un'automazione perfette."
-"title": "Come combinare cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come combinare cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/workbook-operations/excel-workbook-combination-aspose-cells-net-guide/"
 "weight": 1
 ---

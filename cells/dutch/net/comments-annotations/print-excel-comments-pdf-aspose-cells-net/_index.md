@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-opmerkingen in een PDF kunt afdrukken met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie-, configuratie- en conversieprocessen."
-"title": "Excel-opmerkingen afdrukken in PDF met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-opmerkingen afdrukken in PDF met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/comments-annotations/print-excel-comments-pdf-aspose-cells-net/"
 "weight": 1
 ---

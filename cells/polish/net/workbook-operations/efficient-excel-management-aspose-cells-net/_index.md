@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Opanuj efektywne zarządzanie programem Excel za pomocą Aspose.Cells dla .NET. Poznaj operacje skoroszytu, manipulację komórkami i wiele więcej w tym szczegółowym przewodniku."
-"title": "Efektywne zarządzanie programem Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik po operacjach skoroszytu"
+"title": "Efektywne zarządzanie programem Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik po operacjach skoroszytu"
 "url": "/pl/net/workbook-operations/efficient-excel-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों में चार्ट को सटीक रूप से स्थान देना सीखें। यह मार्गदर्शिका सेटअप, चार्ट हेरफेर और परिवर्तनों को प्रभावी ढंग से सहेजने को कवर करती है।"
-"title": "Aspose.Cells Java का उपयोग करके Excel चार्ट को पुनः व्यवस्थित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Cells Java का उपयोग करके Excel चार्ट को पुनः व्यवस्थित करें: एक व्यापक गाइड"
 "url": "/hi/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

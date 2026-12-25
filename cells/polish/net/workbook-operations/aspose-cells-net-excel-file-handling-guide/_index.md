@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wydajnie obsługiwać pliki Excel w aplikacjach .NET przy użyciu Aspose.Cells. Od otwierania różnych formatów po zarządzanie zaszyfrowanymi skoroszytami, ten przewodnik obejmuje wszystkie niezbędne techniki."
-"title": "Opanowanie obsługi plików Excel w .NET z Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Opanowanie obsługi plików Excel w .NET z Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/aspose-cells-net-excel-file-handling-guide/"
 "weight": 1
 ---

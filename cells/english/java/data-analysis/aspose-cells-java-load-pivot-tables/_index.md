@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells for Java&#58; Efficiently Load and Access Pivot Tables in Excel"
+title: "Master Aspose.Cells for Java: Efficiently Load and Access Pivot Tables in Excel"
 description: "Learn how to use Aspose.Cells for Java to load Excel workbooks, access pivot tables, and retrieve refresh information. Streamline your data analysis with our step-by-step guide."
 date: "2025-04-08"
 weight: 1

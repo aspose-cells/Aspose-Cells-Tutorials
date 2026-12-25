@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells .NET&#58; Manipulate Workbooks & PDFs"
+title: "Aspose.Cells .NET: Manipulate Workbooks & PDFs"
 description: "A code tutorial for Aspose.Cells Net"
 date: "2025-04-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 工作簿轉換為映像。本指南透過實際範例介紹了安裝、配置和影像自訂。"
-"title": "使用 Aspose.Cells for Java&#58; 將 Excel 工作簿匯出為圖像逐步指南"
+"title": "使用 Aspose.Cells for Java: 將 Excel 工作簿匯出為圖像逐步指南"
 "url": "/zh-hant/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

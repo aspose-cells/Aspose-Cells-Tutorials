@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить ваши вычисления в стиле Excel с помощью пользовательской логики с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Реализация пользовательских вычислений в Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Реализация пользовательских вычислений в Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

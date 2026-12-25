@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a convertir archivos de Excel a formato XPS con Aspose.Cells para Java. Esta guía incluye consejos de configuración, implementación y rendimiento."
-"title": "Convertir Excel a XPS con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Convertir Excel a XPS con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/"
 "weight": 1
 ---

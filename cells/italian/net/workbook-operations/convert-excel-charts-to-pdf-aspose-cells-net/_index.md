@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire i grafici Excel in PDF di alta qualità utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e le best practice."
-"title": "Convertire grafici Excel in PDF con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Convertire grafici Excel in PDF con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/workbook-operations/convert-excel-charts-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

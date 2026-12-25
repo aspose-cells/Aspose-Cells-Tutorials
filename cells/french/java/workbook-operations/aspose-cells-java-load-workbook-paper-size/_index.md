@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour gérer les classeurs Excel en chargeant des fichiers, en accédant aux feuilles de calcul et en vérifiant les paramètres de taille du papier."
-"title": "Maîtriser la gestion des classeurs en Java &#58; Charger et vérifier le format de papier Excel avec Aspose.Cells"
+"title": "Maîtriser la gestion des classeurs en Java: Charger et vérifier le format de papier Excel avec Aspose.Cells"
 "url": "/fr/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

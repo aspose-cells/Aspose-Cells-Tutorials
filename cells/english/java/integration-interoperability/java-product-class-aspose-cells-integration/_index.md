@@ -1,5 +1,5 @@
 ---
-title: "Integrate Aspose.Cells in Java&#58; Product Class Implementation for Excel Operations"
+title: "Integrate Aspose.Cells in Java: Product Class Implementation for Excel Operations"
 description: "Learn how to implement a Java product class and integrate it with Aspose.Cells for advanced Excel operations. Enhance your inventory management or e-commerce platforms."
 date: "2025-04-07"
 weight: 1

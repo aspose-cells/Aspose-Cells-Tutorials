@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak konwertować skoroszyty programu Excel na pliki PDF zgodne ze standardem PDFA-1a przy użyciu Aspose.Cells for Java. Postępuj zgodnie z tym przewodnikiem zgodności krok po kroku."
-"title": "Konwertuj Excela do PDF za pomocą Aspose.Cells Java&#58; Przewodnik zgodności dla PDFA-1a"
+"title": "Konwertuj Excela do PDF za pomocą Aspose.Cells Java: Przewodnik zgodności dla PDFA-1a"
 "url": "/pl/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

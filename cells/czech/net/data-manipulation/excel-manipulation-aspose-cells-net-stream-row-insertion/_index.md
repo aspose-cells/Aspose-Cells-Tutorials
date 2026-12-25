@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak používat Aspose.Cells v .NET pro manipulaci s Excelovými soubory, včetně efektivního vytváření streamů a vkládání formátovaných řádků."
-"title": "Manipulace s Excelem pomocí Aspose.Cells&#58; Vkládání streamů a řádků pro vývojáře .NET"
+"title": "Manipulace s Excelem pomocí Aspose.Cells: Vkládání streamů a řádků pro vývojáře .NET"
 "url": "/cs/net/data-manipulation/excel-manipulation-aspose-cells-net-stream-row-insertion/"
 "weight": 1
 ---

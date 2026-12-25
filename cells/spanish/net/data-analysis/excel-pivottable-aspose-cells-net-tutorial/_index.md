@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar y dominar las tablas dinámicas de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar libros, configurar totales, ordenar opciones y guardar cambios de forma eficiente."
-"title": "Domine las tablas dinámicas de Excel con Aspose.Cells en .NET&#58; cargue, ordene y guarde"
+"title": "Domine las tablas dinámicas de Excel con Aspose.Cells en .NET: cargue, ordene y guarde"
 "url": "/es/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

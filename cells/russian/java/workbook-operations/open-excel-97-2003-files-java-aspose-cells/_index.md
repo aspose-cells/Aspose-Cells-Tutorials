@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как легко открывать устаревшие файлы Microsoft Excel с помощью мощной библиотеки Aspose.Cells в Java. Изучите настройку, использование и реальные приложения."
-"title": "Открытие файлов Excel 97/2003 в Java с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Открытие файлов Excel 97/2003 в Java с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/java/workbook-operations/open-excel-97-2003-files-java-aspose-cells/"
 "weight": 1
 ---

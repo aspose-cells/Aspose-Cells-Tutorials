@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как использовать Aspose.Cells для Java для загрузки книг Excel, доступа к сводным таблицам и получения обновленной информации. Оптимизируйте свой анализ данных с помощью нашего пошагового руководства."
-"title": "Мастер Aspose.Cells for Java&#58; Эффективная загрузка и доступ к сводным таблицам в Excel"
+"title": "Мастер Aspose.Cells for Java: Эффективная загрузка и доступ к сводным таблицам в Excel"
 "url": "/ru/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar escenarios de Excel mediante programación utilizando Aspose.Cells para .NET, mejorando sus habilidades de análisis y automatización de datos."
-"title": "Domine la gestión de escenarios de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Domine la gestión de escenarios de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

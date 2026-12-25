@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा में Aspose.Cells लाइब्रेरी का उपयोग करके OpenDocument Spreadsheets (ODS) को प्रोसेस और मैनिपुलेट करना सीखें। यह गाइड सेटअप, वर्कशीट लोड करना, बैकग्राउंड सेटिंग निकालना और इमेज सेव करना शामिल करता है।"
-"title": "ODS फ़ाइलों के लिए मास्टर Aspose.Cells जावा&#58; कार्यपुस्तिका संचालन के लिए एक व्यापक गाइड"
+"title": "ODS फ़ाइलों के लिए मास्टर Aspose.Cells जावा: कार्यपुस्तिका संचालन के लिए एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

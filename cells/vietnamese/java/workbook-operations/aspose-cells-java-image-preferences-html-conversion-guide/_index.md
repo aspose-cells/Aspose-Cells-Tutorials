@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách thiết lập tùy chọn hình ảnh trong chuyển đổi HTML bằng Aspose.Cells for Java. Hướng dẫn này đảm bảo hình ảnh chất lượng cao khi chuyển đổi các tệp Excel phức tạp."
-"title": "Aspose.Cells Java&#58; Cách thiết lập tùy chọn hình ảnh để chuyển đổi HTML của tệp Excel"
+"title": "Aspose.Cells Java: Cách thiết lập tùy chọn hình ảnh để chuyển đổi HTML của tệp Excel"
 "url": "/vi/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

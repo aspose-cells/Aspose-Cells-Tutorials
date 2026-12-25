@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách quản lý và phân tích các kết nối bên ngoài trong sổ làm việc Excel bằng Aspose.Cells for Java. Hợp lý hóa quy trình làm việc tích hợp dữ liệu của bạn với hướng dẫn toàn diện này."
-"title": "Aspose.Cells Java&#58; Làm chủ kết nối sổ làm việc Excel để tích hợp và phân tích dữ liệu"
+"title": "Aspose.Cells Java: Làm chủ kết nối sổ làm việc Excel để tích hợp và phân tích dữ liệu"
 "url": "/vi/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

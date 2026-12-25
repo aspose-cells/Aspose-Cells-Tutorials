@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat Excel pomocí Aspose.Cells pro .NET vytvářením sešitů, přidáváním listboxů a ukládáním souborů. Ideální pro zefektivnění úloh zpracování dat."
-"title": "Automatizace Excelu&#58; Vytvoření sešitu a přidání seznamu ListBox pomocí Aspose.Cells pro .NET"
+"title": "Automatizace Excelu: Vytvoření sešitu a přidání seznamu ListBox pomocí Aspose.Cells pro .NET"
 "url": "/cs/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

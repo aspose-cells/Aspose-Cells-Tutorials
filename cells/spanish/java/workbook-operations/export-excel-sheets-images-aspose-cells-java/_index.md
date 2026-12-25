@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a convertir hojas de Excel en imágenes de alta calidad con Aspose.Cells para Java. Siga esta guía paso a paso para exportar hojas de cálculo y renderizarlas como JPEG o PNG."
-"title": "Exportar hojas de Excel a imágenes con Aspose.Cells para Java&#58; una guía completa"
+"title": "Exportar hojas de Excel a imágenes con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/"
 "weight": 1
 ---

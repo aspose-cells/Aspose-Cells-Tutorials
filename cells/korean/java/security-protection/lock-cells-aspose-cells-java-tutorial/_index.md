@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서의 셀을 잠그는 방법을 알아보세요. 단계별 지침과 모범 사례를 통해 데이터를 안전하게 보호하세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 셀 잠금하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 셀 잠금하기: 종합 가이드"
 "url": "/ko/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

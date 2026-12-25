@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel External Links with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Mastering Excel External Links with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to manage and display external links in Excel workbooks using Aspose.Cells for .NET. This guide covers setup, loading workbooks, and iterating through links."
 date: "2025-04-05"
 weight: 1

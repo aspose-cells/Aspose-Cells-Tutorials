@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как заполнять данные в ячейках Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются настройка, примеры кода и советы по производительности."
-"title": "Как заполнить ячейки Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Как заполнить ячейки Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/cell-operations/aspose-cells-dotnet-populate-excel-data/"
 "weight": 1
 ---

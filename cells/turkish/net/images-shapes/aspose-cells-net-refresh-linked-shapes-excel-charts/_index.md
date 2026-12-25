@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ve C# kullanarak Excel grafiklerindeki bağlantılı şekillerin nasıl yenileneceğini öğrenin. Dinamik veri temsil becerilerinizi mükemmelleştirin."
-"title": "Aspose.Cells .NET&#58; Excel Grafiklerini C# ile Bağlantılı Şekilleri Verimli Şekilde Yenileyin"
+"title": "Aspose.Cells .NET: Excel Grafiklerini C# ile Bağlantılı Şekilleri Verimli Şekilde Yenileyin"
 "url": "/tr/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment supprimer efficacement plusieurs lignes d'un fichier Excel avec Aspose.Cells .NET. Ce guide couvre l'installation, la mise en œuvre et les bonnes pratiques."
-"title": "Supprimer plusieurs lignes dans Excel avec Aspose.Cells .NET&#58; Un guide complet pour la manipulation des données"
+"title": "Supprimer plusieurs lignes dans Excel avec Aspose.Cells .NET: Un guide complet pour la manipulation des données"
 "url": "/fr/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a proteger sus libros de Excel bloqueando o desbloqueando celdas con Aspose.Cells para Java. Esta guía explica cómo crear, modificar y proteger hojas de cálculo fácilmente."
-"title": "Desbloquear y bloquear celdas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Desbloquear y bloquear celdas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

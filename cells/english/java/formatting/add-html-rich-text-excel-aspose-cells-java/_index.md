@@ -1,5 +1,5 @@
 ---
-title: "How to Add HTML-Rich Text in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Add HTML-Rich Text in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to enhance your Excel spreadsheets with HTML-rich text using Aspose.Cells for Java. This guide provides step-by-step instructions, practical applications, and performance tips."
 date: "2025-04-08"
 weight: 1

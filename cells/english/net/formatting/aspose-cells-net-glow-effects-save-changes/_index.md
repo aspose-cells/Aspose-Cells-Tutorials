@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Glow Effects with Aspose.Cells .NET&#58; Step-by-Step Guide to Formatting and Saving Changes"
+title: "Mastering Excel Glow Effects with Aspose.Cells .NET: Step-by-Step Guide to Formatting and Saving Changes"
 description: "Learn how to enhance your Excel files by applying glow effects using Aspose.Cells for .NET. This guide covers loading workbooks, modifying shapes, and saving changes."
 date: "2025-04-05"
 weight: 1

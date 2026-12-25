@@ -1,5 +1,5 @@
 ---
-title: "How to Implement Custom Functions in Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Implement Custom Functions in Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to create and implement custom functions in Excel using Aspose.Cells for .NET. Enhance your spreadsheets with tailored calculations."
 date: "2025-04-05"
 weight: 1

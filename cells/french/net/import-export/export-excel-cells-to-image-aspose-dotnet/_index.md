@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment exporter des cellules spécifiques d'une feuille de calcul Excel vers des images à l'aide d'Aspose.Cells pour .NET, parfait pour les présentations et les applications Web."
-"title": "Exporter des cellules Excel vers une image à l'aide d'Aspose.Cells .NET &#58; un guide étape par étape"
+"title": "Exporter des cellules Excel vers une image à l'aide d'Aspose.Cells .NET: un guide étape par étape"
 "url": "/fr/net/import-export/export-excel-cells-to-image-aspose-dotnet/"
 "weight": 1
 ---

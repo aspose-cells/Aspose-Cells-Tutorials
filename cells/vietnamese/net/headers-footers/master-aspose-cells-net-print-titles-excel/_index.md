@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells cho .NET để tự động thiết lập tiêu đề in trong Excel, đảm bảo tiêu đề luôn hiển thị trên mọi trang in."
-"title": "Master Aspose.Cells .NET&#58; Tự động in tiêu đề trong sổ làm việc Excel"
+"title": "Master Aspose.Cells .NET: Tự động in tiêu đề trong sổ làm việc Excel"
 "url": "/vi/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

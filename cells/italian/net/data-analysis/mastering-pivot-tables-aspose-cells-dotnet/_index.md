@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara a gestire le tabelle pivot di Excel utilizzando Aspose.Cells per .NET. Migliora le tue competenze di analisi dei dati automatizzando i report e configurando le proprietà delle tabelle pivot."
-"title": "Padroneggiare le tabelle pivot in .NET con Aspose.Cells&#58; una guida completa"
+"title": "Padroneggiare le tabelle pivot in .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

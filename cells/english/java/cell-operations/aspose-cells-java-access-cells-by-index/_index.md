@@ -1,5 +1,5 @@
 ---
-title: "Access Excel Cells by Index in Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Access Excel Cells by Index in Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to access and manipulate Excel cells programmatically using Aspose.Cells for Java. Perfect for automating reports and integrating data seamlessly."
 date: "2025-04-07"
 weight: 1

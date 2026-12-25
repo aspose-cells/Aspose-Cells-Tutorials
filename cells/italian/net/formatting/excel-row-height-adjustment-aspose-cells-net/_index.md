@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come regolare dinamicamente l'altezza delle righe nei file Excel utilizzando Aspose.Cells per .NET, migliorando la presentazione e la leggibilità dei dati."
-"title": "Regolare l'altezza delle righe di Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Regolare l'altezza delle righe di Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/formatting/excel-row-height-adjustment-aspose-cells-net/"
 "weight": 1
 ---

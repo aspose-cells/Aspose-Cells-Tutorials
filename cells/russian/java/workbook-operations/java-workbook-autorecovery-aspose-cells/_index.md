@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как управлять автоматическим восстановлением книги Excel в Java с помощью Aspose.Cells. Повысьте безопасность данных и оптимизируйте свой рабочий процесс."
-"title": "Java Workbook AutoRecovery&#58; Управление файлами Excel с помощью Aspose.Cells"
+"title": "Java Workbook AutoRecovery: Управление файлами Excel с помощью Aspose.Cells"
 "url": "/ru/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

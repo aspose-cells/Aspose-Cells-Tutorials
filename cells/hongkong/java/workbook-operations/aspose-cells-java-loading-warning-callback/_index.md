@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 載入帶有警告回呼的 Excel 文件，確保順利處理複雜的工作簿。"
-"title": "Aspose.Cells Java&#58;實作載入 Excel 工作簿的警告回調"
+"title": "Aspose.Cells Java:實作載入 Excel 工作簿的警告回調"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour charger des classeurs Excel, accéder aux tableaux croisés dynamiques et récupérer les informations d'actualisation. Simplifiez vos analyses de données grâce à notre guide étape par étape."
-"title": "Maîtrisez Aspose.Cells pour Java &#58; chargez et accédez efficacement aux tableaux croisés dynamiques dans Excel"
+"title": "Maîtrisez Aspose.Cells pour Java: chargez et accédez efficacement aux tableaux croisés dynamiques dans Excel"
 "url": "/fr/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

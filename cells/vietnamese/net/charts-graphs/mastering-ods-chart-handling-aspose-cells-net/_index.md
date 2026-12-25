@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xử lý hiệu quả biểu đồ ODS bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm việc tải, truy cập và lấy phụ đề biểu đồ trong các ứng dụng .NET của bạn."
-"title": "Xử lý biểu đồ ODS chuyên nghiệp với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xử lý biểu đồ ODS chuyên nghiệp với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

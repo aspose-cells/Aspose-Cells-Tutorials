@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Charts to PDF with Aspose.Cells for .NET&#58; A Complete Guide"
+title: "Convert Excel Charts to PDF with Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to convert Excel charts into high-quality PDFs using Aspose.Cells for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells 在 Java 中管理 Excel 工作簿自動復原。增強資料安全性並簡化您的工作流程。"
-"title": "Java 工作簿自動復原&#58;使用 Aspose.Cells 管理 Excel 文件"
+"title": "Java 工作簿自動復原:使用 Aspose.Cells 管理 Excel 文件"
 "url": "/zh-hant/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

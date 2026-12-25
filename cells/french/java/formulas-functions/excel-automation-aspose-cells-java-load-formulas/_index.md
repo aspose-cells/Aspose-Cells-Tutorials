@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour Java. Ce guide explique comment charger des classeurs et appliquer efficacement des formules partagées."
-"title": "Automatisation Excel en Java &#58; Charger des classeurs et appliquer des formules partagées avec Aspose.Cells"
+"title": "Automatisation Excel en Java: Charger des classeurs et appliquer des formules partagées avec Aspose.Cells"
 "url": "/fr/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

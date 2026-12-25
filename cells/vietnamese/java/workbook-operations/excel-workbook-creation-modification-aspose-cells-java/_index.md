@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo và sửa đổi sổ làm việc Excel hiệu quả bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, tạo sổ làm việc, sửa đổi ô, gán công thức và nhiều hơn nữa."
-"title": "Làm chủ các thao tác trên sổ làm việc Excel với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các thao tác trên sổ làm việc Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/excel-workbook-creation-modification-aspose-cells-java/"
 "weight": 1
 ---

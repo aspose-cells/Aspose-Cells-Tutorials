@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du sammanfogar celler i Excel med Aspose.Cells för .NET. Den här guiden behandlar installation, implementering och bästa praxis för effektiv datapresentation."
-"title": "Hur man sammanfogar Excel-celler med Aspose.Cells .NET&#50; Utvecklarguide"
+"title": "Hur man sammanfogar Excel-celler med Aspose.Cells .NET: Utvecklarguide"
 "url": "/sv/net/cell-operations/excel-cell-merging-aspose-cells-net-guide/"
 "weight": 1
 ---

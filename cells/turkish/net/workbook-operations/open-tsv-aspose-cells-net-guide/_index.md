@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak TSV dosyalarını nasıl etkin bir şekilde açıp yöneteceğinizi öğrenin ve projelerinize sorunsuz veri entegrasyonunu garantileyin."
-"title": ".NET'te TSV Dosyaları Aspose.Cells&#58;le Nasıl Açılır Adım Adım Kılavuzu"
+"title": ".NET'te TSV Dosyaları Aspose.Cells:le Nasıl Açılır Adım Adım Kılavuzu"
 "url": "/tr/net/workbook-operations/open-tsv-aspose-cells-net-guide/"
 "weight": 1
 ---

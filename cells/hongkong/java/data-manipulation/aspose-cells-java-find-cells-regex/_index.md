@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中尋找具有正規表示式模式的儲存格。透過本綜合指南提升您的資料處理技能。"
-"title": "掌握 Aspose.Cells Java&#58;在 Excel 中使用正規表示式尋找儲存格"
+"title": "掌握 Aspose.Cells Java:在 Excel 中使用正規表示式尋找儲存格"
 "url": "/zh-hant/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

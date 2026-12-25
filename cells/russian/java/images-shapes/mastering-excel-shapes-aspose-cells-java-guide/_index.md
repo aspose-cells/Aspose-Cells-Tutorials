@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как манипулировать сложными фигурами Excel с помощью Aspose.Cells для Java. Совершенствуйте свои навыки в автоматизации отчетов и улучшении визуализаций."
-"title": "Освоение фигур Excel в Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освоение фигур Excel в Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/images-shapes/mastering-excel-shapes-aspose-cells-java-guide/"
 "weight": 1
 ---

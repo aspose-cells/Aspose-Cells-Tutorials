@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java का उपयोग करके बिल्ट-इन स्टाइल लागू करने पर इस गाइड के साथ अपनी एक्सेल रिपोर्ट की विज़ुअल अपील को बेहतर बनाएँ। स्प्रेडशीट प्रेजेंटेशन को बेहतर बनाने की चाहत रखने वाले डेवलपर्स के लिए यह बिल्कुल सही है।"
-"title": "Aspose.Cells for Java में अंतर्निहित शैलियों को मास्टर करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Cells for Java में अंतर्निहित शैलियों को मास्टर करें: एक व्यापक गाइड"
 "url": "/hi/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

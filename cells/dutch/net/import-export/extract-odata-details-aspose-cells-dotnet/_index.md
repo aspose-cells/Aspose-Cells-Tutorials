@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u OData-gegevens kunt extraheren met Aspose.Cells voor .NET met behulp van C#. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u OData-details kunt extraheren met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u OData-details kunt extraheren met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/import-export/extract-odata-details-aspose-cells-dotnet/"
 "weight": 1
 ---

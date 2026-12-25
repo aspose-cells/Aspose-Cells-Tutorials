@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ładować pliki HTML do skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET, zapewniając precyzję i dokładność danych podczas konwersji."
-"title": "Jak załadować kod HTML do programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Przewodnik po precyzji"
+"title": "Jak załadować kod HTML do programu Excel za pomocą Aspose.Cells dla platformy .NET: Przewodnik po precyzji"
 "url": "/pl/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/"
 "weight": 1
 ---

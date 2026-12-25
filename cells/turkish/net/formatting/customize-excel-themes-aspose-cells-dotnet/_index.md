@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel dosyalarınızı özel temalarla nasıl geliştireceğinizi öğrenin. Bu kılavuz kurulum, tema özelleştirme ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel Temalarını Özelleştirin Programcılar İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel Temalarını Özelleştirin Programcılar İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

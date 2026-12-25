@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan penggabungan data di Excel menggunakan Aspose.Cells untuk Java, lengkap dengan pemberitahuan waktu nyata dan integrasi Smart Marker."
-"title": "Gabungkan Data di Excel dengan Notifikasi Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Gabungkan Data di Excel dengan Notifikasi Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

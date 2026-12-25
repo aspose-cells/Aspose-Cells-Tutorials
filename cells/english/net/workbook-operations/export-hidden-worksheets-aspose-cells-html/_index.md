@@ -1,5 +1,5 @@
 ---
-title: "Export Hidden Worksheets to HTML Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Export Hidden Worksheets to HTML Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to export hidden worksheets from Excel files to HTML using Aspose.Cells for .NET. Ensure complete data visibility with this detailed guide."
 date: "2025-04-05"
 weight: 1

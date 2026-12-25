@@ -1,5 +1,5 @@
 ---
-title: "Copy Excel Worksheets Between Workbooks Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Copy Excel Worksheets Between Workbooks Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently copy worksheets between Excel workbooks using Aspose.Cells for .NET. Streamline your data management with this detailed tutorial."
 date: "2025-04-06"
 weight: 1

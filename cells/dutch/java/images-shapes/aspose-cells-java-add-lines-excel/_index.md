@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u lijnen toevoegt en aanpast in Excel-sheets met Aspose.Cells voor Java. Verbeter uw rapporten met professionele lijnstijlen en sla gewijzigde bestanden efficiënt op."
-"title": "Regels toevoegen in Excel met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Regels toevoegen in Excel met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/aspose-cells-java-add-lines-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何透過使用 Aspose.Cells for .NET 新增 VBA 模組來自動執行 Excel 任務。透過這份綜合指南提高生產力並簡化工作流程。"
-"title": "Excel 自動化&#58;使用 Aspose.Cells for .NET 將 VBA 模組新增至 Excel 工作簿"
+"title": "Excel 自動化:使用 Aspose.Cells for .NET 將 VBA 模組新增至 Excel 工作簿"
 "url": "/zh-hant/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

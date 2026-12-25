@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 범위 내 수식 설정을 자동화하는 방법을 알아보세요. C#을 사용하여 Excel 워크플로를 효율적으로 간소화하세요."
-"title": "Aspose.Cells .NET을 사용하여 Excel 작업 자동화&#58; 범위에 수식 설정"
+"title": "Aspose.Cells .NET을 사용하여 Excel 작업 자동화: 범위에 수식 설정"
 "url": "/ko/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

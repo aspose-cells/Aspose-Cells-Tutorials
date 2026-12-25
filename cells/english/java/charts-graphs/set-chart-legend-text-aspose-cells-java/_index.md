@@ -1,5 +1,5 @@
 ---
-title: "How to Set Chart Legend Text in Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "How to Set Chart Legend Text in Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to customize chart legends using Aspose.Cells for Java. This guide covers setting legend text, integrating the library, and optimizing your data visualizations."
 date: "2025-04-08"
 weight: 1

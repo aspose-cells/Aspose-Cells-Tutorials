@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Opanuj konfigurację i weryfikację licencji Aspose.Cells Java dzięki naszemu kompleksowemu przewodnikowi. Zapewnij sobie pełny dostęp do zaawansowanych funkcji bez wysiłku."
-"title": "Aspose.Cells Java License Setup and Verification&#58; Kompletny przewodnik"
+"title": "Aspose.Cells Java License Setup and Verification: Kompletny przewodnik"
 "url": "/pl/java/getting-started/aspose-cells-java-license-setup-guide/"
 "weight": 1
 ---

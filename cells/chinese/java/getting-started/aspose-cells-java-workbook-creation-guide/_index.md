@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells 在 Java 中自动创建和格式化 Excel 工作簿。本指南涵盖设置、工作簿操作和单元格格式化技术。"
-"title": "Aspose.Cells for Java&#58; 如何高效创建和格式化 Excel 工作簿"
+"title": "Aspose.Cells for Java: 如何高效创建和格式化 Excel 工作簿"
 "url": "/zh/java/getting-started/aspose-cells-java-workbook-creation-guide/"
 "weight": 1
 ---

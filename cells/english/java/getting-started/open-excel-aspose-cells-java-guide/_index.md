@@ -1,5 +1,5 @@
 ---
-title: "How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to seamlessly open and manipulate Excel files in your Java applications using Aspose.Cells. This comprehensive guide covers setup, implementation, and practical applications."
 date: "2025-04-07"
 weight: 1

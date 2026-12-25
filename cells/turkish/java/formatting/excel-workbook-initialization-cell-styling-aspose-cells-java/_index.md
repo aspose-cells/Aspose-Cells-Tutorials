@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile Excel çalışma kitaplarını başlatma ve biçimlendirme konusunda uzmanlaşın. Bu kılavuz çalışma kitabı kurulumunu, hücre değişikliğini ve biçimlendirme tekniklerini kapsar."
-"title": "Excel Çalışma Kitabı Başlatma ve Aspose.Cells Java&#58;yı Kullanarak Hücre Stili Oluşturma Kapsamlı Bir Kılavuz"
+"title": "Excel Çalışma Kitabı Başlatma ve Aspose.Cells Java:yı Kullanarak Hücre Stili Oluşturma Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

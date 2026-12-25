@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt querytabelresultaten uit Excel-bestanden kunt ophalen met Aspose.Cells voor .NET met behulp van deze uitgebreide handleiding."
-"title": "Hoe u querytabelresultaten ophaalt met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u querytabelresultaten ophaalt met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-structured-references/retrieve-query-table-results-aspose-cells-net/"
 "weight": 1
 ---

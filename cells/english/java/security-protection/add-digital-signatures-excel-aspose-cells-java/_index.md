@@ -1,5 +1,5 @@
 ---
-title: "Add Digital Signatures to Excel Files Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Add Digital Signatures to Excel Files Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to add digital signatures to Excel files using Aspose.Cells for Java. This guide covers setup, loading workbooks, and creating secure digital signatures."
 date: "2025-04-09"
 weight: 1

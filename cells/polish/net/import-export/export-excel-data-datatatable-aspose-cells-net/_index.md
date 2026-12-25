@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak eksportować dane z programu Excel do DataTable przy użyciu Aspose.Cells dla .NET. Ten przewodnik zawiera instrukcje krok po kroku i najlepsze praktyki."
-"title": "Eksportuj dane z Excela do DataTable za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Eksportuj dane z Excela do DataTable za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/import-export/export-excel-data-datatatable-aspose-cells-net/"
 "weight": 1
 ---

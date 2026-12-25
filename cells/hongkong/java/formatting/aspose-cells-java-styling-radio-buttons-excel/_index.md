@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 設定 Excel 工作表樣式並新增互動式單選按鈕。非常適合創建動態、用戶友好的電子表格。"
-"title": "掌握 Aspose.Cells Java&#58;設定 Excel 工作表樣式並新增單選按鈕"
+"title": "掌握 Aspose.Cells Java:設定 Excel 工作表樣式並新增單選按鈕"
 "url": "/zh-hant/java/formatting/aspose-cells-java-styling-radio-buttons-excel/"
 "weight": 1
 ---

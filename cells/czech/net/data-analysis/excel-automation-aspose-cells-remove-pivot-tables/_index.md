@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat odstraňování kontingenčních tabulek v Excelu pomocí Aspose.Cells pro .NET. Zjednodušte analýzu dat a zvyšte svou produktivitu."
-"title": "Automatizace Excelu s Aspose.Cells&#58; Efektivní odstranění kontingenčních tabulek v .NET"
+"title": "Automatizace Excelu s Aspose.Cells: Efektivní odstranění kontingenčních tabulek v .NET"
 "url": "/cs/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

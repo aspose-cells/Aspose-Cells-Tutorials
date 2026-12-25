@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使用して、組み込みの数値書式を適用する方法を学びます。このガイドでは、Excel ファイルで C# を使用して日付、パーセンテージ、通貨の書式設定を行い、正確なデータ表示を実現します。"
-"title": "Aspose.Cells for .NET の組み込み数値書式をマスターする&#58; C# による Excel 書式設定の包括的ガイド"
+"title": "Aspose.Cells for .NET の組み込み数値書式をマスターする: C# による Excel 書式設定の包括的ガイド"
 "url": "/ja/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

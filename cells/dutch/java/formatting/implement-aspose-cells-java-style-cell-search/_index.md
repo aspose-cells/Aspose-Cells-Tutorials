@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u stijlgebaseerde celzoekopdrachten in Excel kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, het zoeken op stijl en het programmatisch aanpassen van cellen."
-"title": "Implementeer Aspose.Cells voor Java&#58; leer op stijl gebaseerde celzoekopdrachten in Excel"
+"title": "Implementeer Aspose.Cells voor Java: leer op stijl gebaseerde celzoekopdrachten in Excel"
 "url": "/nl/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

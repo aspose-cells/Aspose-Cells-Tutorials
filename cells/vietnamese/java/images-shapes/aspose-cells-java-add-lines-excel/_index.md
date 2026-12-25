@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách thêm và tùy chỉnh các dòng trong bảng tính Excel bằng Aspose.Cells for Java. Cải thiện báo cáo của bạn bằng các kiểu dòng chuyên nghiệp và lưu các tệp đã sửa đổi một cách hiệu quả."
-"title": "Thêm dòng trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Thêm dòng trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-shapes/aspose-cells-java-add-lines-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak tworzyć bezpieczne i wydajne obiekty danych hermetyzowanych w języku Java, używając Aspose.Cells do zaawansowanej obróbki plików Excela."
-"title": "Implementacja obiektów danych enkapsulowanych w Javie za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Implementacja obiektów danych enkapsulowanych w Javie za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/integration-interoperability/java-encapsulation-aspose-cells-guide/"
 "weight": 1
 ---

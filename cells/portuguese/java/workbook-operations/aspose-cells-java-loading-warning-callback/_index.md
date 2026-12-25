@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a usar o Aspose.Cells para Java para carregar arquivos do Excel com um retorno de chamada de aviso, garantindo o processamento tranquilo de pastas de trabalho complexas."
-"title": "Aspose.Cells Java&#58; Implementa retorno de chamada de aviso para carregamento de pastas de trabalho do Excel"
+"title": "Aspose.Cells Java: Implementa retorno de chamada de aviso para carregamento de pastas de trabalho do Excel"
 "url": "/pt/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 암호화된 Excel 파일을 안전하게 여는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 성능 향상 팁을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 암호화된 Excel 파일을 여는 방법&#58; 보안 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 암호화된 Excel 파일을 여는 방법: 보안 가이드"
 "url": "/ko/net/security-protection/open-encrypted-excel-files-aspose-cells-net/"
 "weight": 1
 ---

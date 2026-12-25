@@ -1,5 +1,5 @@
 ---
-title: "Master Data Presentation&#58; Styling and Copying Ranges in Aspose.Cells Java"
+title: "Master Data Presentation: Styling and Copying Ranges in Aspose.Cells Java"
 description: "Learn how to style and copy ranges using Aspose.Cells Java for enhanced Excel data presentation. Perfect for financial reports and scientific datasets."
 date: "2025-04-08"
 weight: 1

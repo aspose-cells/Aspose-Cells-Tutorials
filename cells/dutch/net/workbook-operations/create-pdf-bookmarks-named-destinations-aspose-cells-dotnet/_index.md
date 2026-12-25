@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-rapporten kunt verbeteren door PDF-bladwijzers met benoemde bestemmingen toe te voegen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, configuratie en praktische codevoorbeelden."
-"title": "PDF-bladwijzers maken met benoemde bestemmingen met behulp van Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "PDF-bladwijzers maken met benoemde bestemmingen met behulp van Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/create-pdf-bookmarks-named-destinations-aspose-cells-dotnet/"
 "weight": 1
 ---

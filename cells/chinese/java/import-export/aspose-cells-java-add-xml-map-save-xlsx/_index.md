@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells Java 将 XML 映射添加到 Excel 工作簿并将其保存为 XLSX 文件。本指南内容全面，涵盖设置、实施和最佳实践。"
-"title": "Aspose.Cells Java&#58; 如何添加 XML 映射并另存为 XLSX（2023 指南）"
+"title": "Aspose.Cells Java: 如何添加 XML 映射并另存为 XLSX（2023 指南）"
 "url": "/zh/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

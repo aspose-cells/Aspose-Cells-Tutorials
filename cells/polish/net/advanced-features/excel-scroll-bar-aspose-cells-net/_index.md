@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zarządzać widocznością paska przewijania w plikach programu Excel przy użyciu Aspose.Cells dla platformy .NET. Ulepsz wrażenia użytkownika i zoptymalizuj wydajność dzięki naszemu przewodnikowi krok po kroku."
-"title": "Kontroluj paski przewijania w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik dla programistów"
+"title": "Kontroluj paski przewijania w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/advanced-features/excel-scroll-bar-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 직접 계산을 효율적으로 수행하는 방법을 알아보세요. 수식 처리를 자동화하고 데이터 관리를 개선하세요."
-"title": "Aspose.Cells for .NET을 사용한 Excel의 직접 계산 공식&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용한 Excel의 직접 계산 공식: 종합 가이드"
 "url": "/ko/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

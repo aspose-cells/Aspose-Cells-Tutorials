@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使用して、Excel レポートにグラデーションの塗りつぶしを適用し、セルを結合してデータ表示を効率化する方法を学びます。ステップバイステップのガイドです。"
-"title": "Excel のカスタマイズ&#58; Aspose.Cells for .NET を使用してグラデーションの塗りつぶしとセルの結合を行う方法"
+"title": "Excel のカスタマイズ: Aspose.Cells for .NET を使用してグラデーションの塗りつぶしとセルの結合を行う方法"
 "url": "/ja/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

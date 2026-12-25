@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak zabezpieczyć pliki Excela za pomocą ochrony hasłem i szyfrowania przy użyciu Aspose.Cells for Java. Chroń poufne dane bez wysiłku."
-"title": "Szyfrowanie i ochrona skoroszytu programu Excel przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Szyfrowanie i ochrona skoroszytu programu Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/security-protection/excel-workbook-encryption-aspose-cells-java/"
 "weight": 1
 ---

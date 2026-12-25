@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a combinar varios archivos de Excel en uno solo y a renombrar hojas secuencialmente con Aspose.Cells para .NET. Mejore la productividad y agilice los flujos de trabajo con esta guía completa."
-"title": "Cómo fusionar y renombrar hojas de Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo fusionar y renombrar hojas de Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जानें कि Aspose.Cells for Java का उपयोग करके विरासत SXC फ़ाइलों को कैसे सहजता से लोड और मैनिपुलेट किया जाए। यह गाइड सेटअप से लेकर वर्कशीट और सेल तक पहुँचने तक सब कुछ बताती है।"
-"title": "Java में Aspose.Cells के साथ SXC फ़ाइलों को कैसे लोड और एक्सेस करें&#58; एक व्यापक गाइड"
+"title": "Java में Aspose.Cells के साथ SXC फ़ाइलों को कैसे लोड और एक्सेस करें: एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/aspose-cells-java-load-access-sxc-files/"
 "weight": 1
 ---

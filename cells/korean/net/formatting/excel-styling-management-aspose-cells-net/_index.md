@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 스타일을 만들고 적용하는 방법을 알아보세요. 초보자와 고급 사용자 모두를 위해 설계된 이 상세 가이드를 통해 파일 디렉터리를 효율적으로 관리하세요."
-"title": "Aspose.Cells for .NET을 활용한 Excel 스타일링 및 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 스타일링 및 관리 마스터하기: 종합 가이드"
 "url": "/ko/net/formatting/excel-styling-management-aspose-cells-net/"
 "weight": 1
 ---

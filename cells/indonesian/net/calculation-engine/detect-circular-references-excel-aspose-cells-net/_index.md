@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mendeteksi referensi melingkar dalam file Excel dengan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Mendeteksi Referensi Sirkular di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Mendeteksi Referensi Sirkular di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/calculation-engine/detect-circular-references-excel-aspose-cells-net/"
 "weight": 1
 ---

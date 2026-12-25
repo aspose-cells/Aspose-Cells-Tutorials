@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地管理 Excel 工作簿和工作表。本教學涵蓋工作簿實例化、儲存格合併、文字換行等。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握工作簿作業工作表管理綜合指南"
+"title": "使用 Aspose.Cells for .NET: 掌握工作簿作業工作表管理綜合指南"
 "url": "/zh-hant/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

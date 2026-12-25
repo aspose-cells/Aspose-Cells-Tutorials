@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 Aspose.Cells for .NET 在資料透視表中建立互動式切片器，增強資料分析和決策能力。"
-"title": "使用 Aspose.Cells for .NET 在資料透視表中建立切片器&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在資料透視表中建立切片器:綜合指南"
 "url": "/zh-hant/net/data-analysis/create-slicers-pivottable-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách thay đổi mục tiêu siêu liên kết trong các tệp Excel được xuất dưới dạng HTML bằng Aspose.Cells cho Java. Nâng cao SEO và trải nghiệm người dùng."
-"title": "Thay đổi mục tiêu liên kết HTML bằng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Thay đổi mục tiêu liên kết HTML bằng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

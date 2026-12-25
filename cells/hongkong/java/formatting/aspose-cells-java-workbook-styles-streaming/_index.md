@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 建立自訂工作簿樣式並使用 LightCellsDataProvider 高效傳輸大型資料集。立即增強您的 Excel 文件處理技能。"
-"title": "掌握 Aspose.Cells Java&#58; Excel 中的工作簿樣式和高效資料流"
+"title": "掌握 Aspose.Cells Java: Excel 中的工作簿樣式和高效資料流"
 "url": "/zh-hant/java/formatting/aspose-cells-java-workbook-styles-streaming/"
 "weight": 1
 ---

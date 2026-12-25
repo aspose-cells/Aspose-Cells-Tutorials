@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 偵測 Excel 檔案中的循環參考。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Cells for .NET&#58; 偵測 Excel 中的循環引用綜合指南"
+"title": "使用 Aspose.Cells for .NET: 偵測 Excel 中的循環引用綜合指南"
 "url": "/zh-hant/net/calculation-engine/detect-circular-references-excel-aspose-cells-net/"
 "weight": 1
 ---

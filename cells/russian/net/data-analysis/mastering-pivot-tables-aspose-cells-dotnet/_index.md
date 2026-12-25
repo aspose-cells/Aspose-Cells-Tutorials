@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь управлять сводными таблицами Excel с помощью Aspose.Cells для .NET. Улучшите свои навыки анализа данных, автоматизируя отчеты и настраивая свойства сводных таблиц."
-"title": "Освоение сводных таблиц в .NET с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Освоение сводных таблиц в .NET с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

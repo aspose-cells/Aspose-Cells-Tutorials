@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно устанавливать общие формулы для нескольких строк с помощью Aspose.Cells для .NET. Повысьте производительность и удобство обслуживания ваших операций Excel."
-"title": "Оптимизируйте операции Excel в .NET с помощью Aspose.Cells&#58; Освоение общих формул"
+"title": "Оптимизируйте операции Excel в .NET с помощью Aspose.Cells: Освоение общих формул"
 "url": "/ru/net/performance-optimization/optimize-aspose-cells-net-shared-formulas/"
 "weight": 1
 ---

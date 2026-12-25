@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 Aspose.Cells for .NET 在 Excel 中套用動態條件格式。使用色彩標度、圖示集和十大規則增強資料呈現和分析。"
-"title": "使用 Aspose.Cells .NET&#58; 掌握 Excel 中的條件格式綜合指南"
+"title": "使用 Aspose.Cells .NET: 掌握 Excel 中的條件格式綜合指南"
 "url": "/zh-hant/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

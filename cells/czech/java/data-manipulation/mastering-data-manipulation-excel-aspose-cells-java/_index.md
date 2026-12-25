@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak efektivně manipulovat s daty v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá přidáváním řetězců, čísel, dat a dalších prvků."
-"title": "Zvládnutí manipulace s daty v Excelu s Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Zvládnutí manipulace s daty v Excelu s Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/data-manipulation/mastering-data-manipulation-excel-aspose-cells-java/"
 "weight": 1
 ---

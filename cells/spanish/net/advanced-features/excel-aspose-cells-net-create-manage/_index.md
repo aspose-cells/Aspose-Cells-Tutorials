@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear, administrar y automatizar libros de Excel con Aspose.Cells para .NET. Ideal para usuarios avanzados que necesitan un manejo eficiente de datos."
-"title": "Domine Aspose.Cells para .NET&#58; gestión avanzada de libros de trabajo y celdas de Excel"
+"title": "Domine Aspose.Cells para .NET: gestión avanzada de libros de trabajo y celdas de Excel"
 "url": "/es/net/advanced-features/excel-aspose-cells-net-create-manage/"
 "weight": 1
 ---

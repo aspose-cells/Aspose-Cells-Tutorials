@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak ODS dosyalarını nasıl kolayca oluşturacağınızı ve kaydedeceğinizi öğrenin. Bu kılavuz, kurulumdan şema seçenekleriyle kaydetmeye kadar her şeyi kapsar."
-"title": "Java için Aspose.Cells Kullanarak ODS Dosyaları Oluşturun ve Kaydedin&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Java için Aspose.Cells Kullanarak ODS Dosyaları Oluşturun ve Kaydedin: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/java/workbook-operations/create-save-ods-files-aspose-cells-java/"
 "weight": 1
 ---

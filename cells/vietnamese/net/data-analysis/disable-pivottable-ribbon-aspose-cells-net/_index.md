@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tắt ribbon bảng trục trong Excel bằng Aspose.Cells cho .NET, tăng cường bảo mật dữ liệu và tính đơn giản của giao diện người dùng."
-"title": "Vô hiệu hóa PivotTable Ribbon trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Vô hiệu hóa PivotTable Ribbon trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u aangepaste objecten efficiënt kunt importeren in samengevoegde cellen in Excel met Aspose.Cells voor Java. Leer hoe u gegevens verwerkt met deze uitgebreide handleiding."
-"title": "Aangepaste objecten importeren in samengevoegde Excel-cellen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Aangepaste objecten importeren in samengevoegde Excel-cellen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

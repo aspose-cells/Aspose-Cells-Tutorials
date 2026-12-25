@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "掌握使用 Aspose.Cells .NET 進行 Excel 圖表最佳化，以調整資料標籤大小、改善工作簿管理並增強簡報。"
-"title": "使用 Aspose.Cells .NET 優化 Excel 圖表&#58;完整指南"
+"title": "使用 Aspose.Cells .NET 優化 Excel 圖表:完整指南"
 "url": "/zh-hant/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

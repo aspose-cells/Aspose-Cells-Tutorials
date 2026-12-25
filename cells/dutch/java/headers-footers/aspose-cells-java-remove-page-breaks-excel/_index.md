@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u efficiënt pagina-einden uit Excel-bestanden verwijdert met Aspose.Cells voor Java. Deze handleiding behandelt het verwijderen van horizontale en verticale pagina-einden, de installatie ervan en praktische toepassingen."
-"title": "Pagina-einden verwijderen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Pagina-einden verwijderen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers/aspose-cells-java-remove-page-breaks-excel/"
 "weight": 1
 ---

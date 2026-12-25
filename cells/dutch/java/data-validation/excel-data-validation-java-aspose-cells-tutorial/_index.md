@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u gegevensvalidatie in Excel kunt automatiseren met Aspose.Cells en Java. Deze handleiding behandelt het maken van werkmappen, het instellen van gegevensvalidatie en best practices voor het waarborgen van gegevensintegriteit."
-"title": "Leer Excel-gegevensvalidatie in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Leer Excel-gegevensvalidatie in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/data-validation/excel-data-validation-java-aspose-cells-tutorial/"
 "weight": 1
 ---

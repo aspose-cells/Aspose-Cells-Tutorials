@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come implementare la convalida delle date in Excel utilizzando .NET e Aspose.Cells per garantire l'integrità dei dati. Segui questa guida passo passo."
-"title": "Come implementare la convalida della data in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Come implementare la convalida della data in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/data-validation/implement-date-validation-net-aspose-cells/"
 "weight": 1
 ---

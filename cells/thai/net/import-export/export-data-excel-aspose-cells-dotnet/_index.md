@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการส่งออกข้อมูลจากไฟล์ Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "ส่งออกข้อมูลจาก Excel โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ส่งออกข้อมูลจาก Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/import-export/export-data-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

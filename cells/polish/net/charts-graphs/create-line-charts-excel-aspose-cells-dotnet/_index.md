@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć dynamiczne wykresy liniowe w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, wypełnianie danych, dostosowywanie wykresu i zapisywanie swojej pracy."
-"title": "Tworzenie dynamicznych wykresów liniowych w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie dynamicznych wykresów liniowych w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

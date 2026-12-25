@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Convalida dei dati master in Excel con Aspose.Cells per .NET. Impara ad automatizzare le convalide, configurare regole e garantire l'integrità dei dati in modo efficiente."
-"title": "Convalida dei dati in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Convalida dei dati in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

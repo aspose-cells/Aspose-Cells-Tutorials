@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup cara menyisipkan baris dan menyimpan buku kerja secara efisien, sangat cocok untuk menyederhanakan pengelolaan data."
-"title": "Otomatiskan Penyisipan & Penyimpanan Excel dengan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Otomatiskan Penyisipan & Penyimpanan Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

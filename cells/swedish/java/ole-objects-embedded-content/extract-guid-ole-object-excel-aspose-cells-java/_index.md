@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-08"
-"description": "Lär dig hur du effektivt extraherar GUID&#58;er från inbäddade PowerPoint-objekt i Excel-filer med hjälp av Aspose.Cells för Java. Följ den här steg-för-steg-guiden för sömlös integration."
+"description": "Lär dig hur du effektivt extraherar GUID:er från inbäddade PowerPoint-objekt i Excel-filer med hjälp av Aspose.Cells för Java. Följ den här steg-för-steg-guiden för sömlös integration."
 "title": "Hur man extraherar GUID från OLE-objekt i Excel med hjälp av Aspose.Cells för Java"
 "url": "/sv/java/ole-objects-embedded-content/extract-guid-ole-object-excel-aspose-cells-java/"
 "weight": 1

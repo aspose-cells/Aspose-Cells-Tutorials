@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET'i kullanarak Excel dosyalarındaki dizili yorumları etkili bir şekilde nasıl okuyacağınızı öğrenin, veri yönetimi ve işbirliği becerilerinizi geliştirin."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel'de Konulu Yorumları Okuyun Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel'de Konulu Yorumları Okuyun Kapsamlı Bir Kılavuz"
 "url": "/tr/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

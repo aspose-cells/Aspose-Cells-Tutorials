@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zautomatyzować konwersję skoroszytów programu Excel do plików PDF za pomocą Aspose.Cells dla platformy .NET, łącznie z tworzeniem skoroszytów i zarządzaniem przerwami."
-"title": "Konwersja Excela do PDF za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Konwersja Excela do PDF za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/excel-to-pdf-aspose-cells-net-guide/"
 "weight": 1
 ---

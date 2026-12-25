@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a integrar Aspose.Cells para .NET en su proyecto para crear vistas previas de impresión de libros y hojas de trabajo, mejorando la calidad de la presentación en sus aplicaciones."
-"title": "Aspose.Cells .NET&#58; Implementa la vista previa de impresión para libros y hojas de cálculo de Excel"
+"title": "Aspose.Cells .NET: Implementa la vista previa de impresión para libros y hojas de cálculo de Excel"
 "url": "/es/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

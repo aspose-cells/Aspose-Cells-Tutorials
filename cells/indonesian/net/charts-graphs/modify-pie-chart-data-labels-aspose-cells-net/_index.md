@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyesuaikan label data diagram pai di Excel dengan Aspose.Cells for .NET. Tingkatkan keterampilan visualisasi data Anda dan tingkatkan kejelasan laporan."
-"title": "Cara Memodifikasi Label Data Diagram Lingkaran di Excel menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memodifikasi Label Data Diagram Lingkaran di Excel menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/modify-pie-chart-data-labels-aspose-cells-net/"
 "weight": 1
 ---

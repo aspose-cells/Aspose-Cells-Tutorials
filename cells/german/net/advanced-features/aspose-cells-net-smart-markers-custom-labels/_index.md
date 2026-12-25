@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET Smart Markers implementieren und Beschriftungen in Excel-Berichten anpassen. Optimieren Sie die Berichterstellung mit dynamischer Datenbindung."
-"title": "Aspose.Cells .NET beherrschen&#58; Implementieren Sie intelligente Markierungen und benutzerdefinierte Beschriftungen für dynamische Excel-Berichte"
+"title": "Aspose.Cells .NET beherrschen: Implementieren Sie intelligente Markierungen und benutzerdefinierte Beschriftungen für dynamische Excel-Berichte"
 "url": "/de/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

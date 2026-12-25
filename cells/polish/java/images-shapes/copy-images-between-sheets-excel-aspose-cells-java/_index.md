@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak bez wysiłku kopiować obrazy między arkuszami w programie Excel za pomocą biblioteki Aspose.Cells, korzystając z tego szczegółowego przewodnika po języku Java."
-"title": "Kopiowanie obrazów między arkuszami w programie Excel przy użyciu Aspose.Cells dla języka Java&#58; Kompleksowy przewodnik"
+"title": "Kopiowanie obrazów między arkuszami w programie Excel przy użyciu Aspose.Cells dla języka Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

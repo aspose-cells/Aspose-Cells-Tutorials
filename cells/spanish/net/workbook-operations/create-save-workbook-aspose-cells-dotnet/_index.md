@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear, personalizar y guardar libros de Excel mediante programación con Aspose.Cells para .NET. Esta guía abarca todo, desde la configuración hasta el guardado del libro."
-"title": "Creación y guardado de libros de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Creación y guardado de libros de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/workbook-operations/create-save-workbook-aspose-cells-dotnet/"
 "weight": 1
 ---

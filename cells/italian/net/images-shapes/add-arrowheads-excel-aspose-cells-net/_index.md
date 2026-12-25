@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come migliorare i tuoi documenti Excel aggiungendo frecce utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione del codice e le applicazioni pratiche."
-"title": "Come aggiungere punte di freccia in Excel con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come aggiungere punte di freccia in Excel con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/images-shapes/add-arrowheads-excel-aspose-cells-net/"
 "weight": 1
 ---

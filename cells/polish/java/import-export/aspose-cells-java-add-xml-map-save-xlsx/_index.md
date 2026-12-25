@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak używać Aspose.Cells Java do dodawania map XML do skoroszytów programu Excel i zapisywania ich jako plików XLSX. Ten kompleksowy przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Aspose.Cells Java&#58; Jak dodawać mapy XML i zapisywać jako XLSX (przewodnik 2023)"
+"title": "Aspose.Cells Java: Jak dodawać mapy XML i zapisywać jako XLSX (przewodnik 2023)"
 "url": "/pl/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat úlohy vyhledávání a nahrazování v Excelu pomocí Aspose.Cells pro .NET a zvýšit tak efektivitu správy dat."
-"title": "Efektivní vyhledávání a nahrazování v Excelu pomocí Aspose.Cells pro .NET&#58; Průvodce pro vývojáře"
+"title": "Efektivní vyhledávání a nahrazování v Excelu pomocí Aspose.Cells pro .NET: Průvodce pro vývojáře"
 "url": "/cs/net/data-manipulation/aspose-cells-net-search-replace-excel-guide/"
 "weight": 1
 ---

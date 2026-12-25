@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kuasai penambahan dan pemformatan komentar dalam file Excel dengan Aspose.Cells untuk .NET. Ikuti panduan lengkap kami untuk menyempurnakan spreadsheet Anda secara terprogram."
-"title": "Cara Menerapkan dan Memformat Komentar Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan dan Memformat Komentar Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à importer facilement une ArrayList dans Excel avec Aspose.Cells pour .NET. Ce guide couvre la configuration, la mise en œuvre et les bonnes pratiques."
-"title": "Importer une liste de tableaux dans Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Importer une liste de tableaux dans Excel à l'aide d'Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/import-export/import-arraylist-to-excel-aspose-cells-net/"
 "weight": 1
 ---

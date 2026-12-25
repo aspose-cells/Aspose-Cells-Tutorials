@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar tarefas do Excel usando o Aspose.Cells para Java. Crie, modifique e salve pastas de trabalho com eficiência, aprimorando seu fluxo de trabalho."
-"title": "Automação do Excel com Aspose.Cells&#58; Criação e Manipulação Instantânea de Pastas de Trabalho em Java"
+"title": "Automação do Excel com Aspose.Cells: Criação e Manipulação Instantânea de Pastas de Trabalho em Java"
 "url": "/pt/java/workbook-operations/excel-automation-aspose-cells-java-instant-workbook-creation/"
 "weight": 1
 ---

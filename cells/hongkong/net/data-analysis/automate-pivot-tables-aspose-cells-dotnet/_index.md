@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動修改 Excel 工作簿中的資料透視表。本指南涵蓋如何有效地載入、配置和儲存變更。"
-"title": "使用 Aspose.Cells for .NET&#58; 在 Excel 中自動化資料透視表綜合指南"
+"title": "使用 Aspose.Cells for .NET: 在 Excel 中自動化資料透視表綜合指南"
 "url": "/zh-hant/net/data-analysis/automate-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

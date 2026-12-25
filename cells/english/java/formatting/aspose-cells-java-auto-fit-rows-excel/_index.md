@@ -1,5 +1,5 @@
 ---
-title: "Auto-Fit Rows in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Auto-Fit Rows in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to use Aspose.Cells for Java to automatically adjust row heights in Excel workbooks, ensuring neat and readable data presentation."
 date: "2025-04-08"
 weight: 1

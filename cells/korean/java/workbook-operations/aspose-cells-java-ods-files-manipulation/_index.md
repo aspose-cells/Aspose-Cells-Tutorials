@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java에서 Aspose.Cells 라이브러리를 사용하여 OpenDocument 스프레드시트(ODS)를 처리하고 조작하는 방법을 알아보세요. 이 가이드에서는 설정, 워크시트 로드, 배경 설정 추출, 이미지 저장 방법을 다룹니다."
-"title": "ODS 파일을 위한 Aspose.Cells Java 마스터하기&#58; 통합 문서 작업에 대한 포괄적인 가이드"
+"title": "ODS 파일을 위한 Aspose.Cells Java 마스터하기: 통합 문서 작업에 대한 포괄적인 가이드"
 "url": "/ko/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

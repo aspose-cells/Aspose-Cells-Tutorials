@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować modyfikacje tabeli przestawnej w skoroszytach programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie, konfigurowanie i zapisywanie zmian w sposób wydajny."
-"title": "Automatyzacja tabel przestawnych w programie Excel przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja tabel przestawnych w programie Excel przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/automate-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

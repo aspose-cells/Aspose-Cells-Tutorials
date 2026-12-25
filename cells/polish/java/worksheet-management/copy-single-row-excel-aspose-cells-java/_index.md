@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie kopiować pojedynczy wiersz w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i optymalizacji."
-"title": "Kopiuj pojedynczy wiersz w programie Excel za pomocą Aspose.Cells dla języka Java&#58; Kompletny przewodnik"
+"title": "Kopiuj pojedynczy wiersz w programie Excel za pomocą Aspose.Cells dla języka Java: Kompletny przewodnik"
 "url": "/pl/java/worksheet-management/copy-single-row-excel-aspose-cells-java/"
 "weight": 1
 ---

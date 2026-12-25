@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Java için Aspose.Cells kullanarak Excel dosyalarında grafikleri hassas bir şekilde nasıl konumlandıracağınızı öğrenin. Bu kılavuz, kurulumu, grafik düzenlemeyi ve değişiklikleri etkili bir şekilde kaydetmeyi kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Grafiklerini Yeniden Konumlandırın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Grafiklerini Yeniden Konumlandırın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

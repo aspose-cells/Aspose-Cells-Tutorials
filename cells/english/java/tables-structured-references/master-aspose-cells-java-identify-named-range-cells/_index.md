@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Identify Cells in a Named Range for Excel Data Manipulation"
+title: "Mastering Aspose.Cells Java: Identify Cells in a Named Range for Excel Data Manipulation"
 description: "Learn how to use Aspose.Cells with Java to identify and manipulate cells within named ranges in Excel spreadsheets efficiently."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do ładowania skoroszytu programu Excel i wydajnego weryfikowania haseł arkusza kalkulacyjnego. Opanuj bezpieczeństwo danych dzięki naszemu przewodnikowi krok po kroku."
-"title": "Aspose.Cells Java&#58; Bezpieczne ładowanie i weryfikacja haseł arkuszy Excela"
+"title": "Aspose.Cells Java: Bezpieczne ładowanie i weryfikacja haseł arkuszy Excela"
 "url": "/pl/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

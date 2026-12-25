@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a convertir libros de Excel a PDF de forma eficiente con Aspose.Cells para Java. Esta guía abarca la configuración, el cálculo de fórmulas y los pasos de conversión."
-"title": "Aspose.Cells Java&#58; Guía completa para convertir libros de Excel a PDF"
+"title": "Aspose.Cells Java: Guía completa para convertir libros de Excel a PDF"
 "url": "/es/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/"
 "weight": 1
 ---

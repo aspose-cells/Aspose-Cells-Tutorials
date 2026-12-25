@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать динамические отчеты Excel с помощью Aspose.Cells для .NET, включающего интеллектуальные маркеры и мощные диаграммы."
-"title": "Мастер динамической отчетности Excel&#58; умные маркеры и диаграммы с Aspose.Cells для .NET"
+"title": "Мастер динамической отчетности Excel: умные маркеры и диаграммы с Aspose.Cells для .NET"
 "url": "/ru/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

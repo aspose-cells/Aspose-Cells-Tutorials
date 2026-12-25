@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách dễ dàng thêm hình ảnh vào tệp Excel theo chương trình với Aspose.Cells cho .NET. Làm theo hướng dẫn toàn diện của chúng tôi có các ví dụ về mã C#."
-"title": "Cách thêm hình ảnh vào Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước dành cho nhà phát triển"
+"title": "Cách thêm hình ảnh vào Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước dành cho nhà phát triển"
 "url": "/vi/net/images-shapes/add-pictures-excel-aspose-cells-net/"
 "weight": 1
 ---

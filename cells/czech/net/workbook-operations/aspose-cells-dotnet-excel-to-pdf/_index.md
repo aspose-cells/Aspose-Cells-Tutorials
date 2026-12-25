@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak pomocí nástroje Aspose.Cells pro .NET efektivně převádět soubory aplikace Excel do formátu PDF. Tato příručka se zabývá instalací, dynamickou manipulací se soubory a tipy na řešení problémů."
-"title": "Aspose.Cells pro .NET&#58; Převod Excelu do PDF v C# - Komplexní průvodce"
+"title": "Aspose.Cells pro .NET: Převod Excelu do PDF v C# - Komplexní průvodce"
 "url": "/cs/net/workbook-operations/aspose-cells-dotnet-excel-to-pdf/"
 "weight": 1
 ---

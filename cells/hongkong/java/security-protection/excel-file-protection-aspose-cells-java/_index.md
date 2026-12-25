@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Java 中的 Aspose.Cells 保護您的 Excel 檔案。本指南涵蓋如何安全地載入、存取、保護和保存工作表。"
-"title": "在 Java 中保護您的 Excel 檔案&#58; Aspose.Cells 工作表保護指南"
+"title": "在 Java 中保護您的 Excel 檔案: Aspose.Cells 工作表保護指南"
 "url": "/zh-hant/java/security-protection/excel-file-protection-aspose-cells-java/"
 "weight": 1
 ---

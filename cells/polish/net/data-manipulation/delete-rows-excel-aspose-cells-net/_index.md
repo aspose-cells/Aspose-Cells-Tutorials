@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie usuwać wiele wierszy z pliku Excel za pomocą Aspose.Cells .NET. Ten przewodnik obejmuje instalację, implementację i najlepsze praktyki."
-"title": "Usuwanie wielu wierszy w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik po manipulacji danymi"
+"title": "Usuwanie wielu wierszy w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik po manipulacji danymi"
 "url": "/pl/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

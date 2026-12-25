@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně provádět přímé výpočty v Excelu s Aspose.Cells pro .NET. Automatizujte zpracování vzorců a vylepšete správu dat."
-"title": "Vzorce pro přímý výpočet v Excelu pomocí Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Vzorce pro přímý výpočet v Excelu pomocí Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

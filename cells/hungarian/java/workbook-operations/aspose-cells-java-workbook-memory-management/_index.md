@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan hozhat létre, menthet és tölthet be Excel-munkafüzeteket közvetlenül a memóriából az Aspose.Cells for Java segítségével. Egyszerűsítse munkafolyamatait egyéni papírméretekkel és PDF-konvertálásokkal."
-"title": "Aspose.Cells Java elsajátítása&#58; Hatékony munkafüzet-kezelés memóriában"
+"title": "Aspose.Cells Java elsajátítása: Hatékony munkafüzet-kezelés memóriában"
 "url": "/hu/java/workbook-operations/aspose-cells-java-workbook-memory-management/"
 "weight": 1
 ---

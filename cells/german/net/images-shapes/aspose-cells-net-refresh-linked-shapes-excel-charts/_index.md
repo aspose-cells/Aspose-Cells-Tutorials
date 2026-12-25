@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie verknüpfte Formen in Excel-Diagrammen mit Aspose.Cells für .NET und C# aktualisieren. Perfektionieren Sie Ihre Fähigkeiten zur dynamischen Datendarstellung."
-"title": "Aspose.Cells .NET&#58; Aktualisieren Sie verknüpfte Formen von Excel-Diagrammen effizient mit C#"
+"title": "Aspose.Cells .NET: Aktualisieren Sie verknüpfte Formen von Excel-Diagrammen effizient mit C#"
 "url": "/de/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

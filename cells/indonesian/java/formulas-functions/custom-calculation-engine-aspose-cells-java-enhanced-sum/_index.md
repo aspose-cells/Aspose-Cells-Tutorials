@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tutorial kode untuk Aspose.Words Java"
-"title": "Perhitungan Kustom di Aspose.Cells Java&#58; Meningkatkan Fungsionalitas SUM"
+"title": "Perhitungan Kustom di Aspose.Cells Java: Meningkatkan Fungsionalitas SUM"
 "url": "/id/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

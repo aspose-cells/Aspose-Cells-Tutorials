@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tạo và thao tác sổ làm việc Excel và PivotTable với Aspose.Cells for Java. Đơn giản hóa các tác vụ phân tích dữ liệu của bạn một cách dễ dàng."
-"title": "Làm chủ Aspose.Cells cho Java&#58; Tạo sổ làm việc Excel & PivotTable hiệu quả"
+"title": "Làm chủ Aspose.Cells cho Java: Tạo sổ làm việc Excel & PivotTable hiệu quả"
 "url": "/vi/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

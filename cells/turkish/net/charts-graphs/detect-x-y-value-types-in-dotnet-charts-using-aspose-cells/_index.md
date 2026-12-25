@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel grafiklerindeki X ve Y değer türlerini nasıl belirleyeceğinizi öğrenin. Bu adım adım kılavuzla veri analizi becerilerinizi geliştirin."
-"title": "Aspose.Cells&#58;i Kullanarak .NET Grafiklerinde X ve Y Değer Türlerini Algılama Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells:i Kullanarak .NET Grafiklerinde X ve Y Değer Türlerini Algılama Kapsamlı Bir Kılavuz"
 "url": "/tr/net/charts-graphs/detect-x-y-value-types-in-dotnet-charts-using-aspose-cells/"
 "weight": 1
 ---

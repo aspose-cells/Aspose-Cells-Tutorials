@@ -1,5 +1,5 @@
 ---
-title: "Print Excel Comments in PDF Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Print Excel Comments in PDF Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to print Excel comments in a PDF with Aspose.Cells for .NET. This guide covers setup, configuration, and conversion processes."
 date: "2025-04-05"
 weight: 1

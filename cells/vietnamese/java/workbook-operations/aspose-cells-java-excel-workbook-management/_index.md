@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Hướng dẫn mã cho Aspose.Words Java"
-"title": "Làm chủ Aspose.Cells Java&#58; Quản lý sổ làm việc Excel"
+"title": "Làm chủ Aspose.Cells Java: Quản lý sổ làm việc Excel"
 "url": "/vi/java/workbook-operations/aspose-cells-java-excel-workbook-management/"
 "weight": 1
 ---

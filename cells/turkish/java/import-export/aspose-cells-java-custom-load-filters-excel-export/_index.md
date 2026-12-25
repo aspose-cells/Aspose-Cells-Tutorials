@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Özel yükleme filtreleri uygulayarak ve sayfaları yüksek kaliteli görüntüler olarak dışa aktararak Aspose.Cells for Java kullanarak Excel iş akışınızı nasıl kolaylaştıracağınızı öğrenin. Büyük veri kümelerini verimli bir şekilde işlemek için idealdir."
-"title": "Aspose.Cells Java&#58; Özel Yükleme Filtrelerini Uygulama ve Excel Sayfalarını Görüntü Olarak Dışa Aktarma"
+"title": "Aspose.Cells Java: Özel Yükleme Filtrelerini Uygulama ve Excel Sayfalarını Görüntü Olarak Dışa Aktarma"
 "url": "/tr/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

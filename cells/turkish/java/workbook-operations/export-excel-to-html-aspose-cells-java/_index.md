@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile Excel dosyalarını HTML olarak nasıl dışa aktaracağınızı, özel seçenekleri ve güçlü belge dönüştürme özelliklerini nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Cells for Java Kullanarak Excel'i HTML'ye Aktarın&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'i HTML'ye Aktarın: Tam Bir Kılavuz"
 "url": "/tr/java/workbook-operations/export-excel-to-html-aspose-cells-java/"
 "weight": 1
 ---

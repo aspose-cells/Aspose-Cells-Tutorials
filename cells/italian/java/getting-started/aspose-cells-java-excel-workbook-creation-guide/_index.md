@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Impara a creare e gestire cartelle di lavoro Excel in Java utilizzando Aspose.Cells. Questa guida tratta la configurazione, la creazione di cartelle di lavoro, gli intervalli denominati e le applicazioni pratiche."
-"title": "Crea e gestisci cartelle di lavoro Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Crea e gestisci cartelle di lavoro Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/getting-started/aspose-cells-java-excel-workbook-creation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 병합된 셀에 사용자 지정 개체를 효율적으로 가져오는 방법을 알아보세요. 이 포괄적인 가이드를 통해 데이터 처리에 대한 기본 지식을 습득하세요."
-"title": "Aspose.Cells for Java를 사용하여 병합된 Excel 셀에 사용자 정의 개체 가져오기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 병합된 Excel 셀에 사용자 정의 개체 가져오기: 종합 가이드"
 "url": "/ko/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

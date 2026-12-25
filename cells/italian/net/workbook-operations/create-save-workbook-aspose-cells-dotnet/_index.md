@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare, personalizzare e salvare cartelle di lavoro di Excel a livello di codice utilizzando Aspose.Cells per .NET. Questa guida copre tutto, dalla configurazione al salvataggio della cartella di lavoro."
-"title": "Creazione e salvataggio di cartelle di lavoro Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Creazione e salvataggio di cartelle di lavoro Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/workbook-operations/create-save-workbook-aspose-cells-dotnet/"
 "weight": 1
 ---

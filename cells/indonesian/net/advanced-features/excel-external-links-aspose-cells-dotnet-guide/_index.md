@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola dan menampilkan tautan eksternal di buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, pemuatan buku kerja, dan pengulangan melalui tautan."
-"title": "Menguasai Tautan Eksternal Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Tautan Eksternal Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

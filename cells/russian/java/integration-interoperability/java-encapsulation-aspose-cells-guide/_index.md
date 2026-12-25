@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как создавать безопасные и эффективные инкапсулированные объекты данных в Java с помощью Aspose.Cells для расширенной обработки файлов Excel."
-"title": "Реализация инкапсулированных объектов данных в Java с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Реализация инкапсулированных объектов данных в Java с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/java/integration-interoperability/java-encapsulation-aspose-cells-guide/"
 "weight": 1
 ---

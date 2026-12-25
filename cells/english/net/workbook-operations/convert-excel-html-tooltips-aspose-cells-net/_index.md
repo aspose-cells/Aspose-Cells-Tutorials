@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to convert Excel files to interactive HTML with tooltips using Aspose.Cells for .NET. Enhance your data sharing experience online."
 date: "2025-04-05"
 weight: 1

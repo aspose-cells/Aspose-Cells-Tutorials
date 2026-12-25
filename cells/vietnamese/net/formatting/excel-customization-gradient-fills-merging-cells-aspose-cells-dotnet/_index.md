@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện báo cáo Excel bằng cách tô màu gradient và sắp xếp hợp lý việc trình bày dữ liệu bằng cách hợp nhất các ô bằng Aspose.Cells cho .NET. Hướng dẫn từng bước."
-"title": "Tùy chỉnh Excel&#58; Cách áp dụng tô màu gradient và hợp nhất các ô bằng Aspose.Cells cho .NET"
+"title": "Tùy chỉnh Excel: Cách áp dụng tô màu gradient và hợp nhất các ô bằng Aspose.Cells cho .NET"
 "url": "/vi/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать Excel с помощью Aspose.Cells для .NET, создавая рабочие книги, добавляя ListBoxes и сохраняя файлы. Идеально подходит для оптимизации задач по обработке данных."
-"title": "Автоматизация Excel&#58; создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET"
+"title": "Автоматизация Excel: создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET"
 "url": "/ru/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

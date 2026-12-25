@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將自訂物件匯入 Excel。簡化資料管理並增強您的應用程式。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中匯入主資料&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中匯入主資料:綜合指南"
 "url": "/zh-hant/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

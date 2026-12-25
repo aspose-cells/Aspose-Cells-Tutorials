@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come proteggere i tuoi fogli di lavoro Excel con Aspose.Cells per Java, garantendo l'integrità dei dati e consentendo al contempo le operazioni necessarie. Inizia con la nostra guida completa."
-"title": "Come proteggere i fogli Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come proteggere i fogli Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/security-protection/secure-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

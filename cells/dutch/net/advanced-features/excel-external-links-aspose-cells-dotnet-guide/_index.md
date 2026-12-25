@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u externe koppelingen in Excel-werkmappen kunt beheren en weergeven met Aspose.Cells voor .NET. Deze handleiding behandelt het instellen, laden van werkmappen en het itereren door koppelingen."
-"title": "Excel-externe links onder de knie krijgen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-externe links onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

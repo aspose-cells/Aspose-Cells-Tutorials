@@ -1,5 +1,5 @@
 ---
-title: "Automate Pivot Tables in Excel using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Automate Pivot Tables in Excel using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to automate pivot table modifications in Excel workbooks with Aspose.Cells for .NET. This guide covers loading, configuring, and saving changes efficiently."
 date: "2025-04-05"
 weight: 1

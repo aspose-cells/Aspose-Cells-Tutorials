@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à définir et récupérer des formats de papier comme A4, A3, A2 et Lettre avec Aspose.Cells pour Java. Ce guide couvre tous les aspects, de la configuration aux configurations avancées."
-"title": "Configuration du format de papier dans Aspose.Cells Java &#58; configurer facilement les en-têtes et les pieds de page"
+"title": "Configuration du format de papier dans Aspose.Cells Java: configurer facilement les en-têtes et les pieds de page"
 "url": "/fr/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

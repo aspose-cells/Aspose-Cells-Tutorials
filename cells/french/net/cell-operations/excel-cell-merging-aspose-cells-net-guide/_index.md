@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à fusionner des cellules dans Excel avec Aspose.Cells pour .NET. Ce guide couvre la configuration, la mise en œuvre et les bonnes pratiques pour une présentation efficace des données."
-"title": "Comment fusionner des cellules Excel avec Aspose.Cells .NET&#58; Guide du développeur"
+"title": "Comment fusionner des cellules Excel avec Aspose.Cells .NET: Guide du développeur"
 "url": "/fr/net/cell-operations/excel-cell-merging-aspose-cells-net-guide/"
 "weight": 1
 ---

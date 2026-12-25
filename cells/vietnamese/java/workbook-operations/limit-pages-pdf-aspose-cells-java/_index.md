@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách giới hạn số trang trong tệp PDF được tạo từ tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này cung cấp hướng dẫn từng bước và ứng dụng thực tế."
-"title": "Cách giới hạn số trang PDF trong Java bằng Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Cách giới hạn số trang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/limit-pages-pdf-aspose-cells-java/"
 "weight": 1
 ---

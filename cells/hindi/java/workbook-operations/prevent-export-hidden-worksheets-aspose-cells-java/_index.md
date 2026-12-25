@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जानें कि निर्यात के दौरान छिपी हुई वर्कशीट को छोड़ने के लिए Aspose.Cells for Java को कैसे कॉन्फ़िगर करें, जिससे स्वच्छ और संक्षिप्त डेटा आउटपुट सुनिश्चित हो।"
-"title": "Aspose.Cells Java में छुपी हुई वर्कशीट को निर्यात करने से कैसे रोकें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Cells Java में छुपी हुई वर्कशीट को निर्यात करने से कैसे रोकें: एक संपूर्ण गाइड"
 "url": "/hi/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java untuk membuat buku kerja, menambahkan lembar kerja, dan menyesuaikan nomor halaman secara efisien."
-"title": "Aspose.Cells Java&#58; Membuat Buku Kerja dan Mengatur Nomor Halaman di Lembar Kerja"
+"title": "Aspose.Cells Java: Membuat Buku Kerja dan Mengatur Nomor Halaman di Lembar Kerja"
 "url": "/id/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

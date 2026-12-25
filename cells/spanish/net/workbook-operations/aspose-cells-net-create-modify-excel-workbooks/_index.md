@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la creación y modificación de libros de Excel con Aspose.Cells .NET. Esta guía abarca la creación de libros, la manipulación de celdas, efectos de texto como superíndices y el guardado eficiente."
-"title": "Tutorial de Aspose.Cells .NET&#58; Cómo crear y modificar libros de Excel fácilmente"
+"title": "Tutorial de Aspose.Cells .NET: Cómo crear y modificar libros de Excel fácilmente"
 "url": "/es/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

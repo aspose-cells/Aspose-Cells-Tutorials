@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Découvrez comment gérer efficacement les formules partagées dans les classeurs Excel à l’aide d’Aspose.Cells pour Java, notamment en affichant les informations de version et en définissant des limites de ligne."
-"title": "Maîtriser Aspose.Cells pour Java &#58; gestion des formules partagées et des informations de version"
+"title": "Maîtriser Aspose.Cells pour Java: gestion des formules partagées et des informations de version"
 "url": "/fr/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

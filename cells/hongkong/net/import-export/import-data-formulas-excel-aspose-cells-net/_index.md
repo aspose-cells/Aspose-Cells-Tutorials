@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將帶有公式的資料有效地匯入 Excel 工作表。本指南涵蓋設定、C# 中的自訂物件和公式整合。"
-"title": "使用 Aspose.Cells .NET&#58; 將帶有公式的資料匯入 Excel綜合指南"
+"title": "使用 Aspose.Cells .NET: 將帶有公式的資料匯入 Excel綜合指南"
 "url": "/zh-hant/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

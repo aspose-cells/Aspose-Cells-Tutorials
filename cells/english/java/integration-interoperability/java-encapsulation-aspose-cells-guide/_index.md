@@ -1,5 +1,5 @@
 ---
-title: "Implementing Encapsulated Data Objects in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Implementing Encapsulated Data Objects in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to create secure and efficient encapsulated data objects in Java using Aspose.Cells for advanced Excel file manipulation."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak implementovat validaci buněk v Excelu pomocí Aspose.Cells v Javě. Tato příručka se zabývá načítáním sešitů, používáním datových pravidel a zajištěním přesnosti."
-"title": "Ověření buněk v Excelu pomocí Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Ověření buněk v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

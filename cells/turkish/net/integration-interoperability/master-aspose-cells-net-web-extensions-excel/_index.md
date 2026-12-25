@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak Excel'de web uzantısı bilgilerine nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Excel uygulamalarınızı güçlü otomasyon özellikleriyle geliştirin."
-"title": "Excel Web Uzantıları için Aspose.Cells .NET'i Ustalaştırın&#58; Kapsamlı Bir Kılavuz"
+"title": "Excel Web Uzantıları için Aspose.Cells .NET'i Ustalaştırın: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 복잡한 Excel 파일을 웹 친화적인 HTML 형식으로 변환하는 방법을 알아보세요. 이 가이드에서는 HtmlSaveOptions를 사용하여 오버레이된 콘텐츠를 숨기고 시각적으로 매력적이고 기능적인 출력을 보장하는 방법을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 파일을 HTML로 변환하는 방법&#58; 오버레이된 콘텐츠 숨기기"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 파일을 HTML로 변환하는 방법: 오버레이된 콘텐츠 숨기기"
 "url": "/ko/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

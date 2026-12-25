@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
-"title": "Excel automatizálás Aspose.Cells-szel&#58; Tartományok létrehozása és egyesítése"
+"title": "Excel automatizálás Aspose.Cells-szel: Tartományok létrehozása és egyesítése"
 "url": "/hu/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

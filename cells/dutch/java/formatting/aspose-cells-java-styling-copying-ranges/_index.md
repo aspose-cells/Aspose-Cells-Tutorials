@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u bereiken kunt stylen en kopiëren met Aspose.Cells Java voor een verbeterde Excel-gegevenspresentatie. Perfect voor financiële rapporten en wetenschappelijke datasets."
-"title": "Master Data Presentation&#58; stijlen en bereiken kopiëren in Aspose.Cells Java"
+"title": "Master Data Presentation: stijlen en bereiken kopiëren in Aspose.Cells Java"
 "url": "/nl/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

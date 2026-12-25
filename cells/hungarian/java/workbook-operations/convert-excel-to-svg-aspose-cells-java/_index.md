@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Ismerd meg, hogyan konvertálhatsz zökkenőmentesen Excel-munkafüzeteket méretezhető SVG-fájlokká ezzel a lépésről lépésre haladó útmutatóval az Aspose.Cells for Java használatáról, amely tökéletes webes alkalmazásokhoz és prezentációkhoz."
-"title": "Excel-táblázatok konvertálása SVG-be Aspose.Cells Java használatával&#58; Átfogó útmutató"
+"title": "Excel-táblázatok konvertálása SVG-be Aspose.Cells Java használatával: Átfogó útmutató"
 "url": "/hu/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

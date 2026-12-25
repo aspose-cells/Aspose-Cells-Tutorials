@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как настраивать метки диаграмм в Excel с помощью Aspose.Cells для .NET. Улучшите свои презентации данных, адаптируя диаграммы к различным культурным контекстам."
-"title": "Настройка меток диаграмм Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Настройка меток диаграмм Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/customize-chart-labels-aspose-cells-dotnet/"
 "weight": 1
 ---

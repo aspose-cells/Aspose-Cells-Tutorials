@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách triển khai xác thực ô Excel với Aspose.Cells trong Java. Hướng dẫn này bao gồm tải sổ làm việc, áp dụng các quy tắc dữ liệu và đảm bảo độ chính xác."
-"title": "Xác thực ô Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Xác thực ô Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

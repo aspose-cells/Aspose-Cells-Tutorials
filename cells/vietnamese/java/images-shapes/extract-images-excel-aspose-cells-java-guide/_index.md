@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách trích xuất hình ảnh từ tệp Excel bằng Aspose.Cells trong Java với hướng dẫn dành cho nhà phát triển chi tiết này. Bao gồm thiết lập, ví dụ về mã và mẹo tối ưu hóa."
-"title": "Cách trích xuất hình ảnh từ Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Cách trích xuất hình ảnh từ Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/java/images-shapes/extract-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

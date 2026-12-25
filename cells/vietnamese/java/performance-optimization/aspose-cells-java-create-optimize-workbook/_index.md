@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo và tối ưu hóa hiệu quả sổ làm việc Excel bằng Aspose.Cells for Java, nâng cao hiệu suất và quản lý tài nguyên trong ứng dụng của bạn."
-"title": "Tối ưu hóa các tệp Excel hiệu quả với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa các tệp Excel hiệu quả với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/performance-optimization/aspose-cells-java-create-optimize-workbook/"
 "weight": 1
 ---

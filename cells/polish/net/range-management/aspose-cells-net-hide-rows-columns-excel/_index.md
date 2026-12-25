@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ukryć wiersze i kolumny w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Jak ukryć wiersze i kolumny w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak ukryć wiersze i kolumny w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/range-management/aspose-cells-net-hide-rows-columns-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chèn hình ảnh theo chương trình vào bảng tính Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập môi trường đến thực thi mã."
-"title": "Cách Thêm Hình Ảnh Vào Excel Sử Dụng Aspose.Cells Java&#58; Hướng Dẫn Toàn Diện"
+"title": "Cách Thêm Hình Ảnh Vào Excel Sử Dụng Aspose.Cells Java: Hướng Dẫn Toàn Diện"
 "url": "/vi/java/images-shapes/add-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

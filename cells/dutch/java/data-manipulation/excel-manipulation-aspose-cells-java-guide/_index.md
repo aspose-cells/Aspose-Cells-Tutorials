@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je vormen in Excel-bestanden efficiënt kunt laden, opslaan en bewerken met Aspose.Cells voor Java. Deze tutorial behandelt alles, van het instellen van je omgeving tot geavanceerd vormbeheer."
-"title": "Excel-manipulatie onder de knie krijgen met Aspose.Cells in Java&#58; vormen laden, opslaan en beheren"
+"title": "Excel-manipulatie onder de knie krijgen met Aspose.Cells in Java: vormen laden, opslaan en beheren"
 "url": "/nl/java/data-manipulation/excel-manipulation-aspose-cells-java-guide/"
 "weight": 1
 ---

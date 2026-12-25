@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 차트를 사용자 지정하는 방법을 알아보세요. 텍스트 줄바꿈을 해제하고, 데이터 레이블의 명확성을 높이고, 데이터 시각화를 간편하게 개선해 보세요."
-"title": "Java로 Excel 차트 사용자 정의하기&#58; 원활한 데이터 시각화를 위한 Aspose.Cells 마스터하기"
+"title": "Java로 Excel 차트 사용자 정의하기: 원활한 데이터 시각화를 위한 Aspose.Cells 마스터하기"
 "url": "/ko/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

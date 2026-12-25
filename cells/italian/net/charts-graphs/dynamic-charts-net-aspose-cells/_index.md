@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare grafici dinamici e visivamente accattivanti in Excel utilizzando Aspose.Cells con questa guida passo passo. Perfetta per sviluppatori e analisti di dati."
-"title": "Creazione di grafici dinamici in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Creazione di grafici dinamici in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/charts-graphs/dynamic-charts-net-aspose-cells/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells Java for ODS Files&#58; A Comprehensive Guide to Workbook Operations"
+title: "Master Aspose.Cells Java for ODS Files: A Comprehensive Guide to Workbook Operations"
 description: "Learn how to use the Aspose.Cells library in Java to process and manipulate OpenDocument Spreadsheets (ODS). This guide covers setup, loading worksheets, extracting background settings, and saving images."
 date: "2025-04-09"
 weight: 1

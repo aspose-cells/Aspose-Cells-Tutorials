@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aprenda a automatizar la creación de libros de Excel, agregar controles ActiveX interactivos y guardarlos con Aspose.Cells para .NET. Ideal para mejorar la productividad en entornos basados en datos."
-"title": "Automatizar libros de Excel con Aspose.Cells para .NET&#58; creación y administración de controles ActiveX"
+"title": "Automatizar libros de Excel con Aspose.Cells para .NET: creación y administración de controles ActiveX"
 "url": "/es/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

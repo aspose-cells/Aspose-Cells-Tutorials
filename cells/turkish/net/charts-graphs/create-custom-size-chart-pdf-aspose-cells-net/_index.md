@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Özel sayfa boyutlarına sahip grafik PDF'leri oluşturmak için Aspose.Cells for .NET'i nasıl kullanacağınızı öğrenin. Belge hazırlama ve raporlamanızı geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells .NET&#58; ile Özel Boyutlu Bir Tablo PDF'i Oluşturun Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET: ile Özel Boyutlu Bir Tablo PDF'i Oluşturun Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/"
 "weight": 1
 ---

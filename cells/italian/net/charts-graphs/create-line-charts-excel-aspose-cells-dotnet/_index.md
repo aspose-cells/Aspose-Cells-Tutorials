@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare grafici a linee dinamici in Excel utilizzando Aspose.Cells per .NET. Questa guida dettagliata illustra la configurazione, l'inserimento dei dati, la personalizzazione dei grafici e il salvataggio del lavoro."
-"title": "Creare grafici lineari dinamici in Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Creare grafici lineari dinamici in Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

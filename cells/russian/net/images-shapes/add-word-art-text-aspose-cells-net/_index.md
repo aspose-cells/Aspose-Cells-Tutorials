@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как программно добавлять текст Word Art в файлы Excel с помощью Aspose.Cells для .NET. Улучшайте свои электронные таблицы встроенными стилями и сохраняйте их эффективно."
-"title": "Добавление текста Word Art в Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Добавление текста Word Art в Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/images-shapes/add-word-art-text-aspose-cells-net/"
 "weight": 1
 ---

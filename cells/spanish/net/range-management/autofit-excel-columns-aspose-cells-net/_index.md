@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a ajustar automáticamente las columnas de Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación de código en C# y aplicaciones prácticas."
-"title": "Autoajustar columnas de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Autoajustar columnas de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/range-management/autofit-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

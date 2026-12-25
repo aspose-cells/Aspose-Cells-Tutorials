@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการสร้าง ปรับแต่ง และบันทึกเวิร์กบุ๊ก Excel ด้วยโปรแกรมโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมทุกอย่างตั้งแต่การตั้งค่าจนถึงการบันทึกเวิร์กบุ๊กของคุณ"
-"title": "การสร้างและการบันทึกเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การสร้างและการบันทึกเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/workbook-operations/create-save-workbook-aspose-cells-dotnet/"
 "weight": 1
 ---

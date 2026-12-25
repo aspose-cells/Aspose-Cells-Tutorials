@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
-"title": "Az Aspose.Cells .NET elsajátítása&#58; Táblázatok eltávolítása és streamek kezelése"
+"title": "Az Aspose.Cells .NET elsajátítása: Táblázatok eltávolítása és streamek kezelése"
 "url": "/id/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

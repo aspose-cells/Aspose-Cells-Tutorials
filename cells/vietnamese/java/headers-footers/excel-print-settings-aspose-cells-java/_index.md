@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tùy chỉnh cài đặt in Excel bằng Aspose.Cells for Java, bao gồm cài đặt vùng in và quản lý tiêu đề. Lý tưởng cho các nhà phát triển đang tìm kiếm giải pháp quản lý tài liệu Excel hiệu quả."
-"title": "Cài đặt in Excel chuyên nghiệp bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Cài đặt in Excel chuyên nghiệp bằng Aspose.Cells Java: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

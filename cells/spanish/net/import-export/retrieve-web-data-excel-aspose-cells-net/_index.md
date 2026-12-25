@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a integrar datos web en sus hojas de cálculo de Excel con Aspose.Cells para .NET con esta guía completa. Optimice su flujo de trabajo automatizando la importación de datos."
-"title": "Recuperar datos web en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Recuperar datos web en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/import-export/retrieve-web-data-excel-aspose-cells-net/"
 "weight": 1
 ---

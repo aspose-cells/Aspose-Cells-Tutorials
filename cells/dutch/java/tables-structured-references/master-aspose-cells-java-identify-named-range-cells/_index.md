@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Aspose.Cells met Java kunt gebruiken om cellen binnen benoemde bereiken in Excel-spreadsheets efficiënt te identificeren en te manipuleren."
-"title": "Aspose.Cells Java onder de knie krijgen&#58; cellen in een benoemd bereik identificeren voor Excel-gegevensmanipulatie"
+"title": "Aspose.Cells Java onder de knie krijgen: cellen in een benoemd bereik identificeren voor Excel-gegevensmanipulatie"
 "url": "/nl/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

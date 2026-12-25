@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使って、Excel、Word、PowerPoint のファイル形式をマスターしましょう。ドキュメント処理を効率的に自動化する方法を学びましょう。"
-"title": "Aspose.Cells .NET によるファイル形式の検出&#58; ワークブック操作の包括的なガイド"
+"title": "Aspose.Cells .NET によるファイル形式の検出: ワークブック操作の包括的なガイド"
 "url": "/ja/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

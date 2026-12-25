@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tải và lặp lại hiệu quả các hàng trong tệp Excel bằng Aspose.Cells for Java, hoàn hảo cho các tác vụ phân tích dữ liệu và tự động hóa."
-"title": "Tải và lặp lại các hàng Excel với Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Tải và lặp lại các hàng Excel với Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/excel-manipulation-aspose-cells-java/"
 "weight": 1
 ---

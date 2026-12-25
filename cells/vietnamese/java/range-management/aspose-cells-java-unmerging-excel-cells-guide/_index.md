@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tách ô hiệu quả trong Excel bằng Aspose.Cells for Java với hướng dẫn toàn diện này. Lý tưởng cho việc chuẩn bị dữ liệu và tạo báo cáo."
-"title": "Cách tách ô trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách tách ô trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/range-management/aspose-cells-java-unmerging-excel-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come aggiungere slicer alle tabelle pivot tramite codice utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, il caricamento delle cartelle di lavoro e il miglioramento dell'interattività dei dati con esempi di codice dettagliati."
-"title": "Come implementare gli slicer nelle tabelle pivot utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come implementare gli slicer nelle tabelle pivot utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/"
 "weight": 1
 ---

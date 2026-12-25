@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come popolare dinamicamente i file Excel utilizzando Aspose.Cells e DataTables nelle tue applicazioni .NET. Segui questa guida completa per aumentare l'efficienza nella manipolazione dei dati."
-"title": "Integrazione di marcatori intelligenti con DataTable in Aspose.Cells per .NET&#58; una guida completa"
+"title": "Integrazione di marcatori intelligenti con DataTable in Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-manipulation/integrate-smart-markers-datatables-aspose-cells-dotnet/"
 "weight": 1
 ---

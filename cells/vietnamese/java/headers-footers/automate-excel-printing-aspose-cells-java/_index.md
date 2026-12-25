@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Học cách tự động in Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm việc tạo sổ làm việc, truy cập bảng tính và tự động in để hợp lý hóa quy trình làm việc tài liệu của bạn."
-"title": "Tự động in Excel trong Java&#58; Hướng dẫn toàn diện sử dụng Aspose.Cells cho Header & Footer"
+"title": "Tự động in Excel trong Java: Hướng dẫn toàn diện sử dụng Aspose.Cells cho Header & Footer"
 "url": "/vi/java/headers-footers/automate-excel-printing-aspose-cells-java/"
 "weight": 1
 ---

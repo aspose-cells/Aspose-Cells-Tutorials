@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à détecter les axes des graphiques avec Aspose.Cells pour .NET. Ce guide couvre la configuration, l'identification des axes principaux et secondaires en C#, ainsi que les bonnes pratiques."
-"title": "Détection des axes de graphiques principaux à l'aide d'Aspose.Cells .NET &#58; un guide complet"
+"title": "Détection des axes de graphiques principaux à l'aide d'Aspose.Cells .NET: un guide complet"
 "url": "/fr/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

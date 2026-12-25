@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengubah dan memverifikasi label objek OLE di Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, contoh pengodean, dan aplikasi praktis."
-"title": "Memodifikasi & Memverifikasi Label Objek OLE di Excel dengan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Memodifikasi & Memverifikasi Label Objek OLE di Excel dengan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

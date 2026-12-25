@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak bezproblemowo importować dane z baz danych Microsoft Access do skoroszytów programu Excel przy użyciu Aspose.Cells for Java. Usprawnij swój przepływ pracy dzięki naszemu przewodnikowi krok po kroku."
-"title": "Importowanie danych MS Access do Excela przy użyciu Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Importowanie danych MS Access do Excela przy użyciu Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/import-export/import-ms-access-data-to-excel-aspose-cells-java/"
 "weight": 1
 ---

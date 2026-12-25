@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a editar hipervínculos eficientemente en libros de Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Editar hipervínculos de libros de trabajo con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Editar hipervínculos de libros de trabajo con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/advanced-features/edit-hyperlinks-excel-aspose-csharp-guide/"
 "weight": 1
 ---

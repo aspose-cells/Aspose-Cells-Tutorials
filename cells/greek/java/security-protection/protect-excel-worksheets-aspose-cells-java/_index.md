@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να ασφαλίζετε τα φύλλα εργασίας του Excel σας με λεπτομερή έλεγχο χρησιμοποιώντας το Aspose.Cells για Java. Εφαρμόστε προστασία και δικαιώματα για την προστασία των δεδομένων."
-"title": "Πώς να προστατεύσετε φύλλα εργασίας Excel χρησιμοποιώντας το Aspose.Cells για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να προστατεύσετε φύλλα εργασίας Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/security-protection/protect-excel-worksheets-aspose-cells-java/"
 "weight": 1
 ---

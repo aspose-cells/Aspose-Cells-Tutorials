@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Samouczek dotyczący kodu dla Aspose.Words Java"
-"title": "Automatyzacja programu Excel z Aspose.Cells&#58; ładowanie, zapisywanie, zamiana tekstu"
+"title": "Automatyzacja programu Excel z Aspose.Cells: ładowanie, zapisywanie, zamiana tekstu"
 "url": "/pl/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

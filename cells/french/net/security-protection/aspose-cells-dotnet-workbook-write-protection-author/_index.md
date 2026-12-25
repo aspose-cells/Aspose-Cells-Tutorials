@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Découvrez comment sécuriser vos classeurs Excel grâce à la protection en écriture et à l'attribution des auteurs grâce à Aspose.Cells pour .NET. Améliorez la sécurité des données tout en préservant la responsabilité."
-"title": "Classeurs Excel sécurisés dans .NET &#58; implémenter la protection en écriture et l'attribution d'auteur à l'aide d'Aspose.Cells"
+"title": "Classeurs Excel sécurisés dans .NET: implémenter la protection en écriture et l'attribution d'auteur à l'aide d'Aspose.Cells"
 "url": "/fr/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

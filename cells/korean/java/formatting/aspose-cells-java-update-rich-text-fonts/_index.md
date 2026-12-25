@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 서식 있는 텍스트 셀과 글꼴 설정을 효과적으로 업데이트하는 방법을 알아보세요. 정밀한 서식 지정 기법으로 Excel 파일 관리 기능을 강화하세요."
-"title": "Aspose.Cells Java&#58; Excel 셀의 서식 있는 텍스트 및 글꼴 설정 업데이트"
+"title": "Aspose.Cells Java: Excel 셀의 서식 있는 텍스트 및 글꼴 설정 업데이트"
 "url": "/ko/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

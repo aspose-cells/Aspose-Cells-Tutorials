@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Μάθετε πώς να βελτιώνετε τις αναφορές σας στο Excel με αιχμές βελών χρησιμοποιώντας το Aspose.Cells για Java. Ιδανικό για οπτικοποίηση δεδομένων και διαγραμματικές αναπαραστάσεις."
-"title": "Εξοικείωση με τις αναφορές Excel &#58; Προσθήκη αιχμών βελών στο Aspose.Cells για Java"
+"title": "Εξοικείωση με τις αναφορές Excel: Προσθήκη αιχμών βελών στο Aspose.Cells για Java"
 "url": "/el/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการสร้าง ปรับแต่ง และบันทึกไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือที่ครอบคลุมนี้ครอบคลุมถึงการตั้งค่า การเขียนโค้ด และการใช้งานจริง"
-"title": "วิธีการสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/"
 "weight": 1
 ---

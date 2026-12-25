@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как настроить Aspose.Cells для Java, чтобы пропускать скрытые рабочие листы во время экспорта, обеспечивая чистые и краткие выходные данные."
-"title": "Как предотвратить экспорт скрытых рабочих листов в Aspose.Cells Java&#58; Полное руководство"
+"title": "Как предотвратить экспорт скрытых рабочих листов в Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

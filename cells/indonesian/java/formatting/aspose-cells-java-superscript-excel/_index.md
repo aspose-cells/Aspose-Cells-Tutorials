@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menerapkan format superskrip ke sel Excel menggunakan Aspose.Cells untuk Java. Ikuti panduan langkah demi langkah ini untuk menyempurnakan dokumen Excel Anda dengan notasi ilmiah dan banyak lagi."
-"title": "Cara Mengatur Superskrip di Sel Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengatur Superskrip di Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/aspose-cells-java-superscript-excel/"
 "weight": 1
 ---

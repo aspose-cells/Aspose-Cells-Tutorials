@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wyłączyć wstążkę tabeli przestawnej w programie Excel przy użyciu Aspose.Cells dla platformy .NET, zwiększając bezpieczeństwo danych i upraszczając interfejs użytkownika."
-"title": "Wyłączanie wstążki tabeli przestawnej w programie Excel przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyłączanie wstążki tabeli przestawnej w programie Excel przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

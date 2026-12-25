@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ein Code-Tutorial für Aspose.Words Java"
-"title": "Benutzerdefinierte Berechnung in Aspose.Cells Java&#58; Verbessern Sie die SUM-Funktionalität"
+"title": "Benutzerdefinierte Berechnung in Aspose.Cells Java: Verbessern Sie die SUM-Funktionalität"
 "url": "/de/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Làm chủ việc ngắt dòng văn bản trong các ô Excel với Aspose.Cells for Java. Tìm hiểu cách thiết lập, triển khai các kiểu ngắt dòng văn bản và tối ưu hóa cách trình bày ô."
-"title": "Cách ngắt dòng văn bản trong ô Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách ngắt dòng văn bản trong ô Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/master-text-wrapping-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

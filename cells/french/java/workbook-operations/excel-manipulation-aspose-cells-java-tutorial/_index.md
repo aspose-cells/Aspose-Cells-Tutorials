@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à créer, manipuler et styliser des classeurs Excel par programmation avec Aspose.Cells pour Java. Ce tutoriel complet couvre l'instanciation des classeurs, l'accès aux feuilles de calcul et le style des cellules."
-"title": "Maîtriser la manipulation Excel avec Aspose.Cells pour Java &#58; Tutoriel sur les opérations de classeur et le style des cellules"
+"title": "Maîtriser la manipulation Excel avec Aspose.Cells pour Java: Tutoriel sur les opérations de classeur et le style des cellules"
 "url": "/fr/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/"
 "weight": 1
 ---

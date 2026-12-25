@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come caricare e scorrere in modo efficiente le righe in un file Excel utilizzando Aspose.Cells per Java, perfetto per attività di analisi dei dati e automazione."
-"title": "Carica e ripeti le righe di Excel con Aspose.Cells in Java&#58; una guida completa"
+"title": "Carica e ripeti le righe di Excel con Aspose.Cells in Java: una guida completa"
 "url": "/it/java/workbook-operations/excel-manipulation-aspose-cells-java/"
 "weight": 1
 ---

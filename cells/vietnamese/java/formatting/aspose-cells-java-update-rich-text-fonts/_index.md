@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách cập nhật hiệu quả các ô văn bản phong phú và cài đặt phông chữ bằng Aspose.Cells for Java. Nâng cao khả năng quản lý tệp Excel của bạn bằng các kỹ thuật định dạng chính xác."
-"title": "Aspose.Cells Java&#58; Cập nhật Rich Text và Cài đặt Phông chữ trong Excel Cells"
+"title": "Aspose.Cells Java: Cập nhật Rich Text và Cài đặt Phông chữ trong Excel Cells"
 "url": "/vi/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

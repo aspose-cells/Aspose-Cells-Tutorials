@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Workbooks & PDFs Using Aspose.Cells Java&#58; A Complete Guide"
+title: "Optimize Excel Workbooks & PDFs Using Aspose.Cells Java: A Complete Guide"
 description: "Learn how to optimize workbook creation and configure PDF options with Aspose.Cells for Java. Streamline your Excel file management today."
 date: "2025-04-08"
 weight: 1

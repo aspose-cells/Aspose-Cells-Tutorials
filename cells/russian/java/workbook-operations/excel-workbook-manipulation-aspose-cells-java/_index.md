@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как автоматизировать обработку файлов Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается эффективная загрузка, изменение и сохранение рабочих книг."
-"title": "Обработка книг Excel в Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Обработка книг Excel в Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/workbook-operations/excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

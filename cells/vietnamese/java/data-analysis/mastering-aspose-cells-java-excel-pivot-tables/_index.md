@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Hướng dẫn mã cho Aspose.Words Java"
-"title": "Làm chủ Aspose.Cells&#58; Dynamic Excel Pivot Tables trong Java"
+"title": "Làm chủ Aspose.Cells: Dynamic Excel Pivot Tables trong Java"
 "url": "/vi/java/data-analysis/mastering-aspose-cells-java-excel-pivot-tables/"
 "weight": 1
 ---

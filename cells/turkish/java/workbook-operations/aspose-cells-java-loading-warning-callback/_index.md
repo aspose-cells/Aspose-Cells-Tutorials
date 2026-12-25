@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Karmaşık çalışma kitaplarının sorunsuz bir şekilde işlenmesini sağlamak için Excel dosyalarını uyarı geri aramasıyla yüklemek üzere Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Cells Java&#58; Excel Çalışma Kitaplarını Yüklemek İçin Uyarı Geri Aramasını Uygular"
+"title": "Aspose.Cells Java: Excel Çalışma Kitaplarını Yüklemek İçin Uyarı Geri Aramasını Uygular"
 "url": "/tr/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xác định và quản lý hiệu quả các ô trong phạm vi được đặt tên bằng Aspose.Cells cho .NET, nâng cao tác vụ tự động hóa Excel của bạn."
-"title": "Cách xác định các ô trong một phạm vi được đặt tên bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xác định các ô trong một phạm vi được đặt tên bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/range-management/identify-cells-named-range-aspose-cells-net/"
 "weight": 1
 ---

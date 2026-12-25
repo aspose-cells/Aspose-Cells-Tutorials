@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak obracać tekst w komórkach programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Obróć tekst w komórkach programu Excel za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Obróć tekst w komórkach programu Excel za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

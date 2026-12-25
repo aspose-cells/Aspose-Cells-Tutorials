@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "透過我們的綜合指南掌握設定和驗證您的 Aspose.Cells Java 授權。確保輕鬆完全存取高級功能。"
-"title": "Aspose.Cells Java 許可證設定和驗證&#58;完整指南"
+"title": "Aspose.Cells Java 許可證設定和驗證:完整指南"
 "url": "/zh-hant/java/getting-started/aspose-cells-java-license-setup-guide/"
 "weight": 1
 ---

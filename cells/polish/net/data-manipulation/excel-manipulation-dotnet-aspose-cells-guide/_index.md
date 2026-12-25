@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować i ulepszać przepływy pracy w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje inicjalizację skoroszytu, modyfikację arkusza kalkulacyjnego i wiele więcej."
-"title": "Opanuj manipulację programem Excel w .NET przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Opanuj manipulację programem Excel w .NET przy użyciu Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/net/data-manipulation/excel-manipulation-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengonfigurasi file Excel untuk ukuran kertas A4 menggunakan Aspose.Cells Java. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Mengatur Ukuran Kertas A4 di Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Mengatur Ukuran Kertas A4 di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

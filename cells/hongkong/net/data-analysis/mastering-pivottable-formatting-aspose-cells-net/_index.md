@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中有效格式化資料透視表。發現主要特性、實際範例和最佳化技巧。"
-"title": "使用 Aspose.Cells .NET&#58; 掌握資料透視表格式資料分析師綜合指南"
+"title": "使用 Aspose.Cells .NET: 掌握資料透視表格式資料分析師綜合指南"
 "url": "/zh-hant/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

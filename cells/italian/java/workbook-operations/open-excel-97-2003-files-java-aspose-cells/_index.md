@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come aprire senza problemi i file legacy di Microsoft Excel utilizzando la potente libreria Aspose.Cells in Java. Esplora la configurazione, l'utilizzo e le applicazioni reali."
-"title": "Aprire file Excel 97/2003 in Java con Aspose.Cells&#58; una guida completa"
+"title": "Aprire file Excel 97/2003 in Java con Aspose.Cells: una guida completa"
 "url": "/it/java/workbook-operations/open-excel-97-2003-files-java-aspose-cells/"
 "weight": 1
 ---

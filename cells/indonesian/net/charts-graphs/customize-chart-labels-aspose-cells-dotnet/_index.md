@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyesuaikan label bagan di Excel menggunakan Aspose.Cells for .NET. Sempurnakan presentasi data Anda dengan menyesuaikan bagan dengan konteks budaya yang berbeda."
-"title": "Menyesuaikan Label Bagan Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menyesuaikan Label Bagan Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/customize-chart-labels-aspose-cells-dotnet/"
 "weight": 1
 ---

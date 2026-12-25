@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Veri görselleştirmeyi geliştirmek ve profesyonel Excel raporları oluşturmak için Aspose.Cells for Java'yı kullanarak koşullu biçimlendirmeyi nasıl uygulayacağınızı öğrenin."
-"title": "Aspose.Cells Java&#58;da Koşullu Biçimlendirmeyi Öğrenmek Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:da Koşullu Biçimlendirmeyi Öğrenmek Tam Bir Kılavuz"
 "url": "/tr/java/formatting/aspose-cells-java-conditional-formatting-tutorial/"
 "weight": 1
 ---

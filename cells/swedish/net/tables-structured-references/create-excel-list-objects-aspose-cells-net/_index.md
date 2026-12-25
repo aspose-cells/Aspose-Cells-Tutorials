@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du skapar och konfigurerar dynamiska listobjekt i Excel med Aspose.Cells för .NET. Följ den här steg-för-steg-guiden för att förbättra din dataanalys och rapportering."
-"title": "Skapa Excel-listobjekt med Aspose.Cells .NET &#58; En steg-för-steg-guide"
+"title": "Skapa Excel-listobjekt med Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/"
 "weight": 1
 ---

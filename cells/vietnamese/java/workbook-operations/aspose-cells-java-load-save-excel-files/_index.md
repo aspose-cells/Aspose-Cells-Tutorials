@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tải, thao tác và lưu tệp Excel hiệu quả bằng Aspose.Cells cho Java với hướng dẫn toàn diện này."
-"title": "Làm chủ Aspose.Cells cho Java&#58; Tải và lưu tệp Excel hiệu quả"
+"title": "Làm chủ Aspose.Cells cho Java: Tải và lưu tệp Excel hiệu quả"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-save-excel-files/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak programowo ładować, modyfikować i zapisywać pliki Excela za pomocą Aspose.Cells dla .NET. Opanuj operacje skoroszytu dzięki temu przewodnikowi krok po kroku."
-"title": "Jak ładować i modyfikować pliki Excela za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak ładować i modyfikować pliki Excela za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/load-modify-excel-aspose-cells-net/"
 "weight": 1
 ---

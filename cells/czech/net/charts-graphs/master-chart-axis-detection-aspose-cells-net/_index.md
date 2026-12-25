@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak detekovat osy grafu pomocí Aspose.Cells pro .NET. Tato příručka popisuje nastavení, identifikaci primárních a sekundárních os v jazyce C# a osvědčené postupy."
-"title": "Detekce os hlavního grafu pomocí Aspose.Cells .NET&#58; Komplexní průvodce"
+"title": "Detekce os hlavního grafu pomocí Aspose.Cells .NET: Komplexní průvodce"
 "url": "/cs/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

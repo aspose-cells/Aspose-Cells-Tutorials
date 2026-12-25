@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Opanuj skoroszyt Excela i iterację komórek przy użyciu Aspose.Cells dla Java. Ten przewodnik obejmuje konfigurację, techniki kodowania i praktyczne zastosowania."
-"title": "Skoroszyt programu Excel i iteracja komórek z Aspose.Cells Java&#58; Podręcznik programisty"
+"title": "Skoroszyt programu Excel i iteracja komórek z Aspose.Cells Java: Podręcznik programisty"
 "url": "/pl/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/"
 "weight": 1
 ---

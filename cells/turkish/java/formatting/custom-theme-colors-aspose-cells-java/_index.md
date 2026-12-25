@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel raporlarını özel tema renkleriyle nasıl geliştireceğinizi öğrenin. Özel renk şemalarını etkili bir şekilde uygulamak için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Cells Java&#58;da Özel Tema Renklerine Hakim Olmak Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:da Özel Tema Renklerine Hakim Olmak Tam Bir Kılavuz"
 "url": "/tr/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells&#58; Dynamic Excel Pivot Tables in Java"
+title: "Mastering Aspose.Cells: Dynamic Excel Pivot Tables in Java"
 description: "A code tutorial for Aspose.Words Java"
 date: "2025-04-08"
 weight: 1

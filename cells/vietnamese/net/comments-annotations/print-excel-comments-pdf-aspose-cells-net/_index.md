@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách in chú thích Excel thành PDF bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các quy trình thiết lập, cấu hình và chuyển đổi."
-"title": "In bình luận Excel trong PDF bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "In bình luận Excel trong PDF bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/comments-annotations/print-excel-comments-pdf-aspose-cells-net/"
 "weight": 1
 ---

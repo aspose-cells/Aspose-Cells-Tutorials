@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "透過本詳細 Java 指南了解如何使用 Aspose.Cells 函式庫在 Excel 工作表之間輕鬆複製影像。"
-"title": "使用 Aspose.Cells for Java 在 Excel 工作表之間複製圖像&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 工作表之間複製圖像:綜合指南"
 "url": "/zh-hant/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

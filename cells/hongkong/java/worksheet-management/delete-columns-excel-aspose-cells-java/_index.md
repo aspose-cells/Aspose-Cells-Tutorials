@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 工作簿中刪除列。本綜合指南涵蓋了載入、修改和儲存工作簿的詳細程式碼範例。"
-"title": "如何使用 Aspose.Cells for Java 刪除 Excel 中的列&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 刪除 Excel 中的列:完整指南"
 "url": "/zh-hant/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

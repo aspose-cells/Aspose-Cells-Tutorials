@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarını XPS formatına verimli bir şekilde nasıl aktaracağınızı öğrenin. Bu kapsamlı kılavuz, çalışma kitaplarının yüklenmesini, ayar seçeneklerini ve işlenmesini kapsar."
-"title": "Aspose.Cells for Java ile Excel'i XPS'e Aktarın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for Java ile Excel'i XPS'e Aktarın: Adım Adım Kılavuz"
 "url": "/tr/java/workbook-operations/aspose-cells-java-export-excel-xps/"
 "weight": 1
 ---

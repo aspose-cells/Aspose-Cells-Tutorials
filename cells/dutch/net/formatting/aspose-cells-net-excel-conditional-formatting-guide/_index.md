@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Aspose.Cells voor .NET kunt gebruiken om geavanceerde voorwaardelijke opmaak in Excel te implementeren. Deze handleiding behandelt het maken van werkmappen, het toepassen van regels en het verbeteren van de gegevenspresentatie."
-"title": "Master Aspose.Cells .NET voor voorwaardelijke opmaak in Excel&#58; een uitgebreide handleiding"
+"title": "Master Aspose.Cells .NET voor voorwaardelijke opmaak in Excel: een uitgebreide handleiding"
 "url": "/nl/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

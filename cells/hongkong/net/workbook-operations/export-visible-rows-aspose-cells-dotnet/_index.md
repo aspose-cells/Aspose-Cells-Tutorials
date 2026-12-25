@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 從 Excel 工作簿中高效匯出可見行。透過本綜合指南簡化 C# 中的資料處理。"
-"title": "如何使用 Aspose.Cells for .NET 匯出可見的 Excel 行&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 匯出可見的 Excel 行:逐步指南"
 "url": "/zh-hant/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/"
 "weight": 1
 ---

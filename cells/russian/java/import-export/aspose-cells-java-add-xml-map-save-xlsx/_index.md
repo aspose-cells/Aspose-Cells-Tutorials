@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как использовать Aspose.Cells Java для добавления карт XML в книги Excel и сохранения их в виде файлов XLSX. Это всеобъемлющее руководство охватывает настройку, реализацию и передовые практики."
-"title": "Aspose.Cells Java&#58; Как добавлять карты XML и сохранять как XLSX (руководство 2023 г.)"
+"title": "Aspose.Cells Java: Как добавлять карты XML и сохранять как XLSX (руководство 2023 г.)"
 "url": "/ru/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

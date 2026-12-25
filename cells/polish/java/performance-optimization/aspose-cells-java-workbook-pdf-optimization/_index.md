@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zoptymalizować tworzenie skoroszytów i skonfigurować opcje PDF za pomocą Aspose.Cells dla Java. Usprawnij zarządzanie plikami Excel już dziś."
-"title": "Optymalizacja skoroszytów i plików PDF programu Excel przy użyciu Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Optymalizacja skoroszytów i plików PDF programu Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

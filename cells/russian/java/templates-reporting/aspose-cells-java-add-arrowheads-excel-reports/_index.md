@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как улучшить отчеты Excel с помощью стрелок с помощью Aspose.Cells для Java. Идеально подходит для визуализации данных и диаграммных представлений."
-"title": "Освоение отчетов Excel&#58; добавление стрелок в Aspose.Cells для Java"
+"title": "Освоение отчетов Excel: добавление стрелок в Aspose.Cells для Java"
 "url": "/ru/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

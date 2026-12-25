@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Workbooks in Java using Aspose.Cells&#58; A Performance Guide"
+title: "Optimize Excel Workbooks in Java using Aspose.Cells: A Performance Guide"
 description: "Learn to optimize Excel workbooks in Java with Aspose.Cells for enhanced performance and reduced memory usage. This guide covers workbook configuration, worksheet management, cell merging, hyperlinks, and efficient saving techniques."
 date: "2025-04-08"
 weight: 1

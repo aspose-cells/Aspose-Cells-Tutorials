@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a crear y administrar minigráficos de Excel con Aspose.Cells para Java. Mejore la comprensión de sus datos con esta guía paso a paso."
-"title": "Dominando los minigráficos de Excel en Java con Aspose.Cells para Java&#58; una guía completa"
+"title": "Dominando los minigráficos de Excel en Java con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/charts-graphs/excel-sparklines-aspose-cells-java-guide/"
 "weight": 1
 ---

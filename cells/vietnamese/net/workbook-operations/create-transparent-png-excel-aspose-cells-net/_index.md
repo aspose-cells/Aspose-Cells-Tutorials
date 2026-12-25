@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi bảng tính Excel thành hình ảnh PNG trong suốt bằng Aspose.Cells cho .NET, nâng cao khả năng trình bày dữ liệu của bạn."
-"title": "Tạo PNG trong suốt từ Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo PNG trong suốt từ Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/create-transparent-png-excel-aspose-cells-net/"
 "weight": 1
 ---

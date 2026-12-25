@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Bemästra Excel-intervallmanipulering med Aspose.Cells för .NET. Den här guiden beskriver hur man skapar, öppnar och hanterar områden effektivt."
-"title": "Excel Automation&#53; Aspose.Cells .NET för effektiv områdesmanipulation i Excel-arbetsböcker"
+"title": "Excel Automation: Aspose.Cells .NET för effektiv områdesmanipulation i Excel-arbetsböcker"
 "url": "/sv/net/range-management/excel-automation-aspose-cells-net-range-manipulation/"
 "weight": 1
 ---

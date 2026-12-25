@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak drukować komentarze programu Excel w pliku PDF za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje procesy konfiguracji, konfiguracji i konwersji."
-"title": "Drukowanie komentarzy programu Excel w formacie PDF przy użyciu Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Drukowanie komentarzy programu Excel w formacie PDF przy użyciu Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/comments-annotations/print-excel-comments-pdf-aspose-cells-net/"
 "weight": 1
 ---

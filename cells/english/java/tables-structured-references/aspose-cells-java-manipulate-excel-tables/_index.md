@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Mastering Excel Table Manipulation through Cells"
+title: "Aspose.Cells Java: Mastering Excel Table Manipulation through Cells"
 description: "Learn how to manipulate Excel tables using Aspose.Cells for Java. This guide covers setup, accessing, modifying, and saving table data efficiently."
 date: "2025-04-08"
 weight: 1

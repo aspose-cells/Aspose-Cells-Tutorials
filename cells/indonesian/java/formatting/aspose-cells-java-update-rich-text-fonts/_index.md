@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memperbarui sel teks kaya dan pengaturan font secara efektif menggunakan Aspose.Cells untuk Java. Tingkatkan pengelolaan berkas Excel Anda dengan teknik pemformatan yang tepat."
-"title": "Aspose.Cells Java&#58; Memperbarui Pengaturan Teks Kaya dan Font di Sel Excel"
+"title": "Aspose.Cells Java: Memperbarui Pengaturan Teks Kaya dan Font di Sel Excel"
 "url": "/id/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

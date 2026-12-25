@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일에 사용자 지정 스타일을 프로그래밍 방식으로 만들고 적용하는 방법을 알아보세요. 가독성을 높이고 데이터 관리 워크플로에 원활하게 통합할 수 있습니다."
-"title": "Aspose.Cells를 활용한 Java Excel 스타일 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells를 활용한 Java Excel 스타일 마스터하기: 종합 가이드"
 "url": "/ko/java/formatting/mastering-styles-excel-aspose-cells-java/"
 "weight": 1
 ---

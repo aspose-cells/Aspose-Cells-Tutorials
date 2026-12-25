@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak dinamik XML verilerini Excel'e sorunsuz bir şekilde nasıl entegre edeceğinizi öğrenin. Bu eğitim, kurulumu, bağlantı tekniklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel Hücrelerini XML Verilerine Bağlayın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel Hücrelerini XML Verilerine Bağlayın Kapsamlı Bir Kılavuz"
 "url": "/tr/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

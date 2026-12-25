@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel w Javie przy użyciu Aspose.Cells. Ten przewodnik obejmuje ładowanie skoroszytów i efektywne zarządzanie nazwanymi zakresami."
-"title": "Opanowanie operacji skoroszytu w Javie&#58; ładowanie plików Excela i zarządzanie nazwanymi zakresami za pomocą Aspose.Cells"
+"title": "Opanowanie operacji skoroszytu w Javie: ładowanie plików Excela i zarządzanie nazwanymi zakresami za pomocą Aspose.Cells"
 "url": "/pl/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

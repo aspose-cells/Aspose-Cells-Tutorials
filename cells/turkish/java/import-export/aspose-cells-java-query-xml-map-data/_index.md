@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarına bağlı XML harita verilerini nasıl verimli bir şekilde sorgulayacağınızı öğrenin. Kapsamlı kılavuzumuzla veri yönetimi becerilerinizi artırın."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Excel'de XML Harita Verilerini Sorgulama ve İşleme"
+"title": "Aspose.Cells Java:da Ustalaşma Excel'de XML Harita Verilerini Sorgulama ve İşleme"
 "url": "/tr/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

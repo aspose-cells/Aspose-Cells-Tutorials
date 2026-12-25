@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a navegar por celdas de Excel con enumeradores usando Aspose.Cells para .NET. Domine las operaciones con celdas, optimice el rendimiento y gestione grandes conjuntos de datos eficazmente."
-"title": "Navegación de celdas en Excel en C# con Aspose.Cells&#58; guía paso a paso"
+"title": "Navegación de celdas en Excel en C# con Aspose.Cells: guía paso a paso"
 "url": "/es/net/cell-operations/excel-cell-navigation-csharp-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách đọc hiệu ứng phát sáng hình dạng trong Excel bằng Aspose.Cells cho .NET. Làm chủ nghệ thuật thao tác các thuộc tính trực quan theo chương trình với hướng dẫn C# chi tiết này."
-"title": "Cách đọc hiệu ứng Shape Glow trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách đọc hiệu ứng Shape Glow trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

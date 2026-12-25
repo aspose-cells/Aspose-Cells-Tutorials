@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động thêm chú thích vào tệp Excel bằng Aspose.Cells for Java. Hợp lý hóa quy trình làm việc của bạn và nâng cao hiệu quả các tác vụ quản lý dữ liệu."
-"title": "Tự động hóa bình luận Excel bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ cho nhà phát triển"
+"title": "Tự động hóa bình luận Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ cho nhà phát triển"
 "url": "/vi/java/comments-annotations/automate-excel-comments-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách kiểm tra Aspose.Cells cho phiên bản Java và xác định số hàng/cột tối đa ở định dạng XLS/XLSX. Làm chủ các thao tác trên sổ làm việc với thiết lập Maven/Gradle."
-"title": "Aspose.Cells for Java&#58; Kiểm tra phiên bản & giới hạn Excel (XLS/XLSX)"
+"title": "Aspose.Cells for Java: Kiểm tra phiên bản & giới hạn Excel (XLS/XLSX)"
 "url": "/vi/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

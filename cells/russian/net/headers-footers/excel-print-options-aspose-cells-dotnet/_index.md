@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Освойте настройки печати Excel с помощью Aspose.Cells для .NET. Узнайте, как настраивать области печати, управлять заголовками и эффективно оптимизировать электронные таблицы."
-"title": "Освоение параметров печати Excel с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Освоение параметров печати Excel с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

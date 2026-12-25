@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wykresy bąbelkowe w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, kodowanie w języku C# i wskazówki dotyczące optymalizacji."
-"title": "Tworzenie wykresu bąbelkowego w programie Excel przy użyciu Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie wykresu bąbelkowego w programie Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

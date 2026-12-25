@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memperbarui data sumber tabel pivot di Excel menggunakan Aspose.Cells untuk Java sambil mempertahankan konfigurasi. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/"
 "weight": 1
 ---

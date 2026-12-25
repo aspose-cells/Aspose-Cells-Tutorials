@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel w Javie przy użyciu Aspose.Cells. Ten przewodnik obejmuje tworzenie skoroszytów, stylizowanie komórek i efektywne zapisywanie dokumentów."
-"title": "Opanuj dynamiczne arkusze Excela w Javie z Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanuj dynamiczne arkusze Excela w Javie z Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

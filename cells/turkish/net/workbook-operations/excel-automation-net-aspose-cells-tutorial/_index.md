@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET ve Aspose.Cells kullanarak Excel görevlerinin nasıl otomatikleştirileceğini öğrenin. Bu kılavuz, çalışma kitaplarını etkili bir şekilde açmayı, yazmayı ve kaydetmeyi kapsar."
-"title": ".NET'te Excel Otomasyonu&#58; Aspose.Cells ile Çalışma Kitaplarını Açın, Yazın ve Kaydedin"
+"title": ".NET'te Excel Otomasyonu: Aspose.Cells ile Çalışma Kitaplarını Açın, Yazın ve Kaydedin"
 "url": "/tr/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

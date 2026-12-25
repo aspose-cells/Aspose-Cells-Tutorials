@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak bez wysiłku zarządzać plikami Excela za pomocą Aspose.Cells for Java, w tym ładować skoroszyty i liczyć komórki. Idealne do automatyzacji zadań analizy danych."
-"title": "Wydajne operacje programu Excel w języku Java&#58; ładowanie skoroszytów i zliczanie komórek za pomocą Aspose.Cells"
+"title": "Wydajne operacje programu Excel w języku Java: ładowanie skoroszytów i zliczanie komórek za pomocą Aspose.Cells"
 "url": "/pl/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

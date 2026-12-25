@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer Excel-werkmappen initialiseren en stylen met Aspose.Cells voor Java. Deze handleiding behandelt technieken voor het instellen van werkmappen, het aanpassen van cellen en styling."
-"title": "Initialisatie van Excel-werkmappen en celopmaak met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Initialisatie van Excel-werkmappen en celopmaak met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Customize Excel Themes Using Aspose.Cells .NET&#58; A Comprehensive Guide for Programmers"
+title: "Customize Excel Themes Using Aspose.Cells .NET: A Comprehensive Guide for Programmers"
 description: "Learn how to enhance your Excel files with custom themes using Aspose.Cells for .NET. This guide covers setup, theme customization, and practical applications."
 date: "2025-04-05"
 weight: 1

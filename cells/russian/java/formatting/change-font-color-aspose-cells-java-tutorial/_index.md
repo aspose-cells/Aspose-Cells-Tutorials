@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно изменить цвет шрифта в файлах Excel с помощью Aspose.Cells для Java. Это пошаговое руководство охватывает все, от настройки до внедрения."
-"title": "Как изменить цвет шрифта в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как изменить цвет шрифта в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/change-font-color-aspose-cells-java-tutorial/"
 "weight": 1
 ---

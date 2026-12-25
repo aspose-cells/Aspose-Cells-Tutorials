@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come gestire le risorse esterne nelle cartelle di lavoro di Excel con Aspose.Cells utilizzando provider di flussi personalizzati. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come implementare un provider di flusso personalizzato in Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come implementare un provider di flusso personalizzato in Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/import-export/implement-custom-stream-provider-aspose-cells-dotnet/"
 "weight": 1
 ---

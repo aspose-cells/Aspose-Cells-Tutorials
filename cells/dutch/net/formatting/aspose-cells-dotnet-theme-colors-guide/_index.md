@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u de themakleuren van Aspose.Cells in uw .NET-toepassingen kunt gebruiken om de stijl van Excel te verbeteren en visueel aantrekkelijke spreadsheets te maken. Volg deze stapsgewijze handleiding."
-"title": "Master Aspose.Cells .NET-themakleuren&#58; een uitgebreide handleiding voor Excel-styling"
+"title": "Master Aspose.Cells .NET-themakleuren: een uitgebreide handleiding voor Excel-styling"
 "url": "/nl/net/formatting/aspose-cells-dotnet-theme-colors-guide/"
 "weight": 1
 ---

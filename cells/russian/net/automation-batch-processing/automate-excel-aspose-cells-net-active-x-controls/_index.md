@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Узнайте, как автоматизировать создание рабочих книг Excel, добавлять интерактивные элементы управления ActiveX и сохранять их с помощью Aspose.Cells для .NET. Идеально подходит для повышения производительности в средах, управляемых данными."
-"title": "Автоматизируйте рабочие книги Excel с помощью Aspose.Cells for .NET&#58; Создание и управление элементами управления ActiveX"
+"title": "Автоматизируйте рабочие книги Excel с помощью Aspose.Cells for .NET: Создание и управление элементами управления ActiveX"
 "url": "/ru/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

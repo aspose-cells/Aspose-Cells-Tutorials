@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách trích xuất hiệu quả các tệp phân tử nhúng (.mol) từ Excel bằng Aspose.Cells for Java. Hợp lý hóa phân tích dữ liệu hóa học của bạn với hướng dẫn từng bước chi tiết này."
-"title": "Trích xuất các tệp .mol từ Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất các tệp .mol từ Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/import-export/extract-mol-files-excel-aspose-cells-java/"
 "weight": 1
 ---

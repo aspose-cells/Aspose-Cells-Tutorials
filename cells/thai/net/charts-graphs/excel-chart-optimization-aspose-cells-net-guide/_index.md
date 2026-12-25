@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เพิ่มประสิทธิภาพแผนภูมิ Excel เป็นหลักโดยใช้ Aspose.Cells .NET เพื่อปรับขนาดป้ายข้อมูล ปรับปรุงการจัดการเวิร์กบุ๊ก และปรับปรุงการนำเสนอ"
-"title": "การเพิ่มประสิทธิภาพแผนภูมิ Excel ด้วย Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การเพิ่มประสิทธิภาพแผนภูมิ Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

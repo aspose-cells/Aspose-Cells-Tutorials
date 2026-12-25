@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Java ile Aspose.Cells kullanarak Excel'de veri doğrulamasını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, çalışma kitabı oluşturma, veri doğrulama kurulumu ve veri bütünlüğünü sağlamak için en iyi uygulamaları kapsar."
-"title": "Aspose.Cells&#58;i Kullanarak Java'da Excel Veri Doğrulamada Ustalaşın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells:i Kullanarak Java'da Excel Veri Doğrulamada Ustalaşın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-validation/excel-data-validation-java-aspose-cells-tutorial/"
 "weight": 1
 ---

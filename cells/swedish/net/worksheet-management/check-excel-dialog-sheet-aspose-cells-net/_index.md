@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du kontrollerar om ett Excel-kalkylblad är ett dialogark med Aspose.Cells för .NET. Öka din automatisering med den här detaljerade guiden."
-"title": "Hur man identifierar dialogblad i Excel med hjälp av Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Hur man identifierar dialogblad i Excel med hjälp av Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

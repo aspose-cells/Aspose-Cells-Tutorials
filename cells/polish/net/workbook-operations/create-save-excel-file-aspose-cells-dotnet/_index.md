@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć, dostosowywać i zapisywać pliki Excela za pomocą Aspose.Cells dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, kodowanie i praktyczne zastosowania."
-"title": "Jak tworzyć i zapisywać pliki Excela za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Jak tworzyć i zapisywać pliki Excela za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/"
 "weight": 1
 ---

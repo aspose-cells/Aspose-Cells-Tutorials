@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menyederhanakan alur kerja Excel Anda menggunakan Aspose.Cells untuk Java dengan menerapkan filter beban khusus dan mengekspor lembar kerja sebagai gambar berkualitas tinggi. Ideal untuk menangani kumpulan data besar secara efisien."
-"title": "Aspose.Cells Java&#58; Menerapkan Filter Muatan Kustom dan Mengekspor Lembar Excel sebagai Gambar"
+"title": "Aspose.Cells Java: Menerapkan Filter Muatan Kustom dan Mengekspor Lembar Excel sebagai Gambar"
 "url": "/id/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

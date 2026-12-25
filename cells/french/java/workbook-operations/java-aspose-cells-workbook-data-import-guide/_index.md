@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Maîtrisez l'importation de données de classeur avec Aspose.Cells pour Java. Apprenez à configurer, optimiser les performances et gérer efficacement des structures de données complexes."
-"title": "Guide d'importation de données de classeur en Java avec Aspose.Cells &#58; bonnes pratiques et techniques"
+"title": "Guide d'importation de données de classeur en Java avec Aspose.Cells: bonnes pratiques et techniques"
 "url": "/fr/java/workbook-operations/java-aspose-cells-workbook-data-import-guide/"
 "weight": 1
 ---

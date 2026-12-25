@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a leer de manera eficiente comentarios enhebrados de archivos de Excel utilizando Aspose.Cells para .NET, mejorando sus habilidades de gestión de datos y colaboración."
-"title": "Leer comentarios encadenados en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Leer comentarios encadenados en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

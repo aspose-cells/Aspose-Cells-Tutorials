@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du renderar kalkylblad med anpassade teckensnitt med Aspose.Cells .NET. Den här guiden beskriver hur du ställer in standardteckensnitt, justerar dimensioner och säkerställer enhetlig formatering över olika plattformar."
-"title": "Rendera kalkylblad med anpassade teckensnitt med hjälp av Aspose.Cells .NET &#58; En komplett guide"
+"title": "Rendera kalkylblad med anpassade teckensnitt med hjälp av Aspose.Cells .NET: En komplett guide"
 "url": "/sv/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

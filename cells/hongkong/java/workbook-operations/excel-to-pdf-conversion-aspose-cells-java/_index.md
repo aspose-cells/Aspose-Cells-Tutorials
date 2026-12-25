@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 透過自訂資源管理將 Excel 檔案轉換為 PDF。有效地簡化您的文件工作流程。"
-"title": "綜合指南&#58;使用 Java 中的 Aspose.Cells 將 Excel 轉換為 PDF"
+"title": "綜合指南:使用 Java 中的 Aspose.Cells 將 Excel 轉換為 PDF"
 "url": "/zh-hant/java/workbook-operations/excel-to-pdf-conversion-aspose-cells-java/"
 "weight": 1
 ---

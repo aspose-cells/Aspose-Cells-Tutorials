@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net에 대한 코드 튜토리얼"
-"title": "Aspose.Cells .NET&#58; Excel에서 숨겨진 행 필터링"
+"title": "Aspose.Cells .NET: Excel에서 숨겨진 행 필터링"
 "url": "/ko/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

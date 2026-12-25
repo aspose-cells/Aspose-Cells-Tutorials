@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Découvrez comment utiliser Aspose.Cells pour Java pour charger des fichiers Excel avec un rappel d'avertissement, garantissant un traitement fluide des classeurs complexes."
-"title": "Aspose.Cells Java &#58; implémentation d'un rappel d'avertissement pour le chargement de classeurs Excel"
+"title": "Aspose.Cells Java: implémentation d'un rappel d'avertissement pour le chargement de classeurs Excel"
 "url": "/fr/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

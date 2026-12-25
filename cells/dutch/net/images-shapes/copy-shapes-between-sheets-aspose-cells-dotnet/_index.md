@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt vormen kunt kopiëren tussen Excel-werkbladen met Aspose.Cells voor .NET. Stroomlijn uw datavisualisatietaken en automatiseer repetitieve processen."
-"title": "Vormen kopiëren tussen Excel-bladen met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Vormen kopiëren tussen Excel-bladen met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

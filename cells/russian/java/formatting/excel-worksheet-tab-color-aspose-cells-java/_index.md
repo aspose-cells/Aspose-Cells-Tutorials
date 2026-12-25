@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как настроить цвета вкладок листов в Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, кодирование и практические приложения."
-"title": "Установка цвета вкладки рабочего листа Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Установка цвета вкладки рабочего листа Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

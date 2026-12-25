@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je programmatisch slicers toevoegt aan draaitabellen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, het laden van werkmappen en het verbeteren van de data-interactiviteit met gedetailleerde codevoorbeelden."
-"title": "Slicers implementeren in draaitabellen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Slicers implementeren in draaitabellen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar la adición de casillas de verificación en Excel con Aspose.Cells para Java. Siga esta guía paso a paso para mejorar la productividad y optimizar sus tareas de validación de datos."
-"title": "Cómo agregar una casilla de verificación en Excel con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Cómo agregar una casilla de verificación en Excel con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/data-validation/add-checkbox-excel-aspose-cells-java/"
 "weight": 1
 ---

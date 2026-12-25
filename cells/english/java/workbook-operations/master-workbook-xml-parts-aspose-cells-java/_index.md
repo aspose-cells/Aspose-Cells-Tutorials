@@ -1,5 +1,5 @@
 ---
-title: "How to Manage Workbook XML Parts with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Manage Workbook XML Parts with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Master workbook XML parts using Aspose.Cells for Java. Learn how to add, manage, and search custom XML data in Excel workbooks."
 date: "2025-04-09"
 weight: 1

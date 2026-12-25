@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a crear y aplicar listas de validación de datos en Excel con Aspose.Cells para Java. Garantice la integridad de los datos y reduzca los errores con esta guía completa."
-"title": "Cómo crear una lista de validación de datos de Excel con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Cómo crear una lista de validación de datos de Excel con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/data-validation/excel-data-validation-aspose-cells-java/"
 "weight": 1
 ---

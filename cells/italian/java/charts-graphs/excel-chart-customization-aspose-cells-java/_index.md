@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come personalizzare i grafici di Excel utilizzando Aspose.Cells per Java. Disattiva il ritorno a capo automatico del testo, migliora la chiarezza delle etichette dati e migliora le visualizzazioni dei dati con facilità."
-"title": "Personalizzazione dei grafici Excel in Java&#58; padronanza di Aspose.Cells per una visualizzazione dati fluida"
+"title": "Personalizzazione dei grafici Excel in Java: padronanza di Aspose.Cells per una visualizzazione dati fluida"
 "url": "/it/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

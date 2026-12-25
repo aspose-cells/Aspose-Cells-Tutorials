@@ -1,5 +1,5 @@
 ---
-title: "How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to update pivot table source data in Excel using Aspose.Cells for Java while maintaining configurations. This guide covers setup, code examples, and best practices."
 date: "2025-04-07"
 weight: 1

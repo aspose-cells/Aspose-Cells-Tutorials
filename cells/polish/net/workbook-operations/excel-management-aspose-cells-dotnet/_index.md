@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bez wysiłku zarządzać plikami Excel w aplikacjach .NET za pomocą Aspose.Cells. Ten przewodnik obejmuje konfigurację, otwieranie skoroszytów i modyfikowanie arkuszy."
-"title": "Opanowanie zarządzania plikami Excela w .NET z Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanowanie zarządzania plikami Excela w .NET z Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/excel-management-aspose-cells-dotnet/"
 "weight": 1
 ---

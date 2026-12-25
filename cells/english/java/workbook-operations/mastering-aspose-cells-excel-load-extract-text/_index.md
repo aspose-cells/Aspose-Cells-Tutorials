@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells for Java&#58; Efficiently Load and Extract Text from Excel Workbooks"
+title: "Mastering Aspose.Cells for Java: Efficiently Load and Extract Text from Excel Workbooks"
 description: "Learn how to efficiently load, access, and extract text from Excel workbooks using Aspose.Cells for Java. This guide covers everything from setup to advanced features."
 date: "2025-04-07"
 weight: 1

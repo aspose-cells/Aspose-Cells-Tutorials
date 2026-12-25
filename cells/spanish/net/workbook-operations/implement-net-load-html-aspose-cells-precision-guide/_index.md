@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a cargar archivos HTML en libros de Excel utilizando Aspose.Cells para .NET, garantizando precisión y exactitud de los datos en sus conversiones."
-"title": "Cómo cargar HTML en Excel con Aspose.Cells para .NET&#58; una guía de precisión"
+"title": "Cómo cargar HTML en Excel con Aspose.Cells para .NET: una guía de precisión"
 "url": "/es/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/"
 "weight": 1
 ---

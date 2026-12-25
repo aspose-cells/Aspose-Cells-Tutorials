@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將影像新增至 Excel 註解。本指南涵蓋了從設定到實施的所有內容，有效地增強了您的電子表格。"
-"title": "使用 Aspose.Cells for Java 將圖像新增至 Excel 註解&#58;完整指南"
+"title": "使用 Aspose.Cells for Java 將圖像新增至 Excel 註解:完整指南"
 "url": "/zh-hant/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

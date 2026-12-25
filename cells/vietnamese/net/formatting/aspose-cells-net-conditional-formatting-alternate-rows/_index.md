@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách áp dụng định dạng có điều kiện cho các hàng xen kẽ bằng Aspose.Cells cho .NET. Cải thiện báo cáo Excel của bạn bằng hướng dẫn dễ làm theo này."
-"title": "Master Aspose.Cells .NET&#58; Áp dụng Định dạng có điều kiện cho các Hàng xen kẽ trong Excel"
+"title": "Master Aspose.Cells .NET: Áp dụng Định dạng có điều kiện cho các Hàng xen kẽ trong Excel"
 "url": "/vi/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

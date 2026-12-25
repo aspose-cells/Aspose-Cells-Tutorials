@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do ładowania plików Excela z wywołaniem zwrotnym ostrzeżenia, co gwarantuje płynne przetwarzanie złożonych skoroszytów."
-"title": "Aspose.Cells Java&#58; Implementacja ostrzegawczego wywołania zwrotnego w celu załadowania skoroszytów programu Excel"
+"title": "Aspose.Cells Java: Implementacja ostrzegawczego wywołania zwrotnego w celu załadowania skoroszytów programu Excel"
 "url": "/pl/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

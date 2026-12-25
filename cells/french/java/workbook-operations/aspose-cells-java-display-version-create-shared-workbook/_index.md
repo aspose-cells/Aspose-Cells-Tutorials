@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Un tutoriel de code pour Aspose.Words Java"
-"title": "Aspose.Cells Java &#58; Afficher la version et créer un classeur partagé"
+"title": "Aspose.Cells Java: Afficher la version et créer un classeur partagé"
 "url": "/fr/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

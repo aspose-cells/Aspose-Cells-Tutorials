@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengurutkan data di Excel berdasarkan warna sel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup instalasi, implementasi, dan aplikasi praktis."
-"title": "Cara Mengurutkan Data Excel Berdasarkan Warna Sel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengurutkan Data Excel Berdasarkan Warna Sel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

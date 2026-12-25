@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 表中擷取 XML 路徑。本指南涵蓋無縫資料整合的設定、程式碼範例和實際應用。"
-"title": "使用 Aspose.Cells Java 從 Excel 中提取 XML 路徑&#58;逐步指南"
+"title": "使用 Aspose.Cells Java 從 Excel 中提取 XML 路徑:逐步指南"
 "url": "/zh-hant/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

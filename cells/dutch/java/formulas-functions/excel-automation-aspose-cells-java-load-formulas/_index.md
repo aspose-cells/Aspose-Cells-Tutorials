@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen en het efficiënt toepassen van gedeelde formules."
-"title": "Excel-automatisering in Java&#58; werkmappen laden en gedeelde formules toepassen met Aspose.Cells"
+"title": "Excel-automatisering in Java: werkmappen laden en gedeelde formules toepassen met Aspose.Cells"
 "url": "/nl/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

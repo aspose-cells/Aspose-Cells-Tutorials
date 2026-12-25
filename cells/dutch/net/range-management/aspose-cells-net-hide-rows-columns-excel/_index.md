@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u rijen en kolommen in Excel kunt verbergen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Rijen en kolommen verbergen in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Rijen en kolommen verbergen in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/range-management/aspose-cells-net-hide-rows-columns-excel/"
 "weight": 1
 ---

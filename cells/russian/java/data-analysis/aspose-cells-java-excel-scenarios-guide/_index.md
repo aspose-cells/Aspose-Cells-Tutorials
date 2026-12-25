@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Научитесь автоматизировать и управлять сценариями данных в Excel с помощью Aspose.Cells для Java. Это руководство содержит пошаговые инструкции по программному созданию, управлению и сохранению сценариев Excel."
-"title": "Создание сценариев Excel с использованием Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Создание сценариев Excel с использованием Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

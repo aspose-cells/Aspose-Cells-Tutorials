@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать динамические рабочие книги и таблицы с помощью Aspose.Cells для .NET. Автоматизируйте задачи Excel с помощью расширенных функций, таких как распространение формул."
-"title": "Динамические рабочие книги Excel с Aspose.Cells .NET&#58; Руководство по автоматизации и пакетной обработке"
+"title": "Динамические рабочие книги Excel с Aspose.Cells .NET: Руководство по автоматизации и пакетной обработке"
 "url": "/ru/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

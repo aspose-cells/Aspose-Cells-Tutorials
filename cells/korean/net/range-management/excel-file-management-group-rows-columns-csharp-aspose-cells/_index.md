@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "C#과 Aspose.Cells를 사용하여 Excel 파일의 행/열을 효율적으로 그룹화하고 관리하는 방법을 알아보세요. 오늘 바로 데이터 분석 역량을 향상시켜 보세요."
-"title": "C#을 사용하여 Excel 파일의 행 및 열 그룹화하기&#58; Aspose.Cells를 활용한 포괄적인 가이드"
+"title": "C#을 사용하여 Excel 파일의 행 및 열 그룹화하기: Aspose.Cells를 활용한 포괄적인 가이드"
 "url": "/ko/net/range-management/excel-file-management-group-rows-columns-csharp-aspose-cells/"
 "weight": 1
 ---

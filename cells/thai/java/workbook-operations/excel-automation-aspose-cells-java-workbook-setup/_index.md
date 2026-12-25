@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีการทำงานอัตโนมัติของ Excel โดยกำหนดค่าหน้าเวิร์กบุ๊กและเวิร์กชีตโดยใช้ Aspose.Cells สำหรับ Java ปรับปรุงเวิร์กโฟลว์การประมวลผลข้อมูลของคุณอย่างมีประสิทธิภาพ"
-"title": "การทำงานอัตโนมัติของ Excel &#58; กำหนดค่าหน้าเวิร์กบุ๊กและเวิร์กชีตด้วย Aspose.Cells Java"
+"title": "การทำงานอัตโนมัติของ Excel: กำหนดค่าหน้าเวิร์กบุ๊กและเวิร์กชีตด้วย Aspose.Cells Java"
 "url": "/th/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

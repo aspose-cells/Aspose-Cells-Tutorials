@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके XLSB फ़ाइलों को मैक्रो-सक्षम XLSM वर्कबुक में परिवर्तित करना सीखें। कोड उदाहरणों और सर्वोत्तम प्रथाओं के साथ इस व्यापक गाइड का पालन करें।"
-"title": "Java के लिए Aspose.Cells का उपयोग करके XLSB को XLSM में बदलें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.Cells का उपयोग करके XLSB को XLSM में बदलें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-java/"
 "weight": 1
 ---

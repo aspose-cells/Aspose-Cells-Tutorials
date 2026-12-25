@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Nutzen Sie erweiterte Excel-Druckfunktionen mit Aspose.Cells .NET. Aktivieren Sie Gitternetzlinien, drucken Sie Überschriften und mehr, um Ihre Datenpräsentation zu verbessern."
-"title": "Excel-Druck mit Aspose.Cells .NET&#58; Verbessern Sie Kopf- und Fußzeilen für eine verbesserte Datenpräsentation"
+"title": "Excel-Druck mit Aspose.Cells .NET: Verbessern Sie Kopf- und Fußzeilen für eine verbesserte Datenpräsentation"
 "url": "/de/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

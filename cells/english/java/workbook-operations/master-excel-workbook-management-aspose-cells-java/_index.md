@@ -1,5 +1,5 @@
 ---
-title: "Excel Workbook Management in Java&#58; A Complete Guide Using Aspose.Cells"
+title: "Excel Workbook Management in Java: A Complete Guide Using Aspose.Cells"
 description: "Master Excel workbook management in Java with this comprehensive guide to using Aspose.Cells for creating, styling, and automating Excel tasks efficiently."
 date: "2025-04-08"
 weight: 1

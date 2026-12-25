@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menyesuaikan grafik Excel yang menakjubkan menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan grafik, penyesuaian garis kisi, dan penyimpanan buku kerja."
-"title": "Kuasai Pembuatan Bagan Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Pembuatan Bagan Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/create-stunning-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

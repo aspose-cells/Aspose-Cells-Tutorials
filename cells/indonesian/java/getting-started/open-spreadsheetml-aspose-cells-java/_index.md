@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuka dan memproses file SpreadsheetML secara efisien di Java dengan Aspose.Cells. Panduan komprehensif ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Cara Membuka File SpreadsheetML Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Membuka File SpreadsheetML Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/getting-started/open-spreadsheetml-aspose-cells-java/"
 "weight": 1
 ---

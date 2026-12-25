@@ -1,5 +1,5 @@
 ---
-title: "How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide"
+title: "How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide"
 description: "Learn how to automate copying multiple columns within an Excel worksheet using Aspose.Cells for Java. This guide covers setup, implementation, and troubleshooting."
 date: "2025-04-08"
 weight: 1

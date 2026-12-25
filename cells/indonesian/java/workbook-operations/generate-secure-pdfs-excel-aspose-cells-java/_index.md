@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara membuat PDF aman dari file Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pengaturan kata sandi, izin, dan pengoptimalan kinerja."
-"title": "Hasilkan PDF Aman dari Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Hasilkan PDF Aman dari Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

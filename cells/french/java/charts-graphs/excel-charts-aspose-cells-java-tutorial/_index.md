@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à créer et personnaliser des graphiques dans Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, la saisie de données, la personnalisation des graphiques et l'enregistrement de votre classeur."
-"title": "Création et personnalisation de graphiques Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Création et personnalisation de graphiques Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/charts-graphs/excel-charts-aspose-cells-java-tutorial/"
 "weight": 1
 ---

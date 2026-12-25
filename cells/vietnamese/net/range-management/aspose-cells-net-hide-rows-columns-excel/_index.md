@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách ẩn hàng và cột trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách ẩn hàng và cột trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách ẩn hàng và cột trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/range-management/aspose-cells-net-hide-rows-columns-excel/"
 "weight": 1
 ---

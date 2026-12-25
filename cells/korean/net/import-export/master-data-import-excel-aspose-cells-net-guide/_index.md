@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 사용자 지정 개체를 Excel로 가져오는 방법을 알아보세요. 데이터 관리를 간소화하고 애플리케이션을 더욱 향상시키세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 마스터 데이터 가져오기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 마스터 데이터 가져오기: 종합 가이드"
 "url": "/ko/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

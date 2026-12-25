@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 有效地將 Excel 工作簿載入和儲存為每張單頁的 PDF。本指南涵蓋無圖表載入、儲存選項和效能提示。"
-"title": "使用 Aspose.Cells Java&#58; 載入並將 Excel 儲存為 PDF綜合指南"
+"title": "使用 Aspose.Cells Java: 載入並將 Excel 儲存為 PDF綜合指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

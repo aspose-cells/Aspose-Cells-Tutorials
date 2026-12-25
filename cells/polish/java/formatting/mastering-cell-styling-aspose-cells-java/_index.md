@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak stylizować komórki Excela za pomocą Aspose.Cells dla Java. Ten przewodnik obejmuje tworzenie skoroszytów, stylizowanie komórek i zapisywanie plików ze szczegółowymi przykładami kodu."
-"title": "Opanuj stylizację komórek Excela w Javie za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanuj stylizację komórek Excela w Javie za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/formatting/mastering-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

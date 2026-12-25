@@ -1,5 +1,5 @@
 ---
-title: "How to Digitally Sign Excel VBA Projects Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "How to Digitally Sign Excel VBA Projects Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to enhance your Excel file security by digitally signing VBA projects with Aspose.Cells for .NET. Follow this step-by-step guide for secure, authenticated Excel files."
 date: "2025-04-05"
 weight: 1

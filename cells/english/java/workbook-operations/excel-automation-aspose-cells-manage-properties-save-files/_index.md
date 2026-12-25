@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells Java&#58; Managing Workbook Properties and Saving Files Efficiently"
+title: "Excel Automation with Aspose.Cells Java: Managing Workbook Properties and Saving Files Efficiently"
 description: "Learn how to automate Excel file management using Aspose.Cells for Java. Manage document properties, set languages, and save files in various formats."
 date: "2025-04-07"
 weight: 1

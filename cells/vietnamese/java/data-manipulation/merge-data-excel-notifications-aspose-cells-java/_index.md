@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động hợp nhất dữ liệu trong Excel bằng Aspose.Cells cho Java, tích hợp thông báo theo thời gian thực và Smart Marker."
-"title": "Hợp nhất dữ liệu trong Excel với thông báo bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Hợp nhất dữ liệu trong Excel với thông báo bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

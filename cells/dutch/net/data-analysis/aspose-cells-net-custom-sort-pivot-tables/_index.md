@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u aangepaste sortering in draaitabellen implementeert met Aspose.Cells voor .NET. Volg deze uitgebreide handleiding voor verbeterde data-analyse en besluitvorming."
-"title": "Aangepast sorteren in draaitabellen met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Aangepast sorteren in draaitabellen met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

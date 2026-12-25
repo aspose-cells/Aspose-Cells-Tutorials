@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как управлять параметрами проверки ошибок в Excel с помощью Aspose.Cells для Java. Это руководство охватывает создание рабочей книги, доступ к рабочему листу и эффективное сохранение изменений."
-"title": "Мастер проверки ошибок в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Мастер проверки ошибок в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

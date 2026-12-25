@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "透過本逐步指南了解如何使用 Aspose.Cells for .NET 有效率地將列插入 Excel 檔案。立即增強您的電子表格管理技能。"
-"title": "如何使用 Aspose.Cells .NET 在 Excel 中插入列&#58;綜合指南"
+"title": "如何使用 Aspose.Cells .NET 在 Excel 中插入列:綜合指南"
 "url": "/zh-hant/net/worksheet-management/insert-column-aspose-cells-net/"
 "weight": 1
 ---

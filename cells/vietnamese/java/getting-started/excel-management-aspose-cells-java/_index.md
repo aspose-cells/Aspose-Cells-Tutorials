@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách quản lý tệp Excel dễ dàng bằng Aspose.Cells for Java. Hướng dẫn toàn diện này bao gồm việc khởi tạo, thao tác và lưu sổ làm việc một cách dễ dàng."
-"title": "Làm chủ quản lý Excel với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/getting-started/excel-management-aspose-cells-java/"
 "weight": 1
 ---

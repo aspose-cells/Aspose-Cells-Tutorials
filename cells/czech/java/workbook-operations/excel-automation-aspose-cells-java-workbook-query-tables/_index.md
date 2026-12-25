@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Zvládněte automatizaci Excelu s Aspose.Cells pro Javu načítáním sešitů a načítáním výsledků tabulek dotazů. Zvyšte produktivitu při zpracování dat, vytváření sestav a integraci."
-"title": "Automatizace Excelu&#58; Načítání sešitů a tabulek dotazů pomocí Aspose.Cells v Javě pro efektivní správu dat"
+"title": "Automatizace Excelu: Načítání sešitů a tabulek dotazů pomocí Aspose.Cells v Javě pro efektivní správu dat"
 "url": "/cs/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/"
 "weight": 1
 ---

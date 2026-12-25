@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Data Management in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Master Excel Data Management in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to efficiently manage and manipulate Excel data using Aspose.Cells for Java. This guide covers loading workbooks, accessing cells, and iterating through datasets."
 date: "2025-04-09"
 weight: 1

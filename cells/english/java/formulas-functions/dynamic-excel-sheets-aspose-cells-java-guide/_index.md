@@ -1,5 +1,5 @@
 ---
-title: "Master Dynamic Excel Sheets in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to automate Excel tasks in Java using Aspose.Cells. This guide covers workbook creation, cell styling, and saving documents efficiently."
 date: "2025-04-07"
 weight: 1

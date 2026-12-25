@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 高效刷新巢狀資料透視表。透過我們的逐步指南簡化您的資料分析工作流程並提高工作效率。"
-"title": "如何使用 Aspose.Cells for .NET 刷新巢狀資料透視表&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for .NET 刷新巢狀資料透視表:綜合指南"
 "url": "/zh-hant/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

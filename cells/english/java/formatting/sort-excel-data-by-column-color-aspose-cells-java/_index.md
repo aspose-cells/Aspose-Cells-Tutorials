@@ -1,5 +1,5 @@
 ---
-title: "How to Sort Excel Data by Column Color Using Aspose.Cells Java&#58; A Complete Guide"
+title: "How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide"
 description: "Learn how to efficiently sort Excel data by column color using Aspose.Cells for Java. This guide covers prerequisites, implementation steps, and practical applications."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как значительно улучшить скорость генерации файлов Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются методы настройки, внедрения и оптимизации производительности."
-"title": "Повышение производительности Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Повышение производительности Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/performance-optimization/boost-excel-performance-aspose-cells-dotnet/"
 "weight": 1
 ---

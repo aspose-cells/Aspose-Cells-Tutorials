@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 套用自訂模式格式。本指南涵蓋財務報告和自動報告產生的實際範例和技術。"
-"title": "掌握 Aspose.Cells for .NET 中的自訂圖案格式&#58;增強 Excel 報告"
+"title": "掌握 Aspose.Cells for .NET 中的自訂圖案格式:增強 Excel 報告"
 "url": "/zh-hant/net/formatting/master-custom-pattern-formatting-aspose-cells-net/"
 "weight": 1
 ---

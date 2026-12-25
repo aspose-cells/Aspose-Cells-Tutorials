@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengonfigurasi spasi baris untuk kotak teks di Excel menggunakan Aspose.Cells .NET. Panduan ini mencakup pengaturan, pemformatan teks, dan penyimpanan perubahan Anda."
-"title": "Konfigurasikan Spasi Baris Kotak Teks di Excel dengan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konfigurasikan Spasi Baris Kotak Teks di Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý hiệu quả thao tác dữ liệu trong .NET bằng Aspose.Cells. Tối ưu hóa việc xuất sổ làm việc Excel của bạn trong khi vẫn duy trì định dạng."
-"title": "Quản lý dữ liệu chính trong .NET với Aspose.Cells&#58; Xuất và định dạng sổ làm việc Excel"
+"title": "Quản lý dữ liệu chính trong .NET với Aspose.Cells: Xuất và định dạng sổ làm việc Excel"
 "url": "/vi/net/data-manipulation/mastering-data-manipulation-aspose-cells-net/"
 "weight": 1
 ---

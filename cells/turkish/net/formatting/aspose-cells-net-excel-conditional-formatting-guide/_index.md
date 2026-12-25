@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Excel'de gelişmiş koşullu biçimlendirmeyi uygulamak için Aspose.Cells for .NET'i nasıl kullanacağınızı öğrenin. Bu kılavuz çalışma kitapları oluşturmayı, kuralları uygulamayı ve veri sunumunu geliştirmeyi kapsar."
-"title": "Excel Koşullu Biçimlendirme için Aspose.Cells .NET'te Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Excel Koşullu Biçimlendirme için Aspose.Cells .NET'te Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

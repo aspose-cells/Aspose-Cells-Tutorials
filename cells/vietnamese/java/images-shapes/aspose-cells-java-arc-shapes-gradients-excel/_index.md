@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách cải thiện báo cáo Excel của bạn bằng cách thêm hình vòng cung với hiệu ứng tô màu gradient bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn toàn diện này để tạo tài liệu hấp dẫn về mặt hình ảnh."
-"title": "Cải thiện báo cáo Excel&#58; Thêm hình cung với độ dốc bằng Aspose.Cells cho Java"
+"title": "Cải thiện báo cáo Excel: Thêm hình cung với độ dốc bằng Aspose.Cells cho Java"
 "url": "/vi/java/images-shapes/aspose-cells-java-arc-shapes-gradients-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 명명된 범위를 생성, 관리 및 조작하는 방법을 알아보세요. 이 튜토리얼에서는 환경 설정 및 코드 예제를 통해 주요 기능 사용법을 익힐 수 있도록 안내합니다."
-"title": "Aspose.Cells Java&#58; Excel 파일에서 명명된 범위 만들기 및 관리"
+"title": "Aspose.Cells Java: Excel 파일에서 명명된 범위 만들기 및 관리"
 "url": "/ko/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

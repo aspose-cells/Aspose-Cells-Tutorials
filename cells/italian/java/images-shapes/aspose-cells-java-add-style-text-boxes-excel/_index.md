@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come aggiungere e formattare caselle di testo in Excel utilizzando Aspose.Cells per Java. Migliora i tuoi report con annotazioni personalizzate, collegamenti ipertestuali e altro ancora."
-"title": "Tutorial Java su Aspose.Cells&#58; aggiungere e definire lo stile delle caselle di testo in Excel"
+"title": "Tutorial Java su Aspose.Cells: aggiungere e definire lo stile delle caselle di testo in Excel"
 "url": "/it/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

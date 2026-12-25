@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel với Aspose.Cells for Java. Hợp lý hóa các báo cáo dựa trên dữ liệu của bạn bằng SmartMarkers và tối ưu hóa hiệu suất."
-"title": "Hướng dẫn Java Aspose.Cells&#58; Thiết kế sổ làm việc chính & Tự động hóa SmartMarker"
+"title": "Hướng dẫn Java Aspose.Cells: Thiết kế sổ làm việc chính & Tự động hóa SmartMarker"
 "url": "/vi/java/templates-reporting/aspose-cells-java-workbook-design-smartmarker-guide/"
 "weight": 1
 ---

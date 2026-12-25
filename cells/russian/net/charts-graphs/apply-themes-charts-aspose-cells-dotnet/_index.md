@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как применять темы к диаграммам Excel с помощью Aspose.Cells for .NET. Это руководство охватывает настройку, применение темы и сохранение изменений."
-"title": "Как применять темы к диаграммам Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Как применять темы к диаграммам Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

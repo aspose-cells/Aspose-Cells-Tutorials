@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách xuất biểu đồ Excel dưới dạng PDF chất lượng cao với kích thước trang tùy chỉnh bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để cải thiện bản trình bày tài liệu của bạn."
-"title": "Xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho Java&#58; Hướng dẫn về kích thước trang tùy chỉnh"
+"title": "Xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho Java: Hướng dẫn về kích thước trang tùy chỉnh"
 "url": "/vi/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/"
 "weight": 1
 ---

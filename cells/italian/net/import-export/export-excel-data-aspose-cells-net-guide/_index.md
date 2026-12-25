@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come esportare dati da file Excel utilizzando Aspose.Cells .NET con questa guida completa. Inizializzazione della cartella di lavoro principale, accesso al foglio di lavoro ed estrazione dati personalizzabile."
-"title": "Esportazione di dati Excel tramite Aspose.Cells .NET&#58; una guida completa per un'esportazione di dati senza interruzioni"
+"title": "Esportazione di dati Excel tramite Aspose.Cells .NET: una guida completa per un'esportazione di dati senza interruzioni"
 "url": "/it/net/import-export/export-excel-data-aspose-cells-net-guide/"
 "weight": 1
 ---

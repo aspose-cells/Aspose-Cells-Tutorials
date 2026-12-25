@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig automatisera Excel-uppgifter med Aspose.Cells för .NET. Den här guiden beskriver hur man infogar rader och sparar arbetsböcker effektivt, perfekt för att effektivisera datahanteringen."
-"title": "Automatisera Excel-infogning och sparande med Aspose.Cells .NET &#5; En steg-för-steg-guide"
+"title": "Automatisera Excel-infogning och sparande med Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

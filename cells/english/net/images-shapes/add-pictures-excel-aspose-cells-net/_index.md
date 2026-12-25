@@ -1,5 +1,5 @@
 ---
-title: "How to Add Images to Excel using Aspose.Cells .NET&#58; Step-by-Step Guide for Developers"
+title: "How to Add Images to Excel using Aspose.Cells .NET: Step-by-Step Guide for Developers"
 description: "Learn how to effortlessly add images to Excel files programmatically with Aspose.Cells for .NET. Follow our comprehensive guide featuring C# code examples."
 date: "2025-04-05"
 weight: 1

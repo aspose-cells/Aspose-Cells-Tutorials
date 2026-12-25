@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a rellenar dinámicamente archivos de Excel con Aspose.Cells y DataTables en sus aplicaciones .NET. Siga esta guía completa para optimizar la manipulación de datos."
-"title": "Integración de marcadores inteligentes con tablas de datos en Aspose.Cells para .NET&#58; una guía completa"
+"title": "Integración de marcadores inteligentes con tablas de datos en Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-manipulation/integrate-smart-markers-datatables-aspose-cells-dotnet/"
 "weight": 1
 ---

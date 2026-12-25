@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatycznie dopasowywać kolumny programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację kodu w języku C# i praktyczne zastosowania."
-"title": "Autodopasowanie kolumn w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Kompletny przewodnik"
+"title": "Autodopasowanie kolumn w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Kompletny przewodnik"
 "url": "/pl/net/range-management/autofit-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

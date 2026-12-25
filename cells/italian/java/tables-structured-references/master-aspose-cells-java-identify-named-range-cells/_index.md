@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come utilizzare Aspose.Cells con Java per identificare e manipolare in modo efficiente le celle all'interno di intervalli denominati nei fogli di calcolo Excel."
-"title": "Padroneggiare Aspose.Cells Java&#58; identificare le celle in un intervallo denominato per la manipolazione dei dati di Excel"
+"title": "Padroneggiare Aspose.Cells Java: identificare le celle in un intervallo denominato per la manipolazione dei dati di Excel"
 "url": "/it/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je tekstvakken in Excel kunt toevoegen en opmaken met Aspose.Cells voor Java. Verbeter je rapporten met aangepaste annotaties, hyperlinks en meer."
-"title": "Aspose.Cells Java Tutorial&#58; Tekstvakken toevoegen en opmaken in Excel"
+"title": "Aspose.Cells Java Tutorial: Tekstvakken toevoegen en opmaken in Excel"
 "url": "/nl/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

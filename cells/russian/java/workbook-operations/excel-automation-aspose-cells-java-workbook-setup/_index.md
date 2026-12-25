@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как автоматизировать задачи Excel, настраивая страницы рабочих книг и листов с помощью Aspose.Cells для Java. Эффективно оптимизируйте рабочие процессы обработки данных."
-"title": "Excel Automation&#58; Настройка страниц рабочей книги и рабочего листа с помощью Aspose.Cells Java"
+"title": "Excel Automation: Настройка страниц рабочей книги и рабочего листа с помощью Aspose.Cells Java"
 "url": "/ru/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

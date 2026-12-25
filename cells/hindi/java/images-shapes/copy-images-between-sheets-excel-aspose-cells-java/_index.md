@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "इस विस्तृत जावा गाइड के साथ Aspose.Cells लाइब्रेरी का उपयोग करके Excel में शीटों के बीच छवियों को आसानी से कॉपी करना सीखें।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में शीट्स के बीच छवियों की प्रतिलिपि बनाएँ&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में शीट्स के बीच छवियों की प्रतिलिपि बनाएँ: एक व्यापक गाइड"
 "url": "/hi/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

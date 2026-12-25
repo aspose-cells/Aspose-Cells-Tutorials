@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u digitale handtekeningen toevoegt aan Excel-bestanden met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, het laden van werkmappen en het maken van veilige digitale handtekeningen."
-"title": "Digitale handtekeningen toevoegen aan Excel-bestanden met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Digitale handtekeningen toevoegen aan Excel-bestanden met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/add-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ hình tròn trong Excel bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để nâng cao kỹ năng trực quan hóa dữ liệu của bạn."
-"title": "Tạo biểu đồ hình tròn trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ hình tròn trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

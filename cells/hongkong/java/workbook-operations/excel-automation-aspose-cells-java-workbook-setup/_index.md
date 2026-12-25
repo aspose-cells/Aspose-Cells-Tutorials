@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何透過使用 Aspose.Cells for Java 設定工作簿和工作表頁面來自動執行 Excel 任務。有效簡化您的資料處理工作流程。"
-"title": "Excel 自動化&#58;使用 Aspose.Cells Java 設定工作簿和工作表頁面"
+"title": "Excel 自動化:使用 Aspose.Cells Java 設定工作簿和工作表頁面"
 "url": "/zh-hant/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

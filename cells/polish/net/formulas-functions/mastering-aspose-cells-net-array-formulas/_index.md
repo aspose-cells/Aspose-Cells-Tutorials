@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak opanować formuły tablicowe przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i rzeczywiste zastosowania."
-"title": "Opanowanie formuł tablicowych w .NET z Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanowanie formuł tablicowych w .NET z Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

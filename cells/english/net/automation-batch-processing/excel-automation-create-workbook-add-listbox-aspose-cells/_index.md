@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET"
+title: "Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET"
 description: "Learn how to automate Excel with Aspose.Cells for .NET by creating workbooks, adding ListBoxes, and saving files. Perfect for streamlining your data processing tasks."
 date: "2025-04-05"
 weight: 1

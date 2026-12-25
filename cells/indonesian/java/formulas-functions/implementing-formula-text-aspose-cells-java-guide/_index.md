@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengekstrak teks rumus dari sel Excel menggunakan Aspose.Cells dengan Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Menerapkan FormulaText di Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan FormulaText di Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/formulas-functions/implementing-formula-text-aspose-cells-java-guide/"
 "weight": 1
 ---

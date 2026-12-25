@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengotomatiskan dan menyederhanakan manipulasi file Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup cara membaca, membuka, dan menambahkan lembar kerja secara efisien."
-"title": "Menguasai Manipulasi Excel di .NET dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Manipulasi Excel di .NET dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/data-manipulation/excel-manipulation-dotnet-aspose-cells-tutorial/"
 "weight": 1
 ---

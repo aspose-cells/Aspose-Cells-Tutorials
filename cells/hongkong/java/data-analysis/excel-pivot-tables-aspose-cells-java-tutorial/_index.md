@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中載入、修改和儲存資料透視表。非常適合數據分析、自動報告和 BI 儀表板。"
-"title": "使用 Aspose.Cells for Java 掌握 Excel 中的資料透視表&#58;資料分析綜合指南"
+"title": "使用 Aspose.Cells for Java 掌握 Excel 中的資料透視表:資料分析綜合指南"
 "url": "/zh-hant/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/"
 "weight": 1
 ---

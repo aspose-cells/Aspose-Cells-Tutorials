@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET'te Aspose.Cells kullanarak şifrelenmiş çalışma kitaplarını nasıl yükleyeceğinizi ve parolaları nasıl doğrulayacağınızı öğrenerek Excel dosya güvenliğinde ustalaşın. Veri korumasını zahmetsizce geliştirin."
-"title": "Excel Dosya Güvenliği&#58; .NET için Aspose.Cells ile Parolaları Yükleyin ve Doğrulayın"
+"title": "Excel Dosya Güvenliği: .NET için Aspose.Cells ile Parolaları Yükleyin ve Doğrulayın"
 "url": "/tr/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

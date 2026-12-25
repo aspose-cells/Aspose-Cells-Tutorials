@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-weergavebereiken kunt beheren en optimaliseren met Aspose.Cells voor Java. Verbeter de datavisualisatiemogelijkheden van uw applicatie."
-"title": "Beheers Excel-weergavebereiken in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Beheers Excel-weergavebereiken in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/range-management/excel-display-ranges-aspose-cells-java/"
 "weight": 1
 ---

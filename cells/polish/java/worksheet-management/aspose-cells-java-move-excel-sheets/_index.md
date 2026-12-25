@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak bezproblemowo przenosić, uzyskiwać dostęp i zarządzać arkuszami Excela za pomocą Aspose.Cells dla Java. Opanuj manipulację skoroszytem dzięki naszemu przewodnikowi krok po kroku."
-"title": "Bezproblemowe przenoszenie arkuszy Excela w Javie za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Bezproblemowe przenoszenie arkuszy Excela w Javie za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

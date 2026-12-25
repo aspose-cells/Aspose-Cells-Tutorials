@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à créer et gérer des graphiques sparkline Excel avec Aspose.Cells pour Java. Améliorez vos analyses de données grâce à ce guide étape par étape."
-"title": "Maîtriser les graphiques sparkline Excel en Java avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Maîtriser les graphiques sparkline Excel en Java avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/charts-graphs/excel-sparklines-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách truy vấn dữ liệu bản đồ XML được liên kết với các tệp Excel một cách hiệu quả bằng Aspose.Cells for Java. Nâng cao kỹ năng quản lý dữ liệu của bạn với hướng dẫn toàn diện của chúng tôi."
-"title": "Làm chủ Aspose.Cells Java&#58; Truy vấn và thao tác dữ liệu bản đồ XML trong Excel"
+"title": "Làm chủ Aspose.Cells Java: Truy vấn và thao tác dữ liệu bản đồ XML trong Excel"
 "url": "/vi/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

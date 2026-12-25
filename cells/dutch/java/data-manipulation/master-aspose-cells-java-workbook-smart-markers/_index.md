@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Aspose.Cells Java kunt configureren en gebruiken voor efficiënte Excel-gegevensverwerking met slimme markeringen. Verbeter uw Java-applicaties door dynamische data-invoegtechnieken onder de knie te krijgen."
-"title": "Master Aspose.Cells Java&#58; werkmappen instantiëren en slimme markers gebruiken voor gegevensmanipulatie"
+"title": "Master Aspose.Cells Java: werkmappen instantiëren en slimme markers gebruiken voor gegevensmanipulatie"
 "url": "/nl/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/"
 "weight": 1
 ---

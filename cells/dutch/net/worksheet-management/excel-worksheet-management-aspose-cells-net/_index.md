@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-werkbladen efficiënt kunt beheren met Aspose.Cells voor .NET. Leer hoe u Excel-bestanden in uw toepassingen kunt openen, openen, verplaatsen en opslaan."
-"title": "Excel-werkbladbeheer in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Excel-werkbladbeheer in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/excel-worksheet-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Un tutoriel de code pour Aspose.Cells Net"
-"title": "Aspose.Cells .NET &#58; Créer et gérer des classeurs Excel"
+"title": "Aspose.Cells .NET: Créer et gérer des classeurs Excel"
 "url": "/fr/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

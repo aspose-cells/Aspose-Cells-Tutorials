@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь автоматизировать операции Excel с помощью Aspose.Cells для .NET, охватывая управление рабочими книгами, параметры глобализации и динамические вычисления."
-"title": "Автоматизация Excel с Aspose.Cells .NET&#58; Основные операции с рабочей книгой и глобализация"
+"title": "Автоматизация Excel с Aspose.Cells .NET: Основные операции с рабочей книгой и глобализация"
 "url": "/ru/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

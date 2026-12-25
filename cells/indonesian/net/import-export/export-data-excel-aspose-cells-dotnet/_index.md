@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengekspor data dari file Excel secara efisien dengan Aspose.Cells for .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Mengekspor Data dari Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Mengekspor Data dari Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/import-export/export-data-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

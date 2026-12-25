@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a actualizar un control ActiveX ComboBox en Excel usando Aspose.Cells para .NET con esta guía completa. Ideal para desarrolladores que necesitan soluciones de datos dinámicos."
-"title": "Actualizar un cuadro combinado ActiveX en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Actualizar un cuadro combinado ActiveX en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/ole-objects-embedded-content/update-active-x-combobox-aspose-cells-dotnet/"
 "weight": 1
 ---

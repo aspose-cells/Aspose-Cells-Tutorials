@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tự động tạo báo cáo Excel động bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cài đặt, xử lý mẫu và ứng dụng thực tế."
-"title": "Tự động hóa báo cáo Excel với Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Tự động hóa báo cáo Excel với Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/automation-batch-processing/automate-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

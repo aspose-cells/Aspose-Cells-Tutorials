@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá efektivním načítáním sešitů a vyhledáváním dat."
-"title": "Automatizace Excelu s Aspose.Cells v Javě&#58; Načítání a vyhledávání dat v sešitech"
+"title": "Automatizace Excelu s Aspose.Cells v Javě: Načítání a vyhledávání dat v sešitech"
 "url": "/cs/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

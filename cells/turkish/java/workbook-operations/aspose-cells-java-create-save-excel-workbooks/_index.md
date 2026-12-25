@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarının oluşturulmasını ve yönetimini otomatikleştirmeyi öğrenin. Bu kılavuz, sayfa düzeni özelliklerinin örneklenmesini, kaydedilmesini ve ayarlanmasını kapsar."
-"title": "Aspose.Cells Java&#58; Excel Çalışma Kitapları Oluşturma ve Kaydetme - Adım Adım Kılavuz"
+"title": "Aspose.Cells Java: Excel Çalışma Kitapları Oluşturma ve Kaydetme - Adım Adım Kılavuz"
 "url": "/tr/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

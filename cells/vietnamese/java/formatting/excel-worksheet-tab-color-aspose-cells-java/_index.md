@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tùy chỉnh màu tab bảng tính trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, mã hóa và ứng dụng thực tế."
-"title": "Đặt màu tab trang tính Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Đặt màu tab trang tính Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

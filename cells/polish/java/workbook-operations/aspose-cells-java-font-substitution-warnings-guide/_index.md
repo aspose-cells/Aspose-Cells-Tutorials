@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zarządzać ostrzeżeniami dotyczącymi zastępowania czcionek podczas konwersji plików Excel za pomocą Aspose.Cells for Java, zapewniając integralność dokumentu i spójność układu."
-"title": "Zarządzanie ostrzeżeniami o zamianie czcionek w Aspose.Cells dla Java&#58; Kompletny przewodnik"
+"title": "Zarządzanie ostrzeżeniami o zamianie czcionek w Aspose.Cells dla Java: Kompletny przewodnik"
 "url": "/pl/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

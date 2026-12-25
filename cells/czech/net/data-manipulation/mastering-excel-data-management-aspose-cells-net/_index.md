@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naučte se, jak efektivně spravovat a analyzovat data v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá načítáním sešitů, přístupem k pracovním listům a počítáním buněk."
-"title": "Zvládnutí správy dat v Excelu s Aspose.Cells .NET&#58; Komplexní průvodce pro vývojáře a analytiky"
+"title": "Zvládnutí správy dat v Excelu s Aspose.Cells .NET: Komplexní průvodce pro vývojáře a analytiky"
 "url": "/cs/net/data-manipulation/mastering-excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

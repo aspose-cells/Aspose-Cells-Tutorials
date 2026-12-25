@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la configuración del ancho de columna en archivos de Excel con Aspose.Cells para .NET con esta guía completa. Aprenda a automatizar el formato de sus hojas de cálculo y a mejorar la legibilidad de los datos."
-"title": "Cómo configurar el ancho de columna en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo configurar el ancho de columna en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/formatting/set-column-width-excel-aspose-cells-net/"
 "weight": 1
 ---

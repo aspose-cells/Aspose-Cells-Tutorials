@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 행을 번갈아 배치하는 조건부 서식을 적용하는 방법을 알아보세요. 따라 하기 쉬운 가이드로 Excel 보고서를 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Cells .NET&#58; Excel에서 행을 번갈아 가며 조건부 서식을 적용하는 방법 마스터하기"
+"title": "Aspose.Cells .NET: Excel에서 행을 번갈아 가며 조건부 서식을 적용하는 방법 마스터하기"
 "url": "/ko/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

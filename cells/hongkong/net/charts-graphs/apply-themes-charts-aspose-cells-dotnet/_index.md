@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將主題套用至 Excel 圖表。本指南涵蓋設定、主題應用和儲存變更。"
-"title": "如何使用 Aspose.Cells .NET 將主題應用於 Excel 圖表&#58;逐步指南"
+"title": "如何使用 Aspose.Cells .NET 將主題應用於 Excel 圖表:逐步指南"
 "url": "/zh-hant/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

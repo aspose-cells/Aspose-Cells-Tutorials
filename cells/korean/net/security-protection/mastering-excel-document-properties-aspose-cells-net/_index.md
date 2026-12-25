@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 파일의 문서 속성을 관리하고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 사용 방법까지 모든 것을 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 문서 속성 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 문서 속성 마스터하기: 종합 가이드"
 "url": "/ko/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

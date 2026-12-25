@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать задачи Excel в Java с помощью Aspose.Cells. Это руководство охватывает создание рабочей книги, стилизацию ячеек и эффективное сохранение документов."
-"title": "Освойте динамические таблицы Excel на Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте динамические таблицы Excel на Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

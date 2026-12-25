@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells for Java&#58; Efficient Excel Workbook Manipulation Techniques"
+title: "Mastering Aspose.Cells for Java: Efficient Excel Workbook Manipulation Techniques"
 description: "Learn how to efficiently create, modify, and save Excel workbooks using Aspose.Cells for Java. Perfect for automating reports and data processing."
 date: "2025-04-08"
 weight: 1

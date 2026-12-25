@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Samouczek dotyczący kodu dla Aspose.Words Java"
-"title": "Niestandardowe obliczenia w Aspose.Cells Java&#58; Ulepszona funkcjonalność SUMA"
+"title": "Niestandardowe obliczenia w Aspose.Cells Java: Ulepszona funkcjonalność SUMA"
 "url": "/pl/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

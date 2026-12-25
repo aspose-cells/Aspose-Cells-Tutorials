@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
-"description": "Lär dig hur du förbättrar Excel-arbetsböcker genom att registrera och anropa UDF&#58;er med Aspose.Cells för .NET. Bemästra anpassade funktioner och öka din databehandlingseffektivitet."
-"title": "Utöka Excel med Aspose.Cells' Registrera och anropa användardefinierade funktioner (UDF&#58;er) i .NET"
+"description": "Lär dig hur du förbättrar Excel-arbetsböcker genom att registrera och anropa UDF:er med Aspose.Cells för .NET. Bemästra anpassade funktioner och öka din databehandlingseffektivitet."
+"title": "Utöka Excel med Aspose.Cells' Registrera och anropa användardefinierade funktioner (UDF:er) i .NET"
 "url": "/sv/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Узнайте, как автоматизировать задачи Excel, добавляя текст, комментарии и изображения с помощью Aspose.Cells для .NET. Эффективно оптимизируйте процесс управления данными."
-"title": "Автоматизация Excel с помощью Aspose.Cells&#58; Добавление текста, комментариев и изображений в ячейки"
+"title": "Автоматизация Excel с помощью Aspose.Cells: Добавление текста, комментариев и изображений в ячейки"
 "url": "/ru/net/images-shapes/excel-automation-aspose-cells-net-add-text-comments-images/"
 "weight": 1
 ---

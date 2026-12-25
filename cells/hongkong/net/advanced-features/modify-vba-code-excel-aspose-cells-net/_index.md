@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動化和修改 Excel 中的 VBA 巨集。本指南涵蓋檢查簽名、修改模組和最佳實務。"
-"title": "使用 Aspose.Cells for .NET 修改 Excel 中的 VBA 程式碼&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 修改 Excel 中的 VBA 程式碼:綜合指南"
 "url": "/zh-hant/net/advanced-features/modify-vba-code-excel-aspose-cells-net/"
 "weight": 1
 ---

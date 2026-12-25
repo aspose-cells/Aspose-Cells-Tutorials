@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak efektivně číst a ověřovat soubory OpenDocument Spreadsheet (ODS) pomocí Aspose.Cells pro Javu. Tato komplexní příručka zahrnuje nastavení, čtení pracovních listů, ověřování buněk a další."
-"title": "Výukový program Aspose.Cells v Javě&#58; Jak efektivně číst a ověřovat soubory ODS"
+"title": "Výukový program Aspose.Cells v Javě: Jak efektivně číst a ověřovat soubory ODS"
 "url": "/cs/java/import-export/aspose-cells-java-read-validate-ods-files/"
 "weight": 1
 ---

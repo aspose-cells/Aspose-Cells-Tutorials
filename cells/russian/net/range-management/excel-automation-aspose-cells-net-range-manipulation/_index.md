@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Освойте манипуляцию диапазонами Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается эффективное создание, доступ и управление диапазонами."
-"title": "Автоматизация Excel&#58; Aspose.Cells .NET для эффективной обработки диапазонов в книгах Excel"
+"title": "Автоматизация Excel: Aspose.Cells .NET для эффективной обработки диапазонов в книгах Excel"
 "url": "/ru/net/range-management/excel-automation-aspose-cells-net-range-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách bỏ ẩn hàng và cột trong tệp Excel một cách dễ dàng bằng Aspose.Cells for Java. Tự động hóa quản lý dữ liệu với hướng dẫn toàn diện này."
-"title": "Bỏ ẩn hàng và cột trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Bỏ ẩn hàng và cột trong Excel bằng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/worksheet-management/unhide-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

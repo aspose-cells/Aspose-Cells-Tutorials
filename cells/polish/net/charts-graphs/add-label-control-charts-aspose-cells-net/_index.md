@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ulepsz swoje wykresy Excela za pomocą kontrolek etykiet przy użyciu Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby dodać znaczące adnotacje i poprawić wizualizację danych."
-"title": "Dodawanie kontrolki etykiety do wykresów przy użyciu Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Dodawanie kontrolki etykiety do wykresów przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/add-label-control-charts-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u stijlen en lettertypen in Excel-bestanden beheert met Aspose.Cells voor Java. Deze handleiding behandelt het instellen van werkmappen, het maken van stijlen en het aanpassen van lettertypen."
-"title": "Aspose.Cells voor Java onder de knie krijgen&#58; geavanceerde Excel-stijl- en lettertypebeheergids"
+"title": "Aspose.Cells voor Java onder de knie krijgen: geavanceerde Excel-stijl- en lettertypebeheergids"
 "url": "/nl/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

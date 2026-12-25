@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak modyfikować i weryfikować etykiety obiektów OLE w programie Excel przy użyciu Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, przykłady kodowania i praktyczne zastosowania."
-"title": "Modyfikuj i weryfikuj etykiety obiektów OLE w programie Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Modyfikuj i weryfikuj etykiety obiektów OLE w programie Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

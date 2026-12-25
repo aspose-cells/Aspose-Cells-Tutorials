@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Kuasai manajemen data Excel menggunakan Aspose.Cells untuk .NET. Pelajari cara memuat, mengakses, dan memvalidasi file ODS secara efisien dalam aplikasi .NET Anda."
-"title": "Manajemen Data Excel yang Efisien dengan Aspose.Cells .NET&#58; Memuat, Mengakses, dan Memvalidasi Data dalam File ODS"
+"title": "Manajemen Data Excel yang Efisien dengan Aspose.Cells .NET: Memuat, Mengakses, dan Memvalidasi Data dalam File ODS"
 "url": "/id/net/data-manipulation/excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

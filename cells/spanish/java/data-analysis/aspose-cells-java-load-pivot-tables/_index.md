@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a usar Aspose.Cells para Java para cargar libros de Excel, acceder a tablas dinámicas y recuperar información de actualización. Optimice su análisis de datos con nuestra guía paso a paso."
-"title": "Domine Aspose.Cells para Java&#58; Cargue y acceda eficientemente a tablas dinámicas en Excel"
+"title": "Domine Aspose.Cells para Java: Cargue y acceda eficientemente a tablas dinámicas en Excel"
 "url": "/es/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 피벗 테이블을 만들고 수정하는 방법을 알아보세요. 지금 바로 Excel 데이터 분석 실력을 향상시켜 보세요."
-"title": "Aspose.Cells를 활용한 Java 피벗 테이블 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells를 활용한 Java 피벗 테이블 마스터하기: 종합 가이드"
 "url": "/ko/java/data-analysis/aspose-cells-java-master-pivot-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 檔案高效提取 OLE 物件。本指南涵蓋設定、提取步驟和最佳實踐。"
-"title": "使用 Java 中的 Aspose.Cells 從 Excel 檔案中提取 OLE 物件&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 從 Excel 檔案中提取 OLE 物件:綜合指南"
 "url": "/zh-hant/java/ole-objects-embedded-content/excel-ole-object-extraction-aspose-cells-java/"
 "weight": 1
 ---

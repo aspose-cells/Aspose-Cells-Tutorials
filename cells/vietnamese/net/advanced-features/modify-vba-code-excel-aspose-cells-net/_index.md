@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa và sửa đổi macro VBA trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm kiểm tra chữ ký, sửa đổi mô-đun và các biện pháp thực hành tốt nhất."
-"title": "Sửa đổi mã VBA trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Sửa đổi mã VBA trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/modify-vba-code-excel-aspose-cells-net/"
 "weight": 1
 ---

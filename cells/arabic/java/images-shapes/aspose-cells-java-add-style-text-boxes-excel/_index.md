@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "تعرّف على كيفية إضافة مربعات نصية وتصميمها في Excel باستخدام Aspose.Cells لجافا. حسّن تقاريرك بإضافة تعليقات توضيحية وروابط تشعبية مخصصة، وغيرها الكثير."
-"title": "دروس جافا في Aspose.Cells&#58; إضافة وتنسيق مربعات النص في Excel"
+"title": "دروس جافا في Aspose.Cells: إضافة وتنسيق مربعات النص في Excel"
 "url": "/ar/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

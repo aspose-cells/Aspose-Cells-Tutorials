@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u versleutelde Excel-bestanden veilig opent met Aspose.Cells voor .NET. Deze stapsgewijze handleiding behandelt tips voor installatie, implementatie en prestaties."
-"title": "Hoe u gecodeerde Excel-bestanden opent met Aspose.Cells voor .NET&#58; een veilige handleiding"
+"title": "Hoe u gecodeerde Excel-bestanden opent met Aspose.Cells voor .NET: een veilige handleiding"
 "url": "/nl/net/security-protection/open-encrypted-excel-files-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Adlandırılmış aralıkları ve Java için Aspose.Cells'i kullanarak birden fazla Excel sayfasında toplam hesaplamalarını nasıl otomatikleştireceğinizi öğrenin. Verimli veri işleme iş akışlarında ustalaşın."
-"title": "Aspose.Cells Java&#58;da Adlandırılmış Aralıklarla Değerleri Toplama Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:da Adlandırılmış Aralıklarla Değerleri Toplama Tam Bir Kılavuz"
 "url": "/tr/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

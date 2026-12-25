@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt tabgescheiden bestanden opent met Aspose.Cells voor .NET in uw C#-projecten. Deze handleiding behandelt installatie, configuratie en prestatietips."
-"title": "Tab-gescheiden bestanden openen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Tab-gescheiden bestanden openen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/open-tab-delimited-files-aspose-cells-net/"
 "weight": 1
 ---

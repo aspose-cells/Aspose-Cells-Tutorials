@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động lọc Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm khởi tạo sổ làm việc, ứng dụng lọc tự động và lưu dữ liệu đã lọc hiệu quả."
-"title": "Tự động lọc Excel với Aspose.Cells trong Java&#58; Hướng dẫn toàn diện về triển khai AutoFilter"
+"title": "Tự động lọc Excel với Aspose.Cells trong Java: Hướng dẫn toàn diện về triển khai AutoFilter"
 "url": "/vi/java/data-analysis/aspose-cells-java-apply-autofilter-excel/"
 "weight": 1
 ---

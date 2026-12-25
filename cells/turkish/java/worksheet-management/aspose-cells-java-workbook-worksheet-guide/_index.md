@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java ile Excel çalışma kitaplarını nasıl yöneteceğinizi öğrenin. Bu kılavuz çalışma kitabı örneklemesini, çalışma sayfası erişimini, sayfa düzenlerini, baskı başlıklarını ve daha fazlasını kapsar."
-"title": "Master Aspose.Cells Java&#58; Çalışma Kitabı ve Çalışma Sayfası Yönetimine Kapsamlı Kılavuz"
+"title": "Master Aspose.Cells Java: Çalışma Kitabı ve Çalışma Sayfası Yönetimine Kapsamlı Kılavuz"
 "url": "/tr/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

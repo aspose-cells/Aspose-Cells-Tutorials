@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에 텍스트 상자를 추가하고 스타일을 지정하는 방법을 알아보세요. 사용자 지정 주석, 하이퍼링크 등으로 보고서를 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Cells Java 튜토리얼&#58; Excel에 텍스트 상자 추가 및 스타일 지정"
+"title": "Aspose.Cells Java 튜토리얼: Excel에 텍스트 상자 추가 및 스타일 지정"
 "url": "/ko/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

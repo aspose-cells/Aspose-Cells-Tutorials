@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować arkusze kalkulacyjne programu Excel na przezroczyste obrazy PNG przy użyciu pakietu Aspose.Cells dla platformy .NET, zwiększając w ten sposób możliwości prezentacji danych."
-"title": "Tworzenie przezroczystych obrazów PNG z programu Excel przy użyciu Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie przezroczystych obrazów PNG z programu Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/create-transparent-png-excel-aspose-cells-net/"
 "weight": 1
 ---

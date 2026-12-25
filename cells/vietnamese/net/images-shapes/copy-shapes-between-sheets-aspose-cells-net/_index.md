@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa quy trình sao chép hình ảnh, biểu đồ và hình dạng giữa các trang tính Excel bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này."
-"title": "Cách sao chép hình dạng giữa các trang tính Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách sao chép hình dạng giữa các trang tính Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/copy-shapes-between-sheets-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้การจัดการช่วง Excel อย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการสร้าง การเข้าถึง และการจัดการช่วงอย่างมีประสิทธิภาพ"
-"title": "การทำงานอัตโนมัติของ Excel&#58; Aspose.Cells .NET สำหรับการจัดการช่วงที่มีประสิทธิภาพในสมุดงาน Excel"
+"title": "การทำงานอัตโนมัติของ Excel: Aspose.Cells .NET สำหรับการจัดการช่วงที่มีประสิทธิภาพในสมุดงาน Excel"
 "url": "/th/net/range-management/excel-automation-aspose-cells-net-range-manipulation/"
 "weight": 1
 ---

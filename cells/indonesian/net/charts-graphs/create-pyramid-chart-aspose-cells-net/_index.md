@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat bagan piramida dinamis di Excel dengan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk meningkatkan keterampilan visualisasi data Anda dan mengotomatiskan pembuatan bagan."
-"title": "Membuat Bagan Piramida di Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Bagan Piramida di Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/create-pyramid-chart-aspose-cells-net/"
 "weight": 1
 ---

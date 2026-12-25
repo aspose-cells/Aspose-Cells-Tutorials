@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Aspose.Cells voor Java gebruikt om een Excel-werkmap te laden en werkbladwachtwoorden efficiënt te verifiëren. Beheers gegevensbeveiliging met onze stapsgewijze handleiding."
-"title": "Aspose.Cells Java&#58; veilig wachtwoorden voor Excel-bladen laden en verifiëren"
+"title": "Aspose.Cells Java: veilig wachtwoorden voor Excel-bladen laden en verifiëren"
 "url": "/nl/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

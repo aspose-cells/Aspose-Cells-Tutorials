@@ -1,5 +1,5 @@
 ---
-title: "Create Charts in .NET with Aspose.Cells&#58; A Step-by-Step Guide"
+title: "Create Charts in .NET with Aspose.Cells: A Step-by-Step Guide"
 description: "Learn how to create and customize charts in .NET applications using Aspose.Cells. This step-by-step guide covers everything from setup to customization for data visualization."
 date: "2025-04-05"
 weight: 1

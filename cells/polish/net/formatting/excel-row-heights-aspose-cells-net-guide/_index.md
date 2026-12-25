@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie dostosować wszystkie wysokości wierszy w programie Excel za pomocą Aspose.Cells .NET przy użyciu języka C#. Idealne do standaryzacji raportów i ulepszania prezentacji danych."
-"title": "Zautomatyzuj regulację wysokości wierszy w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Zautomatyzuj regulację wysokości wierszy w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/formatting/excel-row-heights-aspose-cells-net-guide/"
 "weight": 1
 ---

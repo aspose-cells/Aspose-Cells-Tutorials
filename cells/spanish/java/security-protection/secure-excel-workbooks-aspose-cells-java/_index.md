@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a proteger sus libros de Excel con Aspose.Cells en Java aplicando protección contra escritura y configurando un autor. Siga esta guía paso a paso para mejorar la seguridad de sus datos."
-"title": "Proteger libros de Excel con Aspose.Cells en Java&#58; aplicar protección contra escritura y autoría"
+"title": "Proteger libros de Excel con Aspose.Cells en Java: aplicar protección contra escritura y autoría"
 "url": "/es/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

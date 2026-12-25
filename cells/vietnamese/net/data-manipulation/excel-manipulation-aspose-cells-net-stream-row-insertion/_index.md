@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells trong .NET để xử lý tệp Excel, bao gồm tạo luồng và chèn các hàng được định dạng một cách hiệu quả."
-"title": "Thao tác Excel với Aspose.Cells&#58; Chèn luồng và hàng cho nhà phát triển .NET"
+"title": "Thao tác Excel với Aspose.Cells: Chèn luồng và hàng cho nhà phát triển .NET"
 "url": "/vi/net/data-manipulation/excel-manipulation-aspose-cells-net-stream-row-insertion/"
 "weight": 1
 ---

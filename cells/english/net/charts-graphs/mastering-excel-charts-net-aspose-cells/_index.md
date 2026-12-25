@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Charts in .NET&#58; A Comprehensive Guide with Aspose.Cells"
+title: "Master Excel Charts in .NET: A Comprehensive Guide with Aspose.Cells"
 description: "Learn to master Excel charts programmatically using Aspose.Cells for .NET. This guide covers loading, accessing, and manipulating charts efficiently."
 date: "2025-04-05"
 weight: 1

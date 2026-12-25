@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links"
+title: "Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links"
 description: "Learn how to automate Excel tasks using Aspose.Cells for .NET. This guide covers creating workbooks, populating data, and setting external links efficiently."
 date: "2025-04-05"
 weight: 1

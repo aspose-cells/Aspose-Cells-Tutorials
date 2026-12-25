@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně sjednocovat a upravovat rozsahy v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Sjednocení rozsahů v Excelu s Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Sjednocení rozsahů v Excelu s Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

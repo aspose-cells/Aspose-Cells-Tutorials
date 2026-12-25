@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come ottimizzare la creazione di cartelle di lavoro e configurare le opzioni PDF con Aspose.Cells per Java. Semplifica la gestione dei file Excel oggi stesso."
-"title": "Ottimizzare cartelle di lavoro Excel e PDF con Aspose.Cells Java&#58; una guida completa"
+"title": "Ottimizzare cartelle di lavoro Excel e PDF con Aspose.Cells Java: una guida completa"
 "url": "/it/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

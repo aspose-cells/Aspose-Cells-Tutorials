@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně formátovat kontingenční tabulky v Excelu pomocí Aspose.Cells pro .NET. Objevte klíčové funkce, praktické příklady a tipy pro optimalizaci."
-"title": "Zvládněte formátování kontingenčních tabulek s Aspose.Cells .NET&#58; Komplexní průvodce pro datové analytiky"
+"title": "Zvládněte formátování kontingenčních tabulek s Aspose.Cells .NET: Komplexní průvodce pro datové analytiky"
 "url": "/cs/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

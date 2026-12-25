@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak automatyzować zadania w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie skoroszytów i wydajne wyszukiwanie danych."
-"title": "Automatyzacja programu Excel z Aspose.Cells Java&#58; Ładowanie i wyszukiwanie danych w skoroszytach"
+"title": "Automatyzacja programu Excel z Aspose.Cells Java: Ładowanie i wyszukiwanie danych w skoroszytach"
 "url": "/pl/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

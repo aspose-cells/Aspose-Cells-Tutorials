@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar la gestión de archivos de Excel con Aspose.Cells para Java. Administre las propiedades de los documentos, configure idiomas y guarde archivos en varios formatos."
-"title": "Automatización de Excel con Aspose.Cells Java&#58; administración de propiedades de libros y guardado de archivos de forma eficiente"
+"title": "Automatización de Excel con Aspose.Cells Java: administración de propiedades de libros y guardado de archivos de forma eficiente"
 "url": "/es/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

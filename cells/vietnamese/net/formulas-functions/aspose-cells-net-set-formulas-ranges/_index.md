@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động thiết lập công thức trong phạm vi với Aspose.Cells cho .NET. Tối ưu hóa quy trình làm việc Excel của bạn một cách hiệu quả bằng C#."
-"title": "Tự động hóa các tác vụ Excel bằng Aspose.Cells .NET&#58; Đặt công thức trong phạm vi"
+"title": "Tự động hóa các tác vụ Excel bằng Aspose.Cells .NET: Đặt công thức trong phạm vi"
 "url": "/vi/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

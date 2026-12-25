@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u tekstvakken in Excel kunt automatiseren en bewerken met Aspose.Cells voor Java. Verbeter uw vaardigheden in dynamische rapportgeneratie en geautomatiseerde gegevensinvoer."
-"title": "Leer tekstvakbewerking in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Leer tekstvakbewerking in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

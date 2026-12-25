@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "学习如何使用 Java 中的 Aspose.Cells 自动化 Excel 工作簿并设置单元格样式。本指南涵盖工作簿创建、工作表管理和单元格样式设置。"
-"title": "使用 Aspose.Cells for Java 实现 Excel 自动化&#58; 工作簿和单元格样式指南"
+"title": "使用 Aspose.Cells for Java 实现 Excel 自动化: 工作簿和单元格样式指南"
 "url": "/zh/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

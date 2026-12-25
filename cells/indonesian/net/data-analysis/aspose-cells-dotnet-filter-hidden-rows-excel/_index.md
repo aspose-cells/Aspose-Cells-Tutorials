@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
-"title": "Aspose.Cells .NET&#58; Filter Baris Tersembunyi di Excel"
+"title": "Aspose.Cells .NET: Filter Baris Tersembunyi di Excel"
 "url": "/id/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells .NET 從 Excel 檔案有效地刪除多行。本指南涵蓋安裝、實施和最佳實務。"
-"title": "使用 Aspose.Cells .NET&#58; 刪除 Excel 中的多行資料處理綜合指南"
+"title": "使用 Aspose.Cells .NET: 刪除 Excel 中的多行資料處理綜合指南"
 "url": "/zh-hant/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

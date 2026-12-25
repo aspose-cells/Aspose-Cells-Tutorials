@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Java 中的 Aspose.Cells 載入、設定樣式和格式 Excel 資料透視表。本綜合指南涵蓋了從設定環境到應用程式進階樣式的所有內容。"
-"title": "使用 Java 中的 Aspose.Cells 掌握 Excel 資料透視表&#58;資料分析綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 掌握 Excel 資料透視表:資料分析綜合指南"
 "url": "/zh-hant/java/data-analysis/excel-pivottables-aspose-cells-java-guide/"
 "weight": 1
 ---

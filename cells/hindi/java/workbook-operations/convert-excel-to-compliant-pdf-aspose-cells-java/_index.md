@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जानें कि कैसे जावा के लिए Aspose.Cells के साथ एक्सेल वर्कबुक को पीडीएफ में परिवर्तित किया जाए, जिससे पीडीएफ/ए जैसे उद्योग मानकों का पालन सुनिश्चित हो सके। अपने डेटा रूपांतरण कौशल को बेहतर बनाएँ।"
-"title": "जावा में Aspose.Cells का उपयोग करके Excel को अनुपालक PDF में बदलें&#58; एक व्यापक गाइड"
+"title": "जावा में Aspose.Cells का उपयोग करके Excel को अनुपालक PDF में बदलें: एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/"
 "weight": 1
 ---

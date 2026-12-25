@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將多個工作表合併為一個，從而簡化資料管理並有效率地自動執行 Excel 任務。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 合併 Excel 中的工作表綜合指南"
+"title": "如何使用 Aspose.Cells for .NET: 合併 Excel 中的工作表綜合指南"
 "url": "/zh-hant/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare la creazione e l'applicazione di stili alle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra l'installazione, l'utilizzo e le funzionalità avanzate."
-"title": "Automatizzare le cartelle di lavoro di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Automatizzare le cartelle di lavoro di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/automation-batch-processing/automate-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

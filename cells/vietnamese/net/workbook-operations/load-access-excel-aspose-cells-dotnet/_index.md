@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tải và truy cập sổ làm việc Excel hiệu quả bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách tải và truy cập sổ làm việc Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách tải và truy cập sổ làm việc Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/workbook-operations/load-access-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

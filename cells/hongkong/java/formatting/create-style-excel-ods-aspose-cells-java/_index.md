@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 以程式設計方式建立、設定樣式和管理 Excel 和 ODS 檔案。節省時間並減少電子表格任務中的錯誤。"
-"title": "使用 Aspose.Cells for Java&#58; 建立並設定 Excel/ODS 檔案的樣式綜合指南"
+"title": "使用 Aspose.Cells for Java: 建立並設定 Excel/ODS 檔案的樣式綜合指南"
 "url": "/zh-hant/java/formatting/create-style-excel-ods-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak bezproblemowo integrować pliki z arkuszami kalkulacyjnymi Excela jako obiekty OLE za pomocą Aspose.Cells for Java. Skutecznie usprawnij swoje zadania związane z manipulacją danymi."
-"title": "Jak dodać obiekty OLE do programu Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Jak dodać obiekty OLE do programu Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/ole-objects-embedded-content/aspose-cells-java-add-ole-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u HTML-strings uit Excel-cellen naar een DataTable exporteert met Aspose.Cells voor .NET. Deze uitgebreide handleiding behandelt de installatie, configuratie en implementatie."
-"title": "HTML-strings exporteren van Excel naar DataTable met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "HTML-strings exporteren van Excel naar DataTable met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/"
 "weight": 1
 ---

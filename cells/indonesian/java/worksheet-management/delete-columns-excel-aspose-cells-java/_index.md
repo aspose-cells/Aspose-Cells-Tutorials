@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menghapus kolom dari buku kerja Excel menggunakan Aspose.Cells untuk Java. Panduan lengkap ini mencakup pemuatan, modifikasi, dan penyimpanan buku kerja dengan contoh kode terperinci."
-"title": "Cara Menghapus Kolom di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menghapus Kolom di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

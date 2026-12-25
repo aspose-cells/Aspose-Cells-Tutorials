@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách xuất tệp Excel sang HTML trong Java hiệu quả bằng giao diện IStreamProvider với Aspose.Cells. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Xuất Excel sang HTML bằng IStreamProvider & Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xuất Excel sang HTML bằng IStreamProvider & Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/"
 "weight": 1
 ---

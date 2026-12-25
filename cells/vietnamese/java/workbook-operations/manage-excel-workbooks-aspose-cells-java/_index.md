@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động quản lý sổ làm việc trong Java bằng Aspose.Cells. Hướng dẫn này bao gồm tải tệp, truy cập bảng tính, xóa bộ cắt và lưu thay đổi."
-"title": "Quản lý sổ làm việc và bộ cắt Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý sổ làm việc và bộ cắt Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

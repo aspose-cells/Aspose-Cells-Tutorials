@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come generare PDF sicuri da file Excel utilizzando Aspose.Cells per Java. Questa guida illustra come impostare password, autorizzazioni e ottimizzare le prestazioni."
-"title": "Genera PDF sicuri da Excel utilizzando Aspose.Cells Java&#58; una guida completa"
+"title": "Genera PDF sicuri da Excel utilizzando Aspose.Cells Java: una guida completa"
 "url": "/it/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

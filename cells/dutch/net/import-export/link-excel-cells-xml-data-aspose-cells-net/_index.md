@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dynamische XML-gegevens naadloos kunt integreren in Excel met Aspose.Cells voor .NET. Deze tutorial behandelt de installatie, koppelingstechnieken en praktische toepassingen."
-"title": "Excel-cellen koppelen aan XML-gegevens met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Excel-cellen koppelen aan XML-gegevens met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

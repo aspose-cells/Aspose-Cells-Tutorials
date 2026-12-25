@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động điều chỉnh các cột Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai mã trong C# và các ứng dụng thực tế."
-"title": "Tự động điều chỉnh cột Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tự động điều chỉnh cột Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/range-management/autofit-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

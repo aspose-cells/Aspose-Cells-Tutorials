@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells Java 设置样式和复制范围，以增强 Excel 数据呈现。非常适合财务报告和科学数据集。"
-"title": "Aspose.Cells Java 中的主数据呈现&#58;样式和复制范围"
+"title": "Aspose.Cells Java 中的主数据呈现:样式和复制范围"
 "url": "/zh/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

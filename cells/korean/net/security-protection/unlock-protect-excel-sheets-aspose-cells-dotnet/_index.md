@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "C#에서 Aspose.Cells를 사용하여 Excel 시트의 잠금을 해제하고 보호하는 방법을 알아보세요. 이 가이드에서는 모든 열의 잠금을 해제하고, 특정 열의 잠금을 해제하고, 워크시트를 보호하는 방법을 다룹니다."
-"title": "C#에서 Aspose.Cells를 사용하여 Excel 시트 잠금 해제 및 보호&#58; 완벽한 가이드"
+"title": "C#에서 Aspose.Cells를 사용하여 Excel 시트 잠금 해제 및 보호: 완벽한 가이드"
 "url": "/ko/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

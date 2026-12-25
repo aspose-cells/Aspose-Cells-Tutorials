@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Files Efficiently with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Optimize Excel Files Efficiently with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently create and optimize Excel workbooks using Aspose.Cells for Java, enhancing performance and resource management in your applications."
 date: "2025-04-08"
 weight: 1

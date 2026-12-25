@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à gérer facilement vos fichiers Excel avec Aspose.Cells pour Java, notamment en chargeant des classeurs et en comptant des cellules. Idéal pour automatiser les tâches d'analyse de données."
-"title": "Opérations Excel efficaces en Java &#58; chargement de classeurs et comptage de cellules avec Aspose.Cells"
+"title": "Opérations Excel efficaces en Java: chargement de classeurs et comptage de cellules avec Aspose.Cells"
 "url": "/fr/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

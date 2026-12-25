@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie wstawiać i usuwać wiersze w plikach Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, przykłady kodu i najlepsze praktyki."
-"title": "Jak wstawiać i usuwać wiersze w programie Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wstawiać i usuwać wiersze w programie Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/"
 "weight": 1
 ---

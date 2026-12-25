@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells를 사용하여 C#에서 Excel의 외부 링크를 관리하는 방법을 알아보세요. 이 가이드에서는 연결된 범위의 설정, 검색 및 성능 최적화에 대해 다룹니다."
-"title": "C# 및 Aspose.Cells를 사용한 Excel 외부 링크 마스터하기&#58; .NET 개발자를 위한 완벽한 가이드"
+"title": "C# 및 Aspose.Cells를 사용한 Excel 외부 링크 마스터하기: .NET 개발자를 위한 완벽한 가이드"
 "url": "/ko/net/advanced-features/excel-external-links-csharp-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u cellen samenvoegt en stijlen toepast met Aspose.Cells voor .NET. Verbeter uw Excel-automatisering met aangepaste lettertypen, kleuren en functionaliteit voor samengevoegde cellen."
-"title": "Aspose.Cells voor .NET&#58; het samenvoegen en stylen van cellen in Excel-werkmappen onder de knie krijgen"
+"title": "Aspose.Cells voor .NET: het samenvoegen en stylen van cellen in Excel-werkmappen onder de knie krijgen"
 "url": "/nl/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert XLSB to XLSM Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Convert XLSB to XLSM Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly convert XLSB files to XLSM with Aspose.Cells for .NET. Follow our step-by-step guide and enhance your Excel workbook operations today."
 date: "2025-04-05"
 weight: 1

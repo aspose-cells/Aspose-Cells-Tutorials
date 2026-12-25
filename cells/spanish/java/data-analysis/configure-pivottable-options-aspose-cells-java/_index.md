@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a configurar las opciones de tabla dinámica con Aspose.Cells en Java, incluyendo la visualización de valores nulos y el guardado de cambios. Mejore sus habilidades de análisis de datos hoy mismo."
-"title": "Configurar las opciones de tabla dinámica en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Configurar las opciones de tabla dinámica en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

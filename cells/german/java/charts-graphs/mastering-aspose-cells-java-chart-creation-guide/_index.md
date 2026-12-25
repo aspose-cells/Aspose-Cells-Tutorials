@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erstellen Sie Diagramme in Excel mit Aspose.Cells für Java. Erfahren Sie, wie Sie Arbeitsmappen einrichten, erstellen, Daten eingeben, Diagramme hinzufügen, formatieren und Ihre Arbeitsmappe effektiv speichern."
-"title": "Aspose.Cells für Java&#58; Umfassender Leitfaden zum Erstellen und Formatieren von Diagrammen"
+"title": "Aspose.Cells für Java: Umfassender Leitfaden zum Erstellen und Formatieren von Diagrammen"
 "url": "/de/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

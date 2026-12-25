@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak přizpůsobit grafy v Excelu pomocí Aspose.Cells pro Javu. Snadno zakažte zalamování textu, vylepšete přehlednost popisků dat a vylepšete vizualizace dat."
-"title": "Přizpůsobení grafů v Excelu v Javě&#58; Zvládnutí Aspose.Cells pro bezproblémovou vizualizaci dat"
+"title": "Přizpůsobení grafů v Excelu v Javě: Zvládnutí Aspose.Cells pro bezproblémovou vizualizaci dat"
 "url": "/cs/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

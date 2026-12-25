@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как преобразовывать рабочие книги Excel в совместимые PDF-файлы с помощью Aspose.Cells для Java, обеспечивая соблюдение отраслевых стандартов, таких как PDF/A. Совершенствуйте свои навыки преобразования данных."
-"title": "Преобразование Excel в совместимый PDF с помощью Aspose.Cells в Java&#58; Подробное руководство"
+"title": "Преобразование Excel в совместимый PDF с помощью Aspose.Cells в Java: Подробное руководство"
 "url": "/ru/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/"
 "weight": 1
 ---

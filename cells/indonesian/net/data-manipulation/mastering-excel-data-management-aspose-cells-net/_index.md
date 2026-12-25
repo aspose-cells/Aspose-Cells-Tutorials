@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengelola dan menganalisis data Excel secara efisien menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup cara memuat buku kerja, mengakses lembar kerja, dan menghitung sel."
-"title": "Menguasai Manajemen Data Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap untuk Pengembang dan Analis"
+"title": "Menguasai Manajemen Data Excel dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang dan Analis"
 "url": "/id/net/data-manipulation/mastering-excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
-"title": "Excel-Automatisierung&#58; Aspose.Cells .NET für Formeln"
+"title": "Excel-Automatisierung: Aspose.Cells .NET für Formeln"
 "url": "/de/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

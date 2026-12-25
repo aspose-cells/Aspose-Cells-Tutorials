@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 스마트 마커를 활용한 Excel 파일 생성 자동화 방법을 알아보세요. 지금 바로 데이터 관리를 간소화하고 워크플로를 최적화하세요."
-"title": "Aspose.Cells Java 마스터하기&#58; 워크시트의 동적 데이터에 스마트 마커 활용"
+"title": "Aspose.Cells Java 마스터하기: 워크시트의 동적 데이터에 스마트 마커 활용"
 "url": "/ko/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/"
 "weight": 1
 ---

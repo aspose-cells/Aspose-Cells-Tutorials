@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं में साझा सूत्रों को कुशलतापूर्वक प्रबंधित करना सीखें, जिसमें संस्करण जानकारी प्रदर्शित करना और पंक्ति सीमाएँ निर्धारित करना शामिल है।"
-"title": "मास्टर Aspose.Cells for Java&#58; साझा सूत्रों और संस्करण जानकारी का प्रबंधन"
+"title": "मास्टर Aspose.Cells for Java: साझा सूत्रों और संस्करण जानकारी का प्रबंधन"
 "url": "/hi/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

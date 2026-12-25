@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel hücrelerini zahmetsizce nasıl biçimlendireceğinizi öğrenin. Bu kılavuz, Excel raporlarınızı otomatikleştirmek için mükemmel olan C# dilinde stiller oluşturmayı ve uygulamayı kapsar."
-"title": "Aspose.Cells .NET ile Excel Hücrelerine Kolayca Stil Verin&#58; C# Geliştiricileri İçin Eksiksiz Bir Kılavuz"
+"title": "Aspose.Cells .NET ile Excel Hücrelerine Kolayca Stil Verin: C# Geliştiricileri İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

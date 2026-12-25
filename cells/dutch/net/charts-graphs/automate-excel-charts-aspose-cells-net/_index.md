@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-grafiekmanipulatie kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het efficiënt laden, wijzigen en opslaan van grafieken."
-"title": "Automatiseer Excel-grafiekmanipulatie met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer Excel-grafiekmanipulatie met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/automate-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

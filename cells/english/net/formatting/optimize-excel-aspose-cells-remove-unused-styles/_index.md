@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Performance with Aspose.Cells&#58; Remove Unused Styles and Enhance Efficiency"
+title: "Optimize Excel Performance with Aspose.Cells: Remove Unused Styles and Enhance Efficiency"
 description: "Learn how to optimize Excel workbooks using Aspose.Cells for .NET by removing unused styles, reducing file size, and improving application performance. Perfect for data analytics, financial reporting, and automated workflows."
 date: "2025-04-05"
 weight: 1

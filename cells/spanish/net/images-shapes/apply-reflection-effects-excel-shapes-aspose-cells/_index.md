@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a aplicar efectos de reflejo a formas en Excel con Aspose.Cells para .NET. Siga esta guía para mejorar sus presentaciones de Excel con elementos visuales dinámicos."
-"title": "Mejorar los elementos visuales de Excel&#58; aplicar efectos de reflejo a las formas con Aspose.Cells para .NET"
+"title": "Mejorar los elementos visuales de Excel: aplicar efectos de reflejo a las formas con Aspose.Cells para .NET"
 "url": "/es/net/images-shapes/apply-reflection-effects-excel-shapes-aspose-cells/"
 "weight": 1
 ---

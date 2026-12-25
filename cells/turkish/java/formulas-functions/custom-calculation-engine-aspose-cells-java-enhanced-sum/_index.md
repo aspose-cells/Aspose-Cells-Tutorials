@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Words Java için bir kod eğitimi"
-"title": "Aspose.Cells Java'da Özel Hesaplama&#58; SUM İşlevselliğini Geliştirin"
+"title": "Aspose.Cells Java'da Özel Hesaplama: SUM İşlevselliğini Geliştirin"
 "url": "/tr/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

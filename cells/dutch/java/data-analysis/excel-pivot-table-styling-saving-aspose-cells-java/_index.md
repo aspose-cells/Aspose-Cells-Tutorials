@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Beheers de kunst van het automatiseren van de opmaak en het opslaan van Excel-draaitabellen met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, het toepassen van opmaak en meer."
-"title": "Automatiseer de styling en opslag van Excel-draaitabellen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Automatiseer de styling en opslag van Excel-draaitabellen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/"
 "weight": 1
 ---

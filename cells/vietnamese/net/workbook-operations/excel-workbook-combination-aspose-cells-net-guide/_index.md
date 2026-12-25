@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách kết hợp hiệu quả nhiều sổ làm việc Excel thành một bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn toàn diện này để tích hợp và tự động hóa liền mạch."
-"title": "Cách kết hợp các sổ làm việc Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách kết hợp các sổ làm việc Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/excel-workbook-combination-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bezproblemowo dodawać zarejestrowane odwołania do projektów VBA w programie Excel za pomocą Aspose.Cells for .NET. Usprawnij zadania automatyzacji dzięki temu szczegółowemu przewodnikowi."
-"title": "Dodawanie odwołań w projektach VBA przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie odwołań w projektach VBA przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

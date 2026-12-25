@@ -1,5 +1,5 @@
 ---
-title: "How to Add Slicers to Excel Tables Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to dynamically add slicers to Excel tables with Aspose.Cells for .NET, transforming static reports into interactive dashboards."
 date: "2025-04-05"
 weight: 1

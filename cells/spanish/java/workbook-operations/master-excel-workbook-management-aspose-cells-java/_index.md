@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Domine la gestión de libros de Excel en Java con esta guía completa sobre el uso de Aspose.Cells para crear, diseñar y automatizar tareas de Excel de manera eficiente."
-"title": "Gestión de libros de Excel en Java&#58; una guía completa con Aspose.Cells"
+"title": "Gestión de libros de Excel en Java: una guía completa con Aspose.Cells"
 "url": "/es/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

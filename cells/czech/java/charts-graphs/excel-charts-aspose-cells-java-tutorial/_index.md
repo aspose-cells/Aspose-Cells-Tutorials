@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak vytvářet a upravovat grafy v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, zadáváním dat, přizpůsobením grafů a ukládáním sešitu."
-"title": "Vytváření a úprava grafů v Excelu pomocí Aspose.Cells pro Javu&#58; Komplexní průvodce"
+"title": "Vytváření a úprava grafů v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce"
 "url": "/cs/java/charts-graphs/excel-charts-aspose-cells-java-tutorial/"
 "weight": 1
 ---

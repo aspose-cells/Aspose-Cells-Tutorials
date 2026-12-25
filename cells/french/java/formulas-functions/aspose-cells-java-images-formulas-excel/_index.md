@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour ajouter des images et des formules aux classeurs Excel, améliorant ainsi vos compétences en matière de personnalisation de feuilles de calcul."
-"title": "Maîtriser Aspose.Cells Java &#58; ajouter des images et des formules dans les classeurs Excel"
+"title": "Maîtriser Aspose.Cells Java: ajouter des images et des formules dans les classeurs Excel"
 "url": "/fr/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

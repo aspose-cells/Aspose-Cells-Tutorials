@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a gerenciar e limpar arquivos CSV com eficiência usando o Aspose.Cells para Java. Este guia aborda configuração, opções de carregamento e substituição de caracteres inválidos."
-"title": "Dominando o tratamento de CSV em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Dominando o tratamento de CSV em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/workbook-operations/mastering-csv-handling-aspose-cells-java/"
 "weight": 1
 ---

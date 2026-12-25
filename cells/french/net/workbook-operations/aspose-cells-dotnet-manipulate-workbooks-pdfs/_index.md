@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Un tutoriel de code pour Aspose.Cells Net"
-"title": "Aspose.Cells .NET &#58; Manipulation de classeurs et de fichiers PDF"
+"title": "Aspose.Cells .NET: Manipulation de classeurs et de fichiers PDF"
 "url": "/fr/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

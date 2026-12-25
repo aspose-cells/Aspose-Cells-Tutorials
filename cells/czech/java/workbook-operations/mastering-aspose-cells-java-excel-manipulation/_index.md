@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Zvládněte Aspose.Cells pro Javu s tímto podrobným návodem na manipulaci s Excelovými sešity. Naučte se, jak efektivně používat licence, vytvářet a upravovat sešity."
-"title": "Aspose.Cells pro Javu&#58; Komplexní průvodce manipulací se sešity v Excelu"
+"title": "Aspose.Cells pro Javu: Komplexní průvodce manipulací se sešity v Excelu"
 "url": "/cs/java/workbook-operations/mastering-aspose-cells-java-excel-manipulation/"
 "weight": 1
 ---

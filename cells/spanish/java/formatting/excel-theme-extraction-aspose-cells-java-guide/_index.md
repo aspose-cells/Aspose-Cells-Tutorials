@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a extraer y administrar temas de libros de Excel con Aspose.Cells para Java. Esta guía abarca la configuración, ejemplos de código y prácticas recomendadas."
-"title": "Extracción de temas de Excel en Java con Aspose.Cells&#58; una guía completa"
+"title": "Extracción de temas de Excel en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

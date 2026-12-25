@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Tạo biểu đồ hình tròn trong .NET với Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Tạo biểu đồ hình tròn trong .NET với Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

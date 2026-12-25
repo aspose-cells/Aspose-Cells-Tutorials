@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi sổ làm việc Excel thành PDF có kiểu bằng Aspose.Cells cho .NET. Giữ nguyên phông chữ và kiểu một cách liền mạch trong bản trình bày dữ liệu của bạn."
-"title": "Chuyển đổi sổ làm việc Excel sang PDF bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi sổ làm việc Excel sang PDF bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/convert-excel-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

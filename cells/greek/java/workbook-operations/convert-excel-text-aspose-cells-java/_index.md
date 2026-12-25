@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Μάθετε πώς να μετατρέπετε απρόσκοπτα φύλλα Excel σε κείμενο χρησιμοποιώντας το Aspose.Cells για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη διαμόρφωση και τις πρακτικές εφαρμογές."
-"title": "Μετατροπή Excel σε κείμενο χρησιμοποιώντας το Aspose.Cells για Java&#58; Ένας πλήρης οδηγός"
+"title": "Μετατροπή Excel σε κείμενο χρησιμοποιώντας το Aspose.Cells για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Print Settings Using Aspose.Cells Java&#58; A Comprehensive Guide for Developers"
+title: "Master Excel Print Settings Using Aspose.Cells Java: A Comprehensive Guide for Developers"
 description: "Learn how to customize Excel print settings with Aspose.Cells for Java, including setting print areas and managing headers. Ideal for developers seeking efficient Excel document management."
 date: "2025-04-08"
 weight: 1

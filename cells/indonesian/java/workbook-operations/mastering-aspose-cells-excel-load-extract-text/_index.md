@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memuat, mengakses, dan mengekstrak teks dari buku kerja Excel secara efisien menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semuanya mulai dari pengaturan hingga fitur lanjutan."
-"title": "Menguasai Aspose.Cells untuk Java&#58; Memuat dan Mengekstrak Teks dari Buku Kerja Excel Secara Efisien"
+"title": "Menguasai Aspose.Cells untuk Java: Memuat dan Mengekstrak Teks dari Buku Kerja Excel Secara Efisien"
 "url": "/id/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

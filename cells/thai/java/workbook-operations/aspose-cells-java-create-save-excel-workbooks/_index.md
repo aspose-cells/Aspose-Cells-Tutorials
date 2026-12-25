@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีการสร้างและจัดการเวิร์กบุ๊ก Excel โดยอัตโนมัติโดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงการสร้างอินสแตนซ์ การบันทึก และการตั้งค่าคุณสมบัติการตั้งค่าหน้า"
-"title": "Aspose.Cells Java&#58; สร้างและบันทึกเวิร์กบุ๊ก Excel - คำแนะนำทีละขั้นตอน"
+"title": "Aspose.Cells Java: สร้างและบันทึกเวิร์กบุ๊ก Excel - คำแนะนำทีละขั้นตอน"
 "url": "/th/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Efficient Data Entry in Excel&#58; Mastering Aspose.Cells .NET for Cell Range Input"
+title: "Efficient Data Entry in Excel: Mastering Aspose.Cells .NET for Cell Range Input"
 description: "Automate data entry into cell ranges using Aspose.Cells .NET. This guide covers setup, data input techniques, and named range creation to enhance productivity."
 date: "2025-04-05"
 weight: 1

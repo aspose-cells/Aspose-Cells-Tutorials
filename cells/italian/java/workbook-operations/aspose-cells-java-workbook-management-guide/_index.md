@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Impara a gestire le versioni e i formati delle cartelle di lavoro di Excel utilizzando Aspose.Cells per Java. Recupera informazioni sulla versione, configura la conformità Open XML e altro ancora."
-"title": "Gestione delle cartelle di lavoro principali in Aspose.Cells per Java&#58; gestisci in modo efficiente le versioni e i formati di Excel"
+"title": "Gestione delle cartelle di lavoro principali in Aspose.Cells per Java: gestisci in modo efficiente le versioni e i formati di Excel"
 "url": "/it/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

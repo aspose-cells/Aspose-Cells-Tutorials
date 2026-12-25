@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a recortar de manera eficiente espacios redundantes de datos HTML usando Aspose.Cells para .NET, mejorando sus habilidades de importación y manipulación de datos de Excel."
-"title": "Recorte espacios redundantes de HTML con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Recorte espacios redundantes de HTML con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

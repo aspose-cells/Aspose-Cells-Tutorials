@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à créer et personnaliser de superbes graphiques Excel avec Aspose.Cells pour .NET. Ce guide couvre la création de graphiques, la personnalisation du quadrillage et l'enregistrement de classeurs."
-"title": "Maîtrisez la création de graphiques Excel avec Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Maîtrisez la création de graphiques Excel avec Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/charts-graphs/create-stunning-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

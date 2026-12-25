@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a importar objetos personalizados a Excel con Aspose.Cells para .NET. Optimice la gestión de datos y mejore sus aplicaciones."
-"title": "Importación de datos maestros en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Importación de datos maestros en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

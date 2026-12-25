@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour Java. Ce guide aborde le style des cellules et l'ajout de zones de liste déroulante, améliorant ainsi vos feuilles de calcul."
-"title": "Maîtriser Aspose.Cells Java &#58; style des cellules et ajout de contrôles ComboBox pour l'automatisation d'Excel"
+"title": "Maîtriser Aspose.Cells Java: style des cellules et ajout de contrôles ComboBox pour l'automatisation d'Excel"
 "url": "/fr/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

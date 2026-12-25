@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u autofilters implementeert in Aspose.Cells voor Java, data-analyse stroomlijnt en de productiviteit verhoogt. Volg deze uitgebreide handleiding met praktische voorbeelden."
-"title": "Hoe u een autofilter implementeert in Aspose.Cells voor Java&#58; een complete gids"
+"title": "Hoe u een autofilter implementeert in Aspose.Cells voor Java: een complete gids"
 "url": "/nl/java/data-analysis/autofilter-aspose-cells-java-guide/"
 "weight": 1
 ---

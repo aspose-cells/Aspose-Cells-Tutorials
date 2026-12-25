@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u draaitabellen maakt in Excel met Aspose.Cells voor Java. Deze stapsgewijze handleiding behandelt de installatie, gegevensvoorbereiding en aanpassing van draaitabellen."
-"title": "Draaitabellen maken in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Draaitabellen maken in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/"
 "weight": 1
 ---

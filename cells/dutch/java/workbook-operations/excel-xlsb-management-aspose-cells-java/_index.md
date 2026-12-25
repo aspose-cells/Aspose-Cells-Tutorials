@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel XLSB-bestanden beheert met Aspose.Cells voor Java. Deze tutorial behandelt het efficiënt laden, wijzigen en opslaan van databaseverbindingen."
-"title": "Beheer Excel XLSB-bestandsbeheer in Java met Aspose.Cells&#58; DB-verbindingen laden en wijzigen"
+"title": "Beheer Excel XLSB-bestandsbeheer in Java met Aspose.Cells: DB-verbindingen laden en wijzigen"
 "url": "/nl/java/workbook-operations/excel-xlsb-management-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно получать доступ к ячейкам Excel и управлять ими по индексу с помощью Aspose.Cells для .NET, с пошаговыми примерами кода."
-"title": "Доступ к ячейкам Excel по индексу с помощью Aspose.Cells for .NET&#58; Пошаговое руководство"
+"title": "Доступ к ячейкам Excel по индексу с помощью Aspose.Cells for .NET: Пошаговое руководство"
 "url": "/ru/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

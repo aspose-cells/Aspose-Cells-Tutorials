@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel görevlerinin nasıl otomatikleştirileceğini öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi ve verileri verimli bir şekilde bulmayı kapsar."
-"title": "Aspose.Cells ile Excel Otomasyonu Java&#58; Çalışma Kitaplarında Veri Yükleme ve Bulma"
+"title": "Aspose.Cells ile Excel Otomasyonu Java: Çalışma Kitaplarında Veri Yükleme ve Bulma"
 "url": "/tr/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

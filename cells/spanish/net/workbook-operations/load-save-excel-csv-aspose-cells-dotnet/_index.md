@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir de manera eficiente libros de Excel en archivos CSV con Aspose.Cells para .NET, incluido el recorte de espacios en blanco iniciales."
-"title": "Convertir Excel a CSV usando Aspose.Cells .NET&#58; una guía completa"
+"title": "Convertir Excel a CSV usando Aspose.Cells .NET: una guía completa"
 "url": "/es/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/"
 "weight": 1
 ---

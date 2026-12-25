@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à créer et à styliser des classeurs Excel avec Aspose.Cells pour .NET. Maîtrisez la génération automatisée de classeurs grâce à ce guide étape par étape."
-"title": "Aspose.Cells .NET &#58; Comment créer et styliser des classeurs Excel par programmation"
+"title": "Aspose.Cells .NET: Comment créer et styliser des classeurs Excel par programmation"
 "url": "/fr/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

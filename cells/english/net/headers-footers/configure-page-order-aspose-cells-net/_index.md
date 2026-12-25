@@ -1,5 +1,5 @@
 ---
-title: "How to Configure Page Order in Excel using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "How to Configure Page Order in Excel using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to set page order for printing Excel documents with Aspose.Cells .NET. Follow this step-by-step guide for precise control over your workbook's print layout."
 date: "2025-04-06"
 weight: 1

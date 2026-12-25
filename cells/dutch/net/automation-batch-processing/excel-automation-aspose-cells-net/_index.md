@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het maken van werkmappen, het vullen van gegevens en het efficiënt instellen van externe koppelingen."
-"title": "Excel-automatisering met Aspose.Cells .NET&#58; werkmap maken en externe koppelingen instellen"
+"title": "Excel-automatisering met Aspose.Cells .NET: werkmap maken en externe koppelingen instellen"
 "url": "/nl/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

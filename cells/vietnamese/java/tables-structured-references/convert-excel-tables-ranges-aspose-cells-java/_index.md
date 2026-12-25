@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động chuyển đổi bảng Excel thành phạm vi bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn toàn diện này để quản lý dữ liệu hiệu quả."
-"title": "Chuyển đổi bảng Excel thành phạm vi bằng cách sử dụng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi bảng Excel thành phạm vi bằng cách sử dụng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как объединять ячейки и применять стили с помощью Aspose.Cells для .NET. Улучшите автоматизацию Excel с помощью пользовательских шрифтов, цветов и функций объединенных ячеек."
-"title": "Aspose.Cells for .NET&#58; Освоение объединения и стилизации ячеек в книгах Excel"
+"title": "Aspose.Cells for .NET: Освоение объединения и стилизации ячеек в книгах Excel"
 "url": "/ru/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

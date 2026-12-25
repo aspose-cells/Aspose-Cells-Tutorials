@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 的雙重標準在 Excel 中有效率地對資料進行排序。本綜合指南涵蓋了從設定到保存排序文件的所有內容。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中有效率地對資料進行雙重排序&#58;逐步指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中有效率地對資料進行雙重排序:逐步指南"
 "url": "/zh-hant/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/"
 "weight": 1
 ---

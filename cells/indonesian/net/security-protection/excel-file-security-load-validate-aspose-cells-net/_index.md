@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kuasai keamanan berkas Excel dengan mempelajari cara memuat buku kerja terenkripsi dan memvalidasi kata sandi menggunakan Aspose.Cells di .NET. Tingkatkan perlindungan data dengan mudah."
-"title": "Keamanan File Excel&#58; Memuat dan Memvalidasi Kata Sandi dengan Aspose.Cells untuk .NET"
+"title": "Keamanan File Excel: Memuat dan Memvalidasi Kata Sandi dengan Aspose.Cells untuk .NET"
 "url": "/id/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

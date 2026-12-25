@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách áp dụng định dạng số và kiểu ngày tùy chỉnh bằng Aspose.Cells cho Java, cải thiện khả năng trình bày dữ liệu trong bảng tính Excel."
-"title": "Làm chủ việc trình bày dữ liệu trong Excel&#58; Định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java"
+"title": "Làm chủ việc trình bày dữ liệu trong Excel: Định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java"
 "url": "/vi/java/formatting/aspose-cells-java-data-formatting-excel/"
 "weight": 1
 ---

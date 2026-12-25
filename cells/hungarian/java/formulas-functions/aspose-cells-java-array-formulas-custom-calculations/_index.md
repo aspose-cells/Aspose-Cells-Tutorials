@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanulja meg, hogyan állíthat be tömbképleteket, alkalmazhat számstílusokat, testreszabhatja a számításokat és menthet hatékonyan munkafüzeteket az Aspose.Cells for Java használatával."
-"title": "Sajátítsa el az Excel tömbképleteket az Aspose.Cells segítségével. Java&#58; Egyszerűsítse a számításokat és a formázást."
+"title": "Sajátítsa el az Excel tömbképleteket az Aspose.Cells segítségével. Java: Egyszerűsítse a számításokat és a formázást."
 "url": "/hu/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

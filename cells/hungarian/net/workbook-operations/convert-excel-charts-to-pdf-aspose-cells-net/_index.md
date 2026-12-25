@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan konvertálhat Excel-diagramokat kiváló minőségű PDF-fájlokká az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a bevált gyakorlatokat ismerteti."
-"title": "Excel-diagramok konvertálása PDF-be az Aspose.Cells for .NET segítségével&#58; Teljes körű útmutató"
+"title": "Excel-diagramok konvertálása PDF-be az Aspose.Cells for .NET segítségével: Teljes körű útmutató"
 "url": "/hu/net/workbook-operations/convert-excel-charts-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

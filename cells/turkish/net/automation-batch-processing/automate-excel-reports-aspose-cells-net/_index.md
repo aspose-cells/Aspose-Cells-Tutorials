@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak dinamik Excel rapor oluşturmayı nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, kurulum, şablon işleme ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells .NET ile Excel Raporlarını Otomatikleştirin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET ile Excel Raporlarını Otomatikleştirin: Adım Adım Kılavuz"
 "url": "/tr/net/automation-batch-processing/automate-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

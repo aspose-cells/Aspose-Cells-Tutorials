@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come creare e modificare in modo efficiente cartelle di lavoro di Excel utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, la creazione di cartelle di lavoro, la modifica delle celle, l'assegnazione di formule e altro ancora."
-"title": "Padroneggiare le operazioni della cartella di lavoro di Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Padroneggiare le operazioni della cartella di lavoro di Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/workbook-operations/excel-workbook-creation-modification-aspose-cells-java/"
 "weight": 1
 ---

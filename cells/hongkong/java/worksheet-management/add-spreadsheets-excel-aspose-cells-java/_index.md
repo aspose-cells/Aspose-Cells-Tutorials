@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 以程式設計方式將工作表新增至 Excel 檔案。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 中新增工作表&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 中新增工作表:完整指南"
 "url": "/zh-hant/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a renderizar páginas limitadas desde un archivo Excel usando Aspose.Cells para Java, incluidos consejos de configuración y optimización."
-"title": "Representar páginas específicas en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Representar páginas específicas en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

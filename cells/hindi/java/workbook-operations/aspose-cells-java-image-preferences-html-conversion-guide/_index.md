@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके HTML रूपांतरण में छवि प्राथमिकताएँ सेट करना सीखें। यह मार्गदर्शिका जटिल Excel फ़ाइलों को परिवर्तित करते समय उच्च-गुणवत्ता वाले दृश्य सुनिश्चित करती है।"
-"title": "Aspose.Cells Java&#58; Excel फ़ाइलों के HTML रूपांतरण के लिए छवि प्राथमिकताएँ कैसे सेट करें"
+"title": "Aspose.Cells Java: Excel फ़ाइलों के HTML रूपांतरण के लिए छवि प्राथमिकताएँ कैसे सेट करें"
 "url": "/hi/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

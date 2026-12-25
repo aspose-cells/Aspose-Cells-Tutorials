@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak ActiveX denetimlerini Excel dosyalarına nasıl entegre edeceğinizi öğrenin. Elektronik tablolarınızı dinamik öğelerle geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'e ActiveX Denetimleri Nasıl Eklenir? Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'e ActiveX Denetimleri Nasıl Eklenir? Tam Bir Kılavuz"
 "url": "/tr/java/ole-objects-embedded-content/aspose-cells-java-add-activex-controls-excel/"
 "weight": 1
 ---

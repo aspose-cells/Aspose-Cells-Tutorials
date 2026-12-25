@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aspose.Cells Net için bir kod eğitimi"
-"title": "Aspose.Cells .NET&#58; Çalışma Kitaplarını ve PDF'leri İşleyin"
+"title": "Aspose.Cells .NET: Çalışma Kitaplarını ve PDF'leri İşleyin"
 "url": "/tr/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

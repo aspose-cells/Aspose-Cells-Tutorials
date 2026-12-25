@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a ocultar o mostrar pestañas de forma eficiente en Excel con Aspose.Cells para .NET. Mejore sus habilidades de gestión de hojas de cálculo y su usabilidad."
-"title": "Ocultar o mostrar pestañas de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Ocultar o mostrar pestañas de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

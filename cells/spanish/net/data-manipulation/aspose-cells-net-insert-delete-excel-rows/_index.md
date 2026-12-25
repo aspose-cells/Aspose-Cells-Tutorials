@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a insertar y eliminar filas de forma eficiente en archivos de Excel con Aspose.Cells para .NET. Esta guía ofrece instrucciones paso a paso, ejemplos de código y prácticas recomendadas."
-"title": "Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/"
 "weight": 1
 ---

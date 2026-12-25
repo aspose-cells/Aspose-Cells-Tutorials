@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a leer, modificar y guardar tablas de consulta de Excel con Aspose.Cells para .NET. Optimice su flujo de trabajo de gestión de datos."
-"title": "Domine las tablas de consulta de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Domine las tablas de consulta de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/tables-structured-references/excel-query-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

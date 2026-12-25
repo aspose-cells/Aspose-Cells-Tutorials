@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du automatiserar listobjekt i Excel med Aspose.Cells för Java, vilket möjliggör sömlös summor och beräkningar. Perfekt för datarapportering och lagerhantering."
-"title": "Bemästra Aspose.Cells Java&#50; Automatisera Excel-listobjekt och summor för förbättrad datahantering"
+"title": "Bemästra Aspose.Cells Java: Automatisera Excel-listobjekt och summor för förbättrad datahantering"
 "url": "/sv/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

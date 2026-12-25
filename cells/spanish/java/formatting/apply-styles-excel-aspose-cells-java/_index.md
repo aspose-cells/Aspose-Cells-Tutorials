@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a aplicar estilos a celdas de Excel mediante programación con Aspose.Cells para Java. Esta guía abarca la configuración, la creación de libros y las técnicas de estilo."
-"title": "Cómo aplicar estilos a celdas de Excel con Aspose.Cells para Java&#58; guía completa"
+"title": "Cómo aplicar estilos a celdas de Excel con Aspose.Cells para Java: guía completa"
 "url": "/es/java/formatting/apply-styles-excel-aspose-cells-java/"
 "weight": 1
 ---

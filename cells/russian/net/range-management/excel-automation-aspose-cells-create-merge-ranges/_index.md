@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Учебник по коду для Aspose.Cells Net"
-"title": "Автоматизация Excel с помощью Aspose.Cells&#58; Создание и объединение диапазонов"
+"title": "Автоматизация Excel с помощью Aspose.Cells: Создание и объединение диапазонов"
 "url": "/ru/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

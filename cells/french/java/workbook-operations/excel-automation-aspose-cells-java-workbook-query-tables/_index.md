@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Maîtrisez l'automatisation d'Excel avec Aspose.Cells pour Java en chargeant des classeurs et en récupérant les résultats des tables de requêtes. Optimisez votre productivité en matière de traitement, de reporting et d'intégration de données."
-"title": "Automatisation Excel &#58; chargement de classeurs et de tables de requêtes à l'aide d'Aspose.Cells Java pour une gestion efficace des données"
+"title": "Automatisation Excel: chargement de classeurs et de tables de requêtes à l'aide d'Aspose.Cells Java pour une gestion efficace des données"
 "url": "/fr/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/"
 "weight": 1
 ---

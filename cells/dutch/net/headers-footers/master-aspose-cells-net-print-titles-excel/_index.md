@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Aspose.Cells voor .NET kunt gebruiken om automatisch afdruktitels in Excel in te stellen, zodat kopteksten op elke afgedrukte pagina zichtbaar blijven."
-"title": "Master Aspose.Cells .NET&#58; Automatiseer afdruktitels in Excel-werkmappen"
+"title": "Master Aspose.Cells .NET: Automatiseer afdruktitels in Excel-werkmappen"
 "url": "/nl/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

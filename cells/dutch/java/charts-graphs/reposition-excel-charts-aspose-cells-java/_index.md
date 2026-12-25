@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u grafieken nauwkeurig kunt positioneren in Excel-bestanden met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, het bewerken van grafieken en het effectief opslaan van wijzigingen."
-"title": "Excel-grafieken opnieuw positioneren met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Excel-grafieken opnieuw positioneren met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

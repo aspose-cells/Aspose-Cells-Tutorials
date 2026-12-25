@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel AutoRecovery Settings with Aspose.Cells for .NET&#58; Enhance Data Integrity and Performance"
+title: "Optimize Excel AutoRecovery Settings with Aspose.Cells for .NET: Enhance Data Integrity and Performance"
 description: "Learn how to manage Excel AutoRecovery settings using Aspose.Cells for .NET, ensuring data integrity and performance optimization in your C# applications."
 date: "2025-04-05"
 weight: 1

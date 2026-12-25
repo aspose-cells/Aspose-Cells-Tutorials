@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "學習使用 Aspose.Cells for Java 自動化和管理 Excel 中的資料場景。本指南提供了以程式設計方式建立、管理和儲存 Excel 場景的逐步說明。"
-"title": "使用 Aspose.Cells for Java&#58; 建立 Excel 場景綜合指南"
+"title": "使用 Aspose.Cells for Java: 建立 Excel 場景綜合指南"
 "url": "/zh-hant/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

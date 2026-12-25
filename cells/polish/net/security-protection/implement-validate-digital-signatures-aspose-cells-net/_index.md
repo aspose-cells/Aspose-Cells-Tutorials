@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bezpiecznie wdrażać i weryfikować podpisy cyfrowe w .NET za pomocą Aspose.Cells. Ten przewodnik obejmuje konfigurację, podpisywanie, walidację i najlepsze praktyki."
-"title": "Wdrażanie i weryfikacja podpisów cyfrowych w .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Wdrażanie i weryfikacja podpisów cyfrowych w .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/security-protection/implement-validate-digital-signatures-aspose-cells-net/"
 "weight": 1
 ---

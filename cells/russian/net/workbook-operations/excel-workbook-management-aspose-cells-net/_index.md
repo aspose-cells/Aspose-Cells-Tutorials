@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать, управлять и манипулировать рабочими книгами Excel с помощью Aspose.Cells for .NET. Это руководство охватывает управление каталогами, операции с рабочими книгами и методы стилизации."
-"title": "Мастер управления книгами Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Мастер управления книгами Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/workbook-operations/excel-workbook-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně vkládat sloupce do souborů aplikace Excel pomocí Aspose.Cells pro .NET s tímto podrobným návodem. Zlepšete si své dovednosti v oblasti správy tabulek ještě dnes."
-"title": "Jak vložit sloupec do Excelu pomocí Aspose.Cells .NET&#58; Komplexní průvodce"
+"title": "Jak vložit sloupec do Excelu pomocí Aspose.Cells .NET: Komplexní průvodce"
 "url": "/cs/net/worksheet-management/insert-column-aspose-cells-net/"
 "weight": 1
 ---

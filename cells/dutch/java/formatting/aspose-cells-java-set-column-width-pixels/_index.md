@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je de kolombreedte in pixels instelt met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Kolombreedte in pixels instellen met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Kolombreedte in pixels instellen met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

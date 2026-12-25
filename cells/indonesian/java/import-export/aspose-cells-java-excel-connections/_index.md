@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengelola dan menganalisis koneksi eksternal di buku kerja Excel menggunakan Aspose.Cells untuk Java. Sederhanakan alur kerja integrasi data Anda dengan panduan lengkap ini."
-"title": "Aspose.Cells Java&#58; Menguasai Koneksi Buku Kerja Excel untuk Integrasi dan Analisis Data"
+"title": "Aspose.Cells Java: Menguasai Koneksi Buku Kerja Excel untuk Integrasi dan Analisis Data"
 "url": "/id/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

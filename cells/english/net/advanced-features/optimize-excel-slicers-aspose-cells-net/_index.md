@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Slicers Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Optimize Excel Slicers Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to optimize Excel slicers with Aspose.Cells for .NET. This guide covers loading workbooks, configuring slicer properties, and saving files."
 date: "2025-04-05"
 weight: 1

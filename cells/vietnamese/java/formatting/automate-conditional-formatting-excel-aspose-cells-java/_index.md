@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động định dạng có điều kiện trong Excel với Aspose.Cells for Java. Hợp lý hóa quy trình làm việc của bạn và nâng cao năng suất bằng cách áp dụng các quy tắc động một cách hiệu quả."
-"title": "Tự động định dạng có điều kiện của Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Tự động định dạng có điều kiện của Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/"
 "weight": 1
 ---

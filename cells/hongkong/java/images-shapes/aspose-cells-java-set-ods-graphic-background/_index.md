@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 在 ODS 檔案中設定圖形背景。使用專業的視覺效果增強您的電子表格並提高其吸引力。"
-"title": "使用 Aspose.Cells Java&#58; 在 ODS 檔案中設定圖形背景逐步指南"
+"title": "使用 Aspose.Cells Java: 在 ODS 檔案中設定圖形背景逐步指南"
 "url": "/zh-hant/java/images-shapes/aspose-cells-java-set-ods-graphic-background/"
 "weight": 1
 ---

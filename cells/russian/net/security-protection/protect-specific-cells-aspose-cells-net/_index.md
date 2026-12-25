@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как защитить определенные ячейки в Excel с помощью Aspose.Cells for .NET. В этом руководстве рассматривается настройка, блокировка ячеек и защита листов паролем."
-"title": "Как защитить определенные ячейки в Excel с помощью Aspose.Cells for .NET&#58; Пошаговое руководство"
+"title": "Как защитить определенные ячейки в Excel с помощью Aspose.Cells for .NET: Пошаговое руководство"
 "url": "/ru/net/security-protection/protect-specific-cells-aspose-cells-net/"
 "weight": 1
 ---

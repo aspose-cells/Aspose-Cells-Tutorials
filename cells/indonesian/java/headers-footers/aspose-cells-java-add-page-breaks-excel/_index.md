@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menambahkan jeda halaman di Excel menggunakan Aspose.Cells untuk Java, menyempurnakan presentasi data Anda dengan pemformatan yang efisien."
-"title": "Menambahkan Hentian Halaman di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Menambahkan Hentian Halaman di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

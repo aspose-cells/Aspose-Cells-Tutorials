@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการทำงานอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงการโหลดเวิร์กบุ๊กและการค้นหาข้อมูลอย่างมีประสิทธิภาพ"
-"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java&#58; การโหลดและค้นหาข้อมูลในเวิร์กบุ๊ก"
+"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java: การโหลดและค้นหาข้อมูลในเวิร์กบุ๊ก"
 "url": "/th/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

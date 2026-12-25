@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일에서 제한된 페이지를 렌더링하는 방법과 설정 및 최적화 팁을 알아보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 특정 페이지 렌더링하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 특정 페이지 렌더링하기: 종합 가이드"
 "url": "/ko/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

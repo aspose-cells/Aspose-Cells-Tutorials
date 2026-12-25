@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skonfigurować odstępy między wierszami dla pól tekstowych w programie Excel przy użyciu Aspose.Cells .NET. Ten przewodnik obejmuje konfigurowanie, formatowanie tekstu i zapisywanie zmian."
-"title": "Konfigurowanie odstępu między wierszami pola tekstowego w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Konfigurowanie odstępu między wierszami pola tekstowego w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

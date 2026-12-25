@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come gestire in modo efficiente le formule condivise nelle cartelle di lavoro di Excel utilizzando Aspose.Cells per Java, inclusa la visualizzazione delle informazioni sulla versione e l'impostazione dei limiti di riga."
-"title": "Master Aspose.Cells per Java&#58; gestione di formule condivise e informazioni sulla versione"
+"title": "Master Aspose.Cells per Java: gestione di formule condivise e informazioni sulla versione"
 "url": "/it/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

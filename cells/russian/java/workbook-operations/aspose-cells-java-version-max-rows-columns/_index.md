@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как проверить версию Aspose.Cells для Java и определить максимальное количество строк/столбцов в форматах XLS/XLSX. Освойте операции с рабочей книгой с настройкой Maven/Gradle."
-"title": "Aspose.Cells for Java&#58; Проверка версии и ограничений Excel (XLS/XLSX)"
+"title": "Aspose.Cells for Java: Проверка версии и ограничений Excel (XLS/XLSX)"
 "url": "/ru/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

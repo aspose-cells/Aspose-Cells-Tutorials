@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中自動執行條件格式。透過有效地應用動態規則來簡化您的工作流程並提高生產力。"
-"title": "使用 Aspose.Cells for Java 自動化 Excel 條件格式&#58;完整指南"
+"title": "使用 Aspose.Cells for Java 自動化 Excel 條件格式:完整指南"
 "url": "/zh-hant/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/"
 "weight": 1
 ---

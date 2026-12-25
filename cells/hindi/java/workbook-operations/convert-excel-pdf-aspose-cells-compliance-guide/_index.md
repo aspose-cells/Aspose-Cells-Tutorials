@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जानें कि Java के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक को PDFA-1a अनुरूप PDF में कैसे परिवर्तित किया जाए। इस चरण-दर-चरण अनुपालन मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Cells Java&#58; का उपयोग करके Excel को PDF में बदलें PDFA-1a के लिए अनुपालन मार्गदर्शिका"
+"title": "Aspose.Cells Java: का उपयोग करके Excel को PDF में बदलें PDFA-1a के लिए अनुपालन मार्गदर्शिका"
 "url": "/hi/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tăng cường bảo mật tệp Excel của bạn bằng cách ký kỹ thuật số các dự án VBA với Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước này để có các tệp Excel được xác thực và an toàn."
-"title": "Cách ký số các dự án Excel VBA bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách ký số các dự án Excel VBA bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/security-protection/digitally-sign-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

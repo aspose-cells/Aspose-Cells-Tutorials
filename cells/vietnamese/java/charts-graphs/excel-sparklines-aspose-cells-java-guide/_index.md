@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo và quản lý biểu đồ tia Excel bằng Aspose.Cells for Java. Nâng cao hiểu biết về dữ liệu của bạn với hướng dẫn từng bước này."
-"title": "Làm chủ Excel Sparklines trong Java với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Excel Sparklines trong Java với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/excel-sparklines-aspose-cells-java-guide/"
 "weight": 1
 ---

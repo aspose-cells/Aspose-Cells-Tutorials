@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerd meg, hogyan implementálhatsz intelligens jelölőket és képleteket az Aspose.Cells for Java programban, hogyan fokozhatod az Excel automatizálását robusztus táblázatkezelő funkciókkal."
-"title": "Aspose.Cells Java elsajátítása&#58; Intelligens jelölők és képletek megvalósítása az Excel automatizálásához"
+"title": "Aspose.Cells Java elsajátítása: Intelligens jelölők és képletek megvalósítása az Excel automatizálásához"
 "url": "/hu/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

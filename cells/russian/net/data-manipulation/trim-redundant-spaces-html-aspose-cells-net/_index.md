@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно удалять лишние пробелы из HTML-данных с помощью Aspose.Cells для .NET, улучшая свои навыки импорта и обработки данных Excel."
-"title": "Удаление лишних пробелов из HTML с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Удаление лишних пробелов из HTML с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

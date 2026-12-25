@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Securely Load and Verify Excel Sheet Passwords"
+title: "Aspose.Cells Java: Securely Load and Verify Excel Sheet Passwords"
 description: "Learn how to use Aspose.Cells for Java to load an Excel workbook and verify worksheet passwords efficiently. Master data security with our step-by-step guide."
 date: "2025-04-09"
 weight: 1

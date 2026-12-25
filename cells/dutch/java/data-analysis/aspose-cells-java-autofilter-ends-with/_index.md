@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-filtering kunt automatiseren met de functie 'Eindigt met' met Aspose.Cells voor Java. Verbeter uw workflows voor data-analyse efficiënt."
-"title": "Implementeer het 'Eindigt met'-autofilter in Excel met behulp van Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Implementeer het 'Eindigt met'-autofilter in Excel met behulp van Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/aspose-cells-java-autofilter-ends-with/"
 "weight": 1
 ---

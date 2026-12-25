@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Kuasai fitur pencetakan Excel tingkat lanjut menggunakan Aspose.Cells .NET. Aktifkan garis kisi, tajuk cetak, dan lainnya untuk meningkatkan presentasi data Anda."
-"title": "Pencetakan Excel dengan Aspose.Cells .NET&#58; Meningkatkan Header & Footer untuk Presentasi Data yang Lebih Baik"
+"title": "Pencetakan Excel dengan Aspose.Cells .NET: Meningkatkan Header & Footer untuk Presentasi Data yang Lebih Baik"
 "url": "/id/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

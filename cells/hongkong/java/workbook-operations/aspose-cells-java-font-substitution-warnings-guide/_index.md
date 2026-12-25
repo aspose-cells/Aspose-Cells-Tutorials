@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何在使用 Aspose.Cells for Java 轉換 Excel 檔案時管理字體取代警告，確保文件完整性和版面一致性。"
-"title": "在 Aspose.Cells for Java 中管理字體替換警告&#58;完整指南"
+"title": "在 Aspose.Cells for Java 中管理字體替換警告:完整指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować pliki Excela do uporządkowanych plików PDF z idealnie dopasowanymi kolumnami za pomocą Aspose.Cells .NET. Usprawnij proces konwersji danych już dziś!"
-"title": "Opanowanie konwersji plików Excel do PDF&#58; Aspose.Cells .NET w celu idealnego dopasowania kolumn"
+"title": "Opanowanie konwersji plików Excel do PDF: Aspose.Cells .NET w celu idealnego dopasowania kolumn"
 "url": "/pl/net/workbook-operations/excel-to-pdf-conversion-column-fitting-aspose-cells-net/"
 "weight": 1
 ---

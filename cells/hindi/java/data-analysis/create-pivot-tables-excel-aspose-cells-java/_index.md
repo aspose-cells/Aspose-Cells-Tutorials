@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पिवट टेबल बनाने का तरीका जानें। यह चरण-दर-चरण मार्गदर्शिका पिवट टेबल के सेटअप, डेटा तैयारी और अनुकूलन को कवर करती है।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पिवट टेबल कैसे बनाएं&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पिवट टेबल कैसे बनाएं: एक व्यापक गाइड"
 "url": "/hi/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/"
 "weight": 1
 ---

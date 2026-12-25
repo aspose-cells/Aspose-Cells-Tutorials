@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Verwalten von QueryTable-Daten in Excel"
+"title": "Aspose.Cells .NET: Verwalten von QueryTable-Daten in Excel"
 "url": "/de/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

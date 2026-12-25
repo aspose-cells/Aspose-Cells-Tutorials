@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak efektivně načítat a ukládat sešity aplikace Excel jako PDF soubory o velikosti jedné stránky na list pomocí nástroje Aspose.Cells pro Javu. Tato příručka se zabývá načítáním bez grafů, možnostmi ukládání a tipy pro zvýšení výkonu."
-"title": "Načtení a uložení Excelu jako PDF pomocí Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Načtení a uložení Excelu jako PDF pomocí Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

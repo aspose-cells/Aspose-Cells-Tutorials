@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel dosyasından sınırlı sayfaların nasıl oluşturulacağını, kurulum ve iyileştirme ipuçlarını öğrenin."
-"title": "Aspose.Cells for Java ile Excel'de Belirli Sayfaları Oluşturun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java ile Excel'de Belirli Sayfaları Oluşturun: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

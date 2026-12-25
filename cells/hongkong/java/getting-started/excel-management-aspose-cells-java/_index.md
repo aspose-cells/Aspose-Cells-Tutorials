@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 輕鬆管理 Excel 檔案。本綜合指南涵蓋如何輕鬆實例化、操作和保存工作簿。"
-"title": "使用 Aspose.Cells for Java 掌握 Excel 管理&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 掌握 Excel 管理:綜合指南"
 "url": "/zh-hant/java/getting-started/excel-management-aspose-cells-java/"
 "weight": 1
 ---

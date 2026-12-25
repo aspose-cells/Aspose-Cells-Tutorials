@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Java için Aspose.Cells'i kullanarak özel yazı tipleriyle tutarlı Excel çalışma kitabı oluşturmayı nasıl sağlayacağınızı öğrenin. Bu kılavuz, kurulum, yapılandırma ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for Java'da Özel Yazı Tiplerinin Uygulanması&#58; Tutarlı Çalışma Kitabı Oluşturmaya Yönelik Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java'da Özel Yazı Tiplerinin Uygulanması: Tutarlı Çalışma Kitabı Oluşturmaya Yönelik Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "學習配置和使用 Aspose.Cells Java 以透過智慧標記有效地處理 Excel 資料。透過掌握動態資料插入技術來增強您的 Java 應用程式。"
-"title": "掌握 Aspose.Cells Java&#58;實例化工作簿並利用智慧標記進行資料操作"
+"title": "掌握 Aspose.Cells Java:實例化工作簿並利用智慧標記進行資料操作"
 "url": "/zh-hant/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/"
 "weight": 1
 ---

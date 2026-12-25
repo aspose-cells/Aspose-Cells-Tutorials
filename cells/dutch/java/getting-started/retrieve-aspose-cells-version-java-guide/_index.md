@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u de versie van Aspose.Cells in uw Java-projecten kunt controleren met deze uitgebreide handleiding. Zorg voor compatibiliteit en maak efficiënt gebruik van nieuwe functies."
-"title": "Hoe u de Aspose.Cells-versie in Java kunt ophalen&#58; een stapsgewijze handleiding"
+"title": "Hoe u de Aspose.Cells-versie in Java kunt ophalen: een stapsgewijze handleiding"
 "url": "/nl/java/getting-started/retrieve-aspose-cells-version-java-guide/"
 "weight": 1
 ---

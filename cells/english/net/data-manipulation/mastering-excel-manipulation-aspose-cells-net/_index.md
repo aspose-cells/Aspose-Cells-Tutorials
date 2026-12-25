@@ -1,5 +1,5 @@
 ---
-title: "Excel Manipulation in .NET using Aspose.Cells&#58; A Comprehensive Guide to Conditional Formatting"
+title: "Excel Manipulation in .NET using Aspose.Cells: A Comprehensive Guide to Conditional Formatting"
 description: "Learn how to automate Excel data visualization and manipulation with Aspose.Cells for .NET. Master conditional formatting, icon sets, and more."
 date: "2025-04-05"
 weight: 1

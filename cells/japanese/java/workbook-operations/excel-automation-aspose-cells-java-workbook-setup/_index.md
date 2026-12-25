@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Javaを使用してワークブックとワークシートのページを構成し、Excelタスクを自動化する方法を学びます。データ処理ワークフローを効率的に合理化します。"
-"title": "Excel オートメーション&#58; Aspose.Cells Java を使用してワークブックとワークシートのページを構成する"
+"title": "Excel オートメーション: Aspose.Cells Java を使用してワークブックとワークシートのページを構成する"
 "url": "/ja/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

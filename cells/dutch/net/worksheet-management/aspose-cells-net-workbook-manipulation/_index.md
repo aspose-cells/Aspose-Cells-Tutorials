@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen en -werkbladen efficiënt kunt beheren met Aspose.Cells voor .NET. Deze tutorial behandelt het instantiëren van werkmappen, het samenvoegen van cellen, tekstomloop en meer."
-"title": "Werkboekmanipulatie onder de knie krijgen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding voor werkbladbeheer"
+"title": "Werkboekmanipulatie onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding voor werkbladbeheer"
 "url": "/nl/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

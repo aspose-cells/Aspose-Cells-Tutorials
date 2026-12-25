@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan fejlesztheted Excel-szerű számításaidat egyéni logikával az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
-"title": "Egyéni számítások implementálása az Aspose.Cells for .NET-ben&#58; Átfogó útmutató"
+"title": "Egyéni számítások implementálása az Aspose.Cells for .NET-ben: Átfogó útmutató"
 "url": "/hu/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

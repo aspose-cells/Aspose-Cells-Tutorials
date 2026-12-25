@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как читать, изменять и сохранять таблицы запросов Excel с помощью Aspose.Cells для .NET. Оптимизируйте рабочий процесс управления данными."
-"title": "Мастер таблиц запросов Excel с использованием Aspose.Cells .NET&#58; Полное руководство"
+"title": "Мастер таблиц запросов Excel с использованием Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/tables-structured-references/excel-query-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

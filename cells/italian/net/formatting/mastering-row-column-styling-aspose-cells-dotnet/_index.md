@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara ad automatizzare lo stile di righe e colonne di Excel utilizzando Aspose.Cells per .NET, migliorando la produttività con il codice C#. Scopri tecniche per l'allineamento del testo, la colorazione dei caratteri, i bordi e altro ancora."
-"title": "Padroneggiare lo stile di righe e colonne in Excel con Aspose.Cells .NET&#58; una guida completa per gli sviluppatori"
+"title": "Padroneggiare lo stile di righe e colonne in Excel con Aspose.Cells .NET: una guida completa per gli sviluppatori"
 "url": "/it/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarındaki hücreleri etkin bir şekilde ayırmayı öğrenin. Bu kılavuz, kod örnekleriyle birleştirilmiş hücrelerin kurulumunu, algılanmasını ve ayrılmasını kapsar."
-"title": "Aspose.Cells&#58;i Kullanarak Java'da Excel Hücrelerini Ayırma Adım Adım Kılavuz"
+"title": "Aspose.Cells:i Kullanarak Java'da Excel Hücrelerini Ayırma Adım Adım Kılavuz"
 "url": "/tr/java/range-management/unmerge-excel-cells-aspose-cells-java-guide/"
 "weight": 1
 ---

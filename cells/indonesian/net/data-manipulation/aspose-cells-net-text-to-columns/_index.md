@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membagi teks ke dalam kolom secara efisien menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Mengonversi Teks ke Kolom di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Cara Mengonversi Teks ke Kolom di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/data-manipulation/aspose-cells-net-text-to-columns/"
 "weight": 1
 ---

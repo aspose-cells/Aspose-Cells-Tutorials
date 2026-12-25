@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 檢查 Excel 工作表是否為對話方塊。透過這份詳細的指南來提高您的自動化程度。"
-"title": "如何使用 Aspose.Cells .NET&#58; 識別 Excel 中的對話方塊工作表綜合指南"
+"title": "如何使用 Aspose.Cells .NET: 識別 Excel 中的對話方塊工作表綜合指南"
 "url": "/zh-hant/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

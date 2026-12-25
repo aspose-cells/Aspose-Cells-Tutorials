@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Aspose.Cells in Java kunt gebruiken om SmartMarkers te implementeren en dynamische datarapportage te automatiseren met een Person-klasse. Stapsgewijze handleiding om uw Excel-automatisering te stroomlijnen."
-"title": "Aspose.Cells Java Tutorial&#58; SmartMarkers implementeren met de Person-klasse voor dynamische Excel-rapporten"
+"title": "Aspose.Cells Java Tutorial: SmartMarkers implementeren met de Person-klasse voor dynamische Excel-rapporten"
 "url": "/nl/java/templates-reporting/aspose-cells-java-smartmarkers-person-class/"
 "weight": 1
 ---

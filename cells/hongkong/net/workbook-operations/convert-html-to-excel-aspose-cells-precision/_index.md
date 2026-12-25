@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 HTML 資料精確地轉換為 Excel 電子表格。確保轉換中的數字準確性和效率。"
-"title": "將 HTML 轉換為 Excel&#58;使用 Aspose.Cells for .NET 保持精確度"
+"title": "將 HTML 轉換為 Excel:使用 Aspose.Cells for .NET 保持精確度"
 "url": "/zh-hant/net/workbook-operations/convert-html-to-excel-aspose-cells-precision/"
 "weight": 1
 ---

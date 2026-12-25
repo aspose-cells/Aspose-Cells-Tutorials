@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a dominar a formatação de dados em Java com Aspose.Cells. Este guia aborda configuração, estilos personalizados, formatação condicional e muito mais."
-"title": "Formatação de Dados Mestres em Java usando Aspose.Cells&#58; Um Guia Completo"
+"title": "Formatação de Dados Mestres em Java usando Aspose.Cells: Um Guia Completo"
 "url": "/pt/java/formatting/mastering-data-formatting-java-aspose-cells/"
 "weight": 1
 ---

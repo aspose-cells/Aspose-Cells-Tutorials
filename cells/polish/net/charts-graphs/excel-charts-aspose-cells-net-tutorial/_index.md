@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wykresy programu Excel za pomocą Aspose.Cells dla .NET. Popraw swoje umiejętności wizualizacji danych dzięki temu samouczkowi krok po kroku."
-"title": "Opanuj wykresy programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj wykresy programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/excel-charts-aspose-cells-net-tutorial/"
 "weight": 1
 ---

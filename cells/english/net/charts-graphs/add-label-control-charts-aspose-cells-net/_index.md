@@ -1,5 +1,5 @@
 ---
-title: "Add Label Control to Charts using Aspose.Cells for .NET&#58; Step-by-Step Guide"
+title: "Add Label Control to Charts using Aspose.Cells for .NET: Step-by-Step Guide"
 description: "Enhance your Excel charts with label controls using Aspose.Cells for .NET. Follow this step-by-step guide to add meaningful annotations and improve data visualization."
 date: "2025-04-05"
 weight: 1

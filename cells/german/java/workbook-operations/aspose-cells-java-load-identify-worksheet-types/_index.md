@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java Excel-Arbeitsmappen laden und Arbeitsblatttypen identifizieren. Meistern Sie Arbeitsmappenoperationen mit diesem umfassenden Leitfaden."
-"title": "Aspose.Cells Java&#58; Laden und Identifizieren von Excel-Arbeitsblatttypen für eine effektive Arbeitsmappenverwaltung"
+"title": "Aspose.Cells Java: Laden und Identifizieren von Excel-Arbeitsblatttypen für eine effektive Arbeitsmappenverwaltung"
 "url": "/de/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zautomatyzować tworzenie i zarządzanie skoroszytami programu Excel przy użyciu Aspose.Cells for Java. Ten przewodnik obejmuje tworzenie instancji, zapisywanie i ustawianie właściwości konfiguracji strony."
-"title": "Aspose.Cells Java&#58; Tworzenie i zapisywanie skoroszytów programu Excel — przewodnik krok po kroku"
+"title": "Aspose.Cells Java: Tworzenie i zapisywanie skoroszytów programu Excel — przewodnik krok po kroku"
 "url": "/pl/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "学习如何使用 Aspose.Cells for Java 加载 Excel 工作簿并识别工作表类型。通过这份全面的指南掌握工作簿操作。"
-"title": "Aspose.Cells Java&#58; 加载并识别 Excel 工作表类型以实现有效的工作簿管理"
+"title": "Aspose.Cells Java: 加载并识别 Excel 工作表类型以实现有效的工作簿管理"
 "url": "/zh/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

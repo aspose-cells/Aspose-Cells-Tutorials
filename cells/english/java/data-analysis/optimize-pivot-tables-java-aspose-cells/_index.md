@@ -1,5 +1,5 @@
 ---
-title: "Optimize Pivot Tables in Java Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Optimize Pivot Tables in Java Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to optimize pivot tables in Excel files using Aspose.Cells for Java. This guide covers everything from setting up your environment to modifying and refreshing data fields."
 date: "2025-04-07"
 weight: 1

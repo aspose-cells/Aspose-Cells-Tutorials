@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skonfigurować i zarządzać niestandardowym dostawcą strumienia za pomocą Aspose.Cells dla Java. Ulepsz zarządzanie ścieżką wyjściową plików w aplikacjach Java."
-"title": "Aspose.Cells Java&#58; Jak zainicjować niestandardowego dostawcę strumienia w celu wydajnego zarządzania plikami"
+"title": "Aspose.Cells Java: Jak zainicjować niestandardowego dostawcę strumienia w celu wydajnego zarządzania plikami"
 "url": "/pl/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

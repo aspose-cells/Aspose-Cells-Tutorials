@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa thao tác biểu đồ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tải, sửa đổi và lưu biểu đồ hiệu quả."
-"title": "Tự động hóa thao tác biểu đồ Excel với Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa thao tác biểu đồ Excel với Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/automate-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

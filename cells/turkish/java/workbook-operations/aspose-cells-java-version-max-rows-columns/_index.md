@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java sürümü için Aspose.Cells'i nasıl kontrol edeceğinizi ve XLS/XLSX formatlarında maksimum satır/sütun sayısını nasıl belirleyeceğinizi öğrenin. Maven/Gradle kurulumuyla çalışma kitabı işlemlerinde ustalaşın."
-"title": "Java için Aspose.Cells&#58; Sürüm ve Excel Sınırlarını Kontrol Edin (XLS/XLSX)"
+"title": "Java için Aspose.Cells: Sürüm ve Excel Sınırlarını Kontrol Edin (XLS/XLSX)"
 "url": "/tr/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

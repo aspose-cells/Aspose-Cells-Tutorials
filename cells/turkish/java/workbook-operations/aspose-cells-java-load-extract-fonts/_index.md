@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel çalışma kitaplarını yüklemek ve yazı tipi bilgilerini çıkarmak için Java için Aspose.Cells'i nasıl kullanacağınızı öğrenin. Tasarım tutarlılığı ve belge analizi için ana çalışma kitabı işlemlerini yapın."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Dosyalarından Yazı Tipleri Nasıl Yüklenir ve Çıkarılır? Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Dosyalarından Yazı Tipleri Nasıl Yüklenir ve Çıkarılır? Tam Bir Kılavuz"
 "url": "/tr/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

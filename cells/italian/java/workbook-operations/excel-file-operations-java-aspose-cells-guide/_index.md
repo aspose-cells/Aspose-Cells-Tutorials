@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Impara a gestire e analizzare file Excel senza sforzo in Java con Aspose.Cells. Questa guida illustra come caricare cartelle di lavoro, accedere a intervalli denominati e altro ancora."
-"title": "Padroneggia le operazioni di Excel in Java usando Aspose.Cells&#58; una guida completa"
+"title": "Padroneggia le operazioni di Excel in Java usando Aspose.Cells: una guida completa"
 "url": "/it/java/workbook-operations/excel-file-operations-java-aspose-cells-guide/"
 "weight": 1
 ---

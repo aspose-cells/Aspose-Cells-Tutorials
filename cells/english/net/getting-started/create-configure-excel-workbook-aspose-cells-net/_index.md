@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to create, configure, and manage Excel workbooks using Aspose.Cells for .NET. This guide covers installation, workbook creation, data entry, font customization, and directory management."
 date: "2025-04-05"
 weight: 1

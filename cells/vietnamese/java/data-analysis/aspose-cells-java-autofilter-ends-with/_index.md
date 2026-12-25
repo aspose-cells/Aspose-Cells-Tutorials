@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động lọc Excel bằng hàm 'Kết thúc bằng' sử dụng Aspose.Cells cho Java. Nâng cao hiệu quả quy trình phân tích dữ liệu của bạn."
-"title": "Triển khai bộ lọc tự động 'Kết thúc bằng' trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Triển khai bộ lọc tự động 'Kết thúc bằng' trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/aspose-cells-java-autofilter-ends-with/"
 "weight": 1
 ---

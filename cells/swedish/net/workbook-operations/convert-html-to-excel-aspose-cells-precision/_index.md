@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du konverterar HTML-data till Excel-kalkylblad med precision med Aspose.Cells för .NET. Säkerställ noggrannhet och effektivitet i dina konverteringar."
-"title": "Konvertera HTML till Excel &#59; Bevara precision med Aspose.Cells för .NET"
+"title": "Konvertera HTML till Excel: Bevara precision med Aspose.Cells för .NET"
 "url": "/sv/net/workbook-operations/convert-html-to-excel-aspose-cells-precision/"
 "weight": 1
 ---

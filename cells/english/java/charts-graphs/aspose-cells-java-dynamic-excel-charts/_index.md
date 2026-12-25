@@ -1,5 +1,5 @@
 ---
-title: "Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers"
+title: "Create Dynamic Excel Charts with Aspose.Cells Java: A Comprehensive Guide for Developers"
 description: "Learn how to create dynamic Excel charts and create dynamic Excel chart solutions using Aspose.Cells for Java. Master named ranges, combo boxes, and dynamic formulas."
 date: "2026-04-08"
 weight: 1

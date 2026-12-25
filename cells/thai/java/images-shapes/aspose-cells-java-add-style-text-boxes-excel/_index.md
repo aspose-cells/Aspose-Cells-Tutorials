@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการเพิ่มและกำหนดรูปแบบกล่องข้อความใน Excel โดยใช้ Aspose.Cells สำหรับ Java ปรับปรุงรายงานของคุณด้วยคำอธิบายประกอบแบบกำหนดเอง ไฮเปอร์ลิงก์ และอื่นๆ อีกมากมาย"
-"title": "บทช่วยสอน Java ของ Aspose.Cells &#58; เพิ่มและกำหนดรูปแบบกล่องข้อความใน Excel"
+"title": "บทช่วยสอน Java ของ Aspose.Cells: เพิ่มและกำหนดรูปแบบกล่องข้อความใน Excel"
 "url": "/th/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

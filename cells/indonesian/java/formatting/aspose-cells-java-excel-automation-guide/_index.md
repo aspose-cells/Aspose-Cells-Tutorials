@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengotomatiskan dan memformat file Excel dengan mudah menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pembuatan buku kerja, pemformatan sel, dan teknik penyimpanan."
-"title": "Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/formatting/aspose-cells-java-excel-automation-guide/"
 "weight": 1
 ---

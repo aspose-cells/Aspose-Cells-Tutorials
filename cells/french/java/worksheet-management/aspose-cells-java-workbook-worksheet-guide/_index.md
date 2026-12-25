@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à gérer vos classeurs Excel avec Aspose.Cells pour Java. Ce guide couvre l'instanciation des classeurs, l'accès aux feuilles de calcul, la mise en page, les titres d'impression, et bien plus encore."
-"title": "Maîtrisez Aspose.Cells Java &#58; Guide complet de gestion des classeurs et des feuilles de calcul"
+"title": "Maîtrisez Aspose.Cells Java: Guide complet de gestion des classeurs et des feuilles de calcul"
 "url": "/fr/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

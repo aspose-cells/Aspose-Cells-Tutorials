@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à supprimer les sauts de page horizontaux et verticaux dans Excel avec Aspose.Cells pour Java. Simplifiez la préparation de vos documents grâce à ce guide détaillé."
-"title": "Supprimer les sauts de page dans Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Supprimer les sauts de page dans Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

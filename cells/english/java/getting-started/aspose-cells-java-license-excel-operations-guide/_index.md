@@ -1,5 +1,5 @@
 ---
-title: "Guide&#58; Aspose.Cells Java License & Excel Tasks"
+title: "Guide: Aspose.Cells Java License & Excel Tasks"
 description: "A code tutorial for Aspose.Words Java"
 date: "2025-04-07"
 weight: 1

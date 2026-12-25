@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": ".NET 애플리케이션에서 Aspose.Cells for .NET을 사용하여 통합 문서를 보호 및 보호 해제하고, 속성을 관리하고, 데이터 무결성을 보장하는 방법을 알아보세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 보호하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 보호하는 방법: 포괄적인 가이드"
 "url": "/ko/net/security-protection/secure-excel-workbooks-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как защитить книги Excel с помощью Aspose.Cells для Java. Внедрите защиту паролем и надежное шифрование для защиты конфиденциальных данных."
-"title": "Защитите рабочие книги Excel с помощью Aspose.Cells for Java&#58; Защита паролем и шифрование"
+"title": "Защитите рабочие книги Excel с помощью Aspose.Cells for Java: Защита паролем и шифрование"
 "url": "/ru/java/security-protection/aspose-cells-java-secure-excel-workbooks/"
 "weight": 1
 ---

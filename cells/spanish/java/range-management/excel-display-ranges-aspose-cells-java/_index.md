@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a administrar y optimizar los rangos de visualización de Excel con Aspose.Cells para Java. Mejore las capacidades de visualización de datos de su aplicación."
-"title": "Domine la visualización de rangos en Excel en Java con Aspose.Cells&#58; una guía completa"
+"title": "Domine la visualización de rangos en Excel en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/range-management/excel-display-ranges-aspose-cells-java/"
 "weight": 1
 ---

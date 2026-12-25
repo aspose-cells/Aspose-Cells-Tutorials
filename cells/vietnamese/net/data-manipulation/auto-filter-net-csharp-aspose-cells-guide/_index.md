@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động lọc dữ liệu trong các tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Triển khai AutoFilter trong .NET C# với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Triển khai AutoFilter trong .NET C# với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/data-manipulation/auto-filter-net-csharp-aspose-cells-guide/"
 "weight": 1
 ---

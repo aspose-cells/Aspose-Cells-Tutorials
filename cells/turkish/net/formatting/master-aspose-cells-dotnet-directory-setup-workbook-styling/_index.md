@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET'te Aspose.Cells kullanarak dizinleri kurmayı ve Excel çalışma kitaplarına stil vermeyi öğrenin. Bu kılavuz, kurulum, dizin yönetimi ve çalışma kitabı stilini pratik örneklerle ele alır."
-"title": "Excel Otomasyonu için Master Aspose.Cells .NET&#58; Dizin Kurulumu ve Çalışma Kitabı Stili"
+"title": "Excel Otomasyonu için Master Aspose.Cells .NET: Dizin Kurulumu ve Çalışma Kitabı Stili"
 "url": "/tr/net/formatting/master-aspose-cells-dotnet-directory-setup-workbook-styling/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java ile Excel yazdırma ayarlarının nasıl özelleştirileceğini öğrenin, yazdırma alanlarını ayarlama ve başlıkları yönetme dahil. Verimli Excel belge yönetimi arayan geliştiriciler için idealdir."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Yazdırma Ayarlarında Ustalaşın Geliştiriciler İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Yazdırma Ayarlarında Ustalaşın Geliştiriciler İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

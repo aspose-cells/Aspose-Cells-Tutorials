@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как создавать защищенные PDF-файлы из файлов Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается настройка паролей, разрешений и оптимизация производительности."
-"title": "Создание защищенных PDF-файлов из Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Создание защищенных PDF-файлов из Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

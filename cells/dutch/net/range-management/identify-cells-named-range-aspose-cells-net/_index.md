@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u cellen binnen benoemde bereiken efficiënt kunt identificeren en beheren met Aspose.Cells voor .NET, waarmee u uw Excel-automatiseringstaken kunt verbeteren."
-"title": "Cellen in een benoemd bereik identificeren met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Cellen in een benoemd bereik identificeren met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/range-management/identify-cells-named-range-aspose-cells-net/"
 "weight": 1
 ---

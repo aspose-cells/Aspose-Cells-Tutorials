@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser et à rationaliser vos tâches Excel avec Aspose.Cells pour Java. Ce guide couvre la création de classeurs, le style des cellules et leur enregistrement efficace."
-"title": "Maîtriser la manipulation d'Excel en Java avec Aspose.Cells &#58; un guide complet sur les opérations de classeur"
+"title": "Maîtriser la manipulation d'Excel en Java avec Aspose.Cells: un guide complet sur les opérations de classeur"
 "url": "/fr/java/workbook-operations/excel-manipulation-java-aspose-cells-guide/"
 "weight": 1
 ---

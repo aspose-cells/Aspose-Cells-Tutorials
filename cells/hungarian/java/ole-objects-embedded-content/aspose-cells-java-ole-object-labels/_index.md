@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Ismerje meg, hogyan módosíthatja és ellenőrizheti az OLE objektumcímkéket Excelben az Aspose.Cells for Java használatával. Ez az útmutató a beállítást, a kódolási példákat és a gyakorlati alkalmazásokat ismerteti."
-"title": "OLE objektumcímkék módosítása és ellenőrzése Excelben az Aspose.Cells Java segítségével&#58; Átfogó útmutató"
+"title": "OLE objektumcímkék módosítása és ellenőrzése Excelben az Aspose.Cells Java segítségével: Átfogó útmutató"
 "url": "/hu/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

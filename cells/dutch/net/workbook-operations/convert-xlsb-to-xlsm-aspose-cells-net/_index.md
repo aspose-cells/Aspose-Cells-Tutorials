@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je naadloos XLSB-bestanden naar XLSM converteert met Aspose.Cells voor .NET. Volg onze stapsgewijze handleiding en verbeter vandaag nog je Excel-werkmapbewerkingen."
-"title": "Converteer XLSB naar XLSM met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Converteer XLSB naar XLSM met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-net/"
 "weight": 1
 ---

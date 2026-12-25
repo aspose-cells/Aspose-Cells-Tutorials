@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно управлять и извлекать объекты OLE, встроенные в файлы Excel, с помощью Aspose.Cells для Java. Следуйте этому пошаговому руководству для бесшовной интеграции."
-"title": "Извлечение и сохранение объектов OLE из Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Извлечение и сохранение объектов OLE из Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/ole-objects-embedded-content/aspose-cells-java-extract-save-ole-objects/"
 "weight": 1
 ---

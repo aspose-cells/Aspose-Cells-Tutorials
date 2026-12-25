@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách hợp nhất nhiều trang tính thành một bằng Aspose.Cells cho .NET, hợp lý hóa việc quản lý dữ liệu và tự động hóa các tác vụ Excel một cách hiệu quả."
-"title": "Cách hợp nhất các trang tính trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách hợp nhất các trang tính trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/"
 "weight": 1
 ---

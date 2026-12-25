@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a acceder y manipular celdas en Excel por nombre con Aspose.Cells para .NET. Esta guía ofrece un enfoque paso a paso con ejemplos de código."
-"title": "Cómo acceder a una celda de Excel por su nombre usando Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo acceder a una celda de Excel por su nombre usando Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/cell-operations/access-cell-by-name-aspose-cells-net/"
 "weight": 1
 ---

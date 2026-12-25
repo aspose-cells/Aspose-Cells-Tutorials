@@ -1,5 +1,5 @@
 ---
-title: "Calculate Page Setup Scaling Factor in Aspose.Cells .NET&#58; A Complete Guide"
+title: "Calculate Page Setup Scaling Factor in Aspose.Cells .NET: A Complete Guide"
 description: "Learn how to calculate the scaling factor of a worksheet using Aspose.Cells for .NET. Follow this step-by-step guide to ensure your Excel content fits perfectly on printed pages."
 date: "2025-04-05"
 weight: 1

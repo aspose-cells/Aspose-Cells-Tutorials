@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus archivos de Excel aplicando efectos de brillo con Aspose.Cells para .NET. Esta guía explica cómo cargar libros, modificar formas y guardar cambios."
-"title": "Dominar los efectos de brillo de Excel con Aspose.Cells .NET&#58; Guía paso a paso para dar formato y guardar cambios"
+"title": "Dominar los efectos de brillo de Excel con Aspose.Cells .NET: Guía paso a paso para dar formato y guardar cambios"
 "url": "/es/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

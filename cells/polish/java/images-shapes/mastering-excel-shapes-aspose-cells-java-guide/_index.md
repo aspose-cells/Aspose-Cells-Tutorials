@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak manipulować złożonymi kształtami w programie Excel za pomocą Aspose.Cells for Java. Doskonal swoje umiejętności w zakresie automatyzacji raportów i ulepszania wizualizacji."
-"title": "Opanowanie kształtów Excela w Javie z Aspose.Cells&#58; Kompletny przewodnik"
+"title": "Opanowanie kształtów Excela w Javie z Aspose.Cells: Kompletny przewodnik"
 "url": "/pl/java/images-shapes/mastering-excel-shapes-aspose-cells-java-guide/"
 "weight": 1
 ---

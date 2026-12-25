@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中實作整數資料驗證。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中實現整數資料驗證&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中實現整數資料驗證:綜合指南"
 "url": "/zh-hant/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

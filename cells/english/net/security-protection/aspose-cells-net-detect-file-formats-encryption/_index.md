@@ -1,5 +1,5 @@
 ---
-title: "Detect File Formats & Encryption with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Detect File Formats & Encryption with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn to detect file formats and check encryption in Excel files using Aspose.Cells for .NET. Streamline data management and ensure security compliance."
 date: "2025-04-05"
 weight: 1

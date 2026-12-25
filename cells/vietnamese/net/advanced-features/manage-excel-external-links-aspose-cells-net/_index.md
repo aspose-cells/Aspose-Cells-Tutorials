@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Tìm hiểu cách quản lý liên kết ngoài trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tải, sửa đổi và cập nhật nguồn dữ liệu hiệu quả."
-"title": "Làm chủ liên kết ngoài trong Excel với Aspose.Cells .NET&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Làm chủ liên kết ngoài trong Excel với Aspose.Cells .NET: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

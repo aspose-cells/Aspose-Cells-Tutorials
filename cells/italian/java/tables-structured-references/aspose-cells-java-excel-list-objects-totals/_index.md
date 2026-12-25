@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come automatizzare gli oggetti elenco di Excel utilizzando Aspose.Cells per Java, consentendo di gestire righe e calcoli di totali in modo fluido. Perfetto per il reporting dei dati e la gestione dell'inventario."
-"title": "Master Aspose.Cells Java&#58; Automatizza gli oggetti elenco e i totali di Excel per una gestione dati avanzata"
+"title": "Master Aspose.Cells Java: Automatizza gli oggetti elenco e i totali di Excel per una gestione dati avanzata"
 "url": "/it/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

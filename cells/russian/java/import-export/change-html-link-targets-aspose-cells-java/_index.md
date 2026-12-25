@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как изменить цели гиперссылок в файлах Excel, экспортированных как HTML с помощью Aspose.Cells для Java. Улучшите SEO и пользовательский опыт."
-"title": "Изменение целевых ссылок HTML с помощью Aspose.Cells в Java&#58; Полное руководство"
+"title": "Изменение целевых ссылок HTML с помощью Aspose.Cells в Java: Полное руководство"
 "url": "/ru/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

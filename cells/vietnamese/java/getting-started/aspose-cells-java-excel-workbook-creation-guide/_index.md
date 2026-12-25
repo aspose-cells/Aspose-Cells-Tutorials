@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Làm chủ việc tạo và quản lý sổ làm việc Excel trong Java bằng Aspose.Cells. Hướng dẫn này bao gồm thiết lập, tạo sổ làm việc, phạm vi được đặt tên và các ứng dụng thực tế."
-"title": "Tạo và quản lý sổ làm việc Excel với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo và quản lý sổ làm việc Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/getting-started/aspose-cells-java-excel-workbook-creation-guide/"
 "weight": 1
 ---

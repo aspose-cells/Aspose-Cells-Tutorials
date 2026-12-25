@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как создавать и оформлять именованные диапазоны в Excel с помощью Aspose.Cells для Java. Улучшите управление данными с помощью этого пошагового руководства."
-"title": "Создание и стилизация именованных диапазонов в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Создание и стилизация именованных диапазонов в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

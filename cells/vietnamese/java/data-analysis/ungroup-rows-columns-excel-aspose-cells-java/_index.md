@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tách nhóm các hàng và cột trong tệp Excel một cách hiệu quả với Aspose.Cells for Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách tách nhóm các hàng và cột trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Cách tách nhóm các hàng và cột trong Excel bằng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

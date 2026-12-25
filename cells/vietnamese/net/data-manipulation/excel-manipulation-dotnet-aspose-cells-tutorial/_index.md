@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tự động hóa và hợp lý hóa thao tác tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách đọc, mở và thêm bảng tính hiệu quả."
-"title": "Làm chủ thao tác Excel trong .NET với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác Excel trong .NET với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/data-manipulation/excel-manipulation-dotnet-aspose-cells-tutorial/"
 "weight": 1
 ---

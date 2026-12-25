@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Kód oktatóanyag az Aspose.Words Java-hoz"
-"title": "Egyéni számítás az Aspose.Cells Java-ban&#58; SUM funkciók bővítése"
+"title": "Egyéni számítás az Aspose.Cells Java-ban: SUM funkciók bővítése"
 "url": "/hu/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

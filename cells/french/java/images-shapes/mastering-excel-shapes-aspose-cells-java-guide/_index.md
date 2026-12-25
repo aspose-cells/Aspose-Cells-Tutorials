@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à manipuler des formes Excel complexes avec Aspose.Cells pour Java. Perfectionnez vos compétences en automatisation de rapports et en amélioration de visualisations."
-"title": "Maîtriser les formes Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtriser les formes Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/images-shapes/mastering-excel-shapes-aspose-cells-java-guide/"
 "weight": 1
 ---

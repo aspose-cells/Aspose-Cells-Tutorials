@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan buku kerja Excel Anda dengan bentuk lengkung kustom menggunakan Aspose.Cells untuk .NET. Ikuti panduan lengkap kami untuk penerapan yang mudah."
-"title": "Cara Menambahkan Bentuk Lengkung di Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Bentuk Lengkung di Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/add-arc-shapes-excel-aspose-cells/"
 "weight": 1
 ---

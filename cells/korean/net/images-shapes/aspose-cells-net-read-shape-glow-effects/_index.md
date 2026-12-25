@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 모양 광선 효과를 읽는 방법을 알아보세요. 이 자세한 C# 튜토리얼을 통해 시각적 속성을 프로그래밍 방식으로 조작하는 기술을 익히세요."
-"title": "Aspose.Cells.NET을 사용하여 Excel에서 모양 광선 효과를 읽는 방법&#58; 종합 가이드"
+"title": "Aspose.Cells.NET을 사용하여 Excel에서 모양 광선 효과를 읽는 방법: 종합 가이드"
 "url": "/ko/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

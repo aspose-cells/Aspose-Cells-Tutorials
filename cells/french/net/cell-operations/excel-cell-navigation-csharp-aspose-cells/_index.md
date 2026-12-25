@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à parcourir les cellules Excel avec des énumérateurs grâce à Aspose.Cells pour .NET. Maîtrisez les opérations sur les cellules, optimisez les performances et gérez efficacement les grands ensembles de données."
-"title": "Navigation dans les cellules Excel en C# avec Aspose.Cells &#58; guide étape par étape"
+"title": "Navigation dans les cellules Excel en C# avec Aspose.Cells: guide étape par étape"
 "url": "/fr/net/cell-operations/excel-cell-navigation-csharp-aspose-cells/"
 "weight": 1
 ---

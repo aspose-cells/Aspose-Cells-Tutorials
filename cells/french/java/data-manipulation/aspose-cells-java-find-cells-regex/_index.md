@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour rechercher des cellules avec des modèles d'expressions régulières dans Excel. Améliorez vos compétences en manipulation de données grâce à ce guide complet."
-"title": "Maîtriser Aspose.Cells Java &#58; Recherche de cellules à l'aide d'expressions régulières dans Excel"
+"title": "Maîtriser Aspose.Cells Java: Recherche de cellules à l'aide d'expressions régulières dans Excel"
 "url": "/fr/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

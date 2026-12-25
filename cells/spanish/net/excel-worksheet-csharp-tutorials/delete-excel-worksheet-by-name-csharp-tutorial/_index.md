@@ -2,7 +2,7 @@
 "description": "Aprenda a eliminar hojas de cálculo de Excel por nombre con C#. Este tutorial, para principiantes, le guiará paso a paso con Aspose.Cells para .NET."
 "linktitle": "Eliminar hoja de cálculo de Excel por nombre"
 "second_title": "Referencia de la API de Aspose.Cells para .NET"
-"title": "Tutorial de C#&#58; Eliminar hoja de cálculo de Excel por nombre"
+"title": "Tutorial de C#: Eliminar hoja de cálculo de Excel por nombre"
 "url": "/es/net/excel-worksheet-csharp-tutorials/delete-excel-worksheet-by-name-csharp-tutorial/"
 "weight": 40
 ---

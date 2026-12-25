@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u efficiënt werkbladen kunt kopiëren tussen Excel-werkmappen met Aspose.Cells voor .NET. Stroomlijn uw gegevensbeheer met deze gedetailleerde tutorial."
-"title": "Excel-werkbladen kopiëren tussen werkmappen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-werkbladen kopiëren tussen werkmappen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/copy-excel-worksheets-aspose-cells-net/"
 "weight": 1
 ---

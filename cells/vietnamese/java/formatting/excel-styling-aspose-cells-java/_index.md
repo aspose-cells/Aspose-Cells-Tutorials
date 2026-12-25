@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Học cách tự động tạo kiểu trong Excel bằng Aspose.Cells for Java. Khám phá cách áp dụng kiểu, đặt màu và mẫu, và lưu tệp theo chương trình."
-"title": "Làm chủ phong cách Excel với Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ phong cách Excel với Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/excel-styling-aspose-cells-java/"
 "weight": 1
 ---

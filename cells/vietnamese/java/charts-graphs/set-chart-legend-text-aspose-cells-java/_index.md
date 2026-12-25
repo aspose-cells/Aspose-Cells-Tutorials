@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tùy chỉnh chú giải biểu đồ bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách thiết lập văn bản chú giải, tích hợp thư viện và tối ưu hóa hình ảnh hóa dữ liệu của bạn."
-"title": "Cách thiết lập văn bản chú giải biểu đồ trong Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập văn bản chú giải biểu đồ trong Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/set-chart-legend-text-aspose-cells-java/"
 "weight": 1
 ---

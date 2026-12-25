@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wydajnie wyodrębniać obrazy z plików Excela za pomocą Aspose.Cells dla .NET. Zautomatyzuj swój przepływ pracy dzięki temu szczegółowemu przewodnikowi na temat wyodrębniania obrazów i oszczędzaj czas."
-"title": "Wyodrębnianie obrazów z programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Wyodrębnianie obrazów z programu Excel za pomocą Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-shapes/extract-images-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Save Excel Files as XLSB Format Using Aspose.Cells .NET&#58; A Complete Guide"
+title: "Save Excel Files as XLSB Format Using Aspose.Cells .NET: A Complete Guide"
 description: "Learn how to save Excel files as XLSB format with Aspose.Cells for .NET. This guide covers installation, code examples, and practical applications."
 date: "2025-04-05"
 weight: 1

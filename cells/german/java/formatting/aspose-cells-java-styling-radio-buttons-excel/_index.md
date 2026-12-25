@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie Excel-Tabellen mit Aspose.Cells für Java formatieren und interaktive Optionsfelder hinzufügen. Perfekt für die Erstellung dynamischer, benutzerfreundlicher Tabellen."
-"title": "Aspose.Cells Java beherrschen&#58; Excel-Tabellen formatieren und Optionsfelder hinzufügen"
+"title": "Aspose.Cells Java beherrschen: Excel-Tabellen formatieren und Optionsfelder hinzufügen"
 "url": "/de/java/formatting/aspose-cells-java-styling-radio-buttons-excel/"
 "weight": 1
 ---

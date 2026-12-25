@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memasukkan gambar secara terprogram ke dalam lembar kerja Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semuanya mulai dari menyiapkan lingkungan hingga menjalankan kode."
-"title": "Cara Menambahkan Gambar ke Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Gambar ke Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/images-shapes/add-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie ładować skoroszyty programu Excel za pomocą Aspose.Cells for Java z niestandardowymi opcjami ładowania. Zwiększ wydajność i skutecznie zarządzaj dużymi zestawami danych."
-"title": "Efektywne ładowanie skoroszytu w Aspose.Cells Java&#58; Master Opcje ładowania niestandardowego"
+"title": "Efektywne ładowanie skoroszytu w Aspose.Cells Java: Master Opcje ładowania niestandardowego"
 "url": "/pl/java/workbook-operations/aspose-cells-java-load-options-efficiency/"
 "weight": 1
 ---

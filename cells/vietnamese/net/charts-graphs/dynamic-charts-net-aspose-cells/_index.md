@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo biểu đồ động và hấp dẫn trực quan trong Excel bằng Aspose.Cells với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển và nhà phân tích dữ liệu."
-"title": "Tạo biểu đồ động trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ động trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/dynamic-charts-net-aspose-cells/"
 "weight": 1
 ---

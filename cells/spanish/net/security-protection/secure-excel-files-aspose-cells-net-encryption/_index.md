@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a proteger sus datos confidenciales en archivos de Excel con cifrado robusto de Aspose.Cells para .NET. Proteja sus documentos eficazmente."
-"title": "Asegure archivos de Excel con cifrado seguro mediante Aspose.Cells para .NET&#58; una guía completa"
+"title": "Asegure archivos de Excel con cifrado seguro mediante Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

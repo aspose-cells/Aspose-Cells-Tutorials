@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel liste nesnelerini otomatikleştirmeyi öğrenin, toplam satırları ve hesaplamaları sorunsuz bir şekilde etkinleştirin. Veri raporlaması ve envanter yönetimi için mükemmeldir."
-"title": "Master Aspose.Cells Java&#58; Gelişmiş Veri Yönetimi için Excel Liste Nesnelerini ve Toplamlarını Otomatikleştirin"
+"title": "Master Aspose.Cells Java: Gelişmiş Veri Yönetimi için Excel Liste Nesnelerini ve Toplamlarını Otomatikleştirin"
 "url": "/tr/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

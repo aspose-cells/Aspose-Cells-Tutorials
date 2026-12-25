@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zabezpieczyć określone komórki w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, blokowanie komórek i ochronę arkuszy kalkulacyjnych hasłem."
-"title": "Jak chronić określone komórki w programie Excel za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak chronić określone komórki w programie Excel za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/security-protection/protect-specific-cells-aspose-cells-net/"
 "weight": 1
 ---

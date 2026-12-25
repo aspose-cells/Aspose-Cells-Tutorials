@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować wizualizację i manipulację danymi w programie Excel za pomocą Aspose.Cells dla .NET. Opanuj formatowanie warunkowe, zestawy ikon i wiele więcej."
-"title": "Manipulacja programem Excel w środowisku .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik po formatowaniu warunkowym"
+"title": "Manipulacja programem Excel w środowisku .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik po formatowaniu warunkowym"
 "url": "/pl/net/data-manipulation/mastering-excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

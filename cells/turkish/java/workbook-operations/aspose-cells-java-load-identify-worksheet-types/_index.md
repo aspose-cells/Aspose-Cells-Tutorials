@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel çalışma kitaplarını yüklemek ve çalışma sayfası türlerini belirlemek için Java için Aspose.Cells'i nasıl kullanacağınızı öğrenin. Bu kapsamlı kılavuzla çalışma kitabı işlemlerinde ustalaşın."
-"title": "Aspose.Cells Java&#58; Etkili Çalışma Kitabı Yönetimi için Excel Çalışma Sayfası Türlerini Yükleyin ve Tanımlayın"
+"title": "Aspose.Cells Java: Etkili Çalışma Kitabı Yönetimi için Excel Çalışma Sayfası Türlerini Yükleyin ve Tanımlayın"
 "url": "/tr/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

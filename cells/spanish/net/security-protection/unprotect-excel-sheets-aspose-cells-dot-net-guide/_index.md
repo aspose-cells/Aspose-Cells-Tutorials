@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a desproteger y administrar hojas de cálculo de Excel con Aspose.Cells para .NET. Siga nuestra guía paso a paso para optimizar el acceso y el procesamiento de datos."
-"title": "Cómo desproteger hojas de cálculo de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo desproteger hojas de cálculo de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/security-protection/unprotect-excel-sheets-aspose-cells-dot-net-guide/"
 "weight": 1
 ---

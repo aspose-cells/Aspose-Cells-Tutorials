@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells 在 Java 中開啟和操作 FODS 檔案。本指南涵蓋設定、逐步說明和最佳實踐。"
-"title": "如何使用 Aspose.Cells for Java&#58; 開啟 FODS 檔案綜合指南"
+"title": "如何使用 Aspose.Cells for Java: 開啟 FODS 檔案綜合指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-open-fods-files/"
 "weight": 1
 ---

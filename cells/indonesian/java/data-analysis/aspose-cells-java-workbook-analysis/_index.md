@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menganalisis buku kerja Excel secara efisien dengan Aspose.Cells untuk Java. Panduan ini mencakup pemuatan buku kerja, pengulangan lembar kerja, dan pemeriksaan bentuk serta sel yang diinisialisasi."
-"title": "Menguasai Analisis Workbook & Worksheet di Java menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Analisis Workbook & Worksheet di Java menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

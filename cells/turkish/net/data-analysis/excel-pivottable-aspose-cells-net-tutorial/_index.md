@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel PivotTable'ları otomatikleştirmeyi ve ustalaşmayı öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi, toplamları yapılandırmayı, sıralama seçeneklerini ve değişiklikleri verimli bir şekilde kaydetmeyi kapsar."
-"title": ".NET&#58;te Aspose.Cells ile Excel PivotTable'larda Ustalaşın Yükleyin, Sıralayın ve Kaydedin"
+"title": ".NET:te Aspose.Cells ile Excel PivotTable'larda Ustalaşın Yükleyin, Sıralayın ve Kaydedin"
 "url": "/tr/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

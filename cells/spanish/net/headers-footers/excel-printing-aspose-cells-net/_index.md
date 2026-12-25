@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Domine las funciones avanzadas de impresión de Excel con Aspose.Cells .NET. Active cuadrículas, imprima encabezados y más para mejorar la presentación de sus datos."
-"title": "Impresión de Excel con Aspose.Cells .NET&#58; Mejore los encabezados y pies de página para una mejor presentación de datos"
+"title": "Impresión de Excel con Aspose.Cells .NET: Mejore los encabezados y pies de página para una mejor presentación de datos"
 "url": "/es/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

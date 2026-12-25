@@ -1,5 +1,5 @@
 ---
-title: "How to Create Charts in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide"
+title: "How to Create Charts in Excel Using Aspose.Cells for .NET: A Developer's Guide"
 description: "Learn how to automate chart creation in Excel with Aspose.Cells for .NET. This guide covers instantiating workbooks, adding data, configuring charts, and saving files."
 date: "2025-04-05"
 weight: 1

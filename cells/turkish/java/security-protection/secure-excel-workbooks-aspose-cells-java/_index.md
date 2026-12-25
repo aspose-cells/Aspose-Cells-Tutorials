@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java'da Aspose.Cells kullanarak Excel çalışma kitaplarınızı yazma koruması uygulayarak ve bir yazar ayarlayarak nasıl güvence altına alacağınızı öğrenin. Gelişmiş veri güvenliği için bu adım adım kılavuzu izleyin."
-"title": "Java'da Aspose.Cells ile Güvenli Excel Çalışma Kitapları&#58; Yazma Koruması ve Yazarlık Uygulayın"
+"title": "Java'da Aspose.Cells ile Güvenli Excel Çalışma Kitapları: Yazma Koruması ve Yazarlık Uygulayın"
 "url": "/tr/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

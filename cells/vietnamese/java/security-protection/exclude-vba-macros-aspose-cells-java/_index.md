@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tăng cường bảo mật và hiệu suất bằng cách loại trừ macro VBA khỏi sổ làm việc Excel bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn toàn diện này với hướng dẫn từng bước."
-"title": "Cách loại trừ Macro VBA khỏi sổ làm việc Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn bảo mật"
+"title": "Cách loại trừ Macro VBA khỏi sổ làm việc Excel bằng Aspose.Cells cho Java: Hướng dẫn bảo mật"
 "url": "/vi/java/security-protection/exclude-vba-macros-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je objectgebeurtenissen in Excel kunt afhandelen met Aspose.Cells voor Java. Leer vormen bewerken en werkmappen naar PDF converteren."
-"title": "Excel Draw Object Event Handling met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Excel Draw Object Event Handling met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/mastering-draw-object-event-handling-excel-aspose-cells-java/"
 "weight": 1
 ---

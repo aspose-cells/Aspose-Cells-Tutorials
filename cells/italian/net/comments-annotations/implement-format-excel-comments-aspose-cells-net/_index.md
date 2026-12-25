@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara ad aggiungere e formattare commenti nei file Excel con Aspose.Cells per .NET. Segui la nostra guida completa per migliorare i tuoi fogli di calcolo a livello di programmazione."
-"title": "Come implementare e formattare i commenti di Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come implementare e formattare i commenti di Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/"
 "weight": 1
 ---

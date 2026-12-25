@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Excel'de yazdırma başlıklarını otomatik olarak ayarlamak ve başlıkların yazdırılan her sayfada görünür kalmasını sağlamak için Aspose.Cells for .NET'i nasıl kullanacağınızı öğrenin."
-"title": "Master Aspose.Cells .NET&#58; Excel Çalışma Kitaplarında Başlık Yazdırmayı Otomatikleştirin"
+"title": "Master Aspose.Cells .NET: Excel Çalışma Kitaplarında Başlık Yazdırmayı Otomatikleştirin"
 "url": "/tr/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

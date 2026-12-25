@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus informes de Excel añadiendo marcadores PDF con destinos designados mediante Aspose.Cells para .NET. Esta guía abarca la instalación, la configuración y ejemplos prácticos de código."
-"title": "Cómo crear marcadores PDF con destinos designados mediante Aspose.Cells .NET&#58; guía paso a paso"
+"title": "Cómo crear marcadores PDF con destinos designados mediante Aspose.Cells .NET: guía paso a paso"
 "url": "/es/net/workbook-operations/create-pdf-bookmarks-named-destinations-aspose-cells-dotnet/"
 "weight": 1
 ---

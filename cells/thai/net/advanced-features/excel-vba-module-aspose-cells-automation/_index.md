@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการทำงานอัตโนมัติใน Excel โดยการเพิ่มโมดูล VBA โดยใช้ Aspose.Cells สำหรับ .NET เพิ่มประสิทธิภาพการทำงานและปรับปรุงเวิร์กโฟลว์ด้วยคู่มือที่ครอบคลุมนี้"
-"title": "การทำงานอัตโนมัติของ Excel&#58; เพิ่มโมดูล VBA ลงในสมุดงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET"
+"title": "การทำงานอัตโนมัติของ Excel: เพิ่มโมดูล VBA ลงในสมุดงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET"
 "url": "/th/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come implementare la convalida dei dati con numeri interi in Excel utilizzando Aspose.Cells per Java. Questa guida dettagliata illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Implementare la convalida dei dati di numeri interi in Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Implementare la convalida dei dati di numeri interi in Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

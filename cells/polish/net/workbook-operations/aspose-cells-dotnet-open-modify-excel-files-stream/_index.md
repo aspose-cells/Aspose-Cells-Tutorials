@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naucz się sprawnie otwierać i modyfikować pliki Excela za pomocą Aspose.Cells z FileStream w .NET. Bezproblemowo automatyzuj zadania związane z obsługą danych."
-"title": "Opanowanie Aspose.Cells .NET&#58; Manipulacja plikami Excela opartymi na strumieniu"
+"title": "Opanowanie Aspose.Cells .NET: Manipulacja plikami Excela opartymi na strumieniu"
 "url": "/pl/net/workbook-operations/aspose-cells-dotnet-open-modify-excel-files-stream/"
 "weight": 1
 ---

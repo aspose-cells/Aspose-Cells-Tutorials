@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm việc tạo sổ làm việc, định dạng dữ liệu và lưu, giúp nâng cao năng suất của bạn."
-"title": "Tự động hóa Excel với Aspose.Cells .NET&#58; Tạo, Định dạng và Lưu sổ làm việc Hiệu quả"
+"title": "Tự động hóa Excel với Aspose.Cells .NET: Tạo, Định dạng và Lưu sổ làm việc Hiệu quả"
 "url": "/vi/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

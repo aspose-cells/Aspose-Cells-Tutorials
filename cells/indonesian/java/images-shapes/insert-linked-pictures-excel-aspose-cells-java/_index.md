@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memasukkan gambar yang ditautkan secara dinamis ke dalam file Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pengaturan, penerapan, dan pemecahan masalah untuk integrasi yang lancar."
-"title": "Cara Memasukkan Gambar Terkait di Excel menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memasukkan Gambar Terkait di Excel menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/images-shapes/insert-linked-pictures-excel-aspose-cells-java/"
 "weight": 1
 ---

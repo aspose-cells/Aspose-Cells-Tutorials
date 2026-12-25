@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как управлять и оптимизировать диапазоны отображения Excel с помощью Aspose.Cells для Java. Расширьте возможности визуализации данных вашего приложения."
-"title": "Мастер отображения диапазонов Excel в Java с использованием Aspose.Cells&#58; Полное руководство"
+"title": "Мастер отображения диапазонов Excel в Java с использованием Aspose.Cells: Полное руководство"
 "url": "/ru/java/range-management/excel-display-ranges-aspose-cells-java/"
 "weight": 1
 ---

@@ -2,7 +2,7 @@
 "description": "Découvrez comment ajouter une feuille de calcul Excel à un classeur existant à l’aide d’Aspose.Cells pour .NET dans ce didacticiel détaillé étape par étape."
 "linktitle": "Ajouter une feuille de calcul Excel à un classeur existant"
 "second_title": "Référence de l'API Aspose.Cells pour .NET"
-"title": "Tutoriel C# &#58; Ajouter une feuille de calcul Excel à un classeur existant"
+"title": "Tutoriel C#: Ajouter une feuille de calcul Excel à un classeur existant"
 "url": "/fr/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/"
 "weight": 10
 ---

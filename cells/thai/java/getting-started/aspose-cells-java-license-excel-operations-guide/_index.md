@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Words Java"
-"title": "คู่มือ &#58; ใบอนุญาต Java ของ Aspose.Cells และงาน Excel"
+"title": "คู่มือ: ใบอนุญาต Java ของ Aspose.Cells และงาน Excel"
 "url": "/th/java/getting-started/aspose-cells-java-license-excel-operations-guide/"
 "weight": 1
 ---

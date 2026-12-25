@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak eksportować skoroszyty programu Excel do formatu SpreadsheetML opartego na XML przy użyciu Aspose.Cells dla platformy .NET. Usprawnij swój proces zarządzania danymi dzięki temu szczegółowemu przewodnikowi."
-"title": "Eksportuj skoroszyty programu Excel do SpreadsheetML przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Eksportuj skoroszyty programu Excel do SpreadsheetML przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/export-excel-workbook-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

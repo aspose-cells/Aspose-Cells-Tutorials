@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bez wysiłku konwertować pliki HTML na ustrukturyzowane skoroszyty programu Excel za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać bezproblemową transformację danych."
-"title": "Konwersja HTML do Excela za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Konwersja HTML do Excela za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/convert-html-to-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la detección de formatos de archivo en Excel, Word y PowerPoint con Aspose.Cells para .NET. Aprenda a automatizar el procesamiento de documentos eficientemente."
-"title": "Detección de formatos de archivo con Aspose.Cells .NET&#58; una guía completa para operaciones con libros de trabajo"
+"title": "Detección de formatos de archivo con Aspose.Cells .NET: una guía completa para operaciones con libros de trabajo"
 "url": "/es/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naucz się drukować komentarze w programie Excel za pomocą Aspose.Cells for Java. Skonfiguruj opcje takie jak Brak komentarzy, Na miejscu i Koniec arkusza."
-"title": "Poznaj opcje drukowania komentarzy w programie Excel w języku Java za pomocą Aspose.Cells&#58; Kompletny przewodnik"
+"title": "Poznaj opcje drukowania komentarzy w programie Excel w języku Java za pomocą Aspose.Cells: Kompletny przewodnik"
 "url": "/pl/java/headers-footers/excel-comment-printing-aspose-cells-java/"
 "weight": 1
 ---

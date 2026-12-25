@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-slicers optimaliseert met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen, het configureren van slicereigenschappen en het opslaan van bestanden."
-"title": "Optimaliseer Excel-slicers met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Optimaliseer Excel-slicers met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

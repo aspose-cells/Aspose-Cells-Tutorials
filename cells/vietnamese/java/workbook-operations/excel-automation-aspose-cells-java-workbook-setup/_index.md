@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng cách cấu hình các trang bảng tính và sổ làm việc bằng Aspose.Cells for Java. Hợp lý hóa quy trình xử lý dữ liệu của bạn một cách hiệu quả."
-"title": "Tự động hóa Excel&#58; Cấu hình trang tính và sổ làm việc với Aspose.Cells Java"
+"title": "Tự động hóa Excel: Cấu hình trang tính và sổ làm việc với Aspose.Cells Java"
 "url": "/vi/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

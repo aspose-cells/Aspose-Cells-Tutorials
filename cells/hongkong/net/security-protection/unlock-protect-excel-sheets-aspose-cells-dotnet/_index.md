@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 C# 中的 Aspose.Cells 解鎖和保護 Excel 工作表。本指南涵蓋解鎖所有欄位、鎖定特定欄位以及保護工作表。"
-"title": "使用 C# 中的 Aspose.Cells 解鎖並保護 Excel 工作表&#58;完整指南"
+"title": "使用 C# 中的 Aspose.Cells 解鎖並保護 Excel 工作表:完整指南"
 "url": "/zh-hant/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

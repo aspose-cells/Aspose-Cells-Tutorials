@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 在 HTML 转换中设置图像首选项。本指南可确保在转换复杂的 Excel 文件时获得高质量的视觉效果。"
-"title": "Aspose.Cells Java&#58; 如何设置 Excel 文件 HTML 转换的图像首选项"
+"title": "Aspose.Cells Java: 如何设置 Excel 文件 HTML 转换的图像首选项"
 "url": "/zh/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

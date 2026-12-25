@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जानें कि स्टाइल और पिवट टेबल को कस्टमाइज़ करके Java के लिए Aspose.Cells का उपयोग करके Excel रिपोर्ट को कैसे बेहतर बनाया जाए। इस व्यापक गाइड के साथ अपने डेटा प्रेजेंटेशन को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Cells for Java&#58; स्टाइल और पिवट टेबल अनुकूलन गाइड"
+"title": "मास्टर Aspose.Cells for Java: स्टाइल और पिवट टेबल अनुकूलन गाइड"
 "url": "/hi/java/data-analysis/aspose-cells-java-style-pivot-table-customization/"
 "weight": 1
 ---

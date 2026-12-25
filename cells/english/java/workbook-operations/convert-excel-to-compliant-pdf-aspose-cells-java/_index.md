@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to Compliant PDF using Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Convert Excel to Compliant PDF using Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to convert Excel workbooks into compliant PDFs with Aspose.Cells for Java, ensuring adherence to industry standards like PDF/A. Perfect your data conversion skills."
 date: "2025-04-07"
 weight: 1

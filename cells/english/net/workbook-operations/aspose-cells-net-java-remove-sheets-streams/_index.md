@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells .NET&#58; Remove Sheets & Handle Streams"
+title: "Mastering Aspose.Cells .NET: Remove Sheets & Handle Streams"
 description: "A code tutorial for Aspose.Cells Net"
 date: "2025-04-06"
 weight: 1

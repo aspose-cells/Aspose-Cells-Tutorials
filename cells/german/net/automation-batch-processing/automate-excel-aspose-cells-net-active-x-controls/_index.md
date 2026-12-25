@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Erfahren Sie, wie Sie die Erstellung von Excel-Arbeitsmappen automatisieren, interaktive ActiveX-Steuerelemente hinzufügen und diese mit Aspose.Cells für .NET speichern. Perfekt zur Steigerung der Produktivität in datengesteuerten Umgebungen."
-"title": "Automatisieren Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET&#58; Erstellen und Verwalten von ActiveX-Steuerelementen"
+"title": "Automatisieren Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET: Erstellen und Verwalten von ActiveX-Steuerelementen"
 "url": "/de/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

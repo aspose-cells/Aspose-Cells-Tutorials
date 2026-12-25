@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να χρησιμοποιείτε τη βιβλιοθήκη Aspose.Cells σε Java για την επεξεργασία και τον χειρισμό υπολογιστικών φύλλων OpenDocument (ODS). Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη φόρτωση φύλλων εργασίας, την εξαγωγή ρυθμίσεων φόντου και την αποθήκευση εικόνων."
-"title": "Master Aspose.Cells Java για αρχεία ODS&#58; Ένας πλήρης οδηγός για λειτουργίες βιβλίου εργασίας"
+"title": "Master Aspose.Cells Java για αρχεία ODS: Ένας πλήρης οδηγός για λειτουργίες βιβλίου εργασίας"
 "url": "/el/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

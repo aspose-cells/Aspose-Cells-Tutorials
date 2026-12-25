@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak efektivně spravovat sdílené vzorce v sešitech aplikace Excel pomocí Aspose.Cells pro Javu, včetně zobrazení informací o verzi a nastavení limitů řádků."
-"title": "Zvládněte Aspose.Cells pro Javu&#58; Správa sdílených vzorců a informací o verzi"
+"title": "Zvládněte Aspose.Cells pro Javu: Správa sdílených vzorců a informací o verzi"
 "url": "/cs/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

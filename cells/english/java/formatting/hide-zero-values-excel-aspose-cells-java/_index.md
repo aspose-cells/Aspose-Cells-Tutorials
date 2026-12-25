@@ -1,5 +1,5 @@
 ---
-title: "Hide Zero Values in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "Hide Zero Values in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to hide zero values in Excel using Aspose.Cells for Java, enhancing data clarity and presentation in your spreadsheets."
 date: "2025-04-08"
 weight: 1

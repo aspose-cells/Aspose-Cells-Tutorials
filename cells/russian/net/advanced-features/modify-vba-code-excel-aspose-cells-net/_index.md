@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать и изменять макросы VBA в Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются проверка подписей, изменение модулей и передовые практики."
-"title": "Изменение кода VBA в Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Изменение кода VBA в Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/advanced-features/modify-vba-code-excel-aspose-cells-net/"
 "weight": 1
 ---

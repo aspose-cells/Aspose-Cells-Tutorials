@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как импортировать пользовательские объекты в Excel с помощью Aspose.Cells для .NET. Оптимизируйте управление данными и улучшите свои приложения."
-"title": "Импорт основных данных в Excel с использованием Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Импорт основных данных в Excel с использованием Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

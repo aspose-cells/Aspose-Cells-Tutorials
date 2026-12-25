@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Padroneggia l'interruzione di riga del testo nelle celle di Excel con Aspose.Cells per Java. Scopri come impostare e implementare stili di interruzione di riga del testo e ottimizzare la presentazione delle celle."
-"title": "Come disporre il testo nelle celle di Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come disporre il testo nelle celle di Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/master-text-wrapping-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells kullanarak C# ile Excel'de harici bağlantıları yönetmeyi öğrenin. Bu kılavuz, kurulumu, bağlantılı aralıkların alınmasını ve performans optimizasyonunu kapsar."
-"title": "C# ve Aspose.Cells Kullanarak Excel Dış Bağlantılarını Öğrenin&#58; .NET Geliştiricileri İçin Eksiksiz Bir Kılavuz"
+"title": "C# ve Aspose.Cells Kullanarak Excel Dış Bağlantılarını Öğrenin: .NET Geliştiricileri İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/net/advanced-features/excel-external-links-csharp-aspose-cells-guide/"
 "weight": 1
 ---

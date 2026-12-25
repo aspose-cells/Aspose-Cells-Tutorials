@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u rijen in Excel kunt beveiligen met Aspose.Cells voor .NET. Deze handleiding behandelt installatie-, ontgrendelings- en vergrendelingstechnieken, werkbladbeveiliging en praktische toepassingen."
-"title": "Rijen in Excel beveiligen met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Rijen in Excel beveiligen met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

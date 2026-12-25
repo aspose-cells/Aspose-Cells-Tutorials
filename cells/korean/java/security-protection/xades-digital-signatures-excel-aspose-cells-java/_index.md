@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 XAdES 디지털 서명으로 Excel 문서를 보호하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 XAdES 디지털 서명 구현하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 XAdES 디지털 서명 구현하기: 종합 가이드"
 "url": "/ko/java/security-protection/xades-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

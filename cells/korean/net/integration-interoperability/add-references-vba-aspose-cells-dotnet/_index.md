@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel VBA 프로젝트에 등록된 참조를 원활하게 추가하는 방법을 알아보세요. 이 자세한 가이드를 통해 자동화 작업을 간소화하세요."
-"title": "Aspose.Cells for .NET을 사용하여 VBA 프로젝트에 참조 추가하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 VBA 프로젝트에 참조 추가하기: 종합 가이드"
 "url": "/ko/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

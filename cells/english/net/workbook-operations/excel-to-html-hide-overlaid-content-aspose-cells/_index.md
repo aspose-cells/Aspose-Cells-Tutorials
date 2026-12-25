@@ -1,5 +1,5 @@
 ---
-title: "How to Convert Excel Files to HTML Using Aspose.Cells for .NET&#58; Hiding Overlaid Content"
+title: "How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content"
 description: "Learn how to convert complex Excel files into web-friendly HTML formats using Aspose.Cells for .NET. This guide covers hiding overlaid content with HtmlSaveOptions, ensuring visually appealing and functional outputs."
 date: "2025-04-05"
 weight: 1

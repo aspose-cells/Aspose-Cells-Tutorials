@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan teheti teljessé az Excel-jelentéseket egyéni témaszínekkel az Aspose.Cells for Java használatával. Kövesse ezt az átfogó útmutatót a testreszabott színsémák hatékony alkalmazásához."
-"title": "Egyéni témaszínek elsajátítása az Aspose.Cells Java-ban&#58; Teljes körű útmutató"
+"title": "Egyéni témaszínek elsajátítása az Aspose.Cells Java-ban: Teljes körű útmutató"
 "url": "/hu/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

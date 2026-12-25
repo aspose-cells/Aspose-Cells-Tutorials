@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel 파일을 대화형 HTML로 원활하게 변환하는 방법을 알아보세요. 웹 게시 및 데이터 공유에 적합합니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel을 HTML로 내보내기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel을 HTML로 내보내기: 완벽한 가이드"
 "url": "/ko/net/workbook-operations/export-excel-html-aspose-cells-net/"
 "weight": 1
 ---

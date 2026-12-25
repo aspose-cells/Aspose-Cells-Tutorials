@@ -1,5 +1,5 @@
 ---
-title: "How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Change Font Color in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to efficiently change font color in Excel files with Aspose.Cells for Java. This step-by-step tutorial covers everything from setup to implementation."
 date: "2025-04-07"
 weight: 1

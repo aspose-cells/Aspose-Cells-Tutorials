@@ -1,6 +1,6 @@
 ---
 "description": "Volledige tutorials voor het implementeren van pagina-indeling, kopteksten, voetteksten en afdrukinstellingen in Excel-documenten met Aspose.Cells voor Java."
-"title": "Excel-kopteksten en -voetteksten&#58; handleidingen voor Aspose.Cells Java"
+"title": "Excel-kopteksten en -voetteksten: handleidingen voor Aspose.Cells Java"
 "url": "/nl/java/headers-footers/"
 "weight": 15
 ---

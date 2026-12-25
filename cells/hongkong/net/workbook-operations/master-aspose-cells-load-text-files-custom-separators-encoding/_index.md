@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 Aspose.Cells 在 .NET 中有效地載入具有自訂分隔符號和編碼的文字檔案。非常適合處理 CSV 和其他分隔格式。"
-"title": "使用 Aspose.Cells for .NET&#58; 載入帶有自訂分隔符號的文字檔案綜合指南"
+"title": "使用 Aspose.Cells for .NET: 載入帶有自訂分隔符號的文字檔案綜合指南"
 "url": "/zh-hant/net/workbook-operations/master-aspose-cells-load-text-files-custom-separators-encoding/"
 "weight": 1
 ---

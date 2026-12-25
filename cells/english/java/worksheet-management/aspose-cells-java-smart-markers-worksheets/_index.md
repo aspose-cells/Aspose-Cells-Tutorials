@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Utilize Smart Markers for Dynamic Data in Worksheets"
+title: "Mastering Aspose.Cells Java: Utilize Smart Markers for Dynamic Data in Worksheets"
 description: "Learn how to automate Excel file generation using Aspose.Cells for Java with smart markers. Streamline data management and optimize your workflow today."
 date: "2025-04-08"
 weight: 1

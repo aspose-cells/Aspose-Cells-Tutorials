@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить отчеты Excel с помощью градиентной заливки и оптимизировать представление данных путем объединения ячеек с помощью Aspose.Cells для .NET. Пошаговое руководство."
-"title": "Настройка Excel&#58; как применять градиентную заливку и объединять ячейки с помощью Aspose.Cells для .NET"
+"title": "Настройка Excel: как применять градиентную заливку и объединять ячейки с помощью Aspose.Cells для .NET"
 "url": "/ru/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

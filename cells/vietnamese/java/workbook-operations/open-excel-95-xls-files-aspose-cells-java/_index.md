@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách mở và quản lý các tệp Excel 95/5.0 XLS dễ dàng bằng Aspose.Cells for Java, đảm bảo tích hợp và di chuyển dữ liệu liền mạch."
-"title": "Mở các tệp Excel 95/5.0 trong Java bằng Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Mở các tệp Excel 95/5.0 trong Java bằng Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/java/workbook-operations/open-excel-95-xls-files-aspose-cells-java/"
 "weight": 1
 ---

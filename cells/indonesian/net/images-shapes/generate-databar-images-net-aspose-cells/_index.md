@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat bilah data dinamis dengan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis untuk visualisasi data yang lebih baik."
-"title": "Membuat Bar Data di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Membuat Bar Data di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/images-shapes/generate-databar-images-net-aspose-cells/"
 "weight": 1
 ---

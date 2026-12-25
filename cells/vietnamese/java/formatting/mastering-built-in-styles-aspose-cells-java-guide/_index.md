@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tăng cường tính hấp dẫn trực quan cho báo cáo Excel của bạn với hướng dẫn này về cách áp dụng các kiểu tích hợp bằng Aspose.Cells cho Java. Hoàn hảo cho các nhà phát triển muốn cải thiện cách trình bày bảng tính."
-"title": "Làm chủ các kiểu tích hợp sẵn trong Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các kiểu tích hợp sẵn trong Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

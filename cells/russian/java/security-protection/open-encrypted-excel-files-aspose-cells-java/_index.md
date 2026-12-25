@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как открывать зашифрованные файлы Excel с помощью Aspose.Cells для Java. Это руководство содержит пошаговые инструкции, советы и реальные приложения для управления защищенными рабочими книгами."
-"title": "Разблокируйте зашифрованные файлы Excel с помощью Aspose.Cells в Java&#58; Подробное руководство"
+"title": "Разблокируйте зашифрованные файлы Excel с помощью Aspose.Cells в Java: Подробное руководство"
 "url": "/ru/java/security-protection/open-encrypted-excel-files-aspose-cells-java/"
 "weight": 1
 ---

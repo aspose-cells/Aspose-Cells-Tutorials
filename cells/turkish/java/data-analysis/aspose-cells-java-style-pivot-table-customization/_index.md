@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak stiller ve pivot tabloları özelleştirerek Excel raporlarını nasıl geliştireceğinizi öğrenin. Bu kapsamlı kılavuzla veri sunumunuzu yükseltin."
-"title": "Master Aspose.Cells for Java&#58; Stili ve Pivot Tablo Özelleştirme Kılavuzu"
+"title": "Master Aspose.Cells for Java: Stili ve Pivot Tablo Özelleştirme Kılavuzu"
 "url": "/tr/java/data-analysis/aspose-cells-java-style-pivot-table-customization/"
 "weight": 1
 ---

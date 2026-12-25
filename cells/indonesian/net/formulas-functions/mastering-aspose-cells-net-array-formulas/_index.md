@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menguasai rumus array menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, implementasi, dan aplikasi di dunia nyata."
-"title": "Menguasai Rumus Array di .NET dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Rumus Array di .NET dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

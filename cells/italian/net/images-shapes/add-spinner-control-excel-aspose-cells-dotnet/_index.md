@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiungere un controllo di selezione in Excel utilizzando Aspose.Cells per .NET. Questa guida dettagliata illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Aggiungere il controllo Spinner a Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Aggiungere il controllo Spinner a Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/images-shapes/add-spinner-control-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chuyển đổi dễ dàng sổ làm việc Excel thành tệp SVG có thể mở rộng với hướng dẫn từng bước về cách sử dụng Aspose.Cells cho Java, hoàn hảo cho các ứng dụng web và bài thuyết trình."
-"title": "Chuyển đổi bảng tính Excel sang SVG bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi bảng tính Excel sang SVG bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

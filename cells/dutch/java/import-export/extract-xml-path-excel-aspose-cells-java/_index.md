@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u XML-paden uit Excel-tabellen extraheert met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen voor naadloze data-integratie."
-"title": "XML-pad uit Excel extraheren met Aspose.Cells Java&#58; een stapsgewijze handleiding"
+"title": "XML-pad uit Excel extraheren met Aspose.Cells Java: een stapsgewijze handleiding"
 "url": "/nl/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

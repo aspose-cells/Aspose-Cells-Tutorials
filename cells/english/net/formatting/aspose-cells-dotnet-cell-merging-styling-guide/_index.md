@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells for .NET&#58; Mastering Cell Merging and Styling in Excel Workbooks"
+title: "Aspose.Cells for .NET: Mastering Cell Merging and Styling in Excel Workbooks"
 description: "Learn how to merge cells and apply styles using Aspose.Cells for .NET. Enhance your Excel automation with custom fonts, colors, and merged cell functionalities."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách quản lý và tự động hóa siêu liên kết trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, truy xuất, sửa đổi và xóa siêu liên kết hiệu quả."
-"title": "Quản lý siêu liên kết Excel chuyên nghiệp bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý siêu liên kết Excel chuyên nghiệp bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/excel-hyperlink-management-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как извлекать пути XML из таблиц Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, примеры кода и практические приложения для бесшовной интеграции данных."
-"title": "Извлечение XML-пути из Excel с помощью Aspose.Cells Java&#58; Пошаговое руководство"
+"title": "Извлечение XML-пути из Excel с помощью Aspose.Cells Java: Пошаговое руководство"
 "url": "/ru/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come bloccare le celle nelle cartelle di lavoro di Excel con Aspose.Cells per Java. Proteggi i tuoi dati con istruzioni dettagliate e best practice."
-"title": "Bloccare le celle in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Bloccare le celle in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

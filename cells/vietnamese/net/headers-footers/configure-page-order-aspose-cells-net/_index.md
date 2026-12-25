@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách thiết lập thứ tự trang để in tài liệu Excel bằng Aspose.Cells .NET. Thực hiện theo hướng dẫn từng bước này để kiểm soát chính xác bố cục in của sổ làm việc."
-"title": "Cách cấu hình thứ tự trang trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách cấu hình thứ tự trang trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zapisywać pliki Excela w formacie XLSB za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje instalację, przykłady kodu i praktyczne zastosowania."
-"title": "Zapisywanie plików Excela w formacie XLSB za pomocą Aspose.Cells .NET&#58; Kompletny przewodnik"
+"title": "Zapisywanie plików Excela w formacie XLSB za pomocą Aspose.Cells .NET: Kompletny przewodnik"
 "url": "/pl/net/workbook-operations/save-excel-files-as-xlsb-with-aspose-cells-net/"
 "weight": 1
 ---

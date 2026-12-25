@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как создавать и настраивать диаграммы в Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, ввод данных, настройку диаграммы и сохранение вашей рабочей книги."
-"title": "Создание и настройка диаграмм Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Создание и настройка диаграмм Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/charts-graphs/excel-charts-aspose-cells-java-tutorial/"
 "weight": 1
 ---

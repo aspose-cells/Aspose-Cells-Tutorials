@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a implementar la validación de fechas en Excel con .NET y Aspose.Cells para garantizar la integridad de los datos. Siga esta guía paso a paso."
-"title": "Cómo implementar la validación de fechas en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Cómo implementar la validación de fechas en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/data-validation/implement-date-validation-net-aspose-cells/"
 "weight": 1
 ---

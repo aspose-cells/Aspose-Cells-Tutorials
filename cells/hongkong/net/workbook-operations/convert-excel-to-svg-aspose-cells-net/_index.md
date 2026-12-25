@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作表轉換為可縮放向量圖形 (SVG)。請按照本逐步指南來增強您的文件自動化工具。"
-"title": "使用 Aspose.Cells for .NET 將 Excel 轉換為 SVG&#58;逐步指南"
+"title": "使用 Aspose.Cells for .NET 將 Excel 轉換為 SVG:逐步指南"
 "url": "/zh-hant/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать фильтрацию пустых ячеек в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Автоматизируйте фильтрацию пустых ячеек Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Автоматизируйте фильтрацию пустых ячеек Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/automation-batch-processing/automate-excel-blank-cell-filtering-aspose-cells-net/"
 "weight": 1
 ---

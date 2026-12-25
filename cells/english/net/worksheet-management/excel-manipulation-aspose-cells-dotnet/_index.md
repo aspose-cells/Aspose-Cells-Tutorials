@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Sheet Manipulation&#58; Copy & Move Sheets Using Aspose.Cells .NET"
+title: "Master Excel Sheet Manipulation: Copy & Move Sheets Using Aspose.Cells .NET"
 description: "Learn how to efficiently copy and move worksheets within and between workbooks using Aspose.Cells for .NET. Streamline your data management tasks with this comprehensive guide."
 date: "2025-04-05"
 weight: 1

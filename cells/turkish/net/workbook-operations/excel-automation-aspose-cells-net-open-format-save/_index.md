@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel görevlerini nasıl otomatikleştireceğinizi öğrenin. Excel dosyalarını zahmetsizce açarak, biçimlendirerek ve kaydederek iş akışınızı kolaylaştırın."
-"title": "Aspose.Cells for .NET ile Excel Otomasyonu&#58; Excel Dosyalarını Verimli Şekilde Açın, Biçimlendirin, Kaydedin ve Yönetin"
+"title": "Aspose.Cells for .NET ile Excel Otomasyonu: Excel Dosyalarını Verimli Şekilde Açın, Biçimlendirin, Kaydedin ve Yönetin"
 "url": "/tr/net/workbook-operations/excel-automation-aspose-cells-net-open-format-save/"
 "weight": 1
 ---

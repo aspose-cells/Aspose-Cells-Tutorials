@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u brongegevens van draaitabellen in Excel kunt bijwerken met Aspose.Cells voor Java, zonder de configuratie te wijzigen. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "Bron van Excel-draaitabel bijwerken met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Bron van Excel-draaitabel bijwerken met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/"
 "weight": 1
 ---

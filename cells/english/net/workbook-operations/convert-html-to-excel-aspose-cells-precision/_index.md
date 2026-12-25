@@ -1,5 +1,5 @@
 ---
-title: "Convert HTML to Excel&#58; Preserve Precision Using Aspose.Cells for .NET"
+title: "Convert HTML to Excel: Preserve Precision Using Aspose.Cells for .NET"
 description: "Learn how to convert HTML data into Excel spreadsheets with precision using Aspose.Cells for .NET. Ensure number accuracy and efficiency in your conversions."
 date: "2025-04-05"
 weight: 1

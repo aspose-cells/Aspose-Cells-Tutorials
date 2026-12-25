@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何在 C# 專案中使用 Aspose.Cells for .NET 有效率地開啟製表符分隔檔。本指南涵蓋設定、配置和效能技巧。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 開啟製表符分隔的檔案綜合指南"
+"title": "如何使用 Aspose.Cells for .NET: 開啟製表符分隔的檔案綜合指南"
 "url": "/zh-hant/net/workbook-operations/open-tab-delimited-files-aspose-cells-net/"
 "weight": 1
 ---

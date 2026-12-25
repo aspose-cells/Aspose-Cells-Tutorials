@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Beheers het toevoegen en opmaken van opmerkingen in Excel-bestanden met Aspose.Cells voor .NET. Volg onze uitgebreide handleiding om uw spreadsheets programmatisch te verbeteren."
-"title": "Hoe u Excel-opmerkingen implementeert en formatteert met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u Excel-opmerkingen implementeert en formatteert met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a convertir hojas de cálculo de Excel en imágenes de alta calidad usando Java con Aspose.Cells. Esta guía completa abarca la configuración y las aplicaciones prácticas."
-"title": "Conversión de Excel a imagen en Java&#58; guía paso a paso con Aspose.Cells"
+"title": "Conversión de Excel a imagen en Java: guía paso a paso con Aspose.Cells"
 "url": "/es/java/workbook-operations/excel-image-conversion-aspose-cells-java/"
 "weight": 1
 ---

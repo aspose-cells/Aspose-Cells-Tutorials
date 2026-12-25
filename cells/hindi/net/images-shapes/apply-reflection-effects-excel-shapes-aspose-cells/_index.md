@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET के लिए Aspose.Cells का उपयोग करके Excel में आकृतियों पर परावर्तन प्रभाव लागू करना सीखें। गतिशील दृश्यों के साथ अपने Excel प्रस्तुतियों को बेहतर बनाने के लिए इस गाइड का पालन करें।"
-"title": "Excel विज़ुअल्स को बेहतर बनाएँ&#58; .NET के लिए Aspose.Cells का उपयोग करके आकृतियों पर परावर्तन प्रभाव लागू करें"
+"title": "Excel विज़ुअल्स को बेहतर बनाएँ: .NET के लिए Aspose.Cells का उपयोग करके आकृतियों पर परावर्तन प्रभाव लागू करें"
 "url": "/hi/net/images-shapes/apply-reflection-effects-excel-shapes-aspose-cells/"
 "weight": 1
 ---

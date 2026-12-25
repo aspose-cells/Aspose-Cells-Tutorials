@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 중첩된 데이터로 Excel 시트를 효율적으로 채우는 방법을 알아보세요. 이 가이드에서는 통합 문서 설정, 스마트 마커 구현, 복잡한 데이터 세트 처리 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 중첩 데이터로 Excel 채우기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 중첩 데이터로 Excel 채우기: 종합 가이드"
 "url": "/ko/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ověřování kmenových dat v Excelu s Aspose.Cells pro .NET. Naučte se automatizovat ověřování, konfigurovat pravidla a efektivně zajišťovat integritu dat."
-"title": "Ověřování dat v Excelu pomocí Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Ověřování dat v Excelu pomocí Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

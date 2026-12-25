@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für Java effizient in PDF konvertieren. Diese Anleitung behandelt die Einrichtung, Formelberechnungen und Konvertierungsschritte."
-"title": "Aspose.Cells Java&#58; Umfassende Anleitung zum Konvertieren von Excel-Arbeitsmappen in PDF"
+"title": "Aspose.Cells Java: Umfassende Anleitung zum Konvertieren von Excel-Arbeitsmappen in PDF"
 "url": "/de/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/"
 "weight": 1
 ---

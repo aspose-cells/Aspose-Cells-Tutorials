@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động hóa và định dạng tệp Excel dễ dàng bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tạo sổ làm việc, định dạng ô và kỹ thuật lưu."
-"title": "Cách tạo và định dạng ô Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và định dạng ô Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/formatting/aspose-cells-java-excel-automation-guide/"
 "weight": 1
 ---

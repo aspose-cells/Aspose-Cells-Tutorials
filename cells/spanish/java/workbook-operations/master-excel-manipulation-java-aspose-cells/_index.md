@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a administrar formas de Excel y controles ActiveX con Aspose.Cells para Java. Automatice informes, mejore hojas de cálculo y gestione archivos complejos de forma eficiente."
-"title": "Domine la manipulación de Excel en Java&#58; gestión de formas y controles ActiveX con Aspose.Cells"
+"title": "Domine la manipulación de Excel en Java: gestión de formas y controles ActiveX con Aspose.Cells"
 "url": "/es/java/workbook-operations/master-excel-manipulation-java-aspose-cells/"
 "weight": 1
 ---

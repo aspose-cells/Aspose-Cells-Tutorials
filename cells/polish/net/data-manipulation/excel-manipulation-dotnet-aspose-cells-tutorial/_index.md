@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zautomatyzować i usprawnić manipulację plikami Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje efektywne czytanie, otwieranie i dodawanie arkuszy kalkulacyjnych."
-"title": "Opanowanie manipulacji programem Excel w środowisku .NET za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanowanie manipulacji programem Excel w środowisku .NET za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/data-manipulation/excel-manipulation-dotnet-aspose-cells-tutorial/"
 "weight": 1
 ---

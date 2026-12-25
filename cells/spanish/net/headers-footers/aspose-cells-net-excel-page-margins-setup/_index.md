@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a configurar márgenes de página, centrar contenido y ajustar encabezados y pies de página en Excel con Aspose.Cells para .NET. Perfecto para crear informes profesionales."
-"title": "Establecer márgenes de página en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Establecer márgenes de página en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

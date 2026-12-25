@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe je werkbladen in Excel-bestanden kunt verbergen met Aspose.Cells Java met deze uitgebreide handleiding. Volg stapsgewijze instructies en integreer deze technieken in je projecten."
-"title": "Excel-werkbladen verbergen met Aspose.Cells Java&#58; een stapsgewijze handleiding"
+"title": "Excel-werkbladen verbergen met Aspose.Cells Java: een stapsgewijze handleiding"
 "url": "/nl/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naučte se, jak používat Aspose.Cells pro .NET k otevírání a manipulaci se soubory Excelu pomocí FileStream, konfiguraci zalomení stránek a vylepšení vašich dovedností v automatizaci Excelu."
-"title": "Zvládněte manipulaci se soubory .NET v Excelu pomocí Aspose.Cells&#58; Průvodce FileStream a zalomením stránek"
+"title": "Zvládněte manipulaci se soubory .NET v Excelu pomocí Aspose.Cells: Průvodce FileStream a zalomením stránek"
 "url": "/cs/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

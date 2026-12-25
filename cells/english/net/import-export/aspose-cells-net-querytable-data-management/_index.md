@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells .NET&#58; Manage QueryTable Data in Excel"
+title: "Aspose.Cells .NET: Manage QueryTable Data in Excel"
 description: "A code tutorial for Aspose.Cells Net"
 date: "2025-04-06"
 weight: 1

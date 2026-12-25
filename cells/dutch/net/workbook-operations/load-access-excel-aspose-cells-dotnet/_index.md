@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-werkmappen efficiënt kunt laden en openen met Aspose.Cells voor .NET. Deze handleiding biedt stapsgewijze instructies, codevoorbeelden en aanbevolen procedures."
-"title": "Excel-werkmappen laden en openen met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Excel-werkmappen laden en openen met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/workbook-operations/load-access-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

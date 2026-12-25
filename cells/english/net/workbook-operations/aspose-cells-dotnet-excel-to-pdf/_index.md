@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells for .NET&#58; Convert Excel to PDF in C# - A Comprehensive Guide"
+title: "Aspose.Cells for .NET: Convert Excel to PDF in C# - A Comprehensive Guide"
 description: "Learn how to use Aspose.Cells for .NET to efficiently convert Excel files into PDFs. This guide covers installation, dynamic file handling, and troubleshooting tips."
 date: "2025-04-05"
 weight: 1

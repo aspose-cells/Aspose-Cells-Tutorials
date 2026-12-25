@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować filtrowanie niepustych komórek w programie Excel za pomocą Aspose.Cells dla platformy .NET. Zwiększ wydajność analizy danych, usprawniając przepływ pracy."
-"title": "Automatyzacja filtrowania w programie Excel w celu znalezienia wartości niepustych przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja filtrowania w programie Excel w celu znalezienia wartości niepustych przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/excel-automation-aspose-cells-net-filtering-non-blanks/"
 "weight": 1
 ---

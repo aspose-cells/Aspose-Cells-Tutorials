@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Java için Aspose.Cells'i kullanarak karmaşık Excel şekillerini nasıl düzenleyeceğinizi öğrenin. Raporları otomatikleştirme ve görselleştirmeleri geliştirme becerilerinizi mükemmelleştirin."
-"title": "Aspose.Cells ile Java'da Excel Şekillerine Hakim Olmak&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells ile Java'da Excel Şekillerine Hakim Olmak: Tam Bir Kılavuz"
 "url": "/tr/java/images-shapes/mastering-excel-shapes-aspose-cells-java-guide/"
 "weight": 1
 ---

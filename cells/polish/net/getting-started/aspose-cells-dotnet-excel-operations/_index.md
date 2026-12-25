@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak używać Aspose.Cells dla .NET do znajdowania i obliczania komórek w plikach Excel. Ten przewodnik obejmuje ładowanie skoroszytów, wyszukiwanie wartości komórek i obliczanie formuł."
-"title": "Master Aspose.Cells dla .NET&#58; Operacje Excela ułatwione"
+"title": "Master Aspose.Cells dla .NET: Operacje Excela ułatwione"
 "url": "/pl/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

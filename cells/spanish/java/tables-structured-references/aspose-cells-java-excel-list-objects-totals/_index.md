@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar objetos de lista de Excel con Aspose.Cells para Java, lo que permite realizar cálculos y filas de totales sin problemas. Ideal para informes de datos y gestión de inventario."
-"title": "Domine Aspose.Cells Java&#58; automatice objetos de lista y totales de Excel para una mejor gestión de datos"
+"title": "Domine Aspose.Cells Java: automatice objetos de lista y totales de Excel para una mejor gestión de datos"
 "url": "/es/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

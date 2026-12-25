@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a aplicar formato de superíndice a las celdas de Excel con Aspose.Cells para Java. Siga esta guía paso a paso para mejorar sus documentos de Excel con notación científica y más."
-"title": "Cómo establecer superíndices en celdas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo establecer superíndices en celdas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/aspose-cells-java-superscript-excel/"
 "weight": 1
 ---

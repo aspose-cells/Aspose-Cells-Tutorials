@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel çalışma kitaplarını yüklemek, pivot tablolarına erişmek ve yenileme bilgilerini almak için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin. Adım adım kılavuzumuzla veri analizinizi kolaylaştırın."
-"title": "Java için Master Aspose.Cells&#58; Excel'deki Pivot Tablolarını Verimli Şekilde Yükleyin ve Erişin"
+"title": "Java için Master Aspose.Cells: Excel'deki Pivot Tablolarını Verimli Şekilde Yükleyin ve Erişin"
 "url": "/tr/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

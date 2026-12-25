@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a excluir várias linhas de uma planilha do Excel com eficiência usando o Aspose.Cells para Java. Este guia aborda configuração, implementação e práticas recomendadas."
-"title": "Dominando a exclusão de linhas do Excel em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Dominando a exclusão de linhas do Excel em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/data-manipulation/excel-row-deletion-aspose-cells-java-guide/"
 "weight": 1
 ---

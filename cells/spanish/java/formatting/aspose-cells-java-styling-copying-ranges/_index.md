@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a aplicar estilos y copiar rangos con Aspose.Cells Java para una mejor presentación de datos en Excel. Ideal para informes financieros y conjuntos de datos científicos."
-"title": "Presentación de datos maestros&#58; Cómo aplicar estilos y copiar rangos en Aspose.Cells Java"
+"title": "Presentación de datos maestros: Cómo aplicar estilos y copiar rangos en Aspose.Cells Java"
 "url": "/es/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как использовать Aspose.Cells для .NET для поиска и вычисления ячеек в файлах Excel. В этом руководстве рассматривается загрузка рабочих книг, поиск значений ячеек и вычисления формул."
-"title": "Мастер Aspose.Cells для .NET&#58; Операции Excel стали проще"
+"title": "Мастер Aspose.Cells для .NET: Операции Excel стали проще"
 "url": "/ru/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

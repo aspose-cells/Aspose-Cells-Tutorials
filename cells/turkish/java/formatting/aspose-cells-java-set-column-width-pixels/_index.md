@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java ile sütun genişliğini piksel cinsinden nasıl ayarlayacağınızı öğrenin. Bu kılavuz, kurulum, kod örnekleri ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for Java Kullanarak Sütun Genişliğini Piksel Olarak Ayarlama&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Sütun Genişliğini Piksel Olarak Ayarlama: Tam Bir Kılavuz"
 "url": "/tr/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

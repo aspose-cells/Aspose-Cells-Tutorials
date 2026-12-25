@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zautomatyzować scalanie danych w programie Excel za pomocą pakietu Aspose.Cells for Java, wraz z powiadomieniami w czasie rzeczywistym i integracją ze Smart Marker."
-"title": "Łączenie danych w programie Excel z powiadomieniami przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Łączenie danych w programie Excel z powiadomieniami przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak wyodrębnić obrazy z plików Excela za pomocą Aspose.Cells w Javie dzięki temu szczegółowemu przewodnikowi dla programistów. Obejmuje konfigurację, przykłady kodu i wskazówki dotyczące optymalizacji."
-"title": "Jak wyodrębnić obrazy z programu Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik dla programistów"
+"title": "Jak wyodrębnić obrazy z programu Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik dla programistów"
 "url": "/pl/java/images-shapes/extract-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

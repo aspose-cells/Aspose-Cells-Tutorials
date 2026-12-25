@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a copiar hojas de un libro de forma eficiente con Aspose.Cells para .NET. Optimice su automatización de Excel con esta guía completa."
-"title": "Copiar hojas dentro de un libro con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Copiar hojas dentro de un libro con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/"
 "weight": 1
 ---

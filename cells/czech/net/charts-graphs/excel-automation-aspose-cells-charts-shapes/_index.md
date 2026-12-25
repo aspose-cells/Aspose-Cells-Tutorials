@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat sešity aplikace Excel pomocí Aspose.Cells pro .NET. Snadno přidávejte interaktivní grafy a tvary."
-"title": "Automatizace Excelu s Aspose.Cells&#58; Vytváření grafů a tvarů v .NET"
+"title": "Automatizace Excelu s Aspose.Cells: Vytváření grafů a tvarů v .NET"
 "url": "/cs/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel sayfalarını nasıl biçimlendireceğinizi ve etkileşimli radyo düğmeleri nasıl ekleyeceğinizi öğrenin. Dinamik, kullanıcı dostu elektronik tablolar oluşturmak için mükemmeldir."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Excel Sayfalarını Şekillendirme ve Radyo Düğmeleri Ekleme"
+"title": "Aspose.Cells Java:da Ustalaşma Excel Sayfalarını Şekillendirme ve Radyo Düğmeleri Ekleme"
 "url": "/tr/java/formatting/aspose-cells-java-styling-radio-buttons-excel/"
 "weight": 1
 ---

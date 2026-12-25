@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a ordenar datos eficientemente en Excel usando criterios duales con Aspose.Cells para Java. Esta guía completa abarca todo, desde la configuración hasta el guardado de archivos ordenados."
-"title": "Ordenación dual eficiente de datos en Excel con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Ordenación dual eficiente de datos en Excel con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/"
 "weight": 1
 ---

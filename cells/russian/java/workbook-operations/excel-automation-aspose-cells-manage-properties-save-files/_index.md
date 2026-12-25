@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать управление файлами Excel с помощью Aspose.Cells для Java. Управляйте свойствами документа, задавайте языки и сохраняйте файлы в различных форматах."
-"title": "Автоматизация Excel с помощью Aspose.Cells Java™&#58; эффективное управление свойствами рабочей книги и сохранение файлов"
+"title": "Автоматизация Excel с помощью Aspose.Cells Java™: эффективное управление свойствами рабочей книги и сохранение файлов"
 "url": "/ru/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

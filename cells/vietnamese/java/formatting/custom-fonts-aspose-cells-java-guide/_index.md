@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách đảm bảo kết xuất sổ làm việc Excel nhất quán với phông chữ tùy chỉnh bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Triển khai Phông chữ Tùy chỉnh trong Aspose.Cells cho Java&#58; Hướng dẫn Toàn diện về Kết xuất Sổ làm việc Nhất quán"
+"title": "Triển khai Phông chữ Tùy chỉnh trong Aspose.Cells cho Java: Hướng dẫn Toàn diện về Kết xuất Sổ làm việc Nhất quán"
 "url": "/vi/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

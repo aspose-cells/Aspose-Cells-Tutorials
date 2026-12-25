@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan egyesíthetsz cellákat és alkalmazhatsz stílusokat az Aspose.Cells for .NET használatával. Fokozd az Excel automatizálását egyéni betűtípusokkal, színekkel és az egyesített cella funkciókkal."
-"title": "Aspose.Cells .NET-hez&#58; Cellák egyesítésének és formázásának elsajátítása Excel-munkafüzetekben"
+"title": "Aspose.Cells .NET-hez: Cellák egyesítésének és formázásának elsajátítása Excel-munkafüzetekben"
 "url": "/hu/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

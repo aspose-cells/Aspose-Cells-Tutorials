@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dynamicznie dostosowywać wysokość wierszy w plikach programu Excel za pomocą pakietu Aspose.Cells for .NET, ulepszając prezentację danych i ich czytelność."
-"title": "Dostosuj wysokość wiersza programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Dostosuj wysokość wiersza programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/formatting/excel-row-height-adjustment-aspose-cells-net/"
 "weight": 1
 ---

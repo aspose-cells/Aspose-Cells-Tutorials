@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen kunt maken, configureren en beheren met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, het maken van werkmappen, gegevensinvoer, lettertype-aanpassing en directorybeheer."
-"title": "Excel-werkmappen maken en configureren met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Excel-werkmappen maken en configureren met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/"
 "weight": 1
 ---

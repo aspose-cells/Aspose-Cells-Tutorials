@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自動化 Excel 清單對象，從而無縫實現總計行和計算。非常適合數據報告和庫存管理。"
-"title": "掌握 Aspose.Cells Java&#58;自動化 Excel 清單物件和總計以增強資料管理"
+"title": "掌握 Aspose.Cells Java:自動化 Excel 清單物件和總計以增強資料管理"
 "url": "/zh-hant/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

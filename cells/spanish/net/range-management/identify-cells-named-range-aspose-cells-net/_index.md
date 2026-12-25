@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a identificar y administrar de manera eficiente celdas dentro de rangos con nombre utilizando Aspose.Cells para .NET, mejorando sus tareas de automatización de Excel."
-"title": "Cómo identificar celdas en un rango con nombre usando Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo identificar celdas en un rango con nombre usando Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/range-management/identify-cells-named-range-aspose-cells-net/"
 "weight": 1
 ---

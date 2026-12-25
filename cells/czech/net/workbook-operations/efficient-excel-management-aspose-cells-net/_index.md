@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Zvládněte efektivní správu Excelu pomocí Aspose.Cells pro .NET. V tomto podrobném průvodci se naučíte operace se sešity, manipulaci s buňkami a další."
-"title": "Efektivní správa Excelu s Aspose.Cells .NET&#58; Komplexní průvodce operacemi se sešity"
+"title": "Efektivní správa Excelu s Aspose.Cells .NET: Komplexní průvodce operacemi se sešity"
 "url": "/cs/net/workbook-operations/efficient-excel-management-aspose-cells-net/"
 "weight": 1
 ---

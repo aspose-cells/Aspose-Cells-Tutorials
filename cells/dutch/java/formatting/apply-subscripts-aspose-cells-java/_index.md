@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u subscripts en superscripts toepast in Excel met Aspose.Cells voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Subscripts toepassen in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Subscripts toepassen in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengotomatiskan validasi data di Excel menggunakan Aspose.Cells dengan Java. Panduan ini mencakup pembuatan buku kerja, pengaturan validasi data, dan praktik terbaik untuk memastikan integritas data."
-"title": "Menguasai Validasi Data Excel di Java Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Validasi Data Excel di Java Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/data-validation/excel-data-validation-java-aspose-cells-tutorial/"
 "weight": 1
 ---

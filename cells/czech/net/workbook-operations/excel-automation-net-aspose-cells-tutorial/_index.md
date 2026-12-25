@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí .NET a Aspose.Cells. Tato příručka se zabývá efektivním otevíráním, psaním a ukládáním sešitů."
-"title": "Automatizace Excelu v .NET&#58; Otevírání, zápis a ukládání sešitů pomocí Aspose.Cells"
+"title": "Automatizace Excelu v .NET: Otevírání, zápis a ukládání sešitů pomocí Aspose.Cells"
 "url": "/cs/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

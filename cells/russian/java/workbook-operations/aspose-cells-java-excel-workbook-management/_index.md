@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Учебник по коду для Aspose.Words Java"
-"title": "Освоение управления рабочими книгами Java&#58; Aspose.Cells Excel"
+"title": "Освоение управления рабочими книгами Java: Aspose.Cells Excel"
 "url": "/ru/java/workbook-operations/aspose-cells-java-excel-workbook-management/"
 "weight": 1
 ---

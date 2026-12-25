@@ -1,5 +1,5 @@
 ---
-title: "Load and Iterate Excel Rows with Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Load and Iterate Excel Rows with Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to efficiently load and iterate over rows in an Excel file using Aspose.Cells for Java, perfect for data analysis and automation tasks."
 date: "2025-04-08"
 weight: 1

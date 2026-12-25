@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar a estilização de pastas de trabalho do Excel e a inserção de imagens usando o Aspose.Cells para .NET. Aprimore suas apresentações de dados sem esforço."
-"title": "Automatize o Excel com o Aspose.Cells&#58; estilizando pastas de trabalho e inserindo imagens no .NET"
+"title": "Automatize o Excel com o Aspose.Cells: estilizando pastas de trabalho e inserindo imagens no .NET"
 "url": "/pt/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

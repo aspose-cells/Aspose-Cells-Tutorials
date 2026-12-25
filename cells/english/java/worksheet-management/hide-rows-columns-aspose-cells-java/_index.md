@@ -1,5 +1,5 @@
 ---
-title: "Hide Rows and Columns in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Hide Rows and Columns in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently hide rows and columns in Excel spreadsheets using Aspose.Cells with Java. Enhance your data management skills today!"
 date: "2025-04-08"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to Single-Page PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Convert Excel to Single-Page PDF Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to convert Excel files into single-page PDFs using Aspose.Cells for .NET. Streamline your data presentation with this easy-to-follow guide."
 date: "2025-04-05"
 weight: 1

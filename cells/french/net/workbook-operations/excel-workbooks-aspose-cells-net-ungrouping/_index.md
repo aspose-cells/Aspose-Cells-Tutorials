@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer efficacement vos classeurs Excel avec Aspose.Cells pour .NET. Ce tutoriel aborde l'ouverture de fichiers, le dégroupage de lignes/colonnes et l'optimisation de votre environnement."
-"title": "Maîtriser les classeurs Excel dans .NET &#58; ouvrir et dissocier des lignes et des colonnes avec Aspose.Cells"
+"title": "Maîtriser les classeurs Excel dans .NET: ouvrir et dissocier des lignes et des colonnes avec Aspose.Cells"
 "url": "/fr/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

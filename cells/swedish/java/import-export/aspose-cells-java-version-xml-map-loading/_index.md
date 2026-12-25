@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du kontrollerar Aspose.Cells för Java-versionen och laddar Excel-filer med inbäddade XML-mappningar. Den här guiden ger steg-för-steg-instruktioner för sömlös datahantering."
-"title": "Aspose.Cells Java&#50; Hur man kontrollerar version och laddar XML-mappningar i Excel-filer"
+"title": "Aspose.Cells Java: Hur man kontrollerar version och laddar XML-mappningar i Excel-filer"
 "url": "/sv/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

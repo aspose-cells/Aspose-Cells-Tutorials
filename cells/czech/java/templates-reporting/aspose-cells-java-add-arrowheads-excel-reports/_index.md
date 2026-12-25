@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak vylepšit své excelovské sestavy pomocí šipek pomocí Aspose.Cells pro Javu. Ideální pro vizualizaci dat a diagramové znázornění."
-"title": "Zvládnutí excelových sestav&#58; Přidávání šipek v Aspose.Cells pro Javu"
+"title": "Zvládnutí excelových sestav: Přidávání šipek v Aspose.Cells pro Javu"
 "url": "/cs/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

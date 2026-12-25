@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a aplicar estilos a hojas de Excel y a añadir botones de opción interactivos con Aspose.Cells para Java. Perfecto para crear hojas de cálculo dinámicas e intuitivas."
-"title": "Dominando Aspose.Cells Java&#58; Cómo aplicar estilos a hojas de Excel y agregar botones de opción"
+"title": "Dominando Aspose.Cells Java: Cómo aplicar estilos a hojas de Excel y agregar botones de opción"
 "url": "/es/java/formatting/aspose-cells-java-styling-radio-buttons-excel/"
 "weight": 1
 ---

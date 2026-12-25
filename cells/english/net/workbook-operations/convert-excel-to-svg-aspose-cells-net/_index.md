@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Convert Excel to SVG Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to convert Excel worksheets into scalable vector graphics (SVG) with Aspose.Cells for .NET. Follow this step-by-step guide to enhance your document automation tools."
 date: "2025-04-05"
 weight: 1

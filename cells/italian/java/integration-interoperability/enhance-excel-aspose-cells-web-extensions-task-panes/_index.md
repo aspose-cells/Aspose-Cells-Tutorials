@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come potenziare le tue cartelle di lavoro di Excel aggiungendo estensioni web e riquadri attività con Aspose.Cells per Java, migliorando la produttività e l'interazione con i dati."
-"title": "Migliora Excel con Aspose.Cells&#58; integra estensioni Web e riquadri attività utilizzando Java"
+"title": "Migliora Excel con Aspose.Cells: integra estensioni Web e riquadri attività utilizzando Java"
 "url": "/it/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

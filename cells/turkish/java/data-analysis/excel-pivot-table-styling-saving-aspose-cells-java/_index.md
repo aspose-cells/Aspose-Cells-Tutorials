@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel pivot tablo stilini ve kaydetmeyi otomatikleştirme sanatında ustalaşın. Bu kılavuz çalışma kitabı oluşturma, stil uygulaması ve daha fazlasını kapsar."
-"title": "Aspose.Cells for Java ile Excel Pivot Tablo Stilini ve Kaydetmeyi Otomatikleştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java ile Excel Pivot Tablo Stilini ve Kaydetmeyi Otomatikleştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/"
 "weight": 1
 ---

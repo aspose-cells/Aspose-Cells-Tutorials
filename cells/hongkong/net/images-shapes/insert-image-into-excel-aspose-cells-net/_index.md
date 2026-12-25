@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 下載映像並將其插入 Excel 工作簿。本指南提供了詳細的步驟、Java 和 C# 的程式碼範例以及實際應用。"
-"title": "如何使用 Aspose.Cells for .NET 將圖片插入 Excel&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 將圖片插入 Excel:逐步指南"
 "url": "/zh-hant/net/images-shapes/insert-image-into-excel-aspose-cells-net/"
 "weight": 1
 ---

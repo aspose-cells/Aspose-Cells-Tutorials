@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a exportar datos de Excel de forma eficiente con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Exportar datos desde Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Exportar datos desde Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/import-export/export-data-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

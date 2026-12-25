@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Ausgeblendete Zeilen in Excel filtern"
+"title": "Aspose.Cells .NET: Ausgeblendete Zeilen in Excel filtern"
 "url": "/de/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm hiệu ứng đổ bóng văn bản vào báo cáo Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, cấu hình và ví dụ về mã."
-"title": "Cách áp dụng bóng đổ văn bản trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Cách áp dụng bóng đổ văn bản trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

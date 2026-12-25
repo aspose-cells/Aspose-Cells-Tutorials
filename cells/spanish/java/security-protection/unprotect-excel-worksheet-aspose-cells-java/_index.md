@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a desproteger fácilmente hojas de cálculo de Excel con Aspose.Cells para Java. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Cómo desproteger hojas de cálculo de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo desproteger hojas de cálculo de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/security-protection/unprotect-excel-worksheet-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını nasıl otomatikleştireceğinizi öğrenin. Etkileşimli grafikleri ve şekilleri zahmetsizce ekleyin."
-"title": "Aspose.Cells ile Excel Otomasyonu&#58; .NET'te Grafikler ve Şekiller Oluşturun"
+"title": "Aspose.Cells ile Excel Otomasyonu: .NET'te Grafikler ve Şekiller Oluşturun"
 "url": "/tr/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

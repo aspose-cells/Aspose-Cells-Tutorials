@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengotomatiskan manajemen berkas Excel menggunakan Aspose.Cells untuk Java. Kelola properti dokumen, atur bahasa, dan simpan berkas dalam berbagai format."
-"title": "Otomatisasi Excel dengan Aspose.Cells Java&#58; Mengelola Properti Buku Kerja dan Menyimpan File Secara Efisien"
+"title": "Otomatisasi Excel dengan Aspose.Cells Java: Mengelola Properti Buku Kerja dan Menyimpan File Secara Efisien"
 "url": "/id/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

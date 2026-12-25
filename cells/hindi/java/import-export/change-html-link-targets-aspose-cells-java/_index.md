@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java के लिए Aspose.Cells का उपयोग करके HTML के रूप में निर्यात की गई Excel फ़ाइलों में हाइपरलिंक लक्ष्य को बदलने का तरीका जानें। SEO और उपयोगकर्ता अनुभव को बेहतर बनाएँ।"
-"title": "जावा में Aspose.Cells का उपयोग करके HTML लिंक लक्ष्य बदलें&#58; एक व्यापक गाइड"
+"title": "जावा में Aspose.Cells का उपयोग करके HTML लिंक लक्ष्य बदलें: एक व्यापक गाइड"
 "url": "/hi/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells के साथ Excel में सेल को मर्ज और स्टाइल करना सीखें। यह गाइड मर्जिंग, स्टाइलिंग, ऑटो-फ़िटिंग रो और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में सेल को कैसे मर्ज और स्टाइल करें&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में सेल को कैसे मर्ज और स्टाइल करें: एक संपूर्ण गाइड"
 "url": "/hi/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

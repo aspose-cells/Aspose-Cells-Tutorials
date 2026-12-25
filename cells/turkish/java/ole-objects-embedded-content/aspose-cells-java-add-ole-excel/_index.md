@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile dosyaları sorunsuz bir şekilde OLE nesneleri olarak Excel elektronik tablolarına nasıl entegre edeceğinizi öğrenin. Veri işleme görevlerinizi etkili bir şekilde geliştirin."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'e OLE Nesneleri Nasıl Eklenir Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'e OLE Nesneleri Nasıl Eklenir Kapsamlı Bir Kılavuz"
 "url": "/tr/java/ole-objects-embedded-content/aspose-cells-java-add-ole-excel/"
 "weight": 1
 ---

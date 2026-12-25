@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells for Java 扩展计算引擎，通过添加常量值自定义 Excel 的 SUM 函数。非常适合独特的业务计算。"
-"title": "使用 Aspose.Cells Java 在 Excel 中自定义 SUM 函数&#58; 增强您的计算能力"
+"title": "使用 Aspose.Cells Java 在 Excel 中自定义 SUM 函数: 增强您的计算能力"
 "url": "/zh/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

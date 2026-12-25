@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Dowiedz się, jak automatyzować i manipulować zadaniami programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje manipulowanie skoroszytami, niestandardowe źródła danych i najlepsze praktyki."
-"title": "Automatyzacja zadań programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja zadań programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/automation-batch-processing/automate-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Hide or Show Excel Tabs Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Hide or Show Excel Tabs Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently hide or show tabs in Excel with Aspose.Cells for .NET. Enhance your spreadsheet management skills and improve usability."
 date: "2025-04-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Summing Values with Named Ranges in Aspose.Cells Java&#58; A Complete Guide"
+title: "Summing Values with Named Ranges in Aspose.Cells Java: A Complete Guide"
 description: "Learn how to automate sum calculations across multiple Excel sheets using named ranges and Aspose.Cells for Java. Master efficient data processing workflows."
 date: "2025-04-07"
 weight: 1

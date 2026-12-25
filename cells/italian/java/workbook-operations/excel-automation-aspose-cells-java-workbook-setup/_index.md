@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come automatizzare le attività di Excel configurando le pagine di cartelle e fogli di lavoro con Aspose.Cells per Java. Semplifica i flussi di lavoro di elaborazione dati in modo efficiente."
-"title": "Automazione Excel&#58; configura le pagine di cartelle di lavoro e fogli di lavoro con Aspose.Cells Java"
+"title": "Automazione Excel: configura le pagine di cartelle di lavoro e fogli di lavoro con Aspose.Cells Java"
 "url": "/it/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

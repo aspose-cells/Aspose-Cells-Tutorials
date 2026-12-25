@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gekoppelde vormen in Excel-grafieken kunt vernieuwen met Aspose.Cells voor .NET en C#. Perfectioneer uw vaardigheden in dynamische datarepresentatie."
-"title": "Aspose.Cells .NET&#58; Vernieuw Excel-grafieken en gekoppelde vormen efficiënt met C#"
+"title": "Aspose.Cells .NET: Vernieuw Excel-grafieken en gekoppelde vormen efficiënt met C#"
 "url": "/nl/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

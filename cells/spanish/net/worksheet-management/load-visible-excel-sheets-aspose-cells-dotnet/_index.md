@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a cargar de manera eficiente solo hojas visibles en Excel usando Aspose.Cells para .NET, mejorando el rendimiento y optimizando sus aplicaciones .NET."
-"title": "Cargar solo hojas visibles en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cargar solo hojas visibles en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/worksheet-management/load-visible-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-gegevens efficiënt kunt sorteren op kolomkleur met Aspose.Cells voor Java. Deze handleiding behandelt de vereisten, implementatiestappen en praktische toepassingen."
-"title": "Hoe Excel-gegevens sorteren op kolomkleur met Aspose.Cells Java&#58; een complete handleiding"
+"title": "Hoe Excel-gegevens sorteren op kolomkleur met Aspose.Cells Java: een complete handleiding"
 "url": "/nl/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

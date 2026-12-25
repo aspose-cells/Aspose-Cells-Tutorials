@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tích hợp các điều khiển ActiveX vào các tệp Excel bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để cải thiện bảng tính của bạn bằng các thành phần động."
-"title": "Cách thêm điều khiển ActiveX vào Excel bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách thêm điều khiển ActiveX vào Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/ole-objects-embedded-content/aspose-cells-java-add-activex-controls-excel/"
 "weight": 1
 ---

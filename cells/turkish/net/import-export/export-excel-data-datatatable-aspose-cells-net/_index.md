@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'den bir DataTable'a veri aktarmayı öğrenin. Bu kılavuz adım adım talimatlar ve en iyi uygulamaları sağlar."
-"title": ".NET için Aspose.Cells Kullanarak Excel Verilerini DataTable'a Aktarma&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak Excel Verilerini DataTable'a Aktarma: Tam Bir Kılavuz"
 "url": "/tr/net/import-export/export-excel-data-datatatable-aspose-cells-net/"
 "weight": 1
 ---

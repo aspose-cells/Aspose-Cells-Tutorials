@@ -1,5 +1,5 @@
 ---
-title: "Maintain Precision for Large Numbers Using Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Maintain Precision for Large Numbers Using Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to use Aspose.Cells for Java to maintain precision with large numbers in Excel files. This guide covers setup, configurations, and practical applications."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à manipuler des classeurs Excel en Java avec Aspose.Cells. Ce guide couvre l'initialisation des classeurs, l'ajout de feuilles de calcul et d'images, le positionnement des images et l'enregistrement efficace des fichiers."
-"title": "Guide Java Aspose.Cells &#58; Maîtriser la manipulation des classeurs Excel"
+"title": "Guide Java Aspose.Cells: Maîtriser la manipulation des classeurs Excel"
 "url": "/fr/java/workbook-operations/aspose-cells-java-excel-manipulation-guide/"
 "weight": 1
 ---

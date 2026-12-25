@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel yazı tiplerini nasıl özelleştireceğinizi öğrenin. Bu kılavuz, belirli hücre bölümlerindeki yazı tipi ayarlarına erişmeyi, bunları değiştirmeyi ve güncellemeyi kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Yazı Tipi Özelleştirmesi Hücre Bölümlerine Erişim ve Güncelleme"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Yazı Tipi Özelleştirmesi Hücre Bölümlerine Erişim ve Güncelleme"
 "url": "/tr/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

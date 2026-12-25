@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách phát hiện tham chiếu vòng tròn trong tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Phát hiện tham chiếu vòng tròn trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Phát hiện tham chiếu vòng tròn trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calculation-engine/detect-circular-references-excel-aspose-cells-net/"
 "weight": 1
 ---

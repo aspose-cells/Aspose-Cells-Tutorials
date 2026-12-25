@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Padroneggia l'automazione di Excel con Aspose.Cells per Java caricando cartelle di lavoro e recuperando i risultati delle tabelle delle query. Aumenta la produttività nell'elaborazione, nel reporting e nell'integrazione dei dati."
-"title": "Automazione di Excel&#58; caricamento di cartelle di lavoro e query di tabelle tramite Aspose.Cells Java per una gestione efficiente dei dati"
+"title": "Automazione di Excel: caricamento di cartelle di lavoro e query di tabelle tramite Aspose.Cells Java per una gestione efficiente dei dati"
 "url": "/it/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/"
 "weight": 1
 ---

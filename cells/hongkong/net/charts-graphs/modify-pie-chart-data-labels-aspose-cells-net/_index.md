@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中自訂餅圖資料標籤。增強您的數據視覺化技能並提高報告清晰度。"
-"title": "如何使用 Aspose.Cells .NET&#58; 修改 Excel 中的餅圖資料標籤逐步指南"
+"title": "如何使用 Aspose.Cells .NET: 修改 Excel 中的餅圖資料標籤逐步指南"
 "url": "/zh-hant/net/charts-graphs/modify-pie-chart-data-labels-aspose-cells-net/"
 "weight": 1
 ---

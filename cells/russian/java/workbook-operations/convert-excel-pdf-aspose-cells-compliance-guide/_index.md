@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как преобразовать рабочие книги Excel в PDF-файлы, соответствующие стандарту PDFA-1a, с помощью Aspose.Cells для Java. Следуйте этому пошаговому руководству по соответствию."
-"title": "Конвертировать Excel в PDF с помощью Aspose.Cells Java&#58; Руководство по соблюдению требований PDFA-1a"
+"title": "Конвертировать Excel в PDF с помощью Aspose.Cells Java: Руководство по соблюдению требований PDFA-1a"
 "url": "/ru/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

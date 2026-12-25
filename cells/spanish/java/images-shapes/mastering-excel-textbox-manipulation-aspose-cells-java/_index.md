@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar y manipular cuadros de texto en Excel con Aspose.Cells para Java. Mejore sus habilidades en la generación de informes dinámicos y la entrada automatizada de datos."
-"title": "Domine la edición de cuadros de texto en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Domine la edición de cuadros de texto en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

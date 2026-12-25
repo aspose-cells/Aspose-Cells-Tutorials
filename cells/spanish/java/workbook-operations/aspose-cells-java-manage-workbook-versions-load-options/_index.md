@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a administrar versiones de libros de Excel y opciones de carga con Aspose.Cells para Java. Siga esta guía paso a paso para mejorar sus capacidades de gestión de datos con ejemplos prácticos."
-"title": "Administrar versiones de libros y cargar opciones en Aspose.Cells para Java&#58; una guía completa"
+"title": "Administrar versiones de libros y cargar opciones en Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

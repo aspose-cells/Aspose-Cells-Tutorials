@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 열을 자동으로 맞추는 방법을 알아보세요. 이 가이드에서는 설정, C# 코드 구현, 그리고 실제 적용 사례를 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 열 자동 맞춤하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 열 자동 맞춤하기: 완벽한 가이드"
 "url": "/ko/net/range-management/autofit-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

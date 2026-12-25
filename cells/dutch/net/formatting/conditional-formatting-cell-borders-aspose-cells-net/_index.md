@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u celranden voorwaardelijk kunt instellen met Aspose.Cells voor .NET. Verbeter uw gegevenspresentatie door stippelranden toe te passen op basis van specifieke criteria."
-"title": "Voorwaardelijke celranden instellen in .NET met Aspose.Cells&#58; een complete handleiding"
+"title": "Voorwaardelijke celranden instellen in .NET met Aspose.Cells: een complete handleiding"
 "url": "/nl/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

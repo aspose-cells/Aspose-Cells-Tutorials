@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Lär dig hur du automatiserar Excel-uppgifter genom att lägga till text, kommentarer och bilder med Aspose.Cells för .NET. Effektivisera din datahanteringsprocess."
-"title": "Excel-automation med Aspose.Cells&#58; Lägg till text, kommentarer och bilder i celler"
+"title": "Excel-automation med Aspose.Cells: Lägg till text, kommentarer och bilder i celler"
 "url": "/sv/net/images-shapes/excel-automation-aspose-cells-net-add-text-comments-images/"
 "weight": 1
 ---

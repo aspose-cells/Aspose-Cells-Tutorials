@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser Excel avec Aspose.Cells pour .NET en créant des classeurs, en ajoutant des zones de liste et en enregistrant des fichiers. Idéal pour simplifier vos tâches de traitement de données."
-"title": "Automatisation Excel &#58; créer un classeur et ajouter une zone de liste à l'aide d'Aspose.Cells pour .NET"
+"title": "Automatisation Excel: créer un classeur et ajouter une zone de liste à l'aide d'Aspose.Cells pour .NET"
 "url": "/fr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

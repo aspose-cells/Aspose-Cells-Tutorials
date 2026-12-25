@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się zarządzać tabelami przestawnymi programu Excel za pomocą Aspose.Cells dla .NET. Udoskonal swoje umiejętności analizy danych, automatyzując raporty i konfigurując właściwości tabeli przestawnej."
-"title": "Opanowanie tabel przestawnych w .NET z Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanowanie tabel przestawnych w .NET z Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

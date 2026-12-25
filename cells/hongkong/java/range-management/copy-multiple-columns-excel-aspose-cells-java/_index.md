@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自動複製 Excel 工作表中的多個欄位。本指南涵蓋設定、實施和故障排除。"
-"title": "如何使用 Aspose.Cells Java 複製 Excel 中的多列&#58;完整指南"
+"title": "如何使用 Aspose.Cells Java 複製 Excel 中的多列:完整指南"
 "url": "/zh-hant/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

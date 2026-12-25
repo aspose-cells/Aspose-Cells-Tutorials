@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hantera och extrahera data från Excel-arbetsböcker med Aspose.Cells för .NET. Den här guiden behandlar inläsning, granskning och utskrift av information om arbetsbokskopplingar."
-"title": "Huvudarbetsbokskopplingar med Aspose.Cells för .NET &#5; avancerad datahantering i Excel"
+"title": "Huvudarbetsbokskopplingar med Aspose.Cells för .NET: avancerad datahantering i Excel"
 "url": "/sv/net/advanced-features/master-workbook-connections-aspose-cells-net/"
 "weight": 1
 ---

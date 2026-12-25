@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 工作簿中建立、儲存和自訂頁面設定。非常適合自動化報告和數據處理。"
-"title": "掌握 Aspose.Cells Java&#58;實例化和配置 Excel 工作簿以實現有效的頁面設置"
+"title": "掌握 Aspose.Cells Java:實例化和配置 Excel 工作簿以實現有效的頁面設置"
 "url": "/zh-hant/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

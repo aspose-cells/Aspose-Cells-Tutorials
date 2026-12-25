@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tạo và cấu hình các đối tượng danh sách động trong Excel bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao khả năng phân tích và báo cáo dữ liệu của bạn."
-"title": "Tạo Đối tượng Danh sách Excel Sử dụng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo Đối tượng Danh sách Excel Sử dụng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/"
 "weight": 1
 ---

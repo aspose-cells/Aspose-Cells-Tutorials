@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie tworzyć i zarządzać tabelami przestawnymi w Javie przy użyciu Aspose.Cells. Ten przewodnik krok po kroku obejmuje wszystko, od konfiguracji po zaawansowane techniki analizy danych."
-"title": "Master Pivot Tables in Java with Aspose.Cells&#58; Kompleksowy przewodnik po analizie danych"
+"title": "Master Pivot Tables in Java with Aspose.Cells: Kompleksowy przewodnik po analizie danych"
 "url": "/pl/java/data-analysis/master-pivot-tables-java-aspose-cells-tutorial/"
 "weight": 1
 ---

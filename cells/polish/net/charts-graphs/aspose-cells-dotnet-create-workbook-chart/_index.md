@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i konfigurować skoroszyty z wykresami za pomocą Aspose.Cells .NET, zwiększając w ten sposób możliwości wizualizacji danych."
-"title": "Aspose.Cells .NET&#58; Tworzenie skoroszytu i wykresu do automatyzacji programu Excel"
+"title": "Aspose.Cells .NET: Tworzenie skoroszytu i wykresu do automatyzacji programu Excel"
 "url": "/pl/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

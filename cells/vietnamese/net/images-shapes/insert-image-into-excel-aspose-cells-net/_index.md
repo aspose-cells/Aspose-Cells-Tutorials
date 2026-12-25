@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tải xuống và chèn hình ảnh vào sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp các bước chi tiết, ví dụ mã trong Java và C# và các ứng dụng thực tế."
-"title": "Cách chèn hình ảnh vào Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách chèn hình ảnh vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/insert-image-into-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kuasai pengoptimalan bagan Excel menggunakan Aspose.Cells .NET untuk mengubah ukuran label data, meningkatkan manajemen buku kerja, dan menyempurnakan presentasi."
-"title": "Optimasi Bagan Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Optimasi Bagan Excel dengan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

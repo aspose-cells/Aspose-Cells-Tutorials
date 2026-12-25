@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan mengonfigurasi buku kerja dengan bagan menggunakan Aspose.Cells .NET, meningkatkan kemampuan visualisasi data Anda dengan mulus."
-"title": "Aspose.Cells .NET&#58; Buat Buku Kerja & Bagan untuk Otomatisasi Excel"
+"title": "Aspose.Cells .NET: Buat Buku Kerja & Bagan untuk Otomatisasi Excel"
 "url": "/id/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

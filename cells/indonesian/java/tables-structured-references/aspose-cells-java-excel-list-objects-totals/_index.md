@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan objek daftar Excel menggunakan Aspose.Cells untuk Java, yang memungkinkan baris total dan perhitungan dengan mudah. Sempurna untuk pelaporan data dan manajemen inventaris."
-"title": "Kuasai Aspose.Cells Java&#58; Otomatiskan Objek Daftar dan Total Excel untuk Manajemen Data yang Ditingkatkan"
+"title": "Kuasai Aspose.Cells Java: Otomatiskan Objek Daftar dan Total Excel untuk Manajemen Data yang Ditingkatkan"
 "url": "/id/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

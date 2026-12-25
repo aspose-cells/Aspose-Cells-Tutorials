@@ -1,5 +1,5 @@
 ---
-title: "Direct Calculation Formulas in Excel using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently perform direct calculations in Excel with Aspose.Cells for .NET. Automate your formula processing and improve data management."
 date: "2025-04-05"
 weight: 1

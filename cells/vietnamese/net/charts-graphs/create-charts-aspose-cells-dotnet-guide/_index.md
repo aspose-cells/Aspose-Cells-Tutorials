@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo biểu đồ tuyệt đẹp bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tạo sổ làm việc, điền dữ liệu và tùy chỉnh biểu đồ với hướng dẫn từng bước."
-"title": "Làm chủ Aspose.Cells .NET để tạo biểu đồ&#58; Hướng dẫn toàn diện để tạo biểu đồ Excel bằng C#"
+"title": "Làm chủ Aspose.Cells .NET để tạo biểu đồ: Hướng dẫn toàn diện để tạo biểu đồ Excel bằng C#"
 "url": "/vi/net/charts-graphs/create-charts-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

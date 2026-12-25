@@ -1,5 +1,5 @@
 ---
-title: "Create Slicers in PivotTables using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Create Slicers in PivotTables using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn to create interactive slicers in pivot tables with Aspose.Cells for .NET, enhancing data analysis and decision-making."
 date: "2025-04-05"
 weight: 1

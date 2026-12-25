@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách xuất tệp Excel dưới dạng HTML bằng Aspose.Cells for Java, tận dụng các tùy chọn tùy chỉnh và tính năng chuyển đổi tài liệu mạnh mẽ."
-"title": "Xuất Excel sang HTML bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Xuất Excel sang HTML bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/workbook-operations/export-excel-to-html-aspose-cells-java/"
 "weight": 1
 ---

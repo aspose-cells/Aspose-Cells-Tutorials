@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak používat vestavěné formáty čísel pomocí Aspose.Cells pro .NET. Tato příručka se zabývá formátováním data, procent a měn v souborech Excelu pomocí C# a zajišťuje tak přesnou prezentaci dat."
-"title": "Zvládnutí vestavěných číselných formátů v Aspose.Cells pro .NET&#58; Komplexní průvodce formátováním Excelu pomocí C#"
+"title": "Zvládnutí vestavěných číselných formátů v Aspose.Cells pro .NET: Komplexní průvodce formátováním Excelu pomocí C#"
 "url": "/cs/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

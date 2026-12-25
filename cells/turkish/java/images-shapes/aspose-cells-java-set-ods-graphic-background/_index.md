@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak ODS dosyalarında grafik arka planların nasıl ayarlanacağını öğrenin. E-tablolarınızı profesyonel görsellerle geliştirin ve çekiciliğini artırın."
-"title": "Aspose.Cells Java&#58;yı Kullanarak ODS Dosyalarında Grafik Arka Planlar Ayarlama Adım Adım Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak ODS Dosyalarında Grafik Arka Planlar Ayarlama Adım Adım Kılavuz"
 "url": "/tr/java/images-shapes/aspose-cells-java-set-ods-graphic-background/"
 "weight": 1
 ---

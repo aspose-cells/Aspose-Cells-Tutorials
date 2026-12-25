@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come nascondere i fogli di lavoro nei file Excel utilizzando Aspose.Cells Java con questa guida completa. Segui le istruzioni passo passo e integra queste tecniche nei tuoi progetti."
-"title": "Nascondere fogli di lavoro Excel usando Aspose.Cells Java&#58; una guida passo passo"
+"title": "Nascondere fogli di lavoro Excel usando Aspose.Cells Java: una guida passo passo"
 "url": "/it/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

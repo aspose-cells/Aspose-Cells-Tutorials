@@ -1,5 +1,5 @@
 ---
-title: "Detect X & Y Value Types in .NET Charts Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Detect X & Y Value Types in .NET Charts Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to identify X and Y value types in Excel charts with Aspose.Cells for .NET. Enhance your data analysis skills with this step-by-step guide."
 date: "2025-04-05"
 weight: 1

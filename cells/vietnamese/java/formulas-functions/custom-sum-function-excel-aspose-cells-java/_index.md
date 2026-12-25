@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách mở rộng công cụ tính toán với Aspose.Cells for Java, tùy chỉnh hàm SUM của Excel bằng cách thêm giá trị hằng số. Hoàn hảo cho các phép tính kinh doanh độc đáo."
-"title": "Hàm SUM tùy chỉnh trong Excel sử dụng Aspose.Cells Java&#58; Nâng cao tính toán của bạn"
+"title": "Hàm SUM tùy chỉnh trong Excel sử dụng Aspose.Cells Java: Nâng cao tính toán của bạn"
 "url": "/vi/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

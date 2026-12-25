@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment personnaliser les étiquettes des tableaux croisés dynamiques avec Aspose.Cells pour .NET. Ce guide explique comment remplacer les paramètres par défaut, implémenter les fonctionnalités de globalisation et enregistrer au format PDF."
-"title": "Personnaliser les étiquettes des tableaux croisés dynamiques dans .NET à l'aide d'Aspose.Cells &#58; un guide complet"
+"title": "Personnaliser les étiquettes des tableaux croisés dynamiques dans .NET à l'aide d'Aspose.Cells: un guide complet"
 "url": "/fr/net/data-analysis/customize-pivot-table-labels-aspose-cells-net/"
 "weight": 1
 ---

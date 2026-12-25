@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 원형 차트를 만들고 사용자 지정하는 방법을 알아보세요. 이 단계별 가이드를 따라 데이터 시각화 기술을 향상시켜 보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 원형 차트 만들기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 원형 차트 만들기: 종합 가이드"
 "url": "/ko/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

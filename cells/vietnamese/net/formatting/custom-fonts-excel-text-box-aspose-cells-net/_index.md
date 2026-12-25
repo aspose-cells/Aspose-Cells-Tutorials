@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thiết lập phông chữ tùy chỉnh trong hộp văn bản Excel bằng Aspose.Cells cho .NET. Làm chủ kiểu phông chữ và tăng cường tính hấp dẫn trực quan cho báo cáo Excel của bạn."
-"title": "Sử dụng Phông chữ Tùy chỉnh trong Hộp văn bản Excel với Aspose.Cells cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Sử dụng Phông chữ Tùy chỉnh trong Hộp văn bản Excel với Aspose.Cells cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

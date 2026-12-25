@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 OpenDocument Spreadsheet(ODS) 파일을 효율적으로 읽고 유효성을 검사하는 방법을 알아보세요. 이 종합 가이드에서는 설정, 워크시트 읽기, 셀 유효성 검사 등을 다룹니다."
-"title": "Aspose.Cells Java 튜토리얼&#58; ODS 파일을 효과적으로 읽고 검증하는 방법"
+"title": "Aspose.Cells Java 튜토리얼: ODS 파일을 효과적으로 읽고 검증하는 방법"
 "url": "/ko/java/import-export/aspose-cells-java-read-validate-ods-files/"
 "weight": 1
 ---

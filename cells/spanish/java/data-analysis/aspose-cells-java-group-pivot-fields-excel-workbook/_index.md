@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a agrupar eficientemente campos dinámicos en Excel con Aspose.Cells para Java. Esta guía explica cómo cargar libros, acceder y modificar tablas dinámicas, y guardar cambios."
-"title": "Agrupar campos dinámicos en libros de Excel con Aspose.Cells para Java&#58; guía completa"
+"title": "Agrupar campos dinámicos en libros de Excel con Aspose.Cells para Java: guía completa"
 "url": "/es/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/"
 "weight": 1
 ---

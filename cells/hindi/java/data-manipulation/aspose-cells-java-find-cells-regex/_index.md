@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Excel में regex पैटर्न वाले सेल खोजने के लिए Java के लिए Aspose.Cells का उपयोग करना सीखें। इस व्यापक गाइड के साथ अपने डेटा हेरफेर कौशल को बढ़ाएँ।"
-"title": "Aspose.Cells Java&#58; में महारत हासिल करना Excel में नियमित अभिव्यक्तियों का उपयोग करके सेल खोजें"
+"title": "Aspose.Cells Java: में महारत हासिल करना Excel में नियमित अभिव्यक्तियों का उपयोग करके सेल खोजें"
 "url": "/hi/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

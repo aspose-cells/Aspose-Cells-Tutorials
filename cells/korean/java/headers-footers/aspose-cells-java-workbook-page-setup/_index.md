@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java용 Aspose.Cells를 사용하여 효율적으로 통합 문서를 만들고, 워크시트를 추가하고, 페이지 번호를 사용자 지정하는 방법을 알아보세요."
-"title": "Aspose.Cells Java&#58; 통합 문서 만들기 및 워크시트에 페이지 번호 설정"
+"title": "Aspose.Cells Java: 통합 문서 만들기 및 워크시트에 페이지 번호 설정"
 "url": "/ko/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zintegrować dane internetowe z arkuszami kalkulacyjnymi Excela za pomocą Aspose.Cells dla .NET dzięki temu kompleksowemu przewodnikowi. Usprawnij swój przepływ pracy, automatyzując import danych."
-"title": "Pobieranie danych internetowych w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Pobieranie danych internetowych w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/import-export/retrieve-web-data-excel-aspose-cells-net/"
 "weight": 1
 ---

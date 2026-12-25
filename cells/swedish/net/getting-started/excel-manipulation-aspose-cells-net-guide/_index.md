@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du automatiserar och förfinar hanteringen av Excel-filer med Aspose.Cells för .NET. Den här guiden beskriver hur du läser in, ändrar och sparar arbetsböcker effektivt."
-"title": "Bemästra Excel-manipulation med Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Bemästra Excel-manipulation med Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/getting-started/excel-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

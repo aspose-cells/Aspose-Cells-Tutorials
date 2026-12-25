@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells cho .NET để triển khai định dạng có điều kiện nâng cao trong Excel. Hướng dẫn này bao gồm cách tạo sổ làm việc, áp dụng các quy tắc và cải thiện cách trình bày dữ liệu."
-"title": "Master Aspose.Cells .NET cho Excel Định dạng có điều kiện&#58; Hướng dẫn toàn diện"
+"title": "Master Aspose.Cells .NET cho Excel Định dạng có điều kiện: Hướng dẫn toàn diện"
 "url": "/vi/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

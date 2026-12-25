@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u voorwaardelijke opmaak toepast met Aspose.Cells voor Java om de visualisatie van gegevens te verbeteren en professionele Excel-rapporten te maken."
-"title": "Voorwaardelijke opmaak in Aspose.Cells Java onder de knie krijgen&#58; een complete gids"
+"title": "Voorwaardelijke opmaak in Aspose.Cells Java onder de knie krijgen: een complete gids"
 "url": "/nl/java/formatting/aspose-cells-java-conditional-formatting-tutorial/"
 "weight": 1
 ---

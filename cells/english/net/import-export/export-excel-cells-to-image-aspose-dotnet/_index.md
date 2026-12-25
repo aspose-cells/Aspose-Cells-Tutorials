@@ -1,5 +1,5 @@
 ---
-title: "Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Export Excel Cells to Image Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to export specific cells from an Excel worksheet to images using Aspose.Cells for .NET, perfect for presentations and web applications."
 date: "2025-04-05"
 weight: 1

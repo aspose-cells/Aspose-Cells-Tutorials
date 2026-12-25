@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie aktualizować komórki z tekstem sformatowanym i ustawienia czcionek za pomocą Aspose.Cells dla Java. Ulepsz zarządzanie plikami Excela dzięki precyzyjnym technikom formatowania."
-"title": "Aspose.Cells Java&#58; Aktualizacja ustawień tekstu sformatowanego i czcionek w komórkach programu Excel"
+"title": "Aspose.Cells Java: Aktualizacja ustawień tekstu sformatowanego i czcionek w komórkach programu Excel"
 "url": "/pl/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

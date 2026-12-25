@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan kezelheti és kinyerheti hatékonyan az Excel-fájlokba ágyazott OLE-objektumokat az Aspose.Cells for Java segítségével. Kövesse ezt a lépésenkénti útmutatót a zökkenőmentes integráció érdekében."
-"title": "OLE objektumok kinyerése és mentése Excelből Aspose.Cells használatával Java-ban&#58; Teljes körű útmutató"
+"title": "OLE objektumok kinyerése és mentése Excelből Aspose.Cells használatával Java-ban: Teljes körű útmutató"
 "url": "/hu/java/ole-objects-embedded-content/aspose-cells-java-extract-save-ole-objects/"
 "weight": 1
 ---

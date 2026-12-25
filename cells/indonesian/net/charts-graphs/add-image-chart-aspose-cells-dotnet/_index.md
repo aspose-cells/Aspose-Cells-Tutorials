@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan gambar ke bagan di .NET menggunakan Aspose.Cells. Sempurnakan visualisasi data Anda dengan petunjuk langkah demi langkah dan contoh kode."
-"title": "Cara Menambahkan Gambar ke Bagan dengan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Gambar ke Bagan dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/add-image-chart-aspose-cells-dotnet/"
 "weight": 1
 ---

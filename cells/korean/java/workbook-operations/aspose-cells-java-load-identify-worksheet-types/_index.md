@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서를 로드하고 워크시트 유형을 식별하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 통합 문서 작업을 완벽하게 익혀보세요."
-"title": "Aspose.Cells Java&#58; 효과적인 통합 문서 관리를 위한 Excel 워크시트 유형 로드 및 식별"
+"title": "Aspose.Cells Java: 효과적인 통합 문서 관리를 위한 Excel 워크시트 유형 로드 및 식별"
 "url": "/ko/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

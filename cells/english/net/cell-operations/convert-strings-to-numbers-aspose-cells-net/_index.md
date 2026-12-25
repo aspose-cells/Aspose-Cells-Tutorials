@@ -1,5 +1,5 @@
 ---
-title: "Convert Strings to Numbers in Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Convert Strings to Numbers in Excel Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to convert strings to numeric values in Excel with Aspose.Cells .NET. This guide provides step-by-step instructions for seamless data conversion, ensuring accuracy and efficiency."
 date: "2025-04-05"
 weight: 1

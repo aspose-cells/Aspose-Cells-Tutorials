@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengunduh dan menyisipkan gambar ke dalam buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini menyediakan langkah-langkah terperinci, contoh kode dalam Java dan C#, serta aplikasi praktis."
-"title": "Cara Memasukkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memasukkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/insert-image-into-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je efficiënt draaitabellen in Java kunt maken en beheren met Aspose.Cells. Deze stapsgewijze handleiding behandelt alles, van installatie tot geavanceerde data-analysetechnieken."
-"title": "Beheers draaitabellen in Java met Aspose.Cells&#58; een uitgebreide handleiding voor gegevensanalyse"
+"title": "Beheers draaitabellen in Java met Aspose.Cells: een uitgebreide handleiding voor gegevensanalyse"
 "url": "/nl/java/data-analysis/master-pivot-tables-java-aspose-cells-tutorial/"
 "weight": 1
 ---

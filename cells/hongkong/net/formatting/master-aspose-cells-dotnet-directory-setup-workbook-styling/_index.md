@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 .NET 中的 Aspose.Cells 設定目錄和樣式 Excel 工作簿。本指南透過實際範例介紹安裝、目錄管理和工作簿樣式。"
-"title": "掌握 Aspose.Cells .NET&#58; Excel 自動化的目錄設定和工作簿樣式"
+"title": "掌握 Aspose.Cells .NET: Excel 自動化的目錄設定和工作簿樣式"
 "url": "/zh-hant/net/formatting/master-aspose-cells-dotnet-directory-setup-workbook-styling/"
 "weight": 1
 ---

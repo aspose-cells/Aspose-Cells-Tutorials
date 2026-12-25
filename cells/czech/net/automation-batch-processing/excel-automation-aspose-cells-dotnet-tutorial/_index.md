@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Zvládněte automatizaci v Excelu s Aspose.Cells .NET. Naučte se automatizovat opakující se úkoly, konfigurovat sešity a efektivně zpracovávat inteligentní značky."
-"title": "Automatizace Excelu pomocí Aspose.Cells .NET&#58; Kompletní průvodce pokročilým zpracováním Excelu"
+"title": "Automatizace Excelu pomocí Aspose.Cells .NET: Kompletní průvodce pokročilým zpracováním Excelu"
 "url": "/cs/net/automation-batch-processing/excel-automation-aspose-cells-dotnet-tutorial/"
 "weight": 1
 ---

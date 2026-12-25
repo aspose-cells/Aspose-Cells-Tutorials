@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как создавать и настраивать круговые диаграммы в Excel с помощью Aspose.Cells для Java. Следуйте этому пошаговому руководству, чтобы улучшить свои навыки визуализации данных."
-"title": "Создание круговых диаграмм в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Создание круговых диаграмм в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

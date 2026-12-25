@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tìm các ô có mẫu biểu thức chính quy trong Excel. Nâng cao kỹ năng thao tác dữ liệu của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ Aspose.Cells Java&#58; Tìm ô bằng biểu thức chính quy trong Excel"
+"title": "Làm chủ Aspose.Cells Java: Tìm ô bằng biểu thức chính quy trong Excel"
 "url": "/vi/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

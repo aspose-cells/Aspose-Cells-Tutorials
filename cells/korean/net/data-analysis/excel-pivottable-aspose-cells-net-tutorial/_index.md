@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 피벗 테이블을 자동화하고 마스터하는 방법을 알아보세요. 이 가이드에서는 통합 문서 로드, 합계 구성, 정렬 옵션, 변경 사항의 효율적인 저장 방법을 다룹니다."
-"title": ".NET에서 Aspose.Cells를 사용하여 Excel 피벗 테이블 마스터하기&#58; 로드, 정렬 및 저장"
+"title": ".NET에서 Aspose.Cells를 사용하여 Excel 피벗 테이블 마스터하기: 로드, 정렬 및 저장"
 "url": "/ko/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

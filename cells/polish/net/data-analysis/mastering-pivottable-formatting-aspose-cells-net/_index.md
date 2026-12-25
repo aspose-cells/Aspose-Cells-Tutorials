@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie formatować tabele przestawne w programie Excel przy użyciu Aspose.Cells dla .NET. Odkryj kluczowe funkcje, praktyczne przykłady i wskazówki dotyczące optymalizacji."
-"title": "Opanuj formatowanie tabeli przestawnej za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik dla analityków danych"
+"title": "Opanuj formatowanie tabeli przestawnej za pomocą Aspose.Cells .NET: Kompleksowy przewodnik dla analityków danych"
 "url": "/pl/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

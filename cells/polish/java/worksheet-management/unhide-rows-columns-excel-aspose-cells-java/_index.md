@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak bez wysiłku odkrywać wiersze i kolumny w plikach Excela za pomocą Aspose.Cells for Java. Zautomatyzuj zarządzanie danymi dzięki temu kompleksowemu przewodnikowi."
-"title": "Odkryj wiersze i kolumny w programie Excel za pomocą Aspose.Cells Java&#58; Przewodnik krok po kroku"
+"title": "Odkryj wiersze i kolumny w programie Excel za pomocą Aspose.Cells Java: Przewodnik krok po kroku"
 "url": "/pl/java/worksheet-management/unhide-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u grafieklabels in Excel kunt aanpassen met Aspose.Cells voor .NET. Verbeter uw datapresentaties door grafieken af te stemmen op verschillende culturele contexten."
-"title": "Pas Excel-grafieklabels aan met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Pas Excel-grafieklabels aan met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/charts-graphs/customize-chart-labels-aspose-cells-dotnet/"
 "weight": 1
 ---

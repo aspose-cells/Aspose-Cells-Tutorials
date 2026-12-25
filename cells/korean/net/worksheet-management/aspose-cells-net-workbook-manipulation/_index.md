@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서와 워크시트를 효율적으로 관리하는 방법을 알아보세요. 이 튜토리얼에서는 통합 문서 인스턴스화, 셀 병합, 텍스트 줄바꿈 등에 대해 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 마스터 워크북 조작&#58; 워크시트 관리를 위한 포괄적인 가이드"
+"title": "Aspose.Cells for .NET을 활용한 마스터 워크북 조작: 워크시트 관리를 위한 포괄적인 가이드"
 "url": "/ko/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

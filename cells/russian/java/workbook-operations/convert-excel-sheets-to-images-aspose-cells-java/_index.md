@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как легко преобразовать листы Excel в высококачественные изображения с помощью Aspose.Cells для Java. Идеально подходит для презентаций, отчетов и веб-интеграций."
-"title": "Преобразование таблиц Excel в изображения с помощью Aspose.Cells в Java&#58; Полное руководство"
+"title": "Преобразование таблиц Excel в изображения с помощью Aspose.Cells в Java: Полное руководство"
 "url": "/ru/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "透過本逐步教學了解如何使用 Aspose.Cells for Java 在 Excel 工作表中顯示公式。非常適合開發人員自動執行 Excel 任務。"
-"title": "如何使用 Aspose.Cells for Java 顯示工作表公式&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 顯示工作表公式:綜合指南"
 "url": "/zh-hant/java/formulas-functions/display-formula-aspose-cells-java-tutorial/"
 "weight": 1
 ---

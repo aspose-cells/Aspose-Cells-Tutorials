@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 的正規表示式自動執行 Excel 檔案中的文字替換。本逐步指南涵蓋初始化、配置和實際應用。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 中執行正規表示式替換&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 中執行正規表示式替換:綜合指南"
 "url": "/zh-hant/java/data-manipulation/regex-replacement-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

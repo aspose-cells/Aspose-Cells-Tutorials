@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells for Java. Nâng cao khả năng trình bày dữ liệu và khả năng truy cập trong các dự án web của bạn."
-"title": "Chuyển đổi Excel sang HTML bằng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/excel-to-html-aspose-cells-java/"
 "weight": 1
 ---

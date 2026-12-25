@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a ajustar fácilmente la altura de las filas de Excel con Aspose.Cells para Java. Esta guía completa abarca todo, desde la configuración de la biblioteca hasta la implementación de soluciones prácticas."
-"title": "Cómo configurar la altura de las filas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo configurar la altura de las filas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/mastering-excel-row-heights-aspose-cells-java/"
 "weight": 1
 ---

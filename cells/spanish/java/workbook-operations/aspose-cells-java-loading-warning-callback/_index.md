@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a utilizar Aspose.Cells para Java para cargar archivos de Excel con una devolución de llamada de advertencia, lo que garantiza un procesamiento fluido de libros de trabajo complejos."
-"title": "Aspose.Cells Java&#58; Implementa una devolución de llamada de advertencia para cargar libros de Excel"
+"title": "Aspose.Cells Java: Implementa una devolución de llamada de advertencia para cargar libros de Excel"
 "url": "/es/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

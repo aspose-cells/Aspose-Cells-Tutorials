@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du använder Aspose.Cells för Java för att lägga till bilder och formler i Excel-arbetsböcker, vilket förbättrar dina kunskaper i anpassning av kalkylblad."
-"title": "Behärska Aspose.Cells Java &#50; Lägga till bilder och formler i Excel-arbetsböcker"
+"title": "Behärska Aspose.Cells Java: Lägga till bilder och formler i Excel-arbetsböcker"
 "url": "/sv/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

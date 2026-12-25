@@ -1,5 +1,5 @@
 ---
-title: "Master Dynamic Excel Reports Using Aspose.Cells Java&#58; Named Ranges & Complex Formulas"
+title: "Master Dynamic Excel Reports Using Aspose.Cells Java: Named Ranges & Complex Formulas"
 description: "Learn how to leverage Aspose.Cells for Java to create dynamic Excel reports with named ranges and complex formulas. Enhance your data management tasks efficiently."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Výukový program pro Aspose.Cells.Net"
-"title": "Aspose.Cells .NET&#58; Vytváření a správa sešitů aplikace Excel"
+"title": "Aspose.Cells .NET: Vytváření a správa sešitů aplikace Excel"
 "url": "/cs/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

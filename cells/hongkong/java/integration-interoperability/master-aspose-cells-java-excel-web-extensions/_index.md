@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 輕鬆管理 Excel Web 擴充功能。請按照本指南來增強您的資料管理和自動化技能。"
-"title": "掌握 Aspose.Cells Java&#58;高效管理 Excel Web 擴充"
+"title": "掌握 Aspose.Cells Java:高效管理 Excel Web 擴充"
 "url": "/zh-hant/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

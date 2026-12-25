@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 VBA 整合到 Excel 中。本逐步指南涵蓋設定、程式碼實施和故障排除。"
-"title": "將 Excel 中的 VBA 與 Aspose.Cells for Java 整合&#58;逐步指南"
+"title": "將 Excel 中的 VBA 與 Aspose.Cells for Java 整合:逐步指南"
 "url": "/zh-hant/java/integration-interoperability/aspose-cells-java-integration-vba-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 C# 透過 Aspose.Cells for .NET 為 Excel 儲存格新增邊框。增強電子表格的視覺吸引力和可讀性。"
-"title": "如何使用 Aspose.Cells for .NET 為 Excel 儲存格新增邊框&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 為 Excel 儲存格新增邊框:逐步指南"
 "url": "/zh-hant/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

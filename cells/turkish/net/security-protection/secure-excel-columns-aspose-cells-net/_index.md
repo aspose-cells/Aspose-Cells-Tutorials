@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak bir Excel çalışma sayfasındaki belirli sütunların nasıl güvence altına alınacağını öğrenin. Bu kılavuz, ortamınızı kurmayı, sütunları kilitlemeyi ve çalışma sayfalarını korumayı kapsar."
-"title": "Aspose.Cells&#58;i Kullanarak .NET'te Güvenli Excel Sütunları&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells:i Kullanarak .NET'te Güvenli Excel Sütunları: Adım Adım Kılavuz"
 "url": "/tr/net/security-protection/secure-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

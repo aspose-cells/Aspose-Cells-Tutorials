@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Ismerd meg, hogyan implementálhatod az Excel cellaérvényesítést az Aspose.Cells segítségével Java nyelven. Ez az útmutató a munkafüzetek betöltését, az adatszabályok alkalmazását és a pontosság biztosítását tárgyalja."
-"title": "Excel cellaérvényesítés Aspose.Cells Java használatával&#58; Átfogó útmutató"
+"title": "Excel cellaérvényesítés Aspose.Cells Java használatával: Átfogó útmutató"
 "url": "/hu/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

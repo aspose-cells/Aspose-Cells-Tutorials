@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć swoje obliczenia podobne do Excela za pomocą niestandardowej logiki przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Implementacja niestandardowych obliczeń w Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Implementacja niestandardowych obliczeń w Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

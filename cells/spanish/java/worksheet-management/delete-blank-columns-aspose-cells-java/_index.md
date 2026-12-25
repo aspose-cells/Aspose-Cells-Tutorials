@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a eliminar de manera eficiente columnas en blanco de archivos de Excel usando Aspose.Cells para Java, mejorando la gestión de datos y la automatización del flujo de trabajo."
-"title": "Cómo eliminar columnas en blanco en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Cómo eliminar columnas en blanco en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/worksheet-management/delete-blank-columns-aspose-cells-java/"
 "weight": 1
 ---

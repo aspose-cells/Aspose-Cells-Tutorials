@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как получить доступ и управлять информацией о веб-расширениях в Excel с помощью Aspose.Cells для .NET. Улучшите свои приложения Excel с помощью мощных функций автоматизации."
-"title": "Мастер Aspose.Cells .NET для веб-расширений Excel&#58; Полное руководство"
+"title": "Мастер Aspose.Cells .NET для веб-расширений Excel: Полное руководство"
 "url": "/ru/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

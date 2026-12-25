@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中讀取形狀發光效果。透過這個詳細的 C# 教學掌握以程式方式操縱視覺屬性的藝術。"
-"title": "如何使用 Aspose.Cells .NET&#58; 讀取 Excel 中的形狀發光效果綜合指南"
+"title": "如何使用 Aspose.Cells .NET: 讀取 Excel 中的形狀發光效果綜合指南"
 "url": "/zh-hant/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

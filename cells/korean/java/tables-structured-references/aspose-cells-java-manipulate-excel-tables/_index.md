@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 테이블을 조작하는 방법을 알아보세요. 이 가이드에서는 테이블 데이터를 효율적으로 설정, 접근, 수정 및 저장하는 방법을 다룹니다."
-"title": "Aspose.Cells Java&#58; 셀을 통한 Excel 테이블 조작 마스터하기"
+"title": "Aspose.Cells Java: 셀을 통한 Excel 테이블 조작 마스터하기"
 "url": "/ko/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

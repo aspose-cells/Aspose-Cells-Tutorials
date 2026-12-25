@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как оптимизировать рендеринг Excel с помощью Aspose.Cells для Java. Улучшите производительность, качество изображения и откройте для себя лучшие практики для бесперебойной работы с Excel."
-"title": "Оптимизируйте рендеринг Excel в Java с помощью Aspose.Cells&#58; Советы по производительности и примеры кода"
+"title": "Оптимизируйте рендеринг Excel в Java с помощью Aspose.Cells: Советы по производительности и примеры кода"
 "url": "/ru/java/performance-optimization/optimize-excel-rendering-aspose-cells-java/"
 "weight": 1
 ---

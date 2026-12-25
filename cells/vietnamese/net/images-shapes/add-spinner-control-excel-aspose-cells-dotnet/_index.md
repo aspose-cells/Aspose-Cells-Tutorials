@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm điều khiển spinner trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Thêm điều khiển Spinner vào Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm điều khiển Spinner vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/add-spinner-control-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

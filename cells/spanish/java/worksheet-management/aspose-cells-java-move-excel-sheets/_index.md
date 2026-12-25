@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a mover, acceder y administrar hojas de Excel sin problemas con Aspose.Cells para Java. Domine la manipulación de libros de trabajo con nuestra guía paso a paso."
-"title": "Mueva hojas de Excel sin esfuerzo en Java con Aspose.Cells&#58; una guía completa"
+"title": "Mueva hojas de Excel sin esfuerzo en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

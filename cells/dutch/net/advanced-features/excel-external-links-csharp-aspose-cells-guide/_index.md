@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u externe koppelingen in Excel beheert met C# met Aspose.Cells. Deze handleiding behandelt de installatie, het ophalen van gekoppelde bereiken en prestatieoptimalisatie."
-"title": "Beheers externe Excel-koppelingen met C# en Aspose.Cells&#58; een complete gids voor .NET-ontwikkelaars"
+"title": "Beheers externe Excel-koppelingen met C# en Aspose.Cells: een complete gids voor .NET-ontwikkelaars"
 "url": "/nl/net/advanced-features/excel-external-links-csharp-aspose-cells-guide/"
 "weight": 1
 ---

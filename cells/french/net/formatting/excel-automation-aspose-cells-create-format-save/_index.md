@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour .NET. Ce guide couvre la création de classeurs, la mise en forme et l'enregistrement des données, pour une productivité accrue."
-"title": "Automatisation Excel avec Aspose.Cells .NET &#58; créez, formatez et enregistrez efficacement des classeurs"
+"title": "Automatisation Excel avec Aspose.Cells .NET: créez, formatez et enregistrez efficacement des classeurs"
 "url": "/fr/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

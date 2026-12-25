@@ -1,5 +1,5 @@
 ---
-title: "Create a Custom Size Chart PDF with Aspose.Cells .NET&#58; Step-by-Step Guide"
+title: "Create a Custom Size Chart PDF with Aspose.Cells .NET: Step-by-Step Guide"
 description: "Learn how to use Aspose.Cells for .NET to create chart PDFs with custom page sizes. Follow this step-by-step guide to enhance your document preparation and reporting."
 date: "2025-04-05"
 weight: 1

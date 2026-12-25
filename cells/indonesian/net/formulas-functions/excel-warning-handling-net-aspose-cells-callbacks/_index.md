@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola peringatan Excel dengan Aspose.Cells untuk .NET. Terapkan IWarningCallback dan tingkatkan penanganan kesalahan aplikasi Anda."
-"title": "Penanganan Peringatan Excel di .NET menggunakan Panggilan Balik Aspose.Cells&#58; Panduan Lengkap"
+"title": "Penanganan Peringatan Excel di .NET menggunakan Panggilan Balik Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/formulas-functions/excel-warning-handling-net-aspose-cells-callbacks/"
 "weight": 1
 ---

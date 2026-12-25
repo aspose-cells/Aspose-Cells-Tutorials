@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu k použití dynamického podmíněného formátování v Excelu. Vylepšete své tabulky pomocí snadno srozumitelných tutoriálů a příkladů kódu."
-"title": "Zvládnutí podmíněného formátování v Aspose.Cells v Javě&#58; Kompletní průvodce"
+"title": "Zvládnutí podmíněného formátování v Aspose.Cells v Javě: Kompletní průvodce"
 "url": "/cs/java/formatting/aspose-cells-java-conditional-formatting-guide/"
 "weight": 1
 ---

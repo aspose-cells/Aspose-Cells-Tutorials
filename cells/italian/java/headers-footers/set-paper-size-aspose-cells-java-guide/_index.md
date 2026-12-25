@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come impostare e recuperare formati carta come A4, A3, A2 e Letter utilizzando Aspose.Cells per Java. Questa guida copre tutto, dall'installazione alle configurazioni avanzate."
-"title": "Configurazione del formato carta principale in Aspose.Cells Java&#58; configura intestazioni e piè di pagina facilmente"
+"title": "Configurazione del formato carta principale in Aspose.Cells Java: configura intestazioni e piè di pagina facilmente"
 "url": "/it/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

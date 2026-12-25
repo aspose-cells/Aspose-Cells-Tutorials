@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à copier efficacement des plages nommées dans des fichiers Excel avec Aspose.Cells pour .NET grâce à ce guide complet. Maîtrisez la gestion des plages et améliorez vos compétences en manipulation de données."
-"title": "Copier des plages nommées en C# à l'aide d'Aspose.Cells &#58; un guide étape par étape"
+"title": "Copier des plages nommées en C# à l'aide d'Aspose.Cells: un guide étape par étape"
 "url": "/fr/net/range-management/copy-named-ranges-csharp-aspose-cells-guide/"
 "weight": 1
 ---

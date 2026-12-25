@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Hướng dẫn mã cho Aspose.Words Java"
-"title": "Hướng dẫn&#58; Giấy phép Java Aspose.Cells & Nhiệm vụ Excel"
+"title": "Hướng dẫn: Giấy phép Java Aspose.Cells & Nhiệm vụ Excel"
 "url": "/vi/java/getting-started/aspose-cells-java-license-excel-operations-guide/"
 "weight": 1
 ---

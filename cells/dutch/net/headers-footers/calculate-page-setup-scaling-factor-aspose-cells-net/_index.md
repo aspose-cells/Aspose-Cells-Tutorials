@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u de schaalfactor van een werkblad berekent met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding om ervoor te zorgen dat uw Excel-inhoud perfect op afgedrukte pagina's past."
-"title": "Bereken de schaalfactor van de pagina-instelling in Aspose.Cells .NET&#58; een complete handleiding"
+"title": "Bereken de schaalfactor van de pagina-instelling in Aspose.Cells .NET: een complete handleiding"
 "url": "/nl/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

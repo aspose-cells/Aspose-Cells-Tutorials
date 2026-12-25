@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come aggiungere immagini ai commenti di Excel utilizzando Aspose.Cells per Java. Questa guida copre tutto, dalla configurazione all'implementazione, per migliorare efficacemente i tuoi fogli di calcolo."
-"title": "Aggiungere un'immagine a un commento Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Aggiungere un'immagine a un commento Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

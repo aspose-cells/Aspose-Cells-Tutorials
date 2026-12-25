@@ -1,5 +1,5 @@
 ---
-title: "How to Add Arc Shapes in Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Add Arc Shapes in Excel using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your Excel workbooks with custom arc shapes using Aspose.Cells for .NET. Follow our comprehensive guide for easy implementation."
 date: "2025-04-05"
 weight: 1

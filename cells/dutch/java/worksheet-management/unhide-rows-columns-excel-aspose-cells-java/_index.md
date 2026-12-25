@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u moeiteloos rijen en kolommen in Excel-bestanden zichtbaar maakt met Aspose.Cells voor Java. Automatiseer gegevensbeheer met deze uitgebreide handleiding."
-"title": "Rijen en kolommen zichtbaar maken in Excel met Aspose.Cells Java&#58; een stapsgewijze handleiding"
+"title": "Rijen en kolommen zichtbaar maken in Excel met Aspose.Cells Java: een stapsgewijze handleiding"
 "url": "/nl/java/worksheet-management/unhide-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

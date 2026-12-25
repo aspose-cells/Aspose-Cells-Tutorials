@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come eliminare righe nei file Excel utilizzando Aspose.Cells per .NET. Questa guida dettagliata illustra la configurazione, l'implementazione del codice e le applicazioni pratiche."
-"title": "Come eliminare una riga di Excel utilizzando Aspose.Cells .NET&#58; una guida completa"
+"title": "Come eliminare una riga di Excel utilizzando Aspose.Cells .NET: una guida completa"
 "url": "/it/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tự động hóa các vùng in Excel bằng Aspose.Cells for Java. Làm chủ thao tác sổ làm việc và sắp xếp hợp lý các tác vụ báo cáo của bạn một cách hiệu quả."
-"title": "Tự động hóa vùng in Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Tự động hóa vùng in Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/range-management/excel-print-areas-automation-aspose-cells-java-guide/"
 "weight": 1
 ---

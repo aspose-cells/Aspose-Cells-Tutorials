@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "포괄적인 가이드를 통해 Aspose.Cells Java 라이선스 설정 및 검증을 완벽하게 익히세요. 고급 기능에 대한 모든 권한을 손쉽게 확보하세요."
-"title": "Aspose.Cells Java 라이선스 설정 및 검증&#58; 완전 가이드"
+"title": "Aspose.Cells Java 라이선스 설정 및 검증: 완전 가이드"
 "url": "/ko/java/getting-started/aspose-cells-java-license-setup-guide/"
 "weight": 1
 ---

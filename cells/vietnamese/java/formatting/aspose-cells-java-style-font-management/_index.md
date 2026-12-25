@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách quản lý kiểu và phông chữ trong tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập sổ làm việc, tạo kiểu và tùy chỉnh phông chữ."
-"title": "Làm chủ Aspose.Cells cho Java&#58; Hướng dẫn quản lý phông chữ và kiểu Excel nâng cao"
+"title": "Làm chủ Aspose.Cells cho Java: Hướng dẫn quản lý phông chữ và kiểu Excel nâng cao"
 "url": "/vi/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

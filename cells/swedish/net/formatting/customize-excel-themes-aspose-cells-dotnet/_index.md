@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du förbättrar dina Excel-filer med anpassade teman med hjälp av Aspose.Cells för .NET. Den här guiden behandlar installation, temanpassning och praktiska tillämpningar."
-"title": "Anpassa Excel-teman med Aspose.Cells .NET &#58; En omfattande guide för programmerare"
+"title": "Anpassa Excel-teman med Aspose.Cells .NET: En omfattande guide för programmerare"
 "url": "/sv/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

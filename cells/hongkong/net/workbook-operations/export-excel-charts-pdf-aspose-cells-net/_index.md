@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 圖表匯出為 PDF。本指南提供逐步說明、效能最佳化技巧和實際應用。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 將 Excel 圖表匯出為 PDF逐步指南"
+"title": "如何使用 Aspose.Cells for .NET: 將 Excel 圖表匯出為 PDF逐步指南"
 "url": "/zh-hant/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/"
 "weight": 1
 ---

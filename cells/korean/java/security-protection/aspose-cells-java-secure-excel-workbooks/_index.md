@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서를 보호하는 방법을 알아보세요. 암호 보호 및 강력한 암호화를 구현하여 민감한 데이터를 보호하세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel 통합 문서를 안전하게 보호하세요&#58; 암호 보호 및 암호화"
+"title": "Aspose.Cells for Java를 사용하여 Excel 통합 문서를 안전하게 보호하세요: 암호 보호 및 암호화"
 "url": "/ko/java/security-protection/aspose-cells-java-secure-excel-workbooks/"
 "weight": 1
 ---

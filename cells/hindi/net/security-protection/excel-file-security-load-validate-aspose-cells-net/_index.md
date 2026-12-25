@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET में Aspose.Cells का उपयोग करके एन्क्रिप्टेड वर्कबुक लोड करना और पासवर्ड मान्य करना सीखकर Excel फ़ाइल सुरक्षा में महारत हासिल करें। आसानी से डेटा सुरक्षा बढ़ाएँ।"
-"title": "Excel फ़ाइल सुरक्षा&#58; .NET के लिए Aspose.Cells के साथ पासवर्ड लोड और मान्य करें"
+"title": "Excel फ़ाइल सुरक्षा: .NET के लिए Aspose.Cells के साथ पासवर्ड लोड और मान्य करें"
 "url": "/hi/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

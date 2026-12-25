@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно обрабатывать ODS-диаграммы с помощью Aspose.Cells для .NET. Это руководство охватывает загрузку, доступ и извлечение подзаголовков диаграмм в ваших .NET-приложениях."
-"title": "Мастер обработки диаграмм ODS с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Мастер обработки диаграмм ODS с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

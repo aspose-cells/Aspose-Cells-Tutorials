@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 여러 행에 걸쳐 공유 수식을 효율적으로 설정하는 방법을 알아보세요. Excel 작업의 성능과 유지 관리 용이성을 향상시켜 보세요."
-"title": "Aspose.Cells를 사용하여 .NET에서 Excel 작업 최적화&#58; 공유 수식 마스터하기"
+"title": "Aspose.Cells를 사용하여 .NET에서 Excel 작업 최적화: 공유 수식 마스터하기"
 "url": "/ko/net/performance-optimization/optimize-aspose-cells-net-shared-formulas/"
 "weight": 1
 ---

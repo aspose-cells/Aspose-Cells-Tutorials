@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naucz się automatyzować zadania w programie Excel za pomocą Aspose.Cells for Java, obejmujące ładowanie skoroszytów, ustawianie opcji globalizacji, dodawanie sum częściowych, obliczanie formuł i automatyczne dopasowywanie kolumn."
-"title": "Opanuj automatyzację programu Excel w Javie przy użyciu Aspose.Cells&#58; — kompletny przewodnik"
+"title": "Opanuj automatyzację programu Excel w Javie przy użyciu Aspose.Cells: — kompletny przewodnik"
 "url": "/pl/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

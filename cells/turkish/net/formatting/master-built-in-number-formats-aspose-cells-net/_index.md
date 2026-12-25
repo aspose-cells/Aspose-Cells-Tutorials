@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak yerleşik sayı biçimlerinin nasıl uygulanacağını öğrenin. Bu kılavuz, Excel dosyalarında C# ile tarih, yüzde ve para birimi biçimlendirmesini ele alarak hassas veri sunumunu garanti eder."
-"title": "Aspose.Cells for .NET'te Yerleşik Sayı Biçimlerinde Ustalaşma&#58; C# ile Excel Biçimlendirmeye İlişkin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for .NET'te Yerleşik Sayı Biçimlerinde Ustalaşma: C# ile Excel Biçimlendirmeye İlişkin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

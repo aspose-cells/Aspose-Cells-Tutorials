@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Làm chủ việc chuyển đổi tệp Excel sang PDF bằng thư viện Aspose.Cells mạnh mẽ trong Java. Làm theo hướng dẫn toàn diện này để chuyển đổi tài liệu liền mạch."
-"title": "Chuyển đổi Excel sang PDF hiệu quả trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi Excel sang PDF hiệu quả trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/excel-to-pdf-conversion-java-aspose-cells-guide/"
 "weight": 1
 ---

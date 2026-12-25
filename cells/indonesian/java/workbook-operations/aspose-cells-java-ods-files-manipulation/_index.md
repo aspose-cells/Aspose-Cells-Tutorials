@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menggunakan pustaka Aspose.Cells di Java untuk memproses dan memanipulasi OpenDocument Spreadsheets (ODS). Panduan ini mencakup penyiapan, pemuatan lembar kerja, ekstraksi pengaturan latar belakang, dan penyimpanan gambar."
-"title": "Master Aspose.Cells Java untuk File ODS&#58; Panduan Lengkap untuk Operasi Buku Kerja"
+"title": "Master Aspose.Cells Java untuk File ODS: Panduan Lengkap untuk Operasi Buku Kerja"
 "url": "/id/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

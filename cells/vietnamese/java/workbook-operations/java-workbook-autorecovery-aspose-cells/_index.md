@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách quản lý chức năng tự động khôi phục sổ làm việc Excel trong Java bằng Aspose.Cells. Tăng cường bảo mật dữ liệu và hợp lý hóa quy trình làm việc của bạn."
-"title": "Java Workbook AutoRecovery&#58; Quản lý các tệp Excel bằng Aspose.Cells"
+"title": "Java Workbook AutoRecovery: Quản lý các tệp Excel bằng Aspose.Cells"
 "url": "/vi/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

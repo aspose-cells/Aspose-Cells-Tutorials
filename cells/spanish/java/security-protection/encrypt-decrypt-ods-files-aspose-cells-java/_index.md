@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a cifrar y descifrar archivos ODS de forma segura con Aspose.Cells para Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cifrar y descifrar archivos ODS con Aspose.Cells para Java&#58; guía completa"
+"title": "Cifrar y descifrar archivos ODS con Aspose.Cells para Java: guía completa"
 "url": "/es/java/security-protection/encrypt-decrypt-ods-files-aspose-cells-java/"
 "weight": 1
 ---

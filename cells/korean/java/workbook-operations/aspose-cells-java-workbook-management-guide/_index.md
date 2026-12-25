@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서 버전 및 형식을 관리하는 방법을 알아보세요. 버전 정보를 가져오고, Open XML 준수를 설정하는 등의 작업을 수행할 수 있습니다."
-"title": "Aspose.Cells for Java에서 통합 문서 관리 마스터하기&#58; Excel 버전 및 형식을 효율적으로 관리하세요"
+"title": "Aspose.Cells for Java에서 통합 문서 관리 마스터하기: Excel 버전 및 형식을 효율적으로 관리하세요"
 "url": "/ko/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

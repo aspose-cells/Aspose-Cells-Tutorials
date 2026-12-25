@@ -1,5 +1,5 @@
 ---
-title: "Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently import custom objects into merged cells in Excel using Aspose.Cells for Java. Master data handling with this comprehensive guide."
 date: "2025-04-07"
 weight: 1

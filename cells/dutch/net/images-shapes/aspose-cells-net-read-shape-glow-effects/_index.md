@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je vormgloedeffecten in Excel kunt lezen met Aspose.Cells voor .NET. Leer de kunst van het programmatisch manipuleren van visuele eigenschappen met deze gedetailleerde C#-tutorial."
-"title": "Vormgloedeffecten lezen in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Vormgloedeffecten lezen in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

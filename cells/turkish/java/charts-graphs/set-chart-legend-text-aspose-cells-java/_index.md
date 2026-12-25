@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java için Aspose.Cells kullanarak grafik açıklamalarını nasıl özelleştireceğinizi öğrenin. Bu kılavuz açıklama metnini ayarlamayı, kütüphaneyi entegre etmeyi ve veri görselleştirmelerinizi optimize etmeyi kapsar."
-"title": "Aspose.Cells Java&#58;da Grafik Efsane Metni Nasıl Ayarlanır? Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:da Grafik Efsane Metni Nasıl Ayarlanır? Kapsamlı Bir Kılavuz"
 "url": "/tr/java/charts-graphs/set-chart-legend-text-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara menambahkan komentar ke tabel Excel menggunakan Aspose.Cells .NET dengan panduan lengkap ini. Sempurnakan spreadsheet Anda untuk manajemen data dan kolaborasi yang lebih baik."
-"title": "Menambahkan Komentar ke Tabel Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Komentar ke Tabel Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/comments-annotations/aspose-cells-net-add-comments-excel-tables/"
 "weight": 1
 ---

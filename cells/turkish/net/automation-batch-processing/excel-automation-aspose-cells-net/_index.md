@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel görevlerinin nasıl otomatikleştirileceğini öğrenin. Bu kılavuz, çalışma kitapları oluşturmayı, verileri doldurmayı ve harici bağlantıları verimli bir şekilde ayarlamayı kapsar."
-"title": "Aspose.Cells .NET&#58; ile Excel Otomasyonu Çalışma Kitabı Oluşturun ve Harici Bağlantıları Ayarlayın"
+"title": "Aspose.Cells .NET: ile Excel Otomasyonu Çalışma Kitabı Oluşturun ve Harici Bağlantıları Ayarlayın"
 "url": "/tr/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

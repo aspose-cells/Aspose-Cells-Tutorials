@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come salvare le cartelle di lavoro di Excel in formato XLS, XLSX, PDF e altro ancora utilizzando Aspose.Cells per .NET. Ottimizza i tuoi flussi di lavoro dati in modo efficiente."
-"title": "Salvare le cartelle di lavoro di Excel in più formati con Aspose.Cells .NET&#58; una guida completa"
+"title": "Salvare le cartelle di lavoro di Excel in più formati con Aspose.Cells .NET: una guida completa"
 "url": "/it/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как эффективно управлять листами Excel с помощью Aspose.Cells для .NET. Освойте открытие, доступ, перемещение и сохранение файлов Excel в своих приложениях."
-"title": "Управление рабочими листами Excel в .NET с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Управление рабочими листами Excel в .NET с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/net/worksheet-management/excel-worksheet-management-aspose-cells-net/"
 "weight": 1
 ---

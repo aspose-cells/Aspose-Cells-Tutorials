@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自訂 Excel 中的工作表標籤顏色。本指南涵蓋設定、編碼和實際應用。"
-"title": "使用 Aspose.Cells for Java 設定 Excel 工作表選項卡顏色&#58;完整指南"
+"title": "使用 Aspose.Cells for Java 設定 Excel 工作表選項卡顏色:完整指南"
 "url": "/zh-hant/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

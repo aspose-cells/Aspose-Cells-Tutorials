@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 셀을 잠그거나 잠금 해제하여 Excel 통합 문서를 보호하는 방법을 알아보세요. 이 가이드에서는 워크시트를 쉽게 만들고, 수정하고, 보호하는 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel 셀 잠금 해제 및 잠금하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 셀 잠금 해제 및 잠금하기: 종합 가이드"
 "url": "/ko/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

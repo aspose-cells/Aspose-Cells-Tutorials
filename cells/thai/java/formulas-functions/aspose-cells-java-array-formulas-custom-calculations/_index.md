@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้การตั้งค่าสูตรอาร์เรย์ การใช้สไตล์ตัวเลข ปรับแต่งการคำนวณ และบันทึกเวิร์กบุ๊กอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java"
-"title": "เรียนรู้สูตรอาร์เรย์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells Java &#58; เพิ่มประสิทธิภาพการคำนวณและการจัดรูปแบบ"
+"title": "เรียนรู้สูตรอาร์เรย์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells Java: เพิ่มประสิทธิภาพการคำนวณและการจัดรูปแบบ"
 "url": "/th/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar libros de Excel en .NET con Aspose.Cells. Esta guía abarca la creación de instancias, la modificación de celdas, la configuración de hojas activas y el guardado como SVG."
-"title": "Domine la gestión de libros de Excel con Aspose.Cells para .NET&#58; una guía paso a paso"
+"title": "Domine la gestión de libros de Excel con Aspose.Cells para .NET: una guía paso a paso"
 "url": "/es/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

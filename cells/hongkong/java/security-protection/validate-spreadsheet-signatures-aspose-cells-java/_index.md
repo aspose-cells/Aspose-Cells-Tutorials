@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 驗證 Excel 檔案中的數位簽名，並透過我們的逐步指南確保資料完整性和安全性。"
-"title": "如何使用 Aspose.Cells for Java 驗證 Excel 數位簽章&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 驗證 Excel 數位簽章:完整指南"
 "url": "/zh-hant/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

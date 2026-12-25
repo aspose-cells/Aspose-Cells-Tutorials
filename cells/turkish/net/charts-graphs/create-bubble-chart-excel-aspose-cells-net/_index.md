@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de kabarcık grafiklerinin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu kılavuz, kurulumu, C# ile kodlamayı ve optimizasyon ipuçlarını kapsar."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel'de Bir Kabarcık Grafiği Oluşturma Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel'de Bir Kabarcık Grafiği Oluşturma Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

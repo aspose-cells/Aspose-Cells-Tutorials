@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как программно добавлять рабочие листы в файл Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как добавлять рабочие листы в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как добавлять рабочие листы в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/"
 "weight": 1
 ---

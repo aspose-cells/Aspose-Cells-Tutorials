@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Beheers de afdrukinstellingen van Excel met Aspose.Cells voor .NET. Leer hoe u afdrukgebieden aanpast, kopteksten beheert en uw spreadsheets efficiënt optimaliseert."
-"title": "Excel-afdrukopties beheersen met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Excel-afdrukopties beheersen met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

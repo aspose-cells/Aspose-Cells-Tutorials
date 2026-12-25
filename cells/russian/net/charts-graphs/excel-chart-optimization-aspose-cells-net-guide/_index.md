@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Освойте оптимизацию диаграмм Excel с помощью Aspose.Cells .NET для изменения размеров меток данных, улучшения управления рабочими книгами и улучшения презентаций."
-"title": "Оптимизация диаграмм Excel с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Оптимизация диаграмм Excel с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

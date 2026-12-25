@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách thiết lập thư mục và định dạng sổ làm việc Excel bằng Aspose.Cells trong .NET. Hướng dẫn này bao gồm cài đặt, quản lý thư mục và định dạng sổ làm việc với các ví dụ thực tế."
-"title": "Thiết lập thư mục Aspose.Cells .NET&#58; và tạo kiểu sổ làm việc cho Excel Automation"
+"title": "Thiết lập thư mục Aspose.Cells .NET: và tạo kiểu sổ làm việc cho Excel Automation"
 "url": "/vi/net/formatting/master-aspose-cells-dotnet-directory-setup-workbook-styling/"
 "weight": 1
 ---

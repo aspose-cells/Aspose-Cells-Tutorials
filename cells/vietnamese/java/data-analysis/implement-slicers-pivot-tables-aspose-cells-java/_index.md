@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách lập trình thêm slicer vào bảng trục bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, tải sổ làm việc và tăng cường khả năng tương tác dữ liệu với các ví dụ mã chi tiết."
-"title": "Cách triển khai Slicer trong Pivot Table bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách triển khai Slicer trong Pivot Table bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/"
 "weight": 1
 ---

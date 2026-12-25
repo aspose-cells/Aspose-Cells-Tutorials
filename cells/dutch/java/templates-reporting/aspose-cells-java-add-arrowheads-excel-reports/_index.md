@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u uw Excel-rapporten kunt verbeteren met pijlpunten met Aspose.Cells voor Java. Perfect voor datavisualisatie en diagrammatische weergaven."
-"title": "Excel-rapporten onder de knie krijgen&#58; pijlpunten toevoegen in Aspose.Cells voor Java"
+"title": "Excel-rapporten onder de knie krijgen: pijlpunten toevoegen in Aspose.Cells voor Java"
 "url": "/nl/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서를 로드하고 워크시트 비밀번호를 효율적으로 확인하는 방법을 알아보세요. 단계별 가이드를 통해 데이터 보안을 완벽하게 익히세요."
-"title": "Aspose.Cells Java&#58; Excel 시트 비밀번호를 안전하게 로드하고 확인합니다."
+"title": "Aspose.Cells Java: Excel 시트 비밀번호를 안전하게 로드하고 확인합니다."
 "url": "/ko/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

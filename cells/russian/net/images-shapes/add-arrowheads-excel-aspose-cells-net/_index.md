@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить документы Excel, добавив наконечники стрелок с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию кода и практические приложения."
-"title": "Как добавить стрелки в Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Как добавить стрелки в Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/images-shapes/add-arrowheads-excel-aspose-cells-net/"
 "weight": 1
 ---

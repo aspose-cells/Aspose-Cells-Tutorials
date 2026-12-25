@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地從 HTML 資料中修剪冗餘空格，從而增強您的 Excel 資料匯入和操作技能。"
-"title": "使用 Aspose.Cells for .NET 從 HTML 中修剪冗餘空格&#58;完整指南"
+"title": "使用 Aspose.Cells for .NET 從 HTML 中修剪冗餘空格:完整指南"
 "url": "/zh-hant/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u een Excel-werkblad naar een JPEG-afbeelding converteert met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen, het converteren van werkbladen naar afbeeldingen en het optimaliseren van de prestaties."
-"title": "Converteer Excel-werkblad naar JPEG in Java met Aspose.Cells&#58; een stapsgewijze handleiding"
+"title": "Converteer Excel-werkblad naar JPEG in Java met Aspose.Cells: een stapsgewijze handleiding"
 "url": "/nl/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

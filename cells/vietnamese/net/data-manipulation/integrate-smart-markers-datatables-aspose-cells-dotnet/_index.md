@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách điền dữ liệu động vào các tệp Excel bằng Aspose.Cells và DataTables trong các ứng dụng .NET của bạn. Thực hiện theo hướng dẫn đầy đủ này để tăng hiệu quả thao tác dữ liệu."
-"title": "Tích hợp Smart Marker với DataTables trong Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tích hợp Smart Marker với DataTables trong Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/data-manipulation/integrate-smart-markers-datatables-aspose-cells-dotnet/"
 "weight": 1
 ---

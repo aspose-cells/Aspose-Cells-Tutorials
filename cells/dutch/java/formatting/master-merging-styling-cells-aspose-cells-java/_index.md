@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je cellen in Excel kunt samenvoegen en opmaken met Aspose.Cells voor Java. Deze handleiding behandelt het samenvoegen, opmaken, automatisch aanpassen van rijen en praktische toepassingen."
-"title": "Cellen samenvoegen en opmaken in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Cellen samenvoegen en opmaken in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

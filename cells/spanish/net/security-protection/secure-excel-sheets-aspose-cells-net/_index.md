@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a proteger sus hojas de cálculo de Excel con Aspose.Cells para .NET. Esta guía explica la configuración, la implementación y las prácticas recomendadas para la protección con contraseña."
-"title": "Proteja hojas de cálculo de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Proteja hojas de cálculo de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/security-protection/secure-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar los informes de Excel con rellenos degradados y a optimizar la presentación de datos fusionando celdas con Aspose.Cells para .NET. Guía paso a paso."
-"title": "Personalización de Excel&#58; Cómo aplicar rellenos degradados y combinar celdas con Aspose.Cells para .NET"
+"title": "Personalización de Excel: Cómo aplicar rellenos degradados y combinar celdas con Aspose.Cells para .NET"
 "url": "/es/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

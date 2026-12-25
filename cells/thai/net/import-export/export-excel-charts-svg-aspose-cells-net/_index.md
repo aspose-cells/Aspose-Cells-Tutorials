@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการส่งออกแผนภูมิ Excel เป็นกราฟิกเวกเตอร์แบบปรับขนาดได้โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การกำหนดค่า และการใช้งานจริง"
-"title": "ส่งออกแผนภูมิ Excel ไปยัง SVG ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ส่งออกแผนภูมิ Excel ไปยัง SVG ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/import-export/export-excel-charts-svg-aspose-cells-net/"
 "weight": 1
 ---

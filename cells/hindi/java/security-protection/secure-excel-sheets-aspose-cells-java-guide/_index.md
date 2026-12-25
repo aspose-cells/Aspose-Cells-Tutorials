@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जानें कि Aspose.Cells for Java के साथ अपने Excel वर्कशीट को कैसे सुरक्षित रखें, आवश्यक संचालन की अनुमति देते हुए डेटा अखंडता सुनिश्चित करें। हमारी विस्तृत गाइड के साथ आरंभ करें।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल शीट को कैसे सुरक्षित करें&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल शीट को कैसे सुरक्षित करें: एक संपूर्ण गाइड"
 "url": "/hi/java/security-protection/secure-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

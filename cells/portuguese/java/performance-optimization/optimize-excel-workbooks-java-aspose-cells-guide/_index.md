@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a otimizar pastas de trabalho do Excel em Java com o Aspose.Cells para melhor desempenho e redução do uso de memória. Este guia aborda a configuração de pastas de trabalho, gerenciamento de planilhas, mesclagem de células, hiperlinks e técnicas eficientes de salvamento."
-"title": "Otimize pastas de trabalho do Excel em Java usando Aspose.Cells&#58; um guia de desempenho"
+"title": "Otimize pastas de trabalho do Excel em Java usando Aspose.Cells: um guia de desempenho"
 "url": "/pt/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a usar Aspose.Cells .NET para mostrar fórmulas en libros de Excel de forma eficiente. Esta guía abarca la configuración, la manipulación de libros y sus aplicaciones prácticas."
-"title": "Visualizar fórmulas en Excel con Aspose.Cells .NET&#58; una guía completa para la gestión eficiente de libros de trabajo"
+"title": "Visualizar fórmulas en Excel con Aspose.Cells .NET: una guía completa para la gestión eficiente de libros de trabajo"
 "url": "/es/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

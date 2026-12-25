@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengubah data Excel Anda menjadi gambar berkualitas tinggi menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semua langkah mulai dari penyiapan hingga rendering, memastikan visualisasi data yang lancar."
-"title": "Cara Merender Lembar Excel sebagai Gambar dengan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Merender Lembar Excel sebagai Gambar dengan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/images-shapes/aspose-cells-java-render-excel-sheets-images/"
 "weight": 1
 ---

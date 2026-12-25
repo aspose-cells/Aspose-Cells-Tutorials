@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Domine la iteración de libros de Excel y celdas con Aspose.Cells para Java. Esta guía abarca la configuración, las técnicas de codificación y las aplicaciones prácticas."
-"title": "Libro de Excel e iteración de celdas con Aspose.Cells Java&#58; Guía para desarrolladores"
+"title": "Libro de Excel e iteración de celdas con Aspose.Cells Java: Guía para desarrolladores"
 "url": "/es/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/"
 "weight": 1
 ---

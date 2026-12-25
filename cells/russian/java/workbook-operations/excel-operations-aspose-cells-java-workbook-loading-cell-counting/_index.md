@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как легко управлять файлами Excel с помощью Aspose.Cells для Java, включая загрузку рабочих книг и подсчет ячеек. Идеально подходит для автоматизации задач анализа данных."
-"title": "Эффективные операции Excel на Java&#58; загрузка рабочих книг и подсчет ячеек с помощью Aspose.Cells"
+"title": "Эффективные операции Excel на Java: загрузка рабочих книг и подсчет ячеек с помощью Aspose.Cells"
 "url": "/ru/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

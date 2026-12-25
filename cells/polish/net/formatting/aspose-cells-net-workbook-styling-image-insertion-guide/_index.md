@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować stylizację skoroszytu programu Excel i wstawianie obrazów za pomocą Aspose.Cells dla .NET. Ulepszaj swoje prezentacje danych bez wysiłku."
-"title": "Automatyzacja programu Excel za pomocą Aspose.Cells&#58; Stylizowanie skoroszytów i wstawianie obrazów w .NET"
+"title": "Automatyzacja programu Excel za pomocą Aspose.Cells: Stylizowanie skoroszytów i wstawianie obrazów w .NET"
 "url": "/pl/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

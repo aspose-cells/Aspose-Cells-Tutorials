@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan dan menyempurnakan lembar kerja Excel Anda menggunakan Aspose.Cells for .NET. Panduan langkah demi langkah ini mencakup pemformatan, gaya bersyarat, dan kiat performa."
-"title": "Menguasai Presentasi Data dengan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah untuk Memformat Sel Excel di C#"
+"title": "Menguasai Presentasi Data dengan Aspose.Cells .NET: Panduan Langkah demi Langkah untuk Memformat Sel Excel di C#"
 "url": "/id/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

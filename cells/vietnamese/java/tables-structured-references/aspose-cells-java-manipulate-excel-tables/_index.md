@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách thao tác bảng Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, truy cập, sửa đổi và lưu dữ liệu bảng hiệu quả."
-"title": "Aspose.Cells Java&#58; Làm chủ thao tác bảng Excel thông qua Cells"
+"title": "Aspose.Cells Java: Làm chủ thao tác bảng Excel thông qua Cells"
 "url": "/vi/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

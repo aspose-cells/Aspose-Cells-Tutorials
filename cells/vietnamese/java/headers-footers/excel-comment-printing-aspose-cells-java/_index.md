@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Học cách in chú thích Excel bằng Aspose.Cells for Java. Cấu hình các tùy chọn như Không có chú thích, Tại chỗ và Kết thúc trang tính một cách hiệu quả."
-"title": "Làm chủ các tùy chọn in chú thích Excel trong Java với Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ các tùy chọn in chú thích Excel trong Java với Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/java/headers-footers/excel-comment-printing-aspose-cells-java/"
 "weight": 1
 ---

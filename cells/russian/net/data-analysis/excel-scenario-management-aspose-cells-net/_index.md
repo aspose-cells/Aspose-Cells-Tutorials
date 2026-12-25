@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как программно управлять сценариями Excel с помощью Aspose.Cells для .NET, улучшая свои навыки анализа данных и автоматизации."
-"title": "Мастер управления сценариями Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Мастер управления сценариями Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

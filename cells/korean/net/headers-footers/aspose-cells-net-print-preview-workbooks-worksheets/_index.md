@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 프로젝트에 통합하여 통합 문서와 워크시트의 인쇄 미리보기를 만들고 애플리케이션의 프레젠테이션 품질을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Cells .NET&#58; Excel 통합 문서 및 워크시트에 대한 인쇄 미리 보기 구현"
+"title": "Aspose.Cells .NET: Excel 통합 문서 및 워크시트에 대한 인쇄 미리 보기 구현"
 "url": "/ko/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 自動化和操作 Excel 中的文字方塊。提高您在動態報告產生和自動資料輸入方面的技能。"
-"title": "使用 Aspose.Cells for Java 掌握 Excel 中的文字方塊編輯&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 掌握 Excel 中的文字方塊編輯:綜合指南"
 "url": "/zh-hant/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

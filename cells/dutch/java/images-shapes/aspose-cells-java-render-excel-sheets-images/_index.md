@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u uw Excel-gegevens kunt omzetten in hoogwaardige afbeeldingen met Aspose.Cells voor Java. Deze handleiding behandelt alle stappen, van installatie tot rendering, voor een naadloze datavisualisatie."
-"title": "Hoe u Excel-bladen als afbeeldingen kunt weergeven met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u Excel-bladen als afbeeldingen kunt weergeven met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/aspose-cells-java-render-excel-sheets-images/"
 "weight": 1
 ---

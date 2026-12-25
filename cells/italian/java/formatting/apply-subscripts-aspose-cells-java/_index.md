@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come applicare apici e pedici in Excel utilizzando Aspose.Cells per Java. Questa guida passo passo illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Applicare gli indici in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Applicare gli indici in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara memuat, mengakses, dan menganalisis grafik Excel secara efisien menggunakan Aspose.Cells for .NET. Tingkatkan kemampuan visualisasi data Anda dengan panduan terperinci ini."
-"title": "Memuat dan Menganalisis Bagan Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Menganalisis Bagan Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/load-analyze-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

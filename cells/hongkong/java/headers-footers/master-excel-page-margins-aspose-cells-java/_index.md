@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 以程式設計方式在 Excel 中設定頁邊距。本指南涵蓋建立工作簿、存取工作表和配置邊距。"
-"title": "如何在 Java 中使用 Aspose.Cells 設定 Excel 頁邊距&#58;綜合指南"
+"title": "如何在 Java 中使用 Aspose.Cells 設定 Excel 頁邊距:綜合指南"
 "url": "/zh-hant/java/headers-footers/master-excel-page-margins-aspose-cells-java/"
 "weight": 1
 ---

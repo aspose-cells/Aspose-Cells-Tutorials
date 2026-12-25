@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Meistern Sie die Verwaltung von Excel-Arbeitsmappen in Java mit diesem umfassenden Leitfaden zur Verwendung von Aspose.Cells zum effizienten Erstellen, Gestalten und Automatisieren von Excel-Aufgaben."
-"title": "Excel-Arbeitsmappenverwaltung in Java&#58; Eine vollständige Anleitung mit Aspose.Cells"
+"title": "Excel-Arbeitsmappenverwaltung in Java: Eine vollständige Anleitung mit Aspose.Cells"
 "url": "/de/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

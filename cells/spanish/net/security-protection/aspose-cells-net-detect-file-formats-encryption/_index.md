@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a detectar formatos de archivo y a comprobar el cifrado en archivos de Excel con Aspose.Cells para .NET. Optimice la gestión de datos y garantice el cumplimiento normativo de seguridad."
-"title": "Detectar formatos de archivos y cifrado con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Detectar formatos de archivos y cifrado con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/security-protection/aspose-cells-net-detect-file-formats-encryption/"
 "weight": 1
 ---

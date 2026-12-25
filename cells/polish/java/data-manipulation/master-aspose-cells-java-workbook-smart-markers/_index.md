@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naucz się konfigurować i używać Aspose.Cells Java do wydajnego przetwarzania danych Excela za pomocą inteligentnych znaczników. Ulepsz swoje aplikacje Java, opanowując techniki dynamicznego wstawiania danych."
-"title": "Opanuj Aspose.Cells Java&#58; Tworzenie instancji skoroszytów i wykorzystywanie inteligentnych znaczników do manipulacji danymi"
+"title": "Opanuj Aspose.Cells Java: Tworzenie instancji skoroszytów i wykorzystywanie inteligentnych znaczników do manipulacji danymi"
 "url": "/pl/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/"
 "weight": 1
 ---

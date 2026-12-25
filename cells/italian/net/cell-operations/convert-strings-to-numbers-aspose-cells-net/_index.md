@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire stringhe in valori numerici in Excel con Aspose.Cells .NET. Questa guida fornisce istruzioni dettagliate per una conversione dei dati impeccabile, garantendo accuratezza ed efficienza."
-"title": "Convertire stringhe in numeri in Excel utilizzando Aspose.Cells .NET&#58; una guida completa"
+"title": "Convertire stringhe in numeri in Excel utilizzando Aspose.Cells .NET: una guida completa"
 "url": "/it/net/cell-operations/convert-strings-to-numbers-aspose-cells-net/"
 "weight": 1
 ---

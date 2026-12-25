@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 透過自訂樣式和資料透視表來增強 Excel 報表。利用這份綜合指南提升您的數據呈現效果。"
-"title": "掌握 Aspose.Cells for Java&#58;樣式和資料透視表自訂指南"
+"title": "掌握 Aspose.Cells for Java:樣式和資料透視表自訂指南"
 "url": "/zh-hant/java/data-analysis/aspose-cells-java-style-pivot-table-customization/"
 "weight": 1
 ---

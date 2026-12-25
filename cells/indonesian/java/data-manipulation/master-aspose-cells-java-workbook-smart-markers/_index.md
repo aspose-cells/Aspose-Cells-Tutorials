@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengonfigurasi dan menggunakan Aspose.Cells Java untuk pemrosesan data Excel yang efisien dengan penanda cerdas. Tingkatkan aplikasi Java Anda dengan menguasai teknik penyisipan data dinamis."
-"title": "Master Aspose.Cells Java&#58; Membuat Buku Kerja Instansiasi & Memanfaatkan Penanda Cerdas untuk Manipulasi Data"
+"title": "Master Aspose.Cells Java: Membuat Buku Kerja Instansiasi & Memanfaatkan Penanda Cerdas untuk Manipulasi Data"
 "url": "/id/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/"
 "weight": 1
 ---

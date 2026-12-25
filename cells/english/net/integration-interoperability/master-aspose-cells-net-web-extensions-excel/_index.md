@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells .NET for Excel Web Extensions&#58; A Comprehensive Guide"
+title: "Master Aspose.Cells .NET for Excel Web Extensions: A Comprehensive Guide"
 description: "Learn how to access and manage web extension information in Excel using Aspose.Cells for .NET. Enhance your Excel applications with powerful automation features."
 date: "2025-04-06"
 weight: 1

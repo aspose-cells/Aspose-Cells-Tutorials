@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "透過逐步程式碼範例，了解如何使用 Aspose.Cells for .NET 透過索引有效率地存取和操作 Excel 儲存格。"
-"title": "使用 Aspose.Cells for .NET&#58; 透過索引存取 Excel 儲存格逐步指南"
+"title": "使用 Aspose.Cells for .NET: 透過索引存取 Excel 儲存格逐步指南"
 "url": "/zh-hant/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

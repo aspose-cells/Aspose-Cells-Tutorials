@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 檔案中有效搜尋和擷取資料。本指南涵蓋設定、實施和進階技術。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 儲存格搜尋綜合指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 儲存格搜尋綜合指南"
 "url": "/zh-hant/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

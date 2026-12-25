@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 建立安全、受密碼保護的 PDF 文件。輕鬆增強文件安全性。"
-"title": "使用 Aspose.Cells for .NET&#58; 建立安全 PDF密碼保護和安全功能"
+"title": "使用 Aspose.Cells for .NET: 建立安全 PDF密碼保護和安全功能"
 "url": "/zh-hant/net/security-protection/secure-pdf-creation-aspose-cells-net/"
 "weight": 1
 ---

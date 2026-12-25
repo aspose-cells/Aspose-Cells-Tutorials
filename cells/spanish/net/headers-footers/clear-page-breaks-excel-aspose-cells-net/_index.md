@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a borrar saltos de página en hojas de cálculo de Excel con Aspose.Cells para .NET con esta guía paso a paso. Ideal para garantizar diseños de documentos impecables."
-"title": "Cómo borrar saltos de página en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo borrar saltos de página en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

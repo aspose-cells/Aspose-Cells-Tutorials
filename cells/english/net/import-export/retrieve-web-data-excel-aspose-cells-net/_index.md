@@ -1,5 +1,5 @@
 ---
-title: "Retrieve Web Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Retrieve Web Data in Excel Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to integrate web data into your Excel spreadsheets using Aspose.Cells for .NET with this comprehensive guide. Streamline your workflow by automating data import."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中建立和自訂圖表。本指南涵蓋設定、資料輸入、圖表自訂和儲存工作簿。"
-"title": "使用 Aspose.Cells for Java&#58; 建立和自訂 Excel 圖表綜合指南"
+"title": "使用 Aspose.Cells for Java: 建立和自訂 Excel 圖表綜合指南"
 "url": "/zh-hant/java/charts-graphs/excel-charts-aspose-cells-java-tutorial/"
 "weight": 1
 ---

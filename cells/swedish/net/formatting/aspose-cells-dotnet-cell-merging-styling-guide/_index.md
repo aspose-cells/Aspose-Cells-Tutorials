@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du sammanfogar celler och använder stilar med Aspose.Cells för .NET. Förbättra din Excel-automation med anpassade teckensnitt, färger och funktioner för sammanfogade celler."
-"title": "Aspose.Cells för .NET&#5; Bemästra cellsammanslagning och formatering i Excel-arbetsböcker"
+"title": "Aspose.Cells för .NET: Bemästra cellsammanslagning och formatering i Excel-arbetsböcker"
 "url": "/sv/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

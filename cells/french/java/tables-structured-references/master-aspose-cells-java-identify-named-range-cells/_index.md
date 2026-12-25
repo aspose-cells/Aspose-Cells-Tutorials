@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à utiliser Aspose.Cells avec Java pour identifier et manipuler efficacement les cellules dans les plages nommées dans les feuilles de calcul Excel."
-"title": "Maîtriser Aspose.Cells Java &#58; identifier les cellules d'une plage nommée pour la manipulation de données Excel"
+"title": "Maîtriser Aspose.Cells Java: identifier les cellules d'une plage nommée pour la manipulation de données Excel"
 "url": "/fr/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

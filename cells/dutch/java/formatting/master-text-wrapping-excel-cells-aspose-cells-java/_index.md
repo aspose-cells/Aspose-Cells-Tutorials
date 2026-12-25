@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Beheers tekstomloop in Excel-cellen met Aspose.Cells voor Java. Leer hoe u tekstomloopstijlen instelt, implementeert en de celpresentatie optimaliseert."
-"title": "Tekst in Excel-cellen omwikkelen met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Tekst in Excel-cellen omwikkelen met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/master-text-wrapping-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

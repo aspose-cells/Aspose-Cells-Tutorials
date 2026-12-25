@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Sajátítsa el az Excel haladó nyomtatási funkcióit az Aspose.Cells .NET használatával. Engedélyezze a rácsvonalakat, a nyomtatási címsorokat és egyebeket az adatok megjelenítésének javítása érdekében."
-"title": "Excel nyomtatás Aspose.Cells .NET-tel &#5; Fejlécek és láblécek javítása a jobb adatmegjelenítés érdekében"
+"title": "Excel nyomtatás Aspose.Cells .NET-tel: Fejlécek és láblécek javítása a jobb adatmegjelenítés érdekében"
 "url": "/hu/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

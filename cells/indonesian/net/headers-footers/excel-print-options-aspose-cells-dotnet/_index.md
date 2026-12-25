@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kuasai pengaturan cetak Excel menggunakan Aspose.Cells untuk .NET. Pelajari cara menyesuaikan area cetak, mengelola tajuk, dan mengoptimalkan lembar kerja Anda secara efisien."
-"title": "Menguasai Opsi Cetak Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Menguasai Opsi Cetak Excel dengan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

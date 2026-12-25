@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du förbättrar dina Excel-rapporter genom att lägga till bågformer med gradientfyllningar med Aspose.Cells för Java. Följ den här omfattande guiden för att skapa visuellt tilltalande dokument."
-"title": "Förbättra Excel-rapporter &#55; Lägg till bågformer med gradienter med hjälp av Aspose.Cells för Java"
+"title": "Förbättra Excel-rapporter: Lägg till bågformer med gradienter med hjälp av Aspose.Cells för Java"
 "url": "/sv/java/images-shapes/aspose-cells-java-arc-shapes-gradients-excel/"
 "weight": 1
 ---

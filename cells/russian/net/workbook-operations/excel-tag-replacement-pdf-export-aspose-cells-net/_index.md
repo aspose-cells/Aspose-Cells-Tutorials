@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать замену тегов Excel и экспортировать рабочие книги в виде высококачественных PDF-файлов с помощью Aspose.Cells для .NET. Эффективно оптимизируйте свои рабочие процессы с документами."
-"title": "Замена тегов Excel и экспорт в PDF с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Замена тегов Excel и экспорт в PDF с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

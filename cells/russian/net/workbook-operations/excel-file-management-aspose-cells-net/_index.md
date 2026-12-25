@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как легко управлять файлами Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются операции с книгами, добавление пользовательских частей XML и эффективное сохранение изменений."
-"title": "Мастер управления файлами Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Мастер управления файлами Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/workbook-operations/excel-file-management-aspose-cells-net/"
 "weight": 1
 ---

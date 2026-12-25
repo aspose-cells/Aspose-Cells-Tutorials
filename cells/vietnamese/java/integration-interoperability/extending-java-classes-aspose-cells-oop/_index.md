@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách mở rộng các lớp trong Java bằng các nguyên tắc Lập trình hướng đối tượng (OOP) trong khi tích hợp các chức năng bảng tính mạnh mẽ với Aspose.Cells cho Java."
-"title": "Mở rộng lớp Java chính với Aspose.Cells&#58; Hướng dẫn tích hợp OOP và bảng tính"
+"title": "Mở rộng lớp Java chính với Aspose.Cells: Hướng dẫn tích hợp OOP và bảng tính"
 "url": "/vi/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

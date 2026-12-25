@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells for Java&#58; Automate Excel Workbook Operations in Your Java Applications"
+title: "Master Aspose.Cells for Java: Automate Excel Workbook Operations in Your Java Applications"
 description: "Learn how to automate Excel workbook creation, management, and formatting using Aspose.Cells for Java. This guide covers everything from setting up your environment to saving workbooks efficiently."
 date: "2025-04-08"
 weight: 1

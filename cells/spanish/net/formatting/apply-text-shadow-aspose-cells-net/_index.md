@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a agregar efectos de sombra de texto en informes de Excel con Aspose.Cells para .NET. Esta guía paso a paso abarca la configuración y ejemplos de código."
-"title": "Cómo aplicar sombra de texto en Excel con Aspose.Cells .NET&#58; guía paso a paso"
+"title": "Cómo aplicar sombra de texto en Excel con Aspose.Cells .NET: guía paso a paso"
 "url": "/es/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

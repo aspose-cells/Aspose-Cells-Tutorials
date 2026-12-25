@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 셀에 위 첨자 서식을 적용하는 방법을 알아보세요. 이 단계별 가이드를 따라 과학적 표기법 등을 사용하여 Excel 문서를 더욱 멋지게 꾸며보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel 셀에 상위 첨자를 설정하는 방법&#58; 완전한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 셀에 상위 첨자를 설정하는 방법: 완전한 가이드"
 "url": "/ko/java/formatting/aspose-cells-java-superscript-excel/"
 "weight": 1
 ---

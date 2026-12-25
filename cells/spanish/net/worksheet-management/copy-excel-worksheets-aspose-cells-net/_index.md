@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a copiar hojas de cálculo entre libros de Excel de forma eficiente con Aspose.Cells para .NET. Optimice la gestión de datos con este tutorial detallado."
-"title": "Copiar hojas de cálculo de Excel entre libros con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Copiar hojas de cálculo de Excel entre libros con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/worksheet-management/copy-excel-worksheets-aspose-cells-net/"
 "weight": 1
 ---

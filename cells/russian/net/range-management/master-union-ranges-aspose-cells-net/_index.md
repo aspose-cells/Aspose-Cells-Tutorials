@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно объединять и стилизовать диапазоны в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Объединение диапазонов в Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Объединение диапазонов в Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

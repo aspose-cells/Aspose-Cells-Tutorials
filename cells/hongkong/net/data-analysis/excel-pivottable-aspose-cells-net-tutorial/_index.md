@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動化並掌握 Excel 資料透視表。本指南涵蓋載入工作簿、配置總計、排序選項以及有效儲存變更。"
-"title": "使用 .NET 中的 Aspose.Cells 掌握 Excel 資料透視表&#58;載入、排序和儲存"
+"title": "使用 .NET 中的 Aspose.Cells 掌握 Excel 資料透視表:載入、排序和儲存"
 "url": "/zh-hant/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

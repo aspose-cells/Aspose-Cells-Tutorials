@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 만들고 스타일을 지정하는 방법을 알아보세요. 이 가이드에서는 통합 문서 생성, 셀 조작, 스타일 지정 기법 등을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 만들기 및 스타일링&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 만들기 및 스타일링: 종합 가이드"
 "url": "/ko/net/getting-started/excel-workbook-creation-aspose-cells-dotnet/"
 "weight": 1
 ---

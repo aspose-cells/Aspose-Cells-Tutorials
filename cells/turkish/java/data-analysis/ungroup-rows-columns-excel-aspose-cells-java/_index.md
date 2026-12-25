@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel dosyalarındaki satır ve sütunları Aspose.Cells for Java ile etkili bir şekilde nasıl gruplandıracağınızı öğrenin. Bu adım adım kılavuz, kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells Java&#58;yı kullanarak Excel'de Satır ve Sütunların Grubunu Nasıl Ayırırsınız Adım Adım Kılavuz"
+"title": "Aspose.Cells Java:yı kullanarak Excel'de Satır ve Sütunların Grubunu Nasıl Ayırırsınız Adım Adım Kılavuz"
 "url": "/tr/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

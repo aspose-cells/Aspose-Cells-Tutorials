@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý sổ làm việc Excel hiệu quả bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm mở tệp, tách nhóm hàng/cột và tối ưu hóa môi trường của bạn."
-"title": "Làm chủ sổ làm việc Excel trong .NET&#58; Mở và Bỏ nhóm các Hàng và Cột với Aspose.Cells"
+"title": "Làm chủ sổ làm việc Excel trong .NET: Mở và Bỏ nhóm các Hàng và Cột với Aspose.Cells"
 "url": "/vi/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

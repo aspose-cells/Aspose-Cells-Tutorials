@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiungere dinamicamente filtri alle tabelle di Excel con Aspose.Cells per .NET, trasformando report statici in dashboard interattive."
-"title": "Come aggiungere filtri dati alle tabelle di Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come aggiungere filtri dati alle tabelle di Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/advanced-features/add-slicers-excel-aspose-cells-net/"
 "weight": 1
 ---

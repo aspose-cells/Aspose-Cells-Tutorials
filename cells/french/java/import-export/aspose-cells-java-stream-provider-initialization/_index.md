@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à configurer et à gérer un fournisseur de flux personnalisé avec Aspose.Cells pour Java. Améliorez la gestion des chemins de sortie de vos fichiers dans les applications Java."
-"title": "Aspose.Cells Java &#58; Comment initialiser un fournisseur de flux personnalisé pour une gestion efficace des fichiers"
+"title": "Aspose.Cells Java: Comment initialiser un fournisseur de flux personnalisé pour une gestion efficace des fichiers"
 "url": "/fr/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "เรียนรู้วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อเปิดและจัดการไฟล์ Excel ผ่านทาง FileStream กำหนดค่าการแบ่งหน้า และปรับปรุงทักษะการทำงานอัตโนมัติของ Excel ของคุณ"
-"title": "เชี่ยวชาญการจัดการไฟล์ Excel .NET ด้วย Aspose.Cells&#58; FileStream และคู่มือการแบ่งหน้า"
+"title": "เชี่ยวชาญการจัดการไฟล์ Excel .NET ด้วย Aspose.Cells: FileStream และคู่มือการแบ่งหน้า"
 "url": "/th/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

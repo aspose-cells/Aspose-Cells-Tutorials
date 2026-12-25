@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 파일에서 데이터를 효율적으로 검색하고 추출하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 고급 기술을 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 셀 검색 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 셀 검색 마스터하기: 종합 가이드"
 "url": "/ko/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

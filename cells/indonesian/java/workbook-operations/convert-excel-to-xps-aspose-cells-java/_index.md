@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengonversi file Excel ke format XPS tata letak tetap menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pemuatan, konfigurasi, dan rendering dengan mudah."
-"title": "Konversi Excel ke Format XPS Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Konversi Excel ke Format XPS Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/"
 "weight": 1
 ---

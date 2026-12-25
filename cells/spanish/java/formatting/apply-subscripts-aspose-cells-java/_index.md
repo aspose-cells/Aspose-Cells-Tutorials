@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a aplicar subíndices y superíndices en Excel con Aspose.Cells para Java. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Aplicar subíndices en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Aplicar subíndices en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

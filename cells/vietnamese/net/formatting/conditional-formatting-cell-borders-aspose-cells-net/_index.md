@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thiết lập đường viền ô có điều kiện với Aspose.Cells cho .NET. Cải thiện cách trình bày dữ liệu của bạn bằng cách áp dụng đường viền đứt nét dựa trên các tiêu chí cụ thể."
-"title": "Thiết lập đường viền ô có điều kiện trong .NET bằng Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Thiết lập đường viền ô có điều kiện trong .NET bằng Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

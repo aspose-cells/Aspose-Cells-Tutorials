@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a eliminar filas en archivos de Excel con Aspose.Cells para .NET. Esta guía paso a paso abarca la configuración, la implementación de código y aplicaciones prácticas."
-"title": "Cómo eliminar una fila de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Cómo eliminar una fila de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/"
 "weight": 1
 ---

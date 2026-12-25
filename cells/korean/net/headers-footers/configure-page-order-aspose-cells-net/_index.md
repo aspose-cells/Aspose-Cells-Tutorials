@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET을 사용하여 Excel 문서 인쇄 시 페이지 순서를 설정하는 방법을 알아보세요. 이 단계별 가이드를 따라 통합 문서의 인쇄 레이아웃을 정밀하게 제어해 보세요."
-"title": "Aspose.Cells .NET을 사용하여 Excel에서 페이지 순서를 구성하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Cells .NET을 사용하여 Excel에서 페이지 순서를 구성하는 방법: 포괄적인 가이드"
 "url": "/ko/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

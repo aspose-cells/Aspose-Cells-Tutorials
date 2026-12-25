@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการปรับปรุงการคำนวณแบบ Excel ของคุณด้วยตรรกะที่กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "การนำการคำนวณแบบกำหนดเองไปใช้ใน Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การนำการคำนวณแบบกำหนดเองไปใช้ใน Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

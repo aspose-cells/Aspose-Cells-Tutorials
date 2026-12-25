@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java guna menampilkan rumus dalam lembar kerja Excel dengan tutorial langkah demi langkah ini. Sempurna bagi pengembang yang mengotomatiskan tugas Excel."
-"title": "Cara Menampilkan Rumus Lembar Kerja Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menampilkan Rumus Lembar Kerja Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formulas-functions/display-formula-aspose-cells-java-tutorial/"
 "weight": 1
 ---

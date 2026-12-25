@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menyesuaikan diagram dalam aplikasi .NET menggunakan Aspose.Cells. Panduan langkah demi langkah ini mencakup semuanya mulai dari penyiapan hingga penyesuaian untuk visualisasi data."
-"title": "Membuat Bagan di .NET dengan Aspose.Cells&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Bagan di .NET dengan Aspose.Cells: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/create-charts-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

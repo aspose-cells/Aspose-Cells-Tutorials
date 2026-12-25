@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come rilevare riferimenti circolari nei file Excel con Aspose.Cells per .NET. Questa guida illustra configurazione, implementazione e applicazioni pratiche."
-"title": "Rilevare riferimenti circolari in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Rilevare riferimenti circolari in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/calculation-engine/detect-circular-references-excel-aspose-cells-net/"
 "weight": 1
 ---

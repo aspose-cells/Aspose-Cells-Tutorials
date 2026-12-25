@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a gerenciar e otimizar intervalos de exibição do Excel com o Aspose.Cells para Java. Aprimore os recursos de visualização de dados do seu aplicativo."
-"title": "Domine os intervalos de exibição do Excel em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Domine os intervalos de exibição do Excel em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/range-management/excel-display-ranges-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách xóa hiệu quả các cột trống khỏi tệp Excel bằng Aspose.Cells for Java, nâng cao khả năng quản lý dữ liệu và tự động hóa quy trình làm việc."
-"title": "Cách xóa các cột trống trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa các cột trống trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/worksheet-management/delete-blank-columns-aspose-cells-java/"
 "weight": 1
 ---

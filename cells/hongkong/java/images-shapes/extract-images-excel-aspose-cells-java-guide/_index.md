@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "透過本詳細的開發人員指南了解如何使用 Java 中的 Aspose.Cells 從 Excel 檔案中提取圖像。包括設定、程式碼範例和優化技巧。"
-"title": "如何使用 Aspose.Cells Java 從 Excel 中提取圖像&#58;開發人員綜合指南"
+"title": "如何使用 Aspose.Cells Java 從 Excel 中提取圖像:開發人員綜合指南"
 "url": "/zh-hant/java/images-shapes/extract-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

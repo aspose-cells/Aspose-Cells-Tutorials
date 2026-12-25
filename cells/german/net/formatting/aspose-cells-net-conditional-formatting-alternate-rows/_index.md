@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET bedingte Formatierung für alternative Zeilen anwenden. Optimieren Sie Ihre Excel-Berichte mit dieser leicht verständlichen Anleitung."
-"title": "Master Aspose.Cells .NET&#58; Bedingte Formatierung auf abwechselnde Zeilen in Excel anwenden"
+"title": "Master Aspose.Cells .NET: Bedingte Formatierung auf abwechselnde Zeilen in Excel anwenden"
 "url": "/de/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

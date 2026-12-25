@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du använder Aspose.Cells .NET för att effektivt visa formler i Excel-arbetsböcker. Den här guiden behandlar installation, hantering av arbetsböcker och praktiska tillämpningar."
-"title": "Visa formler i Excel med Aspose.Cells .NET&#5; En omfattande guide för effektiv arbetsbokshantering"
+"title": "Visa formler i Excel med Aspose.Cells .NET: En omfattande guide för effektiv arbetsbokshantering"
 "url": "/sv/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

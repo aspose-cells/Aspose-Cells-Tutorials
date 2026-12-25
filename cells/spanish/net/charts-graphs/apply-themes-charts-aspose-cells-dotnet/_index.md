@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a aplicar temas a gráficos de Excel con Aspose.Cells para .NET. Esta guía explica la configuración, la aplicación de temas y cómo guardar cambios."
-"title": "Cómo aplicar temas a gráficos de Excel con Aspose.Cells .NET&#58; guía paso a paso"
+"title": "Cómo aplicar temas a gráficos de Excel con Aspose.Cells .NET: guía paso a paso"
 "url": "/es/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

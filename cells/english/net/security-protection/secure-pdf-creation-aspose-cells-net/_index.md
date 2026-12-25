@@ -1,5 +1,5 @@
 ---
-title: "Create Secure PDFs with Aspose.Cells for .NET&#58; Password Protection & Security Features"
+title: "Create Secure PDFs with Aspose.Cells for .NET: Password Protection & Security Features"
 description: "Learn how to use Aspose.Cells for .NET to create secure, password-protected PDF documents. Enhance document security effortlessly."
 date: "2025-04-05"
 weight: 1

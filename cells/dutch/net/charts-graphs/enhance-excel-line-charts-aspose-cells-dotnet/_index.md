@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-lijndiagrammen kunt verbeteren en aanpassen met Aspose.Cells voor .NET. Deze handleiding behandelt het toevoegen van reeksen, het aanpassen van elementen en praktische toepassingen."
-"title": "Verbeter Excel-lijndiagrammen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Verbeter Excel-lijndiagrammen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/enhance-excel-line-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

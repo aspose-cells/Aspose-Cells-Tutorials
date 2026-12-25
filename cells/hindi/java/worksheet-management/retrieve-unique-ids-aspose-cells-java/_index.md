@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके कार्यपत्रक की अद्वितीय आईडी को कुशलतापूर्वक प्राप्त करना सीखें। यह मार्गदर्शिका सेटअप, उपयोग और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Cells for Java के साथ वर्कशीट की अद्वितीय आईडी प्राप्त करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Cells for Java के साथ वर्कशीट की अद्वितीय आईडी प्राप्त करें: एक व्यापक गाइड"
 "url": "/hi/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

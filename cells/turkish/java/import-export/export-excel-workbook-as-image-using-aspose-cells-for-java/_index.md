@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarını resimlere nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, pratik örneklerle kurulum, yapılandırma ve resim özelleştirmesini kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını Resim Olarak Dışa Aktarma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını Resim Olarak Dışa Aktarma: Adım Adım Kılavuz"
 "url": "/tr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

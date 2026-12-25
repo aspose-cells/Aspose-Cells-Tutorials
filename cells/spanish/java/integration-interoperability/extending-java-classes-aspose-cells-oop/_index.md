@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a ampliar clases en Java utilizando principios de programación orientada a objetos (OOP) mientras integra potentes funcionalidades de hoja de cálculo con Aspose.Cells para Java."
-"title": "Domine la extensión de clases Java con Aspose.Cells&#58; una guía para la integración de OOP y hojas de cálculo"
+"title": "Domine la extensión de clases Java con Aspose.Cells: una guía para la integración de OOP y hojas de cálculo"
 "url": "/es/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

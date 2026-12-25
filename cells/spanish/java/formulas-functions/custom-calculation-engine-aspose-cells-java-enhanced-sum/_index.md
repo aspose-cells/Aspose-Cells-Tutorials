@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Un tutorial de código para Aspose.Words Java"
-"title": "Cálculo personalizado en Aspose.Cells Java&#58; mejora de la funcionalidad SUM"
+"title": "Cálculo personalizado en Aspose.Cells Java: mejora de la funcionalidad SUM"
 "url": "/es/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

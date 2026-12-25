@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách mở khóa và bảo vệ các trang tính Excel bằng Aspose.Cells trong C#. Hướng dẫn này bao gồm cách mở khóa tất cả các cột, khóa các cột cụ thể và bảo mật các trang tính của bạn."
-"title": "Mở khóa & Bảo vệ Trang tính Excel Sử dụng Aspose.Cells trong C#&#58; Hướng dẫn đầy đủ"
+"title": "Mở khóa & Bảo vệ Trang tính Excel Sử dụng Aspose.Cells trong C#: Hướng dẫn đầy đủ"
 "url": "/vi/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

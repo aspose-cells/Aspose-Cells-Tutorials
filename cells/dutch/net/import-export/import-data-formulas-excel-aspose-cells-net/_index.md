@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevens efficiënt met formules kunt importeren in Excel-werkbladen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, aangepaste objecten in C# en formule-integratie."
-"title": "Gegevens met formules importeren in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Gegevens met formules importeren in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

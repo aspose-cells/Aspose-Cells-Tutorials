@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "हमारे चरण-दर-चरण मार्गदर्शिका के साथ डेटा अखंडता और सुरक्षा सुनिश्चित करते हुए, Java के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों में डिजिटल हस्ताक्षरों को मान्य करना सीखें।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel डिजिटल हस्ताक्षरों को कैसे सत्यापित करें&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel डिजिटल हस्ताक्षरों को कैसे सत्यापित करें: एक संपूर्ण गाइड"
 "url": "/hi/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

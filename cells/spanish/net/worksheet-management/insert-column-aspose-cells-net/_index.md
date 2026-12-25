@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a insertar columnas eficientemente en archivos de Excel usando Aspose.Cells para .NET con esta guía paso a paso. Mejore sus habilidades de gestión de hojas de cálculo hoy mismo."
-"title": "Cómo insertar una columna en Excel usando Aspose.Cells .NET&#58; una guía completa"
+"title": "Cómo insertar una columna en Excel usando Aspose.Cells .NET: una guía completa"
 "url": "/es/net/worksheet-management/insert-column-aspose-cells-net/"
 "weight": 1
 ---

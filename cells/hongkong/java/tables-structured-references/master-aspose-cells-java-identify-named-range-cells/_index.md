@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells 和 Java 來有效識別和操作 Excel 電子表格中命名範圍內的儲存格。"
-"title": "掌握 Aspose.Cells Java&#58;識別命名範圍內的單元格以進行 Excel 資料操作"
+"title": "掌握 Aspose.Cells Java:識別命名範圍內的單元格以進行 Excel 資料操作"
 "url": "/zh-hant/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

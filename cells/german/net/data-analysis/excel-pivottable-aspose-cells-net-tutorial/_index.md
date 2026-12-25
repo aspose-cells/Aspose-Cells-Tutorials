@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-PivotTables mit Aspose.Cells für .NET automatisieren und meistern. Diese Anleitung behandelt das Laden von Arbeitsmappen, das Konfigurieren von Summen, Sortieroptionen und das effiziente Speichern von Änderungen."
-"title": "Meistern Sie Excel-PivotTables mit Aspose.Cells in .NET&#58; Laden, Sortieren und Speichern"
+"title": "Meistern Sie Excel-PivotTables mit Aspose.Cells in .NET: Laden, Sortieren und Speichern"
 "url": "/de/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

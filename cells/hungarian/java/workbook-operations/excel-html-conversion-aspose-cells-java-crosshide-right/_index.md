@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel fájlokat HTML-be az Aspose.Cells for Java segítségével, a CrossHideRight metódus használatával az átfedésben lévő tartalom hatékony kezeléséhez."
-"title": "Excel HTML-be konvertálása Aspose.Cells használatával Java&#58; Master CrossHideRight technika"
+"title": "Excel HTML-be konvertálása Aspose.Cells használatával Java: Master CrossHideRight technika"
 "url": "/hu/java/workbook-operations/excel-html-conversion-aspose-cells-java-crosshide-right/"
 "weight": 1
 ---

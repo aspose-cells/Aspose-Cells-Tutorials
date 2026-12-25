@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Add Images and Formulas in Excel Workbooks"
+title: "Mastering Aspose.Cells Java: Add Images and Formulas in Excel Workbooks"
 description: "Learn how to use Aspose.Cells for Java to add images and formulas to Excel workbooks, enhancing your spreadsheet customization skills."
 date: "2025-04-08"
 weight: 1

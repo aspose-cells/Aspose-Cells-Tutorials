@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bez wysiłku dodawać obrazy do plików Excel programowo za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z naszym kompleksowym przewodnikiem zawierającym przykłady kodu C#."
-"title": "Jak dodawać obrazy do programu Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku dla programistów"
+"title": "Jak dodawać obrazy do programu Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku dla programistów"
 "url": "/pl/net/images-shapes/add-pictures-excel-aspose-cells-net/"
 "weight": 1
 ---

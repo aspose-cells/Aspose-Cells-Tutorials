@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à trier et masquer les lignes d'un tableau croisé dynamique avec Aspose.Cells pour .NET. Améliorez vos compétences en analyse de données grâce à ce guide étape par étape."
-"title": "Maîtrisez le tri et le masquage des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Maîtrisez le tri et le masquage des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

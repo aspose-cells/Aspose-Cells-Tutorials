@@ -1,5 +1,5 @@
 ---
-title: "Enhance Excel Visuals&#58; Apply Reflection Effects to Shapes Using Aspose.Cells for .NET"
+title: "Enhance Excel Visuals: Apply Reflection Effects to Shapes Using Aspose.Cells for .NET"
 description: "Learn how to apply reflection effects to shapes in Excel using Aspose.Cells for .NET. Follow this guide to improve your Excel presentations with dynamic visuals."
 date: "2025-04-05"
 weight: 1

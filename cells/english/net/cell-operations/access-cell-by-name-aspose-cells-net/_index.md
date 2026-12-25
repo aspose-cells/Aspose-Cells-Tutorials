@@ -1,5 +1,5 @@
 ---
-title: "How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to access and manipulate cells in Excel by name using Aspose.Cells for .NET. This guide provides a step-by-step approach with code examples."
 date: "2025-04-05"
 weight: 1

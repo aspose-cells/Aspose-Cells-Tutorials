@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Учебник по коду для Aspose.Cells Net"
-"title": "Создание круговой диаграммы в .NET с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Создание круговой диаграммы в .NET с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

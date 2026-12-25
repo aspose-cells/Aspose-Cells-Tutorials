@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie externe Verbindungen in Excel-Arbeitsmappen mit Aspose.Cells für Java verwalten und analysieren. Optimieren Sie Ihre Datenintegrations-Workflows mit diesem umfassenden Leitfaden."
-"title": "Aspose.Cells Java&#58; Beherrschen von Excel-Arbeitsmappenverbindungen für die Datenintegration und -analyse"
+"title": "Aspose.Cells Java: Beherrschen von Excel-Arbeitsmappenverbindungen für die Datenintegration und -analyse"
 "url": "/de/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

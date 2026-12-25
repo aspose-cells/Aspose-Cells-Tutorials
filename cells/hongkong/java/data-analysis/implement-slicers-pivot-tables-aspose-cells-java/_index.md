@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 以程式設計方式將切片器新增至資料透視表。本指南涵蓋設定、載入工作簿以及透過詳細的程式碼範例增強資料互動性。"
-"title": "如何使用 Aspose.Cells for Java 在資料透視表中實作切片器&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 在資料透視表中實作切片器:綜合指南"
 "url": "/zh-hant/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/"
 "weight": 1
 ---

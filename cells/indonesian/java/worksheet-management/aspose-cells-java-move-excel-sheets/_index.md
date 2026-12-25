@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara memindahkan, mengakses, dan mengelola lembar Excel dengan mudah menggunakan Aspose.Cells untuk Java. Kuasai manipulasi buku kerja dengan panduan langkah demi langkah kami."
-"title": "Memindahkan Lembar Excel dengan Mudah di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Memindahkan Lembar Excel dengan Mudah di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

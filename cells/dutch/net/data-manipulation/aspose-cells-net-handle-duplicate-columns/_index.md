@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dubbele kolommen in Excel kunt verwerken met Aspose.Cells voor .NET. Automatiseer het maken van werkmappen, beheer gegevens en exporteer ze naadloos."
-"title": "Aspose.Cells .NET&#58; Dubbele kolommen efficiënt beheren in Excel-werkmappen"
+"title": "Aspose.Cells .NET: Dubbele kolommen efficiënt beheren in Excel-werkmappen"
 "url": "/nl/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

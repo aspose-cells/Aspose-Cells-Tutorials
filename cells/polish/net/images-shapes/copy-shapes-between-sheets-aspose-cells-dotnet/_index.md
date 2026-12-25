@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie kopiować kształty między arkuszami kalkulacyjnymi programu Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij zadania wizualizacji danych i zautomatyzuj powtarzalne procesy."
-"title": "Kopiowanie kształtów między arkuszami Excela za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Kopiowanie kształtów między arkuszami Excela za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

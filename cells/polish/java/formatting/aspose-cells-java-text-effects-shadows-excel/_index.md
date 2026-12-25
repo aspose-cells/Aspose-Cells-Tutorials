@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak dodawać cienie efektów tekstowych do kształtów i pól tekstowych w programie Excel przy użyciu Aspose.Cells dla języka Java. Ulepsz swoje arkusze kalkulacyjne za pomocą dynamicznych elementów wizualnych."
-"title": "Efekty tekstowe Master Cienie w programie Excel przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Efekty tekstowe Master Cienie w programie Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

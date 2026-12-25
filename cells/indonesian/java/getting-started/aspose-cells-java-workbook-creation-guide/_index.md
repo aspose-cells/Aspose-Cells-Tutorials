@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan pembuatan dan pemformatan buku kerja Excel di Java dengan Aspose.Cells. Panduan ini mencakup teknik penyiapan, manipulasi buku kerja, dan pemformatan sel."
-"title": "Aspose.Cells untuk Java&#58; Cara Membuat dan Memformat Buku Kerja Excel Secara Efisien"
+"title": "Aspose.Cells untuk Java: Cara Membuat dan Memformat Buku Kerja Excel Secara Efisien"
 "url": "/id/java/getting-started/aspose-cells-java-workbook-creation-guide/"
 "weight": 1
 ---

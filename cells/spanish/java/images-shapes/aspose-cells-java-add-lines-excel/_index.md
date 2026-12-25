@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a agregar y personalizar líneas en hojas de Excel con Aspose.Cells para Java. Mejore sus informes con estilos de línea profesionales y guarde los archivos modificados de forma eficiente."
-"title": "Agregar líneas en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Agregar líneas en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/images-shapes/aspose-cells-java-add-lines-excel/"
 "weight": 1
 ---

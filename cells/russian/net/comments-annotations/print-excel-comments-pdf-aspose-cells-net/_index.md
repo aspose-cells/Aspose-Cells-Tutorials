@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как печатать комментарии Excel в PDF с помощью Aspose.Cells для .NET. Это руководство охватывает процессы настройки, конфигурации и преобразования."
-"title": "Печать комментариев Excel в формате PDF с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Печать комментариев Excel в формате PDF с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/comments-annotations/print-excel-comments-pdf-aspose-cells-net/"
 "weight": 1
 ---

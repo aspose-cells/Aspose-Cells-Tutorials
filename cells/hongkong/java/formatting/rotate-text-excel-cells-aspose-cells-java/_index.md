@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 旋轉 Excel 儲存格中的文字。透過提高可讀性和設計來增強您的電子表格。"
-"title": "使用 Aspose.Cells Java&#58; 旋轉 Excel 儲存格中的文字完整指南"
+"title": "使用 Aspose.Cells Java: 旋轉 Excel 儲存格中的文字完整指南"
 "url": "/zh-hant/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

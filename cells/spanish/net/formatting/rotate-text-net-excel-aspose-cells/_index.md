@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a rotar texto en celdas de Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Girar texto en celdas de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Girar texto en celdas de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

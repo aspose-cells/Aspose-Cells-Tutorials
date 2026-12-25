@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come spostare, accedere e gestire i fogli Excel in modo semplice utilizzando Aspose.Cells per Java. Padroneggia la manipolazione delle cartelle di lavoro con la nostra guida passo passo."
-"title": "Spostare senza sforzo fogli Excel in Java con Aspose.Cells&#58; una guida completa"
+"title": "Spostare senza sforzo fogli Excel in Java con Aspose.Cells: una guida completa"
 "url": "/it/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Cells Net"
-"title": "การทำงานอัตโนมัติของ Excel&#58; Aspose.Cells .NET สำหรับสูตร"
+"title": "การทำงานอัตโนมัติของ Excel: Aspose.Cells .NET สำหรับสูตร"
 "url": "/th/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

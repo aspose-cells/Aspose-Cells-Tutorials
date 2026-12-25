@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Words Javaのコードチュートリアル"
-"title": "Aspose.Cells による Excel の自動化&#58; テキストの読み込み、保存、置換"
+"title": "Aspose.Cells による Excel の自動化: テキストの読み込み、保存、置換"
 "url": "/ja/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

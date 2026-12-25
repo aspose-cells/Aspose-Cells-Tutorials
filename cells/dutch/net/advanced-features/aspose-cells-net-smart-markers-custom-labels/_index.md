@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Aspose.Cells voor .NET gebruikt om slimme markeringen te implementeren en labels in Excel-rapporten aan te passen. Stroomlijn rapportgeneratie met dynamische gegevensbinding."
-"title": "Aspose.Cells .NET onder de knie krijgen&#58; slimme markeringen en aangepaste labels implementeren voor dynamische Excel-rapporten"
+"title": "Aspose.Cells .NET onder de knie krijgen: slimme markeringen en aangepaste labels implementeren voor dynamische Excel-rapporten"
 "url": "/nl/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a personalizar las barras de desplazamiento en Excel con Aspose.Cells para Java, mejorando la navegación y la legibilidad en sus hojas de cálculo."
-"title": "Personalizar las barras de desplazamiento de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Personalizar las barras de desplazamiento de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/headers-footers/excel-scroll-bar-customization-aspose-cells-java/"
 "weight": 1
 ---

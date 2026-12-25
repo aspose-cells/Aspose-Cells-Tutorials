@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyiapkan dan memverifikasi lisensi Aspose.Cells untuk .NET, yang memastikan aplikasi Anda berjalan tanpa batasan. Ikuti panduan lengkap ini dengan contoh-contoh praktis."
-"title": "Cara Menyiapkan dan Memverifikasi Lisensi Aspose.Cells di .NET&#58; Panduan Lengkap"
+"title": "Cara Menyiapkan dan Memverifikasi Lisensi Aspose.Cells di .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/aspose-cells-license-setup-dotnet-guide/"
 "weight": 1
 ---

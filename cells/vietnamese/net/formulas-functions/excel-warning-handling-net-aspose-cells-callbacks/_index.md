@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý cảnh báo Excel bằng Aspose.Cells cho .NET. Triển khai IWarningCallback và cải thiện khả năng xử lý lỗi của ứng dụng."
-"title": "Xử lý cảnh báo Excel trong .NET bằng Aspose.Cells Callbacks&#58; Hướng dẫn toàn diện"
+"title": "Xử lý cảnh báo Excel trong .NET bằng Aspose.Cells Callbacks: Hướng dẫn toàn diện"
 "url": "/vi/net/formulas-functions/excel-warning-handling-net-aspose-cells-callbacks/"
 "weight": 1
 ---

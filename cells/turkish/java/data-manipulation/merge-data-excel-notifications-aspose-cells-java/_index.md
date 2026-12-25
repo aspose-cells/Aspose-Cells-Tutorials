@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java için Aspose.Cells'i kullanarak Excel'de veri birleştirmeyi otomatikleştirmeyi öğrenin; gerçek zamanlı bildirimler ve Akıllı İşaretleyici entegrasyonu da mevcuttur."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'de Bildirimlerle Verileri Birleştirin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'de Bildirimlerle Verileri Birleştirin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

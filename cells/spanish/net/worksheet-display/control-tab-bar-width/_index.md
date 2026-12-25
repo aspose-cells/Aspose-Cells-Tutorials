@@ -1,5 +1,5 @@
 ---
-"description": "Aprenda a controlar el ancho de la barra de pestañas en las hojas de cálculo de Excel usando Aspose.Cells para .NET&#58; guía paso a paso llena de ejemplos útiles."
+"description": "Aprenda a controlar el ancho de la barra de pestañas en las hojas de cálculo de Excel usando Aspose.Cells para .NET: guía paso a paso llena de ejemplos útiles."
 "linktitle": "Controlar el ancho de la barra de pestañas en la hoja de cálculo usando Aspose.Cells"
 "second_title": "API de procesamiento de Excel Aspose.Cells .NET"
 "title": "Controlar el ancho de la barra de pestañas en la hoja de cálculo usando Aspose.Cells"

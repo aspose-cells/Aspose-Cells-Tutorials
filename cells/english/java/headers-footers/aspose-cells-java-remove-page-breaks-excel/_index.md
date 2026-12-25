@@ -1,5 +1,5 @@
 ---
-title: "How to Remove Page Breaks in Excel using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Remove Page Breaks in Excel using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently remove page breaks from Excel files with Aspose.Cells for Java. This guide covers horizontal and vertical break removal, setup, and real-world applications."
 date: "2025-04-09"
 weight: 1

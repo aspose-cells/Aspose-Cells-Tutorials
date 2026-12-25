@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du ställer in cellgränser villkorligt med Aspose.Cells för .NET. Förbättra din datapresentation genom att använda streckade gränser baserat på specifika kriterier."
-"title": "Ställ in villkorliga cellgränser i .NET med hjälp av Aspose.Cells &#58; En komplett guide"
+"title": "Ställ in villkorliga cellgränser i .NET med hjälp av Aspose.Cells: En komplett guide"
 "url": "/sv/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

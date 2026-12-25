@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie ładować i importować pliki CSV do skoroszytów programu Excel przy użyciu Aspose.Cells for Java. Opanuj techniki przetwarzania, formatowania i optymalizacji danych."
-"title": "Efektywne przetwarzanie plików CSV w Javie za pomocą Aspose.Cells&#58; Podręcznik programisty"
+"title": "Efektywne przetwarzanie plików CSV w Javie za pomocą Aspose.Cells: Podręcznik programisty"
 "url": "/pl/java/workbook-operations/mastering-csv-handling-java-aspose-cells/"
 "weight": 1
 ---

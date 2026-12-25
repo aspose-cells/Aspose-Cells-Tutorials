@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak programowo uzyskiwać dostęp i manipulować komórkami Excela za pomocą Aspose.Cells for Java. Idealne do automatyzacji raportów i bezproblemowej integracji danych."
-"title": "Dostęp do komórek Excela według indeksu w Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Dostęp do komórek Excela według indeksu w Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/cell-operations/aspose-cells-java-access-cells-by-index/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhat dinamikus Excel-jelentéseket az Aspose.Cells for .NET segítségével, intelligens jelölőkkel és hatékony diagramokkal."
-"title": "Sajátítsa el a dinamikus Excel-jelentéskészítést&#58; intelligens jelölőket és diagramokat az Aspose.Cells for .NET segítségével"
+"title": "Sajátítsa el a dinamikus Excel-jelentéskészítést: intelligens jelölőket és diagramokat az Aspose.Cells for .NET segítségével"
 "url": "/id/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

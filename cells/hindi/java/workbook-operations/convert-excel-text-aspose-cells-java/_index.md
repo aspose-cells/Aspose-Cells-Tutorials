@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जानें कि Aspose.Cells for Java का उपयोग करके एक्सेल शीट को टेक्स्ट में कैसे आसानी से बदला जाए। यह गाइड इंस्टॉलेशन, कॉन्फ़िगरेशन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel को टेक्स्ट में बदलें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel को टेक्स्ट में बदलें: एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

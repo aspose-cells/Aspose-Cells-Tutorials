@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak HTML dönüşümünde görüntü tercihlerinin nasıl ayarlanacağını öğrenin. Bu kılavuz, karmaşık Excel dosyalarını dönüştürürken yüksek kaliteli görseller sağlar."
-"title": "Aspose.Cells Java&#58; Excel Dosyalarının HTML Dönüşümü için Görüntü Tercihleri Nasıl Ayarlanır"
+"title": "Aspose.Cells Java: Excel Dosyalarının HTML Dönüşümü için Görüntü Tercihleri Nasıl Ayarlanır"
 "url": "/tr/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

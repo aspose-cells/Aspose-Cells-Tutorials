@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서를 프로그래밍 방식으로 생성, 조작 및 스타일 지정하는 방법을 알아보세요. 이 포괄적인 튜토리얼에서는 통합 문서 인스턴스화, 워크시트 액세스 및 셀 스타일 지정에 대해 다룹니다."
-"title": "Aspose.Cells for Java를 활용한 Excel 조작 마스터하기&#58; 통합 문서 작업 및 셀 스타일링 튜토리얼"
+"title": "Aspose.Cells for Java를 활용한 Excel 조작 마스터하기: 통합 문서 작업 및 셀 스타일링 튜토리얼"
 "url": "/ko/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/"
 "weight": 1
 ---

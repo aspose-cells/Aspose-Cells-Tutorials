@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 고급 조건부 서식을 구현하는 방법을 알아보세요. 이 가이드에서는 통합 문서 만들기, 규칙 적용, 데이터 표현 향상에 대해 다룹니다."
-"title": "Excel 조건부 서식을 위한 Aspose.Cells .NET 마스터하기&#58; 포괄적인 가이드"
+"title": "Excel 조건부 서식을 위한 Aspose.Cells .NET 마스터하기: 포괄적인 가이드"
 "url": "/ko/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

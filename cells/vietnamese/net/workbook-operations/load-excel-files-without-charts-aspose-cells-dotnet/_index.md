@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tải tệp Excel không có dữ liệu biểu đồ bằng Aspose.Cells cho .NET, nâng cao hiệu suất và tiết kiệm tài nguyên."
-"title": "Xử lý tệp Excel hiệu quả&#58; Tải tệp không có biểu đồ bằng Aspose.Cells .NET"
+"title": "Xử lý tệp Excel hiệu quả: Tải tệp không có biểu đồ bằng Aspose.Cells .NET"
 "url": "/vi/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

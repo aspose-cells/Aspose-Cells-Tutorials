@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuat objek data terenkapsulasi yang aman dan efisien di Java menggunakan Aspose.Cells untuk manipulasi file Excel tingkat lanjut."
-"title": "Menerapkan Objek Data Terenkapsulasi di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menerapkan Objek Data Terenkapsulasi di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/integration-interoperability/java-encapsulation-aspose-cells-guide/"
 "weight": 1
 ---

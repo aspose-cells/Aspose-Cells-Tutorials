@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak łatwo wyróżniać przecinające się zakresy w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje instalację, implementację kodu i praktyczne zastosowania."
-"title": "Podświetlanie przecinających się zakresów w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Podświetlanie przecinających się zakresów w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

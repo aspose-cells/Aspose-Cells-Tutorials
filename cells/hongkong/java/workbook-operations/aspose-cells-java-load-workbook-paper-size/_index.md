@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 透過載入檔案、存取工作表和檢查紙張尺寸設定來管理 Excel 工作簿。"
-"title": "掌握 Java 中的工作簿管理&#58;使用 Aspose.Cells 載入並檢查 Excel 紙張尺寸"
+"title": "掌握 Java 中的工作簿管理:使用 Aspose.Cells 載入並檢查 Excel 紙張尺寸"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

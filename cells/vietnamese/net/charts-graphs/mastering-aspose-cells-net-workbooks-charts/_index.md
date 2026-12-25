@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tạo sổ làm việc và thêm biểu đồ đường có thể tùy chỉnh với các ví dụ mã toàn diện."
-"title": "Làm chủ sổ làm việc và biểu đồ đường Aspose.Cells .NET&#58; trong C#"
+"title": "Làm chủ sổ làm việc và biểu đồ đường Aspose.Cells .NET: trong C#"
 "url": "/vi/net/charts-graphs/mastering-aspose-cells-net-workbooks-charts/"
 "weight": 1
 ---

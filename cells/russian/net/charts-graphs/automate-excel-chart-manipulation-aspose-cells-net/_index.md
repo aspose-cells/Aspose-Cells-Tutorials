@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Освойте автоматизацию работы с диаграммами Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, чтение, изменение и сохранение диаграмм в C#."
-"title": "Автоматизация работы с диаграммами Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Автоматизация работы с диаграммами Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/charts-graphs/automate-excel-chart-manipulation-aspose-cells-net/"
 "weight": 1
 ---

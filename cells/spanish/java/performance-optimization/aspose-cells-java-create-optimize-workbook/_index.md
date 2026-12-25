@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a crear y optimizar de manera eficiente libros de Excel utilizando Aspose.Cells para Java, mejorando el rendimiento y la gestión de recursos en sus aplicaciones."
-"title": "Optimice archivos de Excel de forma eficiente con Aspose.Cells para Java&#58; una guía completa"
+"title": "Optimice archivos de Excel de forma eficiente con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/performance-optimization/aspose-cells-java-create-optimize-workbook/"
 "weight": 1
 ---

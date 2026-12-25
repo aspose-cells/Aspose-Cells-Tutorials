@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 HTML 변환 시 이미지 기본 설정을 지정하는 방법을 알아보세요. 이 가이드는 복잡한 Excel 파일을 변환할 때 고품질의 시각적 효과를 보장합니다."
-"title": "Aspose.Cells Java&#58; Excel 파일의 HTML 변환을 위한 이미지 기본 설정 방법"
+"title": "Aspose.Cells Java: Excel 파일의 HTML 변환을 위한 이미지 기본 설정 방법"
 "url": "/ko/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "description": "Leer hoe u celopmerkingen, notities en beoordelingsfuncties in Excel-spreadsheets kunt toevoegen, bewerken en beheren met de Aspose.Cells Java-zelfstudies."
-"title": "Excel-opmerkingen en -annotaties&#58; tutorials voor Aspose.Cells Java"
+"title": "Excel-opmerkingen en -annotaties: tutorials voor Aspose.Cells Java"
 "url": "/nl/java/comments-annotations/"
 "weight": 14
 ---

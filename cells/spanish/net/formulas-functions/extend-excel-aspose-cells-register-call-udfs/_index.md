@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a optimizar los libros de Excel registrando y llamando UDF con Aspose.Cells para .NET. Domine las funciones personalizadas y aumente la eficiencia de su procesamiento de datos."
-"title": "Amplíe Excel con Aspose.Cells&#58; registre y llame a funciones definidas por el usuario (UDF) en .NET"
+"title": "Amplíe Excel con Aspose.Cells: registre y llame a funciones definidas por el usuario (UDF) en .NET"
 "url": "/es/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour Java. Ce guide couvre la création de classeurs, la gestion de projets VBA et l'ajout de références."
-"title": "Maîtriser Aspose.Cells Java &#58; créer et gérer efficacement des classeurs Excel"
+"title": "Maîtriser Aspose.Cells Java: créer et gérer efficacement des classeurs Excel"
 "url": "/fr/java/workbook-operations/master-aspose-cells-java-create-excel-workbooks/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "How to Change Excel Sheet IDs in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to change Excel sheet IDs using Aspose.Cells for .NET. This guide covers setup, code examples, and best practices for efficient worksheet management."
 date: "2025-04-06"
 weight: 1

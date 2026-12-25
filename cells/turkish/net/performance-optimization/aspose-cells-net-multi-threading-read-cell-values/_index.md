@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET'te çoklu iş parçacığı kullanarak hücre değerlerini aynı anda okuyarak performansı artırmayı öğrenin. Uygulamalarınızı etkili bir şekilde optimize edin."
-"title": ".NET için Aspose.Cells ile Çoklu İş Parçacığını Optimize Edin&#58; Verimli Hücre Değeri Okuma"
+"title": ".NET için Aspose.Cells ile Çoklu İş Parçacığını Optimize Edin: Verimli Hücre Değeri Okuma"
 "url": "/tr/net/performance-optimization/aspose-cells-net-multi-threading-read-cell-values/"
 "weight": 1
 ---

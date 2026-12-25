@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u programmatisch werkbladen aan een Excel-bestand kunt toevoegen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Werkbladen toevoegen in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Werkbladen toevoegen in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/"
 "weight": 1
 ---

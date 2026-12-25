@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
-"title": "Excel automatizálás&#58; Aspose.Cells .NET képletekhez"
+"title": "Excel automatizálás: Aspose.Cells .NET képletekhez"
 "url": "/hu/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

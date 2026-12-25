@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 檔案產生安全的 PDF。本指南涵蓋設定密碼、權限和最佳化效能。"
-"title": "使用 Aspose.Cells Java 從 Excel 產生安全 PDF&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 從 Excel 產生安全 PDF:綜合指南"
 "url": "/zh-hant/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

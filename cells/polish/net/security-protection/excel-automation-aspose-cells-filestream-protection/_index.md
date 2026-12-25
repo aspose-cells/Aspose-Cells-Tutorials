@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel za pomocą Aspose.Cells w .NET, tworząc strumienie plików i stosując ochronę arkusza kalkulacyjnego. Idealne dla programistów poszukujących wydajnych rozwiązań do zarządzania danymi."
-"title": "Automatyzacja programu Excel w środowisku .NET&#58; przy użyciu Aspose.Cells do tworzenia strumieni plików i ochrony arkuszy kalkulacyjnych"
+"title": "Automatyzacja programu Excel w środowisku .NET: przy użyciu Aspose.Cells do tworzenia strumieni plików i ochrony arkuszy kalkulacyjnych"
 "url": "/pl/net/security-protection/excel-automation-aspose-cells-filestream-protection/"
 "weight": 1
 ---

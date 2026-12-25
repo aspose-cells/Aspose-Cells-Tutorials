@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java'yı kullanarak Excel'de alt toplamları otomatik olarak nasıl uygulayacağınızı öğrenin ve veri analizi görevlerinizi kolaylıkla geliştirin."
-"title": "Aspose.Cells&#58;i Kullanarak Java'da Excel Alt Toplamlarını Otomatikleştirin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells:i Kullanarak Java'da Excel Alt Toplamlarını Otomatikleştirin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-analysis/aspose-cells-java-subtotals-data-automation/"
 "weight": 1
 ---

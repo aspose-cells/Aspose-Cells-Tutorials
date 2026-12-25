@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 C# 和 Aspose.Cells 有效地對 Excel 檔案中的行/列進行分組和管理。今天就增強您的數據分析技能。"
-"title": "使用 C#&#58; 對 Excel 檔案中的行和列進行分組Aspose.Cells 綜合指南"
+"title": "使用 C#: 對 Excel 檔案中的行和列進行分組Aspose.Cells 綜合指南"
 "url": "/zh-hant/net/range-management/excel-file-management-group-rows-columns-csharp-aspose-cells/"
 "weight": 1
 ---

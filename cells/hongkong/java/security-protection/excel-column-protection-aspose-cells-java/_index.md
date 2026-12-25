@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 管理 Excel 列保護。解鎖和鎖定列，保護工作表，確保資料安全。"
-"title": "使用 Aspose.Cells for Java 掌握 Excel 列保護&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 掌握 Excel 列保護:綜合指南"
 "url": "/zh-hant/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

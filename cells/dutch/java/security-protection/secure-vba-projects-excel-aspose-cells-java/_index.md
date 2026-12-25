@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u VBA-projecten in Excel kunt laden, openen en beveiligen met Aspose.Cells voor Java. Deze handleiding behandelt alles van de installatie tot het beveiligen van uw werkmappen."
-"title": "Beveiligde Excel VBA-projecten met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Beveiligde Excel VBA-projecten met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/secure-vba-projects-excel-aspose-cells-java/"
 "weight": 1
 ---

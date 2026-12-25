@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地識別和管理命名範圍內的儲存格，從而增強您的 Excel 自動化任務。"
-"title": "如何使用 Aspose.Cells for .NET 識別命名範圍內的單元格&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for .NET 識別命名範圍內的單元格:綜合指南"
 "url": "/zh-hant/net/range-management/identify-cells-named-range-aspose-cells-net/"
 "weight": 1
 ---

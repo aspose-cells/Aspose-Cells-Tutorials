@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 HTML 파일을 Excel 통합 문서에 로드하는 방법을 알아보고, 변환 과정에서 데이터 정밀도와 정확도를 확보하세요."
-"title": "Aspose.Cells for .NET을 사용하여 HTML을 Excel에 로드하는 방법&#58; 정밀 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 HTML을 Excel에 로드하는 방법: 정밀 가이드"
 "url": "/ko/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/"
 "weight": 1
 ---

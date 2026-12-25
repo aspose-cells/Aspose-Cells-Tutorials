@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a crear, guardar y cargar libros de Excel con Aspose.Cells para Java directamente desde la memoria. Optimice sus flujos de trabajo con tamaños de papel personalizados y conversiones a PDF."
-"title": "Dominando Aspose.Cells&#58; Gestión eficiente de libros de trabajo en memoria en Java"
+"title": "Dominando Aspose.Cells: Gestión eficiente de libros de trabajo en memoria en Java"
 "url": "/es/java/workbook-operations/aspose-cells-java-workbook-memory-management/"
 "weight": 1
 ---

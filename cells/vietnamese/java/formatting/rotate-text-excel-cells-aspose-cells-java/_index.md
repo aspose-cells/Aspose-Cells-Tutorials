@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách xoay văn bản trong các ô Excel bằng Aspose.Cells for Java. Cải thiện bảng tính của bạn với khả năng đọc và thiết kế được cải thiện."
-"title": "Xoay văn bản trong ô Excel bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Xoay văn bản trong ô Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

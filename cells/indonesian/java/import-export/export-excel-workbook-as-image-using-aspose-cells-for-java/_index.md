@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengonversi buku kerja Excel menjadi gambar menggunakan Aspose.Cells untuk Java. Panduan ini mencakup instalasi, konfigurasi, dan kustomisasi gambar dengan contoh-contoh praktis."
-"title": "Mengekspor Buku Kerja Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Mengekspor Buku Kerja Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

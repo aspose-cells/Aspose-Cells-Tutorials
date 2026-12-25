@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak nastavit předvolby obrázků při převodu HTML pomocí Aspose.Cells pro Javu. Tato příručka zajišťuje vysoce kvalitní vizuální efekty při převodu složitých souborů Excel."
-"title": "Aspose.Cells Java&#58; Jak nastavit předvolby obrázků pro převod HTML souborů Excelu"
+"title": "Aspose.Cells Java: Jak nastavit předvolby obrázků pro převod HTML souborů Excelu"
 "url": "/cs/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

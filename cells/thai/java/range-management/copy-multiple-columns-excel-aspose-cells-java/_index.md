@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีการคัดลอกหลายคอลัมน์ภายในเวิร์กชีต Excel โดยอัตโนมัติโดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และการแก้ไขปัญหา"
-"title": "วิธีการคัดลอกหลายคอลัมน์ใน Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการคัดลอกหลายคอลัมน์ใน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

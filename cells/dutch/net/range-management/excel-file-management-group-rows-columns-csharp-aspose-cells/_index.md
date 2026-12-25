@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je rijen/kolommen in Excel-bestanden efficiënt kunt groeperen en beheren met C# en Aspose.Cells. Verbeter vandaag nog je vaardigheden in data-analyse."
-"title": "Rijen en kolommen groeperen in Excel-bestanden met C#&#58; een uitgebreide handleiding met Aspose.Cells"
+"title": "Rijen en kolommen groeperen in Excel-bestanden met C#: een uitgebreide handleiding met Aspose.Cells"
 "url": "/nl/net/range-management/excel-file-management-group-rows-columns-csharp-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à utiliser Aspose.Cells pour Java afin de maintenir la précision des grands nombres dans les fichiers Excel. Ce guide couvre l'installation, les configurations et les applications pratiques."
-"title": "Préserver la précision des grands nombres avec Aspose.Cells en Java &#58; un guide complet"
+"title": "Préserver la précision des grands nombres avec Aspose.Cells en Java: un guide complet"
 "url": "/fr/java/formulas-functions/aspose-cells-java-large-numbers-precision/"
 "weight": 1
 ---

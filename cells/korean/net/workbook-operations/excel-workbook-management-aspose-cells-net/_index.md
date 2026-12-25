@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 만들고, 관리하고, 조작하는 방법을 알아보세요. 이 가이드에서는 디렉터리 관리, 통합 문서 작업 및 스타일링 기법을 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 통합 문서 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 통합 문서 관리 마스터하기: 종합 가이드"
 "url": "/ko/net/workbook-operations/excel-workbook-management-aspose-cells-net/"
 "weight": 1
 ---

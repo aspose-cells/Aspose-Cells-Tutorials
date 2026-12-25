@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a configurar fuentes personalizadas en cuadros de texto de Excel con Aspose.Cells para .NET. Domine el estilo de fuente y mejore el aspecto visual de sus informes de Excel."
-"title": "Uso de fuentes personalizadas en cuadros de texto de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Uso de fuentes personalizadas en cuadros de texto de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

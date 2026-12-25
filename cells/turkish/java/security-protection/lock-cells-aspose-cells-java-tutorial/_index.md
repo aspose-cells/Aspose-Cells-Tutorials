@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java ile Excel çalışma kitaplarındaki hücreleri nasıl kilitleyeceğinizi öğrenin. Adım adım talimatlar ve en iyi uygulamalarla verilerinizi güvence altına alın."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Hücreleri Kilitleme&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Hücreleri Kilitleme: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

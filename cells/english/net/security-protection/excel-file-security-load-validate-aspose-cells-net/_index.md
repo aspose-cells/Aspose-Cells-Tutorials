@@ -1,5 +1,5 @@
 ---
-title: "Excel File Security&#58; Load and Validate Passwords with Aspose.Cells for .NET"
+title: "Excel File Security: Load and Validate Passwords with Aspose.Cells for .NET"
 description: "Master Excel file security by learning how to load encrypted workbooks and validate passwords using Aspose.Cells in .NET. Enhance data protection effortlessly."
 date: "2025-04-05"
 weight: 1

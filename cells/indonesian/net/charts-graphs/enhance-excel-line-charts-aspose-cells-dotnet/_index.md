@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan dan menyesuaikan diagram garis Excel menggunakan Aspose.Cells for .NET. Panduan ini mencakup penambahan seri, penyesuaian elemen, dan aplikasi praktis."
-"title": "Meningkatkan Grafik Garis Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Meningkatkan Grafik Garis Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/enhance-excel-line-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

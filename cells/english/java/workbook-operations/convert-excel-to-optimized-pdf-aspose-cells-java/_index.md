@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide"
+title: "Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide"
 description: "Learn how to convert Excel files to optimized PDFs with Aspose.Cells for Java. This guide covers loading workbooks, setting optimization options, and saving as PDF."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a acceder y manipular celdas de Excel mediante programación con Aspose.Cells para Java. Ideal para automatizar informes e integrar datos sin problemas."
-"title": "Acceder a celdas de Excel por índice en Aspose.Cells para Java&#58; una guía completa"
+"title": "Acceder a celdas de Excel por índice en Aspose.Cells para Java: una guía completa"
 "url": "/es/java/cell-operations/aspose-cells-java-access-cells-by-index/"
 "weight": 1
 ---

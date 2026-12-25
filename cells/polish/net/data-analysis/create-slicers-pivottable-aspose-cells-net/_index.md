@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się tworzyć interaktywne fragmentatory w tabelach przestawnych za pomocą Aspose.Cells for .NET, co usprawni analizę danych i podejmowanie decyzji."
-"title": "Tworzenie fragmentatorów w tabelach przestawnych przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie fragmentatorów w tabelach przestawnych przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/create-slicers-pivottable-aspose-cells-net/"
 "weight": 1
 ---

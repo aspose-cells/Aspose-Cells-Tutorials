@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách hợp nhất và định dạng phạm vi hiệu quả trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Liên kết các phạm vi trong Excel với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Liên kết các phạm vi trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

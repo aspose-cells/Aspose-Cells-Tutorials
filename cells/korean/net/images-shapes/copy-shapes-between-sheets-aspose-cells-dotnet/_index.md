@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 워크시트 간에 도형을 효율적으로 복사하는 방법을 알아보세요. 데이터 시각화 작업을 간소화하고 반복적인 프로세스를 자동화하세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 시트 간에 도형 복사하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 시트 간에 도형 복사하기: 완벽한 가이드"
 "url": "/ko/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

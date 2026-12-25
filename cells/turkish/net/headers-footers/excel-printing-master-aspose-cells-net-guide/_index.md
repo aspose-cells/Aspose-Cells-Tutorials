@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak bir Excel çalışma kitabından belirli sayfaların nasıl yazdırılacağını öğrenin. Bu kılavuz teknikleri, yapılandırma ayarlarını ve sorun giderme ipuçlarını kapsar."
-"title": ".NET için Aspose.Cells ile Excel Yazdırmada Ustalaşın&#58; Belirli Çalışma Kitabı ve Çalışma Sayfası Sayfalarını Yazdırmaya Yönelik Bir Kılavuz"
+"title": ".NET için Aspose.Cells ile Excel Yazdırmada Ustalaşın: Belirli Çalışma Kitabı ve Çalışma Sayfası Sayfalarını Yazdırmaya Yönelik Bir Kılavuz"
 "url": "/tr/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

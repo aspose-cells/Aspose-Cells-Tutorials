@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan buku kerja Excel dengan mendaftarkan dan memanggil UDF menggunakan Aspose.Cells untuk .NET. Kuasai fungsi khusus dan tingkatkan efisiensi pemrosesan data Anda."
-"title": "Memperluas Excel dengan Aspose.Cells&#58; Register dan Panggil Fungsi yang Ditentukan Pengguna (UDF) di .NET"
+"title": "Memperluas Excel dengan Aspose.Cells: Register dan Panggil Fungsi yang Ditentukan Pengguna (UDF) di .NET"
 "url": "/id/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tối ưu hóa bảng trục trong tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập môi trường của bạn đến sửa đổi và làm mới các trường dữ liệu."
-"title": "Tối ưu hóa Pivot Tables trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa Pivot Tables trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/optimize-pivot-tables-java-aspose-cells/"
 "weight": 1
 ---

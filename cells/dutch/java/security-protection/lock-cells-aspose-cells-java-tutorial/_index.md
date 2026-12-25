@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u cellen in Excel-werkmappen kunt vergrendelen met Aspose.Cells voor Java. Beveilig uw gegevens met stapsgewijze instructies en aanbevolen procedures."
-"title": "Cellen vergrendelen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Cellen vergrendelen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

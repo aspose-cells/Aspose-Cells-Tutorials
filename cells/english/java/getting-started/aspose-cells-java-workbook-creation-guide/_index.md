@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently"
+title: "Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently"
 description: "Learn how to automate Excel workbook creation and formatting in Java with Aspose.Cells. This guide covers setup, workbook manipulation, and cell formatting techniques."
 date: "2025-04-08"
 weight: 1

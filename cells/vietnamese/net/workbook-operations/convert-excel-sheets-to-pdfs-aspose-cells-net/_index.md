@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động chuyển đổi các trang tính Excel thành các tệp PDF riêng lẻ bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tất cả các bước từ thiết lập đến thực hiện."
-"title": "Chuyển đổi bảng tính Excel sang PDF bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi bảng tính Excel sang PDF bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/"
 "weight": 1
 ---

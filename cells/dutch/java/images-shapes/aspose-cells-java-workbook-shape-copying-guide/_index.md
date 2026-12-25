@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Beheers het bewerken van werkmappen en het kopiëren van vormen tussen werkbladen met Aspose.Cells voor Java. Leer hoe u Excel-taken efficiënt kunt automatiseren."
-"title": "Aspose.Cells Java&#58; uitgebreide handleiding voor het kopiëren van werkboeken en vormen"
+"title": "Aspose.Cells Java: uitgebreide handleiding voor het kopiëren van werkboeken en vormen"
 "url": "/nl/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/"
 "weight": 1
 ---

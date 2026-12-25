@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java を使用して Excel ファイル管理を自動化する方法を学びます。ドキュメントのプロパティを管理し、言語を設定し、さまざまな形式でファイルを保存します。"
-"title": "Aspose.Cells Java を使用した Excel 自動化&#58; ワークブックのプロパティを管理し、ファイルを効率的に保存する"
+"title": "Aspose.Cells Java を使用した Excel 自動化: ワークブックのプロパティを管理し、ファイルを効率的に保存する"
 "url": "/ja/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện báo cáo Excel của bạn bằng cách tự động định dạng PivotTables bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Tự động định dạng PivotTable trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tự động định dạng PivotTable trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

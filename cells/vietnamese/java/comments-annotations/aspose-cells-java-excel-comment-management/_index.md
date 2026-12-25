@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Học cách quản lý và xóa chú thích Excel bằng Aspose.Cells for Java. Tự động xử lý dữ liệu với hướng dẫn từng bước của chúng tôi về quản lý chú thích."
-"title": "Làm chủ Aspose.Cells Java&#58; Quản lý chú thích Excel hiệu quả"
+"title": "Làm chủ Aspose.Cells Java: Quản lý chú thích Excel hiệu quả"
 "url": "/vi/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

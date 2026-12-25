@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come popolare in modo efficiente i fogli Excel con dati nidificati utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione di cartelle di lavoro, l'implementazione di indicatori intelligenti e l'elaborazione di set di dati complessi."
-"title": "Popola Excel con dati annidati utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Popola Excel con dati annidati utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/"
 "weight": 1
 ---

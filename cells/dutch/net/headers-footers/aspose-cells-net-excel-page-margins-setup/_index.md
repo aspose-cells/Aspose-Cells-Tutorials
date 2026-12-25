@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u paginamarges instelt, inhoud centreert en kop- en voetteksten in Excel aanpast met Aspose.Cells voor .NET. Perfect voor het maken van professionele rapporten."
-"title": "Paginamarges instellen in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Paginamarges instellen in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel dosyalarına yorum ekleme ve biçimlendirme konusunda ustalaşın. Elektronik tablolarınızı programatik olarak geliştirmek için kapsamlı kılavuzumuzu izleyin."
-"title": "Aspose.Cells for .NET Kullanarak Excel Yorumları Nasıl Uygulanır ve Biçimlendirilir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Excel Yorumları Nasıl Uygulanır ve Biçimlendirilir: Adım Adım Kılavuz"
 "url": "/tr/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Create Pie Chart in .NET with Aspose.Cells&#58; A Complete Guide"
+title: "Create Pie Chart in .NET with Aspose.Cells: A Complete Guide"
 description: "A code tutorial for Aspose.Cells Net"
 date: "2025-04-05"
 weight: 1

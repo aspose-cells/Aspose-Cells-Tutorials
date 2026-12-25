@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Beheer Excel-werkmappen in Java onder de knie met deze uitgebreide handleiding voor het gebruik van Aspose.Cells voor het efficiënt maken, opmaken en automatiseren van Excel-taken."
-"title": "Excel-werkmapbeheer in Java&#58; een complete handleiding met Aspose.Cells"
+"title": "Excel-werkmapbeheer in Java: een complete handleiding met Aspose.Cells"
 "url": "/nl/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно сортировать данные Excel по цвету столбца с помощью Aspose.Cells для Java. Это руководство охватывает предварительные условия, шаги реализации и практические приложения."
-"title": "Как сортировать данные Excel по цвету столбца с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Как сортировать данные Excel по цвету столбца с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

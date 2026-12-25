@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 管理 XLSB 檔案中的外部連線。本指南涵蓋如何有效地讀取、修改和保存資料庫連線。"
-"title": "使用 Aspose.Cells .NET 管理 XLSB 檔案中的外部連線&#58;綜合指南"
+"title": "使用 Aspose.Cells .NET 管理 XLSB 檔案中的外部連線:綜合指南"
 "url": "/zh-hant/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

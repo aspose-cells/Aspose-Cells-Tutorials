@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells를 사용하여 Java에서 Excel 통합 문서를 조작하는 방법을 알아보세요. 이 가이드에서는 통합 문서 초기화, 워크시트 및 이미지 추가, 그림 위치 설정, 효율적인 파일 저장 방법을 다룹니다."
-"title": "Aspose.Cells Java 가이드&#58; Excel 통합 문서 조작 마스터하기"
+"title": "Aspose.Cells Java 가이드: Excel 통합 문서 조작 마스터하기"
 "url": "/ko/java/workbook-operations/aspose-cells-java-excel-manipulation-guide/"
 "weight": 1
 ---

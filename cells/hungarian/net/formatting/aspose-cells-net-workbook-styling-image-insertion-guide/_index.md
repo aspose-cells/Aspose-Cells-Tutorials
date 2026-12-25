@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-munkafüzetek formázását és a képek beszúrását az Aspose.Cells for .NET segítségével. Könnyedén javíthatja adatprezentációit."
-"title": "Az Excel automatizálása az Aspose.Cells segítségével&#58; munkafüzetek formázása és képek beszúrása .NET-ben"
+"title": "Az Excel automatizálása az Aspose.Cells segítségével: munkafüzetek formázása és képek beszúrása .NET-ben"
 "url": "/hu/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

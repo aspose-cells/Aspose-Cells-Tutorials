@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak programowo tworzyć, manipulować i stylizować skoroszyty programu Excel przy użyciu Aspose.Cells for Java. Ten kompleksowy samouczek obejmuje tworzenie instancji skoroszytu, dostęp do arkusza kalkulacyjnego i stylizowanie komórek."
-"title": "Opanuj manipulację programem Excel za pomocą Aspose.Cells for Java&#58; Samouczek dotyczący operacji na skoroszycie i stylizacji komórek"
+"title": "Opanuj manipulację programem Excel za pomocą Aspose.Cells for Java: Samouczek dotyczący operacji na skoroszycie i stylizacji komórek"
 "url": "/pl/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/"
 "weight": 1
 ---

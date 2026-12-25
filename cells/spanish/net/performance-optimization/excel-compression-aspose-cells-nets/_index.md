@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a reducir el tamaño de los archivos de Excel con Aspose.Cells .NET. Esta guía abarca la configuración, los niveles de compresión y el análisis de rendimiento para optimizar la gestión de datos."
-"title": "Reducción del tamaño de archivos de Excel&#58; Optimice su libro de trabajo con niveles de compresión de Aspose.Cells .NET"
+"title": "Reducción del tamaño de archivos de Excel: Optimice su libro de trabajo con niveles de compresión de Aspose.Cells .NET"
 "url": "/es/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

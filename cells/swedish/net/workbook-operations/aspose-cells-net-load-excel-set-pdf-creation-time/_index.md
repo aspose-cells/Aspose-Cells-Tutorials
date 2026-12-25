@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du laddar Excel-filer och ställer in anpassade skapandetider för PDF-filer med Aspose.Cells i .NET. Förbättra dina dokumenthanteringsarbetsflöden effektivt."
-"title": "Bemästra Aspose.Cells&#56; Läs in Excel-filer och ange PDF-skapningstid i .NET"
+"title": "Bemästra Aspose.Cells: Läs in Excel-filer och ange PDF-skapningstid i .NET"
 "url": "/sv/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

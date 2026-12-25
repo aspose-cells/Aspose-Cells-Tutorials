@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare le attività di Excel in Java utilizzando Aspose.Cells. Questa guida illustra la creazione di cartelle di lavoro, la formattazione delle celle e il salvataggio efficiente dei documenti."
-"title": "Padroneggia i fogli Excel dinamici in Java con Aspose.Cells&#58; una guida completa"
+"title": "Padroneggia i fogli Excel dinamici in Java con Aspose.Cells: una guida completa"
 "url": "/it/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

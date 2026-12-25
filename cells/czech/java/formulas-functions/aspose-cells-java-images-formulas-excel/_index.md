@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu k přidávání obrázků a vzorců do sešitů aplikace Excel a jak si tak vylepšit dovednosti v oblasti úpravy tabulek."
-"title": "Zvládnutí Aspose.Cells v Javě&#58; Přidávání obrázků a vzorců do sešitů aplikace Excel"
+"title": "Zvládnutí Aspose.Cells v Javě: Přidávání obrázků a vzorců do sešitů aplikace Excel"
 "url": "/cs/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

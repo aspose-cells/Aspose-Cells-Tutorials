@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells 在 Java 應用程式中無縫開啟和操作 Excel 檔案。本綜合指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Cells for Java 開啟 Excel 檔案&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 開啟 Excel 檔案:完整指南"
 "url": "/zh-hant/java/getting-started/open-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

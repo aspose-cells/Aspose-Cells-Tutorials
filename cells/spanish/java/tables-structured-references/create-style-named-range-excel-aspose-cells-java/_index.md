@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a crear y aplicar estilos a rangos con nombre en Excel con Aspose.Cells para Java. Mejore su gestión de datos con esta guía paso a paso."
-"title": "Crear y aplicar estilo a rangos con nombre en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Crear y aplicar estilo a rangos con nombre en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

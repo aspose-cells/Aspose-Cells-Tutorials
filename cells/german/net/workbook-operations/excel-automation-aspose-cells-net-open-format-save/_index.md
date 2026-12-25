@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben mit Aspose.Cells für .NET automatisieren. Optimieren Sie Ihren Workflow, indem Sie Excel-Dateien mühelos öffnen, formatieren und speichern."
-"title": "Excel-Automatisierung mit Aspose.Cells für .NET&#58; Excel-Dateien effizient öffnen, formatieren, speichern und verwalten"
+"title": "Excel-Automatisierung mit Aspose.Cells für .NET: Excel-Dateien effizient öffnen, formatieren, speichern und verwalten"
 "url": "/de/net/workbook-operations/excel-automation-aspose-cells-net-open-format-save/"
 "weight": 1
 ---

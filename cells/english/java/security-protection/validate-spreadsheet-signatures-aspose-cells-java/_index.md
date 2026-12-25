@@ -1,5 +1,5 @@
 ---
-title: "How to Validate Excel Digital Signatures Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Validate Excel Digital Signatures Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to validate digital signatures in Excel files using Aspose.Cells for Java, ensuring data integrity and security with our step-by-step guide."
 date: "2025-04-09"
 weight: 1

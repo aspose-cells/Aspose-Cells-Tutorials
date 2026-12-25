@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "使用 Aspose.Cells for Java 掌握 Excel 自动化，加载工作簿并检索查询表结果。提高数据处理、报表和集成的效率。"
-"title": "Excel Automation&#58; 使用 Aspose.Cells Java 加载工作簿和查询表，实现高效数据管理"
+"title": "Excel Automation: 使用 Aspose.Cells Java 加载工作簿和查询表，实现高效数据管理"
 "url": "/zh/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/"
 "weight": 1
 ---

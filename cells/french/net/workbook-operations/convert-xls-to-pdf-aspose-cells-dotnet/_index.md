@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir facilement des fichiers Excel en PDF avec Aspose.Cells pour .NET. Ce guide couvre la configuration, la mise en œuvre et les bonnes pratiques pour une conversion fluide des documents."
-"title": "Convertir un fichier XLS en PDF avec Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Convertir un fichier XLS en PDF avec Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/workbook-operations/convert-xls-to-pdf-aspose-cells-dotnet/"
 "weight": 1
 ---

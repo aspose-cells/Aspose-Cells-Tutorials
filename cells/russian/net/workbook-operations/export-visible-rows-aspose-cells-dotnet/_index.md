@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно экспортировать видимые строки из книги Excel с помощью Aspose.Cells для .NET. Оптимизируйте обработку данных в C# с помощью этого всеобъемлющего руководства."
-"title": "Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/"
 "weight": 1
 ---

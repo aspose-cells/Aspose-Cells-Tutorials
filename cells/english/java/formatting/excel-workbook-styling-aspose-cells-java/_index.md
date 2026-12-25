@@ -1,5 +1,5 @@
 ---
-title: "Master Workbook Styling in Excel with Aspose.Cells Java&#58; A Comprehensive Guide for Developers"
+title: "Master Workbook Styling in Excel with Aspose.Cells Java: A Comprehensive Guide for Developers"
 description: "Learn how to streamline your Excel workbook styling and data manipulation using Aspose.Cells Java. This guide covers initialization, styling techniques, and efficient data handling."
 date: "2025-04-08"
 weight: 1

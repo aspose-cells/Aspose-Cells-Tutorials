@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u aangepaste getalnotaties in .NET implementeert met Aspose.Cells voor een nauwkeurige presentatie van Excel-gegevens. Deze handleiding behandelt het instellen en opmaken van datums, percentages en valuta's."
-"title": "Aangepaste getalnotaties gebruiken in .NET met Aspose.Cells&#58; een stapsgewijze handleiding"
+"title": "Aangepaste getalnotaties gebruiken in .NET met Aspose.Cells: een stapsgewijze handleiding"
 "url": "/nl/net/formatting/custom-number-formats-net-aspose-cells-guide/"
 "weight": 1
 ---

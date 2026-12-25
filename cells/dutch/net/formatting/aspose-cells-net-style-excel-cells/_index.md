@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u moeiteloos Excel-cellen kunt stylen met Aspose.Cells voor .NET. Deze handleiding behandelt het maken en toepassen van stijlen in C#, perfect voor het automatiseren van uw Excel-rapporten."
-"title": "Stijl Excel-cellen eenvoudig met Aspose.Cells .NET&#58; een complete gids voor C#-ontwikkelaars"
+"title": "Stijl Excel-cellen eenvoudig met Aspose.Cells .NET: een complete gids voor C#-ontwikkelaars"
 "url": "/nl/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

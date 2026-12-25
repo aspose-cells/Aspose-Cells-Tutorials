@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u gedeelde formules in Excel-werkmappen efficiënt kunt beheren met Aspose.Cells voor Java, inclusief het weergeven van versie-informatie en het instellen van rijlimieten."
-"title": "Master Aspose.Cells voor Java&#58; gedeelde formules en versie-info beheren"
+"title": "Master Aspose.Cells voor Java: gedeelde formules en versie-info beheren"
 "url": "/nl/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

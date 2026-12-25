@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a actualizar la fuente de datos de sus gráficos de Excel con Aspose.Cells para .NET con esta guía detallada. Ideal para automatizar conjuntos de datos dinámicos."
-"title": "Cambiar la fuente de datos de un gráfico de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Cambiar la fuente de datos de un gráfico de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/charts-graphs/update-excel-chart-data-source-aspose-cells-net/"
 "weight": 1
 ---

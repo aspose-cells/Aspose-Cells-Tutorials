@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chỉnh sửa siêu liên kết hiệu quả trong sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Chỉnh sửa siêu liên kết sổ làm việc bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chỉnh sửa siêu liên kết sổ làm việc bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/edit-hyperlinks-excel-aspose-csharp-guide/"
 "weight": 1
 ---

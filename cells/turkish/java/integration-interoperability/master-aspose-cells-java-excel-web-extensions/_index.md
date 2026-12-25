@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel web uzantılarını kolayca yönetmek için Java için Aspose.Cells'i nasıl kullanacağınızı öğrenin. Veri yönetimi ve otomasyon becerilerinizi geliştirmek için bu kılavuzu izleyin."
-"title": "Master Aspose.Cells Java&#58; Excel Web Uzantılarını Verimli Şekilde Yönetin"
+"title": "Master Aspose.Cells Java: Excel Web Uzantılarını Verimli Şekilde Yönetin"
 "url": "/tr/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

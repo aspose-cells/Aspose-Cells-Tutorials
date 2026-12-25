@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation&#58; Load Workbooks and Query Tables Using Aspose.Cells Java for Efficient Data Management"
+title: "Excel Automation: Load Workbooks and Query Tables Using Aspose.Cells Java for Efficient Data Management"
 description: "Master Excel automation with Aspose.Cells for Java by loading workbooks and retrieving query table results. Boost productivity in data processing, reporting, and integration."
 date: "2025-04-08"
 weight: 1

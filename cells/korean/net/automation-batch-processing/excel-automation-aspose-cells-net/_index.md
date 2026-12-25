@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 작업을 자동화하는 방법을 알아보세요. 이 가이드에서는 통합 문서 생성, 데이터 입력, 외부 링크 설정의 효율성을 다룹니다."
-"title": "Aspose.Cells .NET을 사용한 Excel 자동화&#58; 통합 문서 생성 및 외부 링크 설정"
+"title": "Aspose.Cells .NET을 사용한 Excel 자동화: 통합 문서 생성 및 외부 링크 설정"
 "url": "/ko/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

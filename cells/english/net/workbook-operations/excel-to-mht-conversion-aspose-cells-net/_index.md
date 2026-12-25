@@ -1,5 +1,5 @@
 ---
-title: "How to Convert Excel Files to MHTML Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to convert XLSX files to MHT format using Aspose.Cells for .NET. Follow this step-by-step guide to ensure seamless data conversion."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come utilizzare Aspose.Cells Java per aggiungere mappe XML alle cartelle di lavoro di Excel e salvarle come file XLSX. Questa guida completa illustra configurazione, implementazione e best practice."
-"title": "Aspose.Cells Java&#58; come aggiungere mappe XML e salvarle in formato XLSX (Guida 2023)"
+"title": "Aspose.Cells Java: come aggiungere mappe XML e salvarle in formato XLSX (Guida 2023)"
 "url": "/it/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

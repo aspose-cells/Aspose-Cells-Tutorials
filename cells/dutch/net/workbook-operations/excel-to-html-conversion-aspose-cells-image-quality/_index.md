@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Een codetutorial voor Aspose.Cells Net"
-"title": "Excel naar HTML-conversie&#58; optimaliseer de beeldkwaliteit met Aspose.Cells"
+"title": "Excel naar HTML-conversie: optimaliseer de beeldkwaliteit met Aspose.Cells"
 "url": "/nl/net/workbook-operations/excel-to-html-conversion-aspose-cells-image-quality/"
 "weight": 1
 ---

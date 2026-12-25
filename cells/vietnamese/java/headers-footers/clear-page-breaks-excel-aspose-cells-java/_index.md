@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách xóa ngắt trang theo chiều ngang và chiều dọc trong Excel bằng Aspose.Cells for Java. Đơn giản hóa việc chuẩn bị tài liệu của bạn với hướng dẫn chi tiết này."
-"title": "Xóa ngắt trang trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xóa ngắt trang trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

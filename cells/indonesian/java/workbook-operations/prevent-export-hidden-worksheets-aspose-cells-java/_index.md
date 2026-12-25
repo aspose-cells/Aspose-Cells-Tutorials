@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengonfigurasi Aspose.Cells untuk Java untuk melewati lembar kerja tersembunyi selama ekspor, memastikan keluaran data yang bersih dan ringkas."
-"title": "Cara Mencegah Pengeksporan Lembar Kerja Tersembunyi di Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Mencegah Pengeksporan Lembar Kerja Tersembunyi di Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как автоматизировать и улучшить обработку файлов Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается эффективная загрузка, изменение и сохранение рабочих книг."
-"title": "Мастерство работы с Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Мастерство работы с Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/getting-started/excel-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

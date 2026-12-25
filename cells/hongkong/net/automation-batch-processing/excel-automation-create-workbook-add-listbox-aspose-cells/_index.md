@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 建立工作簿、新增列錶框和儲存檔案來自動化 Excel。非常適合簡化您的資料處理任務。"
-"title": "Excel 自動化&#58;使用 Aspose.Cells for .NET 建立工作簿並新增列錶框"
+"title": "Excel 自動化:使用 Aspose.Cells for .NET 建立工作簿並新增列錶框"
 "url": "/zh-hant/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

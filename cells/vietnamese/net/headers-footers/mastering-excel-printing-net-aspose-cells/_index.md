@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách quản lý và in sổ làm việc Excel hiệu quả bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tải, hiển thị và in các bảng tính với các thiết lập tùy chỉnh."
-"title": "Làm chủ việc in Excel trong .NET với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc in Excel trong .NET với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

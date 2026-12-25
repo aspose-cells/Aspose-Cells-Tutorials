@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 讀取、修改和儲存 Excel 查詢表。簡化您的資料管理工作流程。"
-"title": "使用 Aspose.Cells .NET&#58; 掌握 Excel 查詢表綜合指南"
+"title": "使用 Aspose.Cells .NET: 掌握 Excel 查詢表綜合指南"
 "url": "/zh-hant/net/tables-structured-references/excel-query-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

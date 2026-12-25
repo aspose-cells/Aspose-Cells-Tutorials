@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a utilizar Aspose.Cells para Java para agregar imágenes y fórmulas a los libros de Excel, mejorando sus habilidades de personalización de hojas de cálculo."
-"title": "Dominando Aspose.Cells Java&#58; Agregar imágenes y fórmulas en libros de Excel"
+"title": "Dominando Aspose.Cells Java: Agregar imágenes y fórmulas en libros de Excel"
 "url": "/es/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

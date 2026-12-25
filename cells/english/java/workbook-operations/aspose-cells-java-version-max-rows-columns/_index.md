@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells for Java&#58; Check Version & Excel Limits (XLS/XLSX)"
+title: "Aspose.Cells for Java: Check Version & Excel Limits (XLS/XLSX)"
 description: "Learn how to check Aspose.Cells for Java version and determine maximum rows/columns in XLS/XLSX formats. Master workbook operations with Maven/Gradle setup."
 date: "2025-04-09"
 weight: 1

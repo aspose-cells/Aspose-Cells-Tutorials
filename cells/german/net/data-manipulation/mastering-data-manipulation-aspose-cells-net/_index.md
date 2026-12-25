@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie die Datenmanipulation in .NET mit Aspose.Cells effizient verwalten. Optimieren Sie Ihre Excel-Arbeitsmappenexporte unter Beibehaltung der Formatierung."
-"title": "Stammdatenmanipulation in .NET mit Aspose.Cells&#58; Exportieren und Formatieren von Excel-Arbeitsmappen"
+"title": "Stammdatenmanipulation in .NET mit Aspose.Cells: Exportieren und Formatieren von Excel-Arbeitsmappen"
 "url": "/de/net/data-manipulation/mastering-data-manipulation-aspose-cells-net/"
 "weight": 1
 ---

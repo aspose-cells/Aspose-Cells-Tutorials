@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 XLSB 檔案轉換為啟用巨集的 XLSM 工作簿。遵循本綜合指南，其中包含程式碼範例和最佳實踐。"
-"title": "使用 Aspose.Cells for Java 將 XLSB 轉換為 XLSM&#58;逐步指南"
+"title": "使用 Aspose.Cells for Java 將 XLSB 轉換為 XLSM:逐步指南"
 "url": "/zh-hant/java/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-java/"
 "weight": 1
 ---

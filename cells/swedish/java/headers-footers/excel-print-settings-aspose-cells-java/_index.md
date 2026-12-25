@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du anpassar utskriftsinställningar i Excel med Aspose.Cells för Java, inklusive att ställa in utskriftsområden och hantera rubriker. Perfekt för utvecklare som söker effektiv dokumenthantering i Excel."
-"title": "Bemästra Excels utskriftsinställningar med Aspose.Cells Java &#5; En omfattande guide för utvecklare"
+"title": "Bemästra Excels utskriftsinställningar med Aspose.Cells Java: En omfattande guide för utvecklare"
 "url": "/sv/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

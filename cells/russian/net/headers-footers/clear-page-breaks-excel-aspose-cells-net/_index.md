@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как удалить разрывы страниц в листах Excel с помощью Aspose.Cells для .NET с помощью этого пошагового руководства. Идеально подходит для обеспечения бесшовных макетов документов."
-"title": "Очистка разрывов страниц в Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Очистка разрывов страниц в Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

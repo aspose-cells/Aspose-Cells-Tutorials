@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Opanuj manipulację skoroszytem i kopiowanie kształtów między arkuszami za pomocą Aspose.Cells dla Java. Dowiedz się, jak skutecznie automatyzować zadania w programie Excel."
-"title": "Aspose.Cells Java&#58; Kompleksowy przewodnik po kopiowaniu skoroszytów i kształtów"
+"title": "Aspose.Cells Java: Kompleksowy przewodnik po kopiowaniu skoroszytów i kształtów"
 "url": "/pl/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके OpenDocument Spreadsheet (ODS) फ़ाइलों को कुशलतापूर्वक पढ़ना और मान्य करना सीखें। यह व्यापक गाइड सेटअप, वर्कशीट पढ़ना, सेल सत्यापन और बहुत कुछ को कवर करता है।"
-"title": "Aspose.Cells जावा ट्यूटोरियल&#58; ODS फ़ाइलों को प्रभावी ढंग से कैसे पढ़ें और मान्य करें"
+"title": "Aspose.Cells जावा ट्यूटोरियल: ODS फ़ाइलों को प्रभावी ढंग से कैसे पढ़ें और मान्य करें"
 "url": "/hi/java/import-export/aspose-cells-java-read-validate-ods-files/"
 "weight": 1
 ---

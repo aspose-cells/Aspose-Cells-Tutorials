@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Display Version & Create Shared Workbook"
+title: "Aspose.Cells Java: Display Version & Create Shared Workbook"
 description: "A code tutorial for Aspose.Words Java"
 date: "2025-04-09"
 weight: 1

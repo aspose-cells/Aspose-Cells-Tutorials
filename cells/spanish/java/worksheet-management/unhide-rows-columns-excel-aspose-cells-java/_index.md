@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a mostrar filas y columnas en archivos de Excel fácilmente con Aspose.Cells para Java. Automatice la gestión de datos con esta guía completa."
-"title": "Mostrar filas y columnas en Excel con Aspose.Cells Java&#58; guía paso a paso"
+"title": "Mostrar filas y columnas en Excel con Aspose.Cells Java: guía paso a paso"
 "url": "/es/java/worksheet-management/unhide-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

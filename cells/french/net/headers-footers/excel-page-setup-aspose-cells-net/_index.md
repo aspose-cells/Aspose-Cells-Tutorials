@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à maîtriser les dimensions de mise en page Excel avec Aspose.Cells pour .NET. Ce guide explique comment définir et récupérer des formats de papier tels que A2, A3, A4 et Lettre."
-"title": "Maîtrise de la mise en page Excel dans .NET avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtrise de la mise en page Excel dans .NET avec Aspose.Cells: un guide complet"
 "url": "/fr/net/headers-footers/excel-page-setup-aspose-cells-net/"
 "weight": 1
 ---

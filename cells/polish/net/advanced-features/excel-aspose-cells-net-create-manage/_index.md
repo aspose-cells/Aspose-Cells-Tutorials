@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się tworzyć, zarządzać i automatyzować skoroszyty programu Excel przy użyciu Aspose.Cells dla .NET. Idealne dla zaawansowanych użytkowników potrzebujących wydajnej obsługi danych."
-"title": "Master Aspose.Cells dla .NET&#58; Zaawansowany skoroszyt programu Excel i zarządzanie komórkami"
+"title": "Master Aspose.Cells dla .NET: Zaawansowany skoroszyt programu Excel i zarządzanie komórkami"
 "url": "/pl/net/advanced-features/excel-aspose-cells-net-create-manage/"
 "weight": 1
 ---

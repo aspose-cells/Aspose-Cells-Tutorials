@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à utiliser Aspose.Cells pour .NET pour implémenter des marqueurs intelligents et personnaliser les étiquettes dans les rapports Excel. Simplifiez la génération de rapports grâce à la liaison dynamique des données."
-"title": "Maîtriser Aspose.Cells .NET &#58; Implémenter des marqueurs intelligents et des étiquettes personnalisées pour les rapports Excel dynamiques"
+"title": "Maîtriser Aspose.Cells .NET: Implémenter des marqueurs intelligents et des étiquettes personnalisées pour les rapports Excel dynamiques"
 "url": "/fr/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

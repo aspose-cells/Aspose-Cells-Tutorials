@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习如何使用 Aspose.Cells for .NET 在工作簿内以及工作簿之间高效地复制和移动工作表。本指南将帮助您简化数据管理任务。"
-"title": "掌握 Excel 工作表操作&#58;使用 Aspose.Cells .NET 复制和移动工作表"
+"title": "掌握 Excel 工作表操作:使用 Aspose.Cells .NET 复制和移动工作表"
 "url": "/zh/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

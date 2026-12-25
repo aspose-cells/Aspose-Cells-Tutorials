@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "學習使用 Aspose.Cells for Java 輕鬆管理 Excel 工作簿。有效率地建立、修改和儲存 Excel 檔案。"
-"title": "掌握 Aspose.Cells Java 的 Excel 工作簿管理&#58;綜合指南"
+"title": "掌握 Aspose.Cells Java 的 Excel 工作簿管理:綜合指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/"
 "weight": 1
 ---

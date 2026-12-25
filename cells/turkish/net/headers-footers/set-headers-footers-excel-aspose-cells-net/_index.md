@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak Excel'de başlık ve altbilgileri programatik olarak nasıl ayarlayacağınızı öğrenin. Bu kılavuz kurulum, yapılandırma ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de Başlıklar ve Altbilgiler Ayarlama Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de Başlıklar ve Altbilgiler Ayarlama Adım Adım Kılavuz"
 "url": "/tr/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách cấu hình sổ làm việc .NET với Aspose.Cells để có bố cục trang tối ưu, đảm bảo bảng tính của bạn sẵn sàng để in. Hoàn hảo để tạo báo cáo và quản lý dữ liệu."
-"title": "Hướng dẫn cách cấu hình và lưu sổ làm việc .NET để in bằng Aspose.Cells&#58; FitToPages"
+"title": "Hướng dẫn cách cấu hình và lưu sổ làm việc .NET để in bằng Aspose.Cells: FitToPages"
 "url": "/vi/net/headers-footers/configure-net-workbook-fittopages-aspose-cells/"
 "weight": 1
 ---

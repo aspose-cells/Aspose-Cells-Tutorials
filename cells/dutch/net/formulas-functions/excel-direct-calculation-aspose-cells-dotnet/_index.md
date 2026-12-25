@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt directe berekeningen in Excel uitvoert met Aspose.Cells voor .NET. Automatiseer uw formuleverwerking en verbeter uw gegevensbeheer."
-"title": "Formules voor directe berekening in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Formules voor directe berekening in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

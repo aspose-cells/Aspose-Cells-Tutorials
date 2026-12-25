@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u programmatisch WordArt-tekst kunt toevoegen aan Excel-bestanden met Aspose.Cells voor .NET. Verbeter uw spreadsheets met ingebouwde stijlen en sla ze efficiënt op."
-"title": "WordArt-tekst toevoegen in Excel met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "WordArt-tekst toevoegen in Excel met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-shapes/add-word-art-text-aspose-cells-net/"
 "weight": 1
 ---

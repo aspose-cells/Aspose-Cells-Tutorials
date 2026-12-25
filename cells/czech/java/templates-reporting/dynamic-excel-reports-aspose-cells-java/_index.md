@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak využít Aspose.Cells pro Javu k vytváření dynamických excelových sestav s pojmenovanými oblastmi a složitými vzorci. Zefektivněte své úkoly správy dat."
-"title": "Zvládněte dynamické excelovské sestavy pomocí Aspose.Cells v Javě&#58; pojmenované oblasti a komplexní vzorce"
+"title": "Zvládněte dynamické excelovské sestavy pomocí Aspose.Cells v Javě: pojmenované oblasti a komplexní vzorce"
 "url": "/cs/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně spravovat sešity aplikace Excel pomocí Aspose.Cells pro .NET. Tento tutoriál se zabývá otevíráním souborů, oddělováním řádků/sloupců a optimalizací vašeho prostředí."
-"title": "Zvládněte sešity Excelu v .NET&#58; Otevírání a oddělování řádků a sloupců pomocí Aspose.Cells"
+"title": "Zvládněte sešity Excelu v .NET: Otevírání a oddělování řádků a sloupců pomocí Aspose.Cells"
 "url": "/cs/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

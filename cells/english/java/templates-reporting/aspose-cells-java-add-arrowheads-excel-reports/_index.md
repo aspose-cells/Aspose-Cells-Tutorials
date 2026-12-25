@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Reports&#58; Adding Arrowheads in Aspose.Cells for Java"
+title: "Mastering Excel Reports: Adding Arrowheads in Aspose.Cells for Java"
 description: "Learn how to enhance your Excel reports with arrowheads using Aspose.Cells for Java. Perfect for data visualization and diagrammatic representations."
 date: "2025-04-07"
 weight: 1

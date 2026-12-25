@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells Java&#58; Manage Excel Web Extensions Efficiently"
+title: "Master Aspose.Cells Java: Manage Excel Web Extensions Efficiently"
 description: "Learn how to use Aspose.Cells for Java to manage Excel web extensions with ease. Follow this guide to enhance your data management and automation skills."
 date: "2025-04-09"
 weight: 1

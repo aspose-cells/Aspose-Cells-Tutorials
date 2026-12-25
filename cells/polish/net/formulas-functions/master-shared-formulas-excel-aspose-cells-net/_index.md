@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak implementować współdzielone formuły w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik oferuje instrukcje krok po kroku i podkreśla korzyści z automatyzacji zadań programu Excel."
-"title": "Opanuj współdzielone formuły w programie Excel przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj współdzielone formuły w programie Excel przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/formulas-functions/master-shared-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

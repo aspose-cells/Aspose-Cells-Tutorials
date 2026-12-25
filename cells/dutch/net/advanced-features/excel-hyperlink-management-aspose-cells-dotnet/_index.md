@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hyperlinks in Excel beheren en automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het efficiënt instellen, ophalen, wijzigen en verwijderen van hyperlinks."
-"title": "Beheer hyperlinks in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheer hyperlinks in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/excel-hyperlink-management-aspose-cells-dotnet/"
 "weight": 1
 ---

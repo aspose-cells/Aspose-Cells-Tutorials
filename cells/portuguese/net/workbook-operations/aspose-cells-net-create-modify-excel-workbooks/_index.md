@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine a criação e a modificação de pastas de trabalho do Excel com o Aspose.Cells .NET. Este guia aborda a criação de pastas de trabalho, a manipulação de células, efeitos de texto como sobrescrito e salvamento eficiente."
-"title": "Tutorial Aspose.Cells .NET&#58; Como criar e modificar pastas de trabalho do Excel facilmente"
+"title": "Tutorial Aspose.Cells .NET: Como criar e modificar pastas de trabalho do Excel facilmente"
 "url": "/pt/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

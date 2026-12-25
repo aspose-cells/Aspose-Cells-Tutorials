@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u reflectie-effecten op vormen in Excel toepast met Aspose.Cells voor .NET. Volg deze handleiding om uw Excel-presentaties te verbeteren met dynamische beelden."
-"title": "Verbeter Excel-beelden&#58; pas reflectie-effecten toe op vormen met Aspose.Cells voor .NET"
+"title": "Verbeter Excel-beelden: pas reflectie-effecten toe op vormen met Aspose.Cells voor .NET"
 "url": "/nl/net/images-shapes/apply-reflection-effects-excel-shapes-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarından güvenli PDF'ler oluşturmayı öğrenin. Bu kılavuz parolaları, izinleri ayarlamayı ve performansı optimize etmeyi kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'den Güvenli PDF'ler Oluşturun Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'den Güvenli PDF'ler Oluşturun Kapsamlı Bir Kılavuz"
 "url": "/tr/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

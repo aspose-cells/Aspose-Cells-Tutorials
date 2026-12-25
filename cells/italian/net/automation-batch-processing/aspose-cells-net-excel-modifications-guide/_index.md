@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare le modifiche ai file Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare, inserire colonne e salvare fogli di calcolo in modo efficiente."
-"title": "Automatizzare le modifiche di Excel con Aspose.Cells in .NET&#58; una guida completa"
+"title": "Automatizzare le modifiche di Excel con Aspose.Cells in .NET: una guida completa"
 "url": "/it/net/automation-batch-processing/aspose-cells-net-excel-modifications-guide/"
 "weight": 1
 ---

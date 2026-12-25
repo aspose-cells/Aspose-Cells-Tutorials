@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Een codetutorial voor Aspose.Words Java"
-"title": "Aspose.Cells Java&#58; versie weergeven en gedeelde werkmap maken"
+"title": "Aspose.Cells Java: versie weergeven en gedeelde werkmap maken"
 "url": "/nl/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

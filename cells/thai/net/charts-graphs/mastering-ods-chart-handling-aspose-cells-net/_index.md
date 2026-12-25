@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการจัดการแผนภูมิ ODS อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการโหลด การเข้าถึง และการดึงข้อมูลคำบรรยายแผนภูมิในแอปพลิเคชัน .NET ของคุณ"
-"title": "หลักการจัดการแผนภูมิ ODS ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือที่ครอบคลุม"
+"title": "หลักการจัดการแผนภูมิ ODS ด้วย Aspose.Cells สำหรับ .NET: คู่มือที่ครอบคลุม"
 "url": "/th/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

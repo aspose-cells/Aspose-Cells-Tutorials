@@ -1,5 +1,5 @@
 ---
-title: "Integrate .NET DataTable with Aspose.Cells Smart Markers&#58; Step-by-Step Guide"
+title: "Integrate .NET DataTable with Aspose.Cells Smart Markers: Step-by-Step Guide"
 description: "Learn how to integrate .NET DataTables and Aspose.Cells Smart Markers for dynamic Excel reports. Follow this step-by-step guide to automate spreadsheet tasks seamlessly in your .NET applications."
 date: "2025-04-06"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để hiển thị công thức trong bảng tính Excel với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển tự động hóa các tác vụ Excel."
-"title": "Cách Hiển thị Công thức Bảng tính Sử dụng Aspose.Cells cho Java&#58; Hướng dẫn Toàn diện"
+"title": "Cách Hiển thị Công thức Bảng tính Sử dụng Aspose.Cells cho Java: Hướng dẫn Toàn diện"
 "url": "/vi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à gérer les versions et les formats des classeurs Excel avec Aspose.Cells pour Java. Récupérez les informations de version, configurez la conformité Open XML, et bien plus encore."
-"title": "Maîtrisez la gestion des classeurs dans Aspose.Cells pour Java &#58; Gérez efficacement les versions et les formats Excel"
+"title": "Maîtrisez la gestion des classeurs dans Aspose.Cells pour Java: Gérez efficacement les versions et les formats Excel"
 "url": "/fr/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du effektivt skapar och hanterar pivottabeller i Java med hjälp av Aspose.Cells. Den här steg-för-steg-guiden täcker allt från installation till avancerade dataanalystekniker."
-"title": "Behärska pivottabeller i Java med Aspose.Cells&#50; En omfattande guide för dataanalys"
+"title": "Behärska pivottabeller i Java med Aspose.Cells: En omfattande guide för dataanalys"
 "url": "/sv/java/data-analysis/master-pivot-tables-java-aspose-cells-tutorial/"
 "weight": 1
 ---

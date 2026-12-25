@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中設定頁邊距、居中內容以及調整頁首/頁尾。非常適合建立專業報告。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中設定頁邊距&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中設定頁邊距:綜合指南"
 "url": "/zh-hant/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

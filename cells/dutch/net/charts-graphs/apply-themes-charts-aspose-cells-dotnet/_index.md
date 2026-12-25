@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u thema's toepast op Excel-grafieken met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, het toepassen van thema's en het opslaan van wijzigingen."
-"title": "Thema's toepassen op Excel-grafieken met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Thema's toepassen op Excel-grafieken met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

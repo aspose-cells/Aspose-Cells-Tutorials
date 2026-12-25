@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memanipulasi tabel pivot dalam file Excel menggunakan Java dan Aspose.Cells. Panduan ini mencakup cara memuat buku kerja, mengakses lembar kerja, mengonfigurasi bidang data, dan menerapkan format angka."
-"title": "Menguasai Tabel Pivot di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Tabel Pivot di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/data-analysis/java-aspose-cells-pivot-tables-guide/"
 "weight": 1
 ---

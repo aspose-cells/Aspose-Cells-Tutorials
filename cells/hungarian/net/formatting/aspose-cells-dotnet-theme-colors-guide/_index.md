@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Cells téma színeit .NET alkalmazásaiban az Excel stílusának javításához és vizuálisan vonzó táblázatok létrehozásához. Kövesse ezt a lépésről lépésre szóló útmutatót."
-"title": "Aspose.Cells .NET téma színeinek elsajátítása&#58; Átfogó útmutató az Excel stílusának beállításához"
+"title": "Aspose.Cells .NET téma színeinek elsajátítása: Átfogó útmutató az Excel stílusának beállításához"
 "url": "/hu/net/formatting/aspose-cells-dotnet-theme-colors-guide/"
 "weight": 1
 ---

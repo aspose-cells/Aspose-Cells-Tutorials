@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells .NET 创建和配置带有图表的工作簿，无缝增强您的数据可视化功能。"
-"title": "Aspose.Cells .NET&#58; 创建工作簿和图表以实现 Excel 自动化"
+"title": "Aspose.Cells .NET: 创建工作簿和图表以实现 Excel 自动化"
 "url": "/zh/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

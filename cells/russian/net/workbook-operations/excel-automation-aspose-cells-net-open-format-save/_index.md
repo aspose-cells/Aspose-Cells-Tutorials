@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать задачи Excel с помощью Aspose.Cells для .NET. Оптимизируйте свой рабочий процесс, открывая, форматируя и сохраняя файлы Excel без усилий."
-"title": "Автоматизация Excel с Aspose.Cells for .NET&#58; эффективное открытие, форматирование, сохранение и управление файлами Excel"
+"title": "Автоматизация Excel с Aspose.Cells for .NET: эффективное открытие, форматирование, сохранение и управление файлами Excel"
 "url": "/ru/net/workbook-operations/excel-automation-aspose-cells-net-open-format-save/"
 "weight": 1
 ---

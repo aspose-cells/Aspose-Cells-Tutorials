@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Мастер создания и изменения рабочих книг Excel с помощью Aspose.Cells .NET. Это руководство охватывает создание рабочих книг, манипуляции с ячейками, текстовые эффекты, такие как надстрочный индекс, и эффективное сохранение."
-"title": "Учебное пособие по Aspose.Cells .NET&#58; как легко создавать и изменять книги Excel"
+"title": "Учебное пособие по Aspose.Cells .NET: как легко создавать и изменять книги Excel"
 "url": "/ru/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

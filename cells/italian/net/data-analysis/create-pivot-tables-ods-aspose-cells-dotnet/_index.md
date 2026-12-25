@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare e gestire tabelle pivot nei file OpenDocument Spreadsheet (ODS) utilizzando Aspose.Cells per .NET. Questa guida fornisce un tutorial passo passo con esempi di codice."
-"title": "Creare tabelle pivot in file ODS utilizzando Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Creare tabelle pivot in file ODS utilizzando Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

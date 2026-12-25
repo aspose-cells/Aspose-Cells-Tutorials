@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak usuwać wiersze w plikach Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Jak usunąć wiersz programu Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak usunąć wiersz programu Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/"
 "weight": 1
 ---

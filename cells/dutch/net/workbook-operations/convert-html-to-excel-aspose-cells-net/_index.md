@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u HTML-bestanden moeiteloos kunt converteren naar gestructureerde Excel-werkmappen met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding voor naadloze datatransformatie."
-"title": "Converteer HTML naar Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Converteer HTML naar Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/convert-html-to-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować zadania wyszukiwania i zamiany w programie Excel za pomocą Aspose.Cells for .NET, zwiększając efektywność zarządzania danymi."
-"title": "Efektywne wyszukiwanie i zamiana w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Podręcznik programisty"
+"title": "Efektywne wyszukiwanie i zamiana w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Podręcznik programisty"
 "url": "/pl/net/data-manipulation/aspose-cells-net-search-replace-excel-guide/"
 "weight": 1
 ---

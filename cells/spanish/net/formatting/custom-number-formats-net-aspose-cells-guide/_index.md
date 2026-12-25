@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a implementar formatos numéricos personalizados en .NET con Aspose.Cells para una presentación precisa de datos en Excel. Esta guía explica la configuración y el formato de fechas, porcentajes y monedas."
-"title": "Cómo usar formatos de números personalizados en .NET con Aspose.Cells&#58; guía paso a paso"
+"title": "Cómo usar formatos de números personalizados en .NET con Aspose.Cells: guía paso a paso"
 "url": "/es/net/formatting/custom-number-formats-net-aspose-cells-guide/"
 "weight": 1
 ---

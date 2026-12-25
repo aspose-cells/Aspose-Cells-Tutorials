@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 按列顏色有效地對 Excel 資料進行排序。本指南涵蓋先決條件、實施步驟和實際應用。"
-"title": "如何使用 Aspose.Cells Java&#58; 依列顏色對 Excel 資料進行排序完整指南"
+"title": "如何使用 Aspose.Cells Java: 依列顏色對 Excel 資料進行排序完整指南"
 "url": "/zh-hant/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

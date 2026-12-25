@@ -1,5 +1,5 @@
 ---
-title: "How to Add a Checkbox in Excel Using Aspose.Cells for Java&#58; Step-by-Step Guide"
+title: "How to Add a Checkbox in Excel Using Aspose.Cells for Java: Step-by-Step Guide"
 description: "Learn how to automate adding checkboxes in Excel with Aspose.Cells for Java. Follow this step-by-step guide to enhance productivity and streamline your data validation tasks."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिका से कॉलम हटाना सीखें। यह व्यापक गाइड विस्तृत कोड उदाहरणों के साथ कार्यपुस्तिकाओं को लोड करना, संशोधित करना और सहेजना शामिल करता है।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में कॉलम कैसे हटाएँ&#58; एक संपूर्ण गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में कॉलम कैसे हटाएँ: एक संपूर्ण गाइड"
 "url": "/hi/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

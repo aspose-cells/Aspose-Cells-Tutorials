@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET'i kullanarak Excel elektronik tablolarını şeffaf PNG görüntülerine nasıl dönüştüreceğinizi öğrenin ve veri sunum yeteneklerinizi geliştirin."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'den Şeffaf PNG'ler Oluşturma Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'den Şeffaf PNG'ler Oluşturma Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/create-transparent-png-excel-aspose-cells-net/"
 "weight": 1
 ---

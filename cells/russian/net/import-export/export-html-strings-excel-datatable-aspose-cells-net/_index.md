@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как экспортировать строки HTML из ячеек Excel в DataTable с помощью Aspose.Cells для .NET. Это полное руководство охватывает установку, настройку и реализацию."
-"title": "Экспорт HTML-строк из Excel в DataTable с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Экспорт HTML-строк из Excel в DataTable с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser et manipuler des classeurs Excel avec Aspose.Cells pour .NET. Ce guide couvre la création de classeurs, la personnalisation du formatage des cellules, l'application de formules, et bien plus encore."
-"title": "Automatisation des classeurs Excel avec Aspose.Cells .NET &#58; Maîtriser les classeurs Excel en C#"
+"title": "Automatisation des classeurs Excel avec Aspose.Cells .NET: Maîtriser les classeurs Excel en C#"
 "url": "/fr/net/automation-batch-processing/excel-workbook-automation-aspose-cells-net/"
 "weight": 1
 ---

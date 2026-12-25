@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u draaitabelopties configureert met Aspose.Cells in Java, inclusief het weergeven van null-waarden en het opslaan van wijzigingen. Verbeter vandaag nog uw vaardigheden in data-analyse."
-"title": "Draaitabelopties configureren in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Draaitabelopties configureren in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

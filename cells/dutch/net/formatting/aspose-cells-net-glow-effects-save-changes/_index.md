@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-bestanden kunt verbeteren door gloei-effecten toe te passen met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen, het wijzigen van vormen en het opslaan van wijzigingen."
-"title": "Excel Glow-effecten onder de knie krijgen met Aspose.Cells .NET&#58; stapsgewijze handleiding voor het opmaken en opslaan van wijzigingen"
+"title": "Excel Glow-effecten onder de knie krijgen met Aspose.Cells .NET: stapsgewijze handleiding voor het opmaken en opslaan van wijzigingen"
 "url": "/nl/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

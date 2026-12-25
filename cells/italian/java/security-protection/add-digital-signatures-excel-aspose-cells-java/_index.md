@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come aggiungere firme digitali ai file Excel utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, il caricamento delle cartelle di lavoro e la creazione di firme digitali sicure."
-"title": "Aggiungere firme digitali ai file Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Aggiungere firme digitali ai file Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/security-protection/add-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

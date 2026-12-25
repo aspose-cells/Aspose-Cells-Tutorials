@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à automatiser le traitement des fichiers Excel avec Aspose.Cells pour Java. Ce guide explique comment charger, modifier et enregistrer efficacement des classeurs."
-"title": "Manipulation de classeurs Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Manipulation de classeurs Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/workbook-operations/excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

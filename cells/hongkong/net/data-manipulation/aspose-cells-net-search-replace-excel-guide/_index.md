@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動執行 Excel 中的搜尋和取代任務，從而提高資料管理效率。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中高效搜尋和取代&#58;開發者指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中高效搜尋和取代:開發者指南"
 "url": "/zh-hant/net/data-manipulation/aspose-cells-net-search-replace-excel-guide/"
 "weight": 1
 ---

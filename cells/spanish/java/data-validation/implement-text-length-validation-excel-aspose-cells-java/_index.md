@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a usar Aspose.Cells para Java para implementar la validación de longitud de texto en Excel, garantizando la integridad de los datos y reduciendo errores. Siga esta guía paso a paso para una integración perfecta."
-"title": "Cómo implementar la validación de longitud de texto en Excel con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Cómo implementar la validación de longitud de texto en Excel con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/data-validation/implement-text-length-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

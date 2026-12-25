@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo PDF an toàn từ tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập mật khẩu, quyền và tối ưu hóa hiệu suất."
-"title": "Tạo PDF an toàn từ Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF an toàn từ Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

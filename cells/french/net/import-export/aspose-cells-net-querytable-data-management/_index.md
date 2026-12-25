@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Un tutoriel de code pour Aspose.Cells Net"
-"title": "Aspose.Cells .NET &#58; Gérer les données de table de requête dans Excel"
+"title": "Aspose.Cells .NET: Gérer les données de table de requête dans Excel"
 "url": "/fr/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

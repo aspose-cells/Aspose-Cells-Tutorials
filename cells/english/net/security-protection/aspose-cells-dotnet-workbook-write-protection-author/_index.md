@@ -1,5 +1,5 @@
 ---
-title: "Secure Excel Workbooks in .NET&#58; Implement Write Protection and Author Attribution Using Aspose.Cells"
+title: "Secure Excel Workbooks in .NET: Implement Write Protection and Author Attribution Using Aspose.Cells"
 description: "Learn how to secure your Excel workbooks with write protection and author attribution using Aspose.Cells for .NET. Enhance data security while maintaining accountability."
 date: "2025-04-06"
 weight: 1

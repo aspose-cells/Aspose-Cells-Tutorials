@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować import danych z tablic do programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i wydajne zapisywanie skoroszytów."
-"title": "Jak importować tablice do programu Excel za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak importować tablice do programu Excel za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/import-export/import-arrays-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как обрабатывать дубликаты столбцов в Excel с помощью Aspose.Cells для .NET. Автоматизируйте создание рабочих книг, управляйте данными и экспортируйте их без проблем."
-"title": "Aspose.Cells .NET&#58; эффективно управляет дублирующимися столбцами в книгах Excel"
+"title": "Aspose.Cells .NET: эффективно управляет дублирующимися столбцами в книгах Excel"
 "url": "/ru/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

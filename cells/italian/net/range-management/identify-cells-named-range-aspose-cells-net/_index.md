@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come identificare e gestire in modo efficiente le celle all'interno di intervalli denominati utilizzando Aspose.Cells per .NET, migliorando le tue attività di automazione in Excel."
-"title": "Come identificare le celle in un intervallo denominato utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come identificare le celle in un intervallo denominato utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/range-management/identify-cells-named-range-aspose-cells-net/"
 "weight": 1
 ---

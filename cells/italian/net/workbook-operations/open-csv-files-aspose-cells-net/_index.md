@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aprire e gestire in modo efficiente i file CSV utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'utilizzo e l'ottimizzazione delle prestazioni."
-"title": "Come aprire file CSV utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come aprire file CSV utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/workbook-operations/open-csv-files-aspose-cells-net/"
 "weight": 1
 ---

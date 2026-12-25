@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells Java का उपयोग करके अपनी Excel फ़ाइल को A4 पेपर आकार के लिए कॉन्फ़िगर करना सीखें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और सर्वोत्तम प्रथाओं को कवर करती है।"
-"title": "Aspose.Cells Java का उपयोग करके Excel में A4 पेपर आकार सेट करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Cells Java का उपयोग करके Excel में A4 पेपर आकार सेट करें: एक संपूर्ण गाइड"
 "url": "/hi/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

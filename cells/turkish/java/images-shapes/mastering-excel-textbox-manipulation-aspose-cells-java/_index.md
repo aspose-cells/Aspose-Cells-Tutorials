@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel'de metin kutularını nasıl otomatikleştireceğinizi ve yöneteceğinizi öğrenin. Dinamik rapor oluşturma ve otomatik veri girişi becerilerinizi geliştirin."
-"title": "Aspose.Cells for Java ile Excel'de Master TextBox Düzenlemesi&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java ile Excel'de Master TextBox Düzenlemesi: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Enhance Excel Reports&#58; Add Arc Shapes with Gradients Using Aspose.Cells for Java"
+title: "Enhance Excel Reports: Add Arc Shapes with Gradients Using Aspose.Cells for Java"
 description: "Learn how to enhance your Excel reports by adding arc shapes with gradient fills using Aspose.Cells for Java. Follow this comprehensive guide to create visually appealing documents."
 date: "2025-04-07"
 weight: 1

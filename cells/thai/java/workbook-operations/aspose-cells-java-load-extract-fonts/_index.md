@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีใช้ Aspose.Cells สำหรับ Java เพื่อโหลดเวิร์กบุ๊ก Excel และแยกข้อมูลแบบอักษร ดำเนินการเวิร์กบุ๊กอย่างเชี่ยวชาญเพื่อความสอดคล้องของการออกแบบและการวิเคราะห์เอกสาร"
-"title": "วิธีโหลดและแยกฟอนต์จากไฟล์ Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีโหลดและแยกฟอนต์จากไฟล์ Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

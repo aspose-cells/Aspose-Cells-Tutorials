@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Comprehensive Guide to Workbook & Shape Copying"
+title: "Aspose.Cells Java: Comprehensive Guide to Workbook & Shape Copying"
 description: "Master workbook manipulation and shape copying between sheets with Aspose.Cells for Java. Learn how to automate Excel tasks efficiently."
 date: "2025-04-08"
 weight: 1

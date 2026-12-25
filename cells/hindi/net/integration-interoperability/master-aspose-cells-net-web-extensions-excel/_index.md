@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": ".NET के लिए Aspose.Cells का उपयोग करके Excel में वेब एक्सटेंशन जानकारी तक पहुँचने और उसे प्रबंधित करने का तरीका जानें। शक्तिशाली स्वचालन सुविधाओं के साथ अपने Excel अनुप्रयोगों को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Cells .NET for Excel वेब एक्सटेंशन&#58; एक व्यापक गाइड"
+"title": "मास्टर Aspose.Cells .NET for Excel वेब एक्सटेंशन: एक व्यापक गाइड"
 "url": "/hi/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

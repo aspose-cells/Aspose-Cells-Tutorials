@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak tworzyć, zapisywać i dostosowywać konfiguracje stron w skoroszytach programu Excel przy użyciu Aspose.Cells for Java. Idealne do automatyzacji raportów i przetwarzania danych."
-"title": "Master Aspose.Cells Java&#58; Tworzenie instancji i konfigurowanie skoroszytów programu Excel w celu efektywnego ustawienia strony"
+"title": "Master Aspose.Cells Java: Tworzenie instancji i konfigurowanie skoroszytów programu Excel w celu efektywnego ustawienia strony"
 "url": "/pl/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

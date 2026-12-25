@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a recuperar eficientemente los identificadores únicos de las hojas de cálculo con Aspose.Cells para Java. Esta guía abarca la configuración, el uso y las aplicaciones prácticas."
-"title": "Recuperar identificadores únicos de hojas de cálculo con Aspose.Cells para Java&#58; una guía completa"
+"title": "Recuperar identificadores únicos de hojas de cálculo con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

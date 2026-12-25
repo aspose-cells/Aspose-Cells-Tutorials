@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak tworzyć i konfigurować dynamiczne obiekty listy w programie Excel przy użyciu Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby udoskonalić analizę danych i raportowanie."
-"title": "Tworzenie obiektów listy programu Excel przy użyciu Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie obiektów listy programu Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/"
 "weight": 1
 ---

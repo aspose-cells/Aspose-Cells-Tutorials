@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách hợp nhất và định dạng ô trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách hợp nhất, định dạng, tự động điều chỉnh hàng và các ứng dụng thực tế."
-"title": "Cách hợp nhất và định dạng ô trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách hợp nhất và định dạng ô trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a carregar e importar arquivos CSV com eficiência para pastas de trabalho do Excel usando o Aspose.Cells para Java. Domine técnicas de processamento, formatação e otimização de dados."
-"title": "Manipulação eficiente de CSV em Java com Aspose.Cells&#58; um guia para desenvolvedores"
+"title": "Manipulação eficiente de CSV em Java com Aspose.Cells: um guia para desenvolvedores"
 "url": "/pt/java/workbook-operations/mastering-csv-handling-java-aspose-cells/"
 "weight": 1
 ---

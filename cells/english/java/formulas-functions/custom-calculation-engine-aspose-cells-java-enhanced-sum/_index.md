@@ -1,5 +1,5 @@
 ---
-title: "Custom Calculation in Aspose.Cells Java&#58; Enhance SUM Functionality"
+title: "Custom Calculation in Aspose.Cells Java: Enhance SUM Functionality"
 description: "A code tutorial for Aspose.Words Java"
 date: "2025-04-08"
 weight: 1

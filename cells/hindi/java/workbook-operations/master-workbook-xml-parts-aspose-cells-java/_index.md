@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java के लिए Aspose.Cells का उपयोग करके कार्यपुस्तिका XML भागों को मास्टर करें। Excel कार्यपुस्तिकाओं में कस्टम XML डेटा जोड़ने, प्रबंधित करने और खोजने का तरीका जानें।"
-"title": "Aspose.Cells for Java के साथ वर्कबुक XML भागों को कैसे प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Cells for Java के साथ वर्कबुक XML भागों को कैसे प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

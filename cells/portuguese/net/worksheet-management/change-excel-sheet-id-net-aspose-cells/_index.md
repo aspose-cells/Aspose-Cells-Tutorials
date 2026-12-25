@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a alterar os IDs de planilhas do Excel usando o Aspose.Cells para .NET. Este guia aborda configuração, exemplos de código e práticas recomendadas para um gerenciamento eficiente de planilhas."
-"title": "Como alterar IDs de planilhas do Excel no .NET usando Aspose.Cells&#58; um guia completo"
+"title": "Como alterar IDs de planilhas do Excel no .NET usando Aspose.Cells: um guia completo"
 "url": "/pt/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/"
 "weight": 1
 ---

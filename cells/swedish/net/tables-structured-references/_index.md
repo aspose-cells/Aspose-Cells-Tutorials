@@ -1,5 +1,5 @@
 ---
-"description": "Bemästra skapandet, hanteringen och automatiseringen av Excel-tabeller och namngivna områden med kraftfulla .NET API&#58;er."
+"description": "Bemästra skapandet, hanteringen och automatiseringen av Excel-tabeller och namngivna områden med kraftfulla .NET API:er."
 "title": "Excel-tabeller och strukturerade referenser - Datahantering"
 "url": "/sv/net/tables-structured-references/"
 "weight": 11

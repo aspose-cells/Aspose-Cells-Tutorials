@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se automatizovat manipulaci se sešity aplikace Excel pomocí Aspose.Cells pro Javu. Tato příručka se zabývá efektivním vytvářením, úpravami a ukládáním sešitů."
-"title": "Zvládnutí manipulace se sešity pomocí Aspose.Cells pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí manipulace se sešity pomocí Aspose.Cells pro Javu: Komplexní průvodce"
 "url": "/cs/java/workbook-operations/aspose-cells-java-workbook-manipulation-guide/"
 "weight": 1
 ---

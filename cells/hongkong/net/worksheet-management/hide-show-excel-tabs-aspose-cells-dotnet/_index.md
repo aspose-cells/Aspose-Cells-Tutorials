@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地隱藏或顯示 Excel 中的標籤。增強您的電子表格管理技能並提高可用性。"
-"title": "使用 Aspose.Cells for .NET&#58; 隱藏或顯示 Excel 標籤綜合指南"
+"title": "使用 Aspose.Cells for .NET: 隱藏或顯示 Excel 標籤綜合指南"
 "url": "/zh-hant/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

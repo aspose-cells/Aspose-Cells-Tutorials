@@ -1,5 +1,5 @@
 ---
-title: "Add Comments to Excel Tables Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Add Comments to Excel Tables Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to add comments to Excel tables using Aspose.Cells .NET with this comprehensive guide. Enhance your spreadsheets for better data management and collaboration."
 date: "2025-04-06"
 weight: 1

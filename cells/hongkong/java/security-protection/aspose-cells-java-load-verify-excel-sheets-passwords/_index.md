@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 載入 Excel 工作簿並有效驗證工作表密碼。透過我們的逐步指南掌握資料安全。"
-"title": "Aspose.Cells Java&#58;安全性載入並驗證 Excel 工作表密碼"
+"title": "Aspose.Cells Java:安全性載入並驗證 Excel 工作表密碼"
 "url": "/zh-hant/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

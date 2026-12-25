@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Erfahren Sie, wie Sie Ihre Excel-Arbeitsmappen mit Schreibschutz und Autorenzuordnung mithilfe von Aspose.Cells für .NET schützen. Verbessern Sie die Datensicherheit und wahren Sie gleichzeitig die Verantwortlichkeit."
-"title": "Sichern Sie Excel-Arbeitsmappen in .NET&#58; Implementieren Sie Schreibschutz und Autorenzuordnung mit Aspose.Cells"
+"title": "Sichern Sie Excel-Arbeitsmappen in .NET: Implementieren Sie Schreibschutz und Autorenzuordnung mit Aspose.Cells"
 "url": "/de/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

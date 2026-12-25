@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u veilige en efficiënte ingekapselde dataobjecten in Java kunt maken met Aspose.Cells voor geavanceerde Excel-bestandsmanipulatie."
-"title": "Implementatie van ingekapselde dataobjecten in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Implementatie van ingekapselde dataobjecten in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/integration-interoperability/java-encapsulation-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách quản lý và trích xuất hiệu quả các đối tượng OLE được nhúng trong tệp Excel bằng Aspose.Cells for Java. Làm theo hướng dẫn từng bước này để tích hợp liền mạch."
-"title": "Trích xuất và lưu các đối tượng OLE từ Excel bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Trích xuất và lưu các đối tượng OLE từ Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/ole-objects-embedded-content/aspose-cells-java-extract-save-ole-objects/"
 "weight": 1
 ---

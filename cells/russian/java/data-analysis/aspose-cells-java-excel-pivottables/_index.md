@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как создавать и управлять рабочими книгами Excel и сводными таблицами с помощью Aspose.Cells для Java. Оптимизируйте свои задачи по анализу данных без усилий."
-"title": "Освоение Aspose.Cells для Java&#58; эффективное создание рабочих книг и сводных таблиц Excel"
+"title": "Освоение Aspose.Cells для Java: эффективное создание рабочих книг и сводных таблиц Excel"
 "url": "/ru/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

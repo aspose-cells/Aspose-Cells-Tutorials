@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come rimuovere la protezione dai fogli di lavoro Excel utilizzando Aspose.Cells in Java. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come rimuovere la protezione dai fogli di lavoro Excel utilizzando Aspose.Cells per Java&#58; una guida passo passo"
+"title": "Come rimuovere la protezione dai fogli di lavoro Excel utilizzando Aspose.Cells per Java: una guida passo passo"
 "url": "/it/java/security-protection/unprotect-excel-sheets-using-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно открывать и управлять файлами Flat OPC Document Structure (FODS) с помощью Aspose.Cells для .NET. Откройте для себя пошаговые инструкции, советы по производительности и практические приложения."
-"title": "Освоение управления файлами FODS в .NET с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Освоение управления файлами FODS в .NET с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/net/workbook-operations/open-fods-files-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

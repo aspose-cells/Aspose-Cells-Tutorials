@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu ke správě sešitů aplikace Excel načítáním souborů, přístupem k pracovním listům a kontrolou nastavení velikosti papíru."
-"title": "Správa hlavních sešitů v Javě&#58; Načtení a kontrola velikosti papíru v Excelu pomocí Aspose.Cells"
+"title": "Správa hlavních sešitů v Javě: Načtení a kontrola velikosti papíru v Excelu pomocí Aspose.Cells"
 "url": "/cs/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

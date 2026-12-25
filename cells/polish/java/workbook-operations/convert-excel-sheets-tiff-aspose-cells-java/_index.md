@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak konwertować arkusze Excela na wysokiej jakości obrazy TIFF przy użyciu Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie skoroszytów, konfigurowanie opcji obrazu i wydajne renderowanie arkuszy."
-"title": "Konwertuj arkusze Excela na obrazy TIFF za pomocą Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Konwertuj arkusze Excela na obrazy TIFF za pomocą Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/convert-excel-sheets-tiff-aspose-cells-java/"
 "weight": 1
 ---

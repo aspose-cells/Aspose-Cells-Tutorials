@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java ile Excel sütun korumasını nasıl yöneteceğinizi öğrenin. Sütunları kilidini açın ve kilitleyin, çalışma sayfalarını koruyun ve veri güvenliğini sağlayın."
-"title": "Java için Aspose.Cells Kullanarak Excel Sütun Korumasında Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Cells Kullanarak Excel Sütun Korumasında Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Detekce formátu hlavních souborů v Excelu, Wordu a PowerPointu pomocí Aspose.Cells pro .NET. Naučte se, jak efektivně automatizovat zpracování dokumentů."
-"title": "Detekce formátů souborů pomocí Aspose.Cells .NET&#58; Komplexní průvodce operacemi se sešity"
+"title": "Detekce formátů souborů pomocí Aspose.Cells .NET: Komplexní průvodce operacemi se sešity"
 "url": "/cs/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

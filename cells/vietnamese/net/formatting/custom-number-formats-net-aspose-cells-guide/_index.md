@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách triển khai định dạng số tùy chỉnh trong .NET bằng Aspose.Cells để trình bày dữ liệu Excel chính xác. Hướng dẫn này bao gồm thiết lập, định dạng ngày, phần trăm và tiền tệ."
-"title": "Cách sử dụng Định dạng số tùy chỉnh trong .NET với Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Cách sử dụng Định dạng số tùy chỉnh trong .NET với Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/net/formatting/custom-number-formats-net-aspose-cells-guide/"
 "weight": 1
 ---

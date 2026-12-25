@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách nâng cao tệp Excel của bạn bằng các chủ đề tùy chỉnh bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, tùy chỉnh chủ đề và các ứng dụng thực tế."
-"title": "Tùy chỉnh chủ đề Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện cho lập trình viên"
+"title": "Tùy chỉnh chủ đề Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện cho lập trình viên"
 "url": "/vi/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

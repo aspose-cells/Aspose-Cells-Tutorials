@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à gérer et analyser facilement des fichiers Excel en Java avec Aspose.Cells. Ce guide explique le chargement de classeurs, l'accès aux plages nommées, et bien plus encore."
-"title": "Maîtrisez les opérations Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtrisez les opérations Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/workbook-operations/excel-file-operations-java-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara membuka proteksi lembar kerja Excel menggunakan Aspose.Cells di Java. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Cara Membuka Proteksi Lembar Kerja Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuka Proteksi Lembar Kerja Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/security-protection/unprotect-excel-sheets-using-aspose-cells-java/"
 "weight": 1
 ---

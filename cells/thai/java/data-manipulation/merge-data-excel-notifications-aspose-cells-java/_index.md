@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีการผสานข้อมูลอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ Java พร้อมด้วยการแจ้งเตือนแบบเรียลไทม์และการผสานรวม Smart Marker"
-"title": "รวมข้อมูลใน Excel พร้อมการแจ้งเตือนโดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "รวมข้อมูลใน Excel พร้อมการแจ้งเตือนโดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

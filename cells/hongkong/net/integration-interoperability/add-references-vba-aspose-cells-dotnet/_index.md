@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將註冊引用無縫新增至您的 Excel VBA 專案。透過本詳細指南簡化您的自動化任務。"
-"title": "使用 Aspose.Cells for .NET 在 VBA 專案中新增參考&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在 VBA 專案中新增參考:綜合指南"
 "url": "/zh-hant/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

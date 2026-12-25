@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come automatizzare le attività di Excel utilizzando Aspose.Cells per Java. Questa guida illustra la creazione di cartelle di lavoro, la gestione di progetti VBA e l'aggiunta di riferimenti."
-"title": "Padroneggiare Aspose.Cells Java&#58; creare e gestire cartelle di lavoro Excel in modo efficiente"
+"title": "Padroneggiare Aspose.Cells Java: creare e gestire cartelle di lavoro Excel in modo efficiente"
 "url": "/it/java/workbook-operations/master-aspose-cells-java-create-excel-workbooks/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как управлять таблицами Excel с помощью Aspose.Cells для Java. Это руководство охватывает эффективную настройку, доступ, изменение и сохранение данных таблиц."
-"title": "Aspose.Cells Java&#58; Освоение манипуляций с таблицами Excel через ячейки"
+"title": "Aspose.Cells Java: Освоение манипуляций с таблицами Excel через ячейки"
 "url": "/ru/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

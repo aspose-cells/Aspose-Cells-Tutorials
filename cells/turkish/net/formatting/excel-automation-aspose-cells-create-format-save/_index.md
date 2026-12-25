@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel görevlerini otomatikleştirmeyi öğrenin. Bu kılavuz, çalışma kitabı oluşturma, veri biçimlendirme ve kaydetmeyi ele alarak üretkenliğinizi artırır."
-"title": "Aspose.Cells .NET&#58; ile Excel Otomasyonu Çalışma Kitaplarını Verimli Şekilde Oluşturun, Biçimlendirin ve Kaydedin"
+"title": "Aspose.Cells .NET: ile Excel Otomasyonu Çalışma Kitaplarını Verimli Şekilde Oluşturun, Biçimlendirin ve Kaydedin"
 "url": "/tr/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

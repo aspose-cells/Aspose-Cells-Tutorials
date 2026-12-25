@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
-"title": "Aspose.Cells .NET &#58; Lekérdezési tábla adatok kezelése Excelben"
+"title": "Aspose.Cells .NET: Lekérdezési tábla adatok kezelése Excelben"
 "url": "/hu/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

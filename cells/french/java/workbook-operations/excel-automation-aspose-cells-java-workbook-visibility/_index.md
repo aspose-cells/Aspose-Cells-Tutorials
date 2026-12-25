@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour Java. Créez, modifiez des classeurs et gérez efficacement la visibilité des colonnes et des lignes."
-"title": "Automatisation Excel avec Aspose.Cells Java &#58; création d'un classeur principal et visibilité des colonnes/lignes"
+"title": "Automatisation Excel avec Aspose.Cells Java: création d'un classeur principal et visibilité des colonnes/lignes"
 "url": "/fr/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/"
 "weight": 1
 ---

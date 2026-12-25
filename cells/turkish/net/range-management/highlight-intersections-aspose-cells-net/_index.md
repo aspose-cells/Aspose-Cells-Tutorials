@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel'de kesişen aralıkları kolayca nasıl vurgulayacağınızı öğrenin. Bu kılavuz, kurulum, kod uygulaması ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de Kesişen Aralıkları Vurgulama Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de Kesişen Aralıkları Vurgulama Kapsamlı Bir Kılavuz"
 "url": "/tr/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

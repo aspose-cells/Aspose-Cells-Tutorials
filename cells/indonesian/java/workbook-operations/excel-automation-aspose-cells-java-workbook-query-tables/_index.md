@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Kuasai otomatisasi Excel dengan Aspose.Cells untuk Java dengan memuat buku kerja dan mengambil hasil tabel kueri. Tingkatkan produktivitas dalam pemrosesan data, pelaporan, dan integrasi."
-"title": "Otomatisasi Excel&#58; Memuat Buku Kerja dan Tabel Kueri Menggunakan Aspose.Cells Java untuk Manajemen Data yang Efisien"
+"title": "Otomatisasi Excel: Memuat Buku Kerja dan Tabel Kueri Menggunakan Aspose.Cells Java untuk Manajemen Data yang Efisien"
 "url": "/id/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/"
 "weight": 1
 ---

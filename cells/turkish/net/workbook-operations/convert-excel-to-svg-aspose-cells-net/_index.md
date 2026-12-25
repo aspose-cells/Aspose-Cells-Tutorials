@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Excel çalışma sayfalarını Aspose.Cells for .NET ile ölçeklenebilir vektör grafiklerine (SVG) nasıl dönüştüreceğinizi öğrenin. Belge otomasyon araçlarınızı geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells for .NET Kullanarak Excel'i SVG'ye Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Excel'i SVG'ye Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/"
 "weight": 1
 ---

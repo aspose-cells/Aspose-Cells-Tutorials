@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u tekst efficiënt in kolommen kunt splitsen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Tekst naar kolommen converteren in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Tekst naar kolommen converteren in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/data-manipulation/aspose-cells-net-text-to-columns/"
 "weight": 1
 ---

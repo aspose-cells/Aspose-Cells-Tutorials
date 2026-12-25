@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells के साथ Excel में सबटोटल निर्माण को स्वचालित करने का तरीका जानें। यह गाइड सेटअप, कार्यान्वयन और सर्वोत्तम प्रथाओं को कवर करती है।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में उप-योग बनाएँ&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में उप-योग बनाएँ: एक व्यापक गाइड"
 "url": "/hi/java/data-analysis/create-subtotals-excel-aspose-cells-java/"
 "weight": 1
 ---

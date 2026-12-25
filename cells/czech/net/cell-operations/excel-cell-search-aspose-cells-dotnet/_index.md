@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně vyhledávat a extrahovat data v souborech aplikace Excel pomocí nástroje Aspose.Cells pro .NET. Tato příručka se zabývá nastavením, implementací a pokročilými technikami."
-"title": "Zvládnutí vyhledávání buněk v Excelu s Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí vyhledávání buněk v Excelu s Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

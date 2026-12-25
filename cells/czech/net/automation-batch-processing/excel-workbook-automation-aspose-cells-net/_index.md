@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat a manipulovat se sešity aplikace Excel pomocí nástroje Aspose.Cells pro .NET. Tato příručka se zabývá vytvářením sešitů, formátováním vlastních buněk, aplikací vzorců a dalšími tématy."
-"title": "Automatizace sešitů Excelu s Aspose.Cells .NET&#58; Zvládnutí sešitů Excelu v C#"
+"title": "Automatizace sešitů Excelu s Aspose.Cells .NET: Zvládnutí sešitů Excelu v C#"
 "url": "/cs/net/automation-batch-processing/excel-workbook-automation-aspose-cells-net/"
 "weight": 1
 ---

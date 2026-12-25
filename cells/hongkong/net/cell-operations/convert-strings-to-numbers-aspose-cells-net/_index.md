@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells .NET 在 Excel 中將字串轉換為數值。本指南提供了無縫資料轉換的逐步說明，確保準確性和效率。"
-"title": "使用 Aspose.Cells .NET&#58; 在 Excel 中將字串轉換為數字綜合指南"
+"title": "使用 Aspose.Cells .NET: 在 Excel 中將字串轉換為數字綜合指南"
 "url": "/zh-hant/net/cell-operations/convert-strings-to-numbers-aspose-cells-net/"
 "weight": 1
 ---

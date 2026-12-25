@@ -1,5 +1,5 @@
 ---
-title: "Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide"
+title: "Hide Excel Worksheets Using Aspose.Cells Java: A Step-by-Step Guide"
 description: "Learn how to hide worksheets in Excel files using Aspose.Cells Java with this comprehensive guide. Follow step-by-step instructions and integrate these techniques into your projects."
 date: "2025-04-09"
 weight: 1

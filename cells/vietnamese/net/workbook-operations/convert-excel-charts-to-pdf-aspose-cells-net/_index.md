@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi biểu đồ Excel thành PDF chất lượng cao bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi biểu đồ Excel sang PDF bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi biểu đồ Excel sang PDF bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/workbook-operations/convert-excel-charts-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

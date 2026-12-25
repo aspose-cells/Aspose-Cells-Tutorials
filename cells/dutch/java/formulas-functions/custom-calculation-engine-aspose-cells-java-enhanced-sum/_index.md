@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Een codetutorial voor Aspose.Words Java"
-"title": "Aangepaste berekening in Aspose.Cells Java&#58; verbeter de SUM-functionaliteit"
+"title": "Aangepaste berekening in Aspose.Cells Java: verbeter de SUM-functionaliteit"
 "url": "/nl/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

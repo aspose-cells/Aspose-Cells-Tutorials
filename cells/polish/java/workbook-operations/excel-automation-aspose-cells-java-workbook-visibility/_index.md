@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak automatyzować zadania w programie Excel za pomocą Aspose.Cells for Java. Twórz, modyfikuj skoroszyty i kontroluj widoczność kolumn/wierszy w sposób wydajny."
-"title": "Automatyzacja programu Excel z Aspose.Cells Java&#58; Tworzenie skoroszytu głównego i widoczność kolumn/wierszy"
+"title": "Automatyzacja programu Excel z Aspose.Cells Java: Tworzenie skoroszytu głównego i widoczność kolumn/wierszy"
 "url": "/pl/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/"
 "weight": 1
 ---

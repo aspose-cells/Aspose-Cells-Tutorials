@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitabı sürümlerini ve biçimlerini yönetmeyi öğrenin. Sürüm bilgilerini alın, Open XML uyumluluğunu yapılandırın ve daha fazlasını yapın."
-"title": "Java için Aspose.Cells'de Ana Çalışma Kitabı Yönetimi&#58; Excel Sürümlerini ve Biçimlerini Verimli Şekilde Yönetin"
+"title": "Java için Aspose.Cells'de Ana Çalışma Kitabı Yönetimi: Excel Sürümlerini ve Biçimlerini Verimli Şekilde Yönetin"
 "url": "/tr/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

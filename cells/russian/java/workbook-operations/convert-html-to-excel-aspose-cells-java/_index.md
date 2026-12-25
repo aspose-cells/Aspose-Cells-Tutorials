@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как преобразовать строки HTML в структурированные рабочие книги Excel с помощью Aspose.Cells Java. Оптимизируйте анализ данных с помощью простых шагов."
-"title": "Конвертируйте HTML в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Конвертируйте HTML в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как защитить файлы Excel с помощью цифровых подписей с помощью Aspose.Cells for .NET. В этом руководстве рассматриваются вопросы подписи, проверки и передовые практики."
-"title": "Как подписывать и проверять файлы Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Как подписывать и проверять файлы Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/security-protection/aspose-cells-dotnet-sign-excel-files/"
 "weight": 1
 ---

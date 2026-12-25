@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak wykorzystać Aspose.Cells for Java do tworzenia dynamicznych raportów Excela z nazwanymi zakresami i złożonymi formułami. Ulepsz swoje zadania związane z zarządzaniem danymi w sposób efektywny."
-"title": "Opanuj dynamiczne raporty programu Excel za pomocą Aspose.Cells Java&#58; Nazwane zakresy i złożone formuły"
+"title": "Opanuj dynamiczne raporty programu Excel za pomocą Aspose.Cells Java: Nazwane zakresy i złożone formuły"
 "url": "/pl/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/"
 "weight": 1
 ---

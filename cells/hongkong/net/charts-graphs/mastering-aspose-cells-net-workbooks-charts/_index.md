@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動執行 Excel 任務。本指南涵蓋瞭如何建立工作簿以及如何添加可自訂的折線圖，並提供了全面的程式碼範例。"
-"title": "掌握 Aspose.Cells .NET&#58; C# 中的工作簿與折線圖"
+"title": "掌握 Aspose.Cells .NET: C# 中的工作簿與折線圖"
 "url": "/zh-hant/net/charts-graphs/mastering-aspose-cells-net-workbooks-charts/"
 "weight": 1
 ---

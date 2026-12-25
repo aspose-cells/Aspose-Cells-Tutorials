@@ -1,5 +1,5 @@
 ---
-title: "Excel Font Customization Using Aspose.Cells Java&#58; Access and Update Cell Portions"
+title: "Excel Font Customization Using Aspose.Cells Java: Access and Update Cell Portions"
 description: "Learn how to customize Excel fonts using Aspose.Cells for Java. This guide covers accessing, modifying, and updating font settings within specific cell portions."
 date: "2025-04-08"
 weight: 1

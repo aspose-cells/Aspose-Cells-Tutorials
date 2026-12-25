@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 自動設定 Excel 中的列印標題，確保頁首在每個列印頁面上都可見。"
-"title": "掌握 Aspose.Cells .NET&#58;在 Excel 工作簿中自動列印標題"
+"title": "掌握 Aspose.Cells .NET:在 Excel 工作簿中自動列印標題"
 "url": "/zh-hant/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

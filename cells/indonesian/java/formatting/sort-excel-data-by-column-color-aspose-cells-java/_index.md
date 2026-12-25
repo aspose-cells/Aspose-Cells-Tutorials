@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengurutkan data Excel secara efisien berdasarkan warna kolom menggunakan Aspose.Cells untuk Java. Panduan ini mencakup prasyarat, langkah implementasi, dan aplikasi praktis."
-"title": "Cara Mengurutkan Data Excel Berdasarkan Warna Kolom Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Mengurutkan Data Excel Berdasarkan Warna Kolom Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

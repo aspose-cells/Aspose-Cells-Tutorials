@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 행 및 열 스타일을 자동화하고 C# 코드로 생산성을 높이는 방법을 알아보세요. 텍스트 정렬, 글꼴 색상 지정, 테두리 등의 기법도 익혀보세요."
-"title": "Aspose.Cells .NET을 사용한 Excel의 행 및 열 스타일 마스터하기&#58; 개발자를 위한 종합 가이드"
+"title": "Aspose.Cells .NET을 사용한 Excel의 행 및 열 스타일 마스터하기: 개발자를 위한 종합 가이드"
 "url": "/ko/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/"
 "weight": 1
 ---

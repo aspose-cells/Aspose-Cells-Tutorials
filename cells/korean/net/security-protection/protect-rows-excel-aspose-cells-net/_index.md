@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 행을 보호하는 방법을 알아보세요. 이 가이드에서는 설정, 잠금 해제 및 잠금 기술, 워크시트 보호 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 행을 보호하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 행을 보호하는 방법: 완벽한 가이드"
 "url": "/ko/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

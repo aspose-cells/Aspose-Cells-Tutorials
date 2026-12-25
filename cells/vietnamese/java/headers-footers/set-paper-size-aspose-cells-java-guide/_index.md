@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách thiết lập và lấy các kích thước giấy như A4, A3, A2 và Letter bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến cấu hình nâng cao."
-"title": "Thiết lập kích thước giấy chính trong Aspose.Cells Java&#58; Cấu hình tiêu đề và chân trang dễ dàng"
+"title": "Thiết lập kích thước giấy chính trong Aspose.Cells Java: Cấu hình tiêu đề và chân trang dễ dàng"
 "url": "/vi/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

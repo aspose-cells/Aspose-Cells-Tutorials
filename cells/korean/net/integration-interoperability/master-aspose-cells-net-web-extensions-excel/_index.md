@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 웹 확장 정보에 액세스하고 관리하는 방법을 알아보세요. 강력한 자동화 기능으로 Excel 애플리케이션을 더욱 강화하세요."
-"title": "Excel 웹 확장을 위한 Aspose.Cells .NET 마스터하기&#58; 포괄적인 가이드"
+"title": "Excel 웹 확장을 위한 Aspose.Cells .NET 마스터하기: 포괄적인 가이드"
 "url": "/ko/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

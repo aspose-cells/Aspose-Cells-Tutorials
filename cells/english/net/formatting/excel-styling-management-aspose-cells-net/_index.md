@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Styling and Management with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Mastering Excel Styling and Management with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn to create and apply styles in Excel using Aspose.Cells for .NET. Manage file directories efficiently with this detailed guide, designed for both beginners and advanced users."
 date: "2025-04-05"
 weight: 1

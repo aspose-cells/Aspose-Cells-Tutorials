@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para .NET. Esta guía explica cómo insertar filas y guardar libros de trabajo de forma eficiente, ideal para optimizar la gestión de datos."
-"title": "Automatizar la inserción y el guardado de datos en Excel con Aspose.Cells .NET&#58; una guía paso a paso"
+"title": "Automatizar la inserción y el guardado de datos en Excel con Aspose.Cells .NET: una guía paso a paso"
 "url": "/es/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

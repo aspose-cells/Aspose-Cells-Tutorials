@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-werkmappen kunt maken en vormgeven met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, het opmaken van cellen en het exporteren van PDF's."
-"title": "Excel-werkmappen maken en stylen met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Excel-werkmappen maken en stylen met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/aspose-cells-java-create-style-workbooks/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chèn cột hiệu quả vào tệp Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Nâng cao kỹ năng quản lý bảng tính của bạn ngay hôm nay."
-"title": "Cách chèn một cột vào Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách chèn một cột vào Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/insert-column-aspose-cells-net/"
 "weight": 1
 ---

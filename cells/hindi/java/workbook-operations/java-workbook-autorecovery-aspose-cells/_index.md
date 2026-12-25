@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells का उपयोग करके जावा में Excel वर्कबुक ऑटो-रिकवरी को प्रबंधित करना सीखें। डेटा सुरक्षा बढ़ाएँ और अपने वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": "जावा वर्कबुक ऑटोरिकवरी&#58; Aspose.Cells के साथ एक्सेल फ़ाइलों का प्रबंधन"
+"title": "जावा वर्कबुक ऑटोरिकवरी: Aspose.Cells के साथ एक्सेल फ़ाइलों का प्रबंधन"
 "url": "/hi/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

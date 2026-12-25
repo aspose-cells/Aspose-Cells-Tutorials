@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất biểu đồ Excel dưới dạng đồ họa vector có thể mở rộng bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Xuất biểu đồ Excel sang SVG bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xuất biểu đồ Excel sang SVG bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/import-export/export-excel-charts-svg-aspose-cells-net/"
 "weight": 1
 ---

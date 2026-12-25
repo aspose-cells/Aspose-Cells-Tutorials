@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как использовать Aspose.Cells в .NET для работы с файлами Excel, включая эффективное создание потоков и вставку отформатированных строк."
-"title": "Обработка Excel с помощью Aspose.Cells&#58; Вставка потоков и строк для разработчиков .NET"
+"title": "Обработка Excel с помощью Aspose.Cells: Вставка потоков и строк для разработчиков .NET"
 "url": "/ru/net/data-manipulation/excel-manipulation-aspose-cells-net-stream-row-insertion/"
 "weight": 1
 ---

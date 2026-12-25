@@ -1,5 +1,5 @@
 ---
-title: "How to Merge Excel Cells with Aspose.Cells .NET&#58; Developer's Guide"
+title: "How to Merge Excel Cells with Aspose.Cells .NET: Developer's Guide"
 description: "Learn how to merge cells in Excel using Aspose.Cells for .NET. This guide covers setup, implementation, and best practices for effective data presentation."
 date: "2025-04-05"
 weight: 1

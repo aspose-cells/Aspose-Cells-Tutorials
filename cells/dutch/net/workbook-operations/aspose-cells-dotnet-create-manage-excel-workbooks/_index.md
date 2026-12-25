@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Een codetutorial voor Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Excel-werkmappen maken en beheren"
+"title": "Aspose.Cells .NET: Excel-werkmappen maken en beheren"
 "url": "/nl/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

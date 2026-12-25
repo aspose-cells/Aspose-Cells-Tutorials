@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a desagrupar filas y columnas en archivos de Excel de forma eficiente con Aspose.Cells para Java. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo desagrupar filas y columnas en Excel con Aspose.Cells Java&#58; guía paso a paso"
+"title": "Cómo desagrupar filas y columnas en Excel con Aspose.Cells Java: guía paso a paso"
 "url": "/es/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

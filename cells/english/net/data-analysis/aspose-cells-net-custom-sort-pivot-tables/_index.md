@@ -1,5 +1,5 @@
 ---
-title: "Custom Sorting in PivotTables using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Custom Sorting in PivotTables using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to implement custom sorting in PivotTables with Aspose.Cells for .NET. Follow this comprehensive guide for enhanced data analysis and decision-making."
 date: "2025-04-05"
 weight: 1

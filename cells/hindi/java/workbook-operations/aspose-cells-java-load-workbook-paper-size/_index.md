@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "फ़ाइलें लोड करके, कार्यपत्रकों तक पहुँचकर, और कागज़ आकार सेटिंग्स की जाँच करके Excel कार्यपुस्तिकाओं को प्रबंधित करने के लिए Aspose.Cells for Java का उपयोग करना सीखें।"
-"title": "जावा में मास्टर वर्कबुक प्रबंधन&#58; Aspose.Cells के साथ एक्सेल पेपर आकार लोड और जांचें"
+"title": "जावा में मास्टर वर्कबुक प्रबंधन: Aspose.Cells के साथ एक्सेल पेपर आकार लोड और जांचें"
 "url": "/hi/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

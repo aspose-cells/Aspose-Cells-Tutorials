@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a bloquear celdas en libros de Excel con Aspose.Cells para Java. Proteja sus datos con instrucciones paso a paso y prácticas recomendadas."
-"title": "Bloquear celdas en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Bloquear celdas en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

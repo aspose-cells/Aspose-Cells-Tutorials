@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je matrixformules onder de knie krijgt met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Het beheersen van matrixformules in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Het beheersen van matrixformules in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

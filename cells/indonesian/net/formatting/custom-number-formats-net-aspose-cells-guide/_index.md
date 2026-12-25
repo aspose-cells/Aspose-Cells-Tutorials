@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan format angka kustom di .NET menggunakan Aspose.Cells untuk presentasi data Excel yang akurat. Panduan ini mencakup pengaturan, pemformatan tanggal, persentase, dan mata uang."
-"title": "Cara Menggunakan Format Angka Kustom di .NET dengan Aspose.Cells&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menggunakan Format Angka Kustom di .NET dengan Aspose.Cells: Panduan Langkah demi Langkah"
 "url": "/id/net/formatting/custom-number-formats-net-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как добавлять и оформлять текстовые поля в Excel с помощью Aspose.Cells для Java. Улучшите свои отчеты с помощью пользовательских аннотаций, гиперссылок и многого другого."
-"title": "Aspose.Cells Java Tutorial&#58; добавление и стилизация текстовых полей в Excel"
+"title": "Aspose.Cells Java Tutorial: добавление и стилизация текстовых полей в Excel"
 "url": "/ru/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

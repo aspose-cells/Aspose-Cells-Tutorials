@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net のコードチュートリアル"
-"title": "Excel オートメーション&#58; Aspose.Cells .NET による数式処理"
+"title": "Excel オートメーション: Aspose.Cells .NET による数式処理"
 "url": "/ja/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

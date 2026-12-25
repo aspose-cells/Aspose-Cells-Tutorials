@@ -1,5 +1,5 @@
 ---
-title: "How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently load and process Excel files while excluding charts using Aspose.Cells for Java. Optimize performance and manage memory effectively."
 date: "2025-04-08"
 weight: 1

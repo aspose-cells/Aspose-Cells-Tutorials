@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come gestire gli avvisi di sostituzione dei font durante la conversione di file Excel con Aspose.Cells per Java, garantendo l'integrità del documento e la coerenza del layout."
-"title": "Gestione degli avvisi di sostituzione dei font in Aspose.Cells per Java&#58; una guida completa"
+"title": "Gestione degli avvisi di sostituzione dei font in Aspose.Cells per Java: una guida completa"
 "url": "/it/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

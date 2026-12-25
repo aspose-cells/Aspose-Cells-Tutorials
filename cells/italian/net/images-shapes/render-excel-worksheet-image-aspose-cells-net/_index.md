@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire un foglio di lavoro Excel in un'immagine utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, le opzioni di rendering e le applicazioni pratiche."
-"title": "Convertire un foglio di lavoro Excel in un'immagine utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Convertire un foglio di lavoro Excel in un'immagine utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

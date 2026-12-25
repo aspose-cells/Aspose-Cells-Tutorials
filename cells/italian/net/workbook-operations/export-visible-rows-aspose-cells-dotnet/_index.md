@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come esportare in modo efficiente le righe visibili da una cartella di lavoro di Excel utilizzando Aspose.Cells per .NET. Semplifica la gestione dei dati in C# con questa guida completa."
-"title": "Come esportare righe Excel visibili utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come esportare righe Excel visibili utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/"
 "weight": 1
 ---

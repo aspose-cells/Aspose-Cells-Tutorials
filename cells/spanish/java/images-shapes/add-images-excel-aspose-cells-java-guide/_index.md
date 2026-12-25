@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a insertar imágenes en hojas de cálculo de Excel mediante programación con Aspose.Cells para Java. Esta guía abarca todo, desde la configuración del entorno hasta la ejecución del código."
-"title": "Cómo agregar imágenes a Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Cómo agregar imágenes a Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/images-shapes/add-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 수식이 포함된 데이터를 Excel 워크시트로 효율적으로 가져오는 방법을 알아보세요. 이 가이드에서는 설정, C# 사용자 지정 개체, 그리고 수식 통합에 대해 다룹니다."
-"title": "Aspose.Cells .NET을 사용하여 수식이 포함된 데이터를 Excel로 가져오기&#58; 종합 가이드"
+"title": "Aspose.Cells .NET을 사용하여 수식이 포함된 데이터를 Excel로 가져오기: 종합 가이드"
 "url": "/ko/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

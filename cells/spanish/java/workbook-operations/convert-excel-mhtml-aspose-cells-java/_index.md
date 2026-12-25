@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a convertir archivos de Excel a MHTML usando Aspose.Cells para Java, mejorando el intercambio de datos y la integración entre plataformas."
-"title": "Convertir Excel a MHTML con Aspose.Cells para Java&#58; una guía completa"
+"title": "Convertir Excel a MHTML con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/convert-excel-mhtml-aspose-cells-java/"
 "weight": 1
 ---

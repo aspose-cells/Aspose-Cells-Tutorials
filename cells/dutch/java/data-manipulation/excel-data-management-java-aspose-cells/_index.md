@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-gegevens efficiënt kunt beheren en bewerken met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen, het openen van cellen en het itereren door datasets."
-"title": "Beheers Excel-gegevensbeheer in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Beheers Excel-gegevensbeheer in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/data-manipulation/excel-data-management-java-aspose-cells/"
 "weight": 1
 ---

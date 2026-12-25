@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 處理大型 Excel 檔案而不會遇到 OutOfMemoryException。透過我們的逐步指南優化記憶體使用情況並確保資料處理順利進行。"
-"title": "如何解決 Aspose.Cells for .NET 中的 OutOfMemoryException&#58;處理大型 Excel 文件"
+"title": "如何解決 Aspose.Cells for .NET 中的 OutOfMemoryException:處理大型 Excel 文件"
 "url": "/zh-hant/net/performance-optimization/resolve-outofmemoryexception-aspose-cells-large-excel-files/"
 "weight": 1
 ---

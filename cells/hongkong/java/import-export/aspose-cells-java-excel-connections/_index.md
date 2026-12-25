@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 管理和分析 Excel 工作簿中的外部連線。透過本綜合指南簡化您的資料整合工作流程。"
-"title": "Aspose.Cells Java&#58;掌握 Excel 工作簿連線以進行資料整合和分析"
+"title": "Aspose.Cells Java:掌握 Excel 工作簿連線以進行資料整合和分析"
 "url": "/zh-hant/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

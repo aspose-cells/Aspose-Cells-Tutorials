@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 인쇄 제목을 자동으로 설정하는 방법을 알아보고, 모든 인쇄된 페이지에서 머리글이 계속 표시되도록 하세요."
-"title": "Aspose.Cells .NET&#58;을 사용하여 Excel 통합 문서의 인쇄 제목 자동화하기"
+"title": "Aspose.Cells .NET:을 사용하여 Excel 통합 문서의 인쇄 제목 자동화하기"
 "url": "/ko/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

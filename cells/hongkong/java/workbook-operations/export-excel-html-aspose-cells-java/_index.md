@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 檔案無縫匯出為 HTML。本指南涵蓋工作簿載入、自訂流程提供者以及輕鬆儲存工作簿。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 匯出為 HTML逐步指南"
+"title": "使用 Aspose.Cells Java: 將 Excel 匯出為 HTML逐步指南"
 "url": "/zh-hant/java/workbook-operations/export-excel-html-aspose-cells-java/"
 "weight": 1
 ---

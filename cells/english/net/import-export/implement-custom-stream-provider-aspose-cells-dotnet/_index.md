@@ -1,5 +1,5 @@
 ---
-title: "How to Implement a Custom Stream Provider in Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Implement a Custom Stream Provider in Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to manage external resources in Excel workbooks with Aspose.Cells using custom stream providers. This guide covers setup, implementation, and practical applications."
 date: "2025-04-06"
 weight: 1

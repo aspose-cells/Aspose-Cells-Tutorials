@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells for Java&#58; Managing Shared Formulas and Version Info"
+title: "Master Aspose.Cells for Java: Managing Shared Formulas and Version Info"
 description: "Learn how to efficiently manage shared formulas in Excel workbooks using Aspose.Cells for Java, including displaying version info and setting row limits."
 date: "2025-04-07"
 weight: 1

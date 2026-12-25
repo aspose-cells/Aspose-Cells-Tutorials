@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zarządzać stylami i czcionkami w plikach Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację skoroszytu, tworzenie stylów i dostosowywanie czcionek."
-"title": "Opanowanie Aspose.Cells dla Java&#58; Zaawansowany przewodnik po zarządzaniu stylami i czcionkami w programie Excel"
+"title": "Opanowanie Aspose.Cells dla Java: Zaawansowany przewodnik po zarządzaniu stylami i czcionkami w programie Excel"
 "url": "/pl/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

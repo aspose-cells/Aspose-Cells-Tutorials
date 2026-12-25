@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách thay đổi màu phông chữ hiệu quả trong các tệp Excel bằng Aspose.Cells for Java. Hướng dẫn từng bước này bao gồm mọi thứ từ thiết lập đến triển khai."
-"title": "Cách thay đổi màu phông chữ trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách thay đổi màu phông chữ trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/change-font-color-aspose-cells-java-tutorial/"
 "weight": 1
 ---

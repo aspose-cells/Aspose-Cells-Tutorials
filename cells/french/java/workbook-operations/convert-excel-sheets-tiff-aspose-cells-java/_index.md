@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à convertir des feuilles Excel en images TIFF de haute qualité avec Aspose.Cells pour Java. Ce guide explique comment charger des classeurs, configurer les options d'image et afficher efficacement des feuilles de calcul."
-"title": "Convertir des feuilles Excel en images TIFF avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Convertir des feuilles Excel en images TIFF avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/workbook-operations/convert-excel-sheets-tiff-aspose-cells-java/"
 "weight": 1
 ---

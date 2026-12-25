@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Migliora l'aspetto visivo dei tuoi report Excel con questa guida sull'applicazione di stili predefiniti utilizzando Aspose.Cells per Java. Perfetto per gli sviluppatori che desiderano migliorare la presentazione dei fogli di calcolo."
-"title": "Padroneggia gli stili predefiniti in Aspose.Cells per Java&#58; una guida completa"
+"title": "Padroneggia gli stili predefiniti in Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java Tutorial&#58; How to Read and Validate ODS Files Effectively"
+title: "Aspose.Cells Java Tutorial: How to Read and Validate ODS Files Effectively"
 description: "Learn how to efficiently read and validate OpenDocument Spreadsheet (ODS) files using Aspose.Cells for Java. This comprehensive guide covers setup, reading worksheets, cell validation, and more."
 date: "2025-04-09"
 weight: 1

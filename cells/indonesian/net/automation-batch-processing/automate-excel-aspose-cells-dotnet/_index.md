@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja, penerapan rumus, dan banyak lagi."
-"title": "Mengotomatiskan Tugas Excel di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Tugas Excel di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/automation-batch-processing/automate-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

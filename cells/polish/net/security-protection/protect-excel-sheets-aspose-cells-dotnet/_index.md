@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak chronić arkusze Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik zawiera instrukcje krok po kroku dotyczące ustawiania ustawień ochrony arkusza kalkulacyjnego, zapewniając integralność danych i bezpieczeństwo."
-"title": "Jak zabezpieczyć arkusze Excela za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak zabezpieczyć arkusze Excela za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/security-protection/protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

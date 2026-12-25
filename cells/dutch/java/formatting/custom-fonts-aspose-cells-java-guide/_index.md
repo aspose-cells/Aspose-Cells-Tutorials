@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u met Aspose.Cells voor Java een consistente weergave van Excel-werkmappen met aangepaste lettertypen kunt garanderen. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Implementatie van aangepaste lettertypen in Aspose.Cells voor Java&#58; een uitgebreide handleiding voor consistente werkmapweergave"
+"title": "Implementatie van aangepaste lettertypen in Aspose.Cells voor Java: een uitgebreide handleiding voor consistente werkmapweergave"
 "url": "/nl/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

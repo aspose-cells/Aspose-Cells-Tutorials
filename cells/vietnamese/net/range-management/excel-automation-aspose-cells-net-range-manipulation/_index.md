@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ thao tác phạm vi Excel với Aspose.Cells cho .NET. Hướng dẫn này bao gồm việc tạo, truy cập và quản lý phạm vi hiệu quả."
-"title": "Excel Automation&#58; Aspose.Cells .NET để thao tác phạm vi hiệu quả trong sổ làm việc Excel"
+"title": "Excel Automation: Aspose.Cells .NET để thao tác phạm vi hiệu quả trong sổ làm việc Excel"
 "url": "/vi/net/range-management/excel-automation-aspose-cells-net-range-manipulation/"
 "weight": 1
 ---

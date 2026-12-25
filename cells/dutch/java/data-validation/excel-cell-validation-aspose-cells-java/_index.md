@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-celvalidatie implementeert met Aspose.Cells in Java. Deze handleiding behandelt het laden van werkmappen, het toepassen van gegevensregels en het garanderen van nauwkeurigheid."
-"title": "Excel-celvalidatie met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Excel-celvalidatie met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

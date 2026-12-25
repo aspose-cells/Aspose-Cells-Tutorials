@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u gegevensbereiken in Excel efficiënt kunt beheren en bewerken met Aspose.Cells voor Java. Ideaal voor het automatiseren van rapporten en het bouwen van datagestuurde applicaties."
-"title": "Beheers Excel-bereikbeheer met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers Excel-bereikbeheer met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/range-management/mastering-excel-range-management-aspose-cells-java/"
 "weight": 1
 ---

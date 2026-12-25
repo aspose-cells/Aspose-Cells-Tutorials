@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net için bir kod eğitimi"
-"title": "Aspose.Cells ile Excel Otomasyonu&#58; Aralıkları Oluştur ve Birleştir"
+"title": "Aspose.Cells ile Excel Otomasyonu: Aralıkları Oluştur ve Birleştir"
 "url": "/tr/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

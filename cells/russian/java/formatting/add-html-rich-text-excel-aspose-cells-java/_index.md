@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как улучшить ваши таблицы Excel с помощью HTML-богатого текста с помощью Aspose.Cells для Java. Это руководство содержит пошаговые инструкции, практические приложения и советы по производительности."
-"title": "Как добавить HTML-форматированный текст в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как добавить HTML-форматированный текст в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/add-html-rich-text-excel-aspose-cells-java/"
 "weight": 1
 ---

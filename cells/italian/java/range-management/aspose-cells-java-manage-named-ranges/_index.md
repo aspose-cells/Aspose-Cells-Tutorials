@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come creare, gestire e manipolare intervalli denominati utilizzando Aspose.Cells per Java. Questo tutorial ti guiderà nella configurazione del tuo ambiente e nell'apprendimento delle funzionalità chiave con esempi di codice."
-"title": "Aspose.Cells Java&#58; crea e gestisci intervalli denominati nei file Excel"
+"title": "Aspose.Cells Java: crea e gestisci intervalli denominati nei file Excel"
 "url": "/it/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

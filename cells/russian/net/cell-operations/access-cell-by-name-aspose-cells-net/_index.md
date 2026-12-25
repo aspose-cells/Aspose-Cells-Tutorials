@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как получить доступ и управлять ячейками в Excel по имени с помощью Aspose.Cells для .NET. Это руководство предоставляет пошаговый подход с примерами кода."
-"title": "Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells for .NET&#58; Пошаговое руководство"
+"title": "Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells for .NET: Пошаговое руководство"
 "url": "/ru/net/cell-operations/access-cell-by-name-aspose-cells-net/"
 "weight": 1
 ---

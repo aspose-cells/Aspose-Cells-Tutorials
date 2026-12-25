@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a separar celdas de Excel de forma eficiente con Aspose.Cells para Java. Esta guía explica la configuración, la detección y la separación de celdas combinadas con ejemplos de código."
-"title": "Separar celdas de Excel en Java con Aspose.Cells&#58; guía paso a paso"
+"title": "Separar celdas de Excel en Java con Aspose.Cells: guía paso a paso"
 "url": "/es/java/range-management/unmerge-excel-cells-aspose-cells-java-guide/"
 "weight": 1
 ---

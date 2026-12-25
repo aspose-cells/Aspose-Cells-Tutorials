@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak vylepšit soubory Excelu pomocí vlastních motivů pomocí Aspose.Cells pro .NET. Tato příručka se zabývá nastavením, přizpůsobením motivů a praktickými aplikacemi."
-"title": "Přizpůsobení šablon aplikace Excel pomocí Aspose.Cells .NET&#58; Komplexní průvodce pro programátory"
+"title": "Přizpůsobení šablon aplikace Excel pomocí Aspose.Cells .NET: Komplexní průvodce pro programátory"
 "url": "/cs/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

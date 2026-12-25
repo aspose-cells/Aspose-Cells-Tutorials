@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a proteger sus archivos de Excel con firmas digitales usando Aspose.Cells para .NET. Esta guía abarca la firma, la validación y las prácticas recomendadas."
-"title": "Cómo firmar y validar archivos de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo firmar y validar archivos de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/security-protection/aspose-cells-dotnet-sign-excel-files/"
 "weight": 1
 ---

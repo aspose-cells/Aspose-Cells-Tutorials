@@ -1,5 +1,5 @@
 ---
-title: "Add Word Art Text in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Add Word Art Text in Excel Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to programmatically add Word Art Text to Excel files using Aspose.Cells for .NET. Enhance your spreadsheets with built-in styles and save them efficiently."
 date: "2025-04-05"
 weight: 1

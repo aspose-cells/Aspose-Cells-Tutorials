@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET'i kullanarak HTML verilerindeki gereksiz boşlukları etkili bir şekilde nasıl keseceğinizi öğrenin, Excel veri içe aktarma ve düzenleme becerilerinizi geliştirin."
-"title": ".NET için Aspose.Cells'i kullanarak HTML'den Gereksiz Boşlukları Kırpın&#58; Eksiksiz Bir Kılavuz"
+"title": ".NET için Aspose.Cells'i kullanarak HTML'den Gereksiz Boşlukları Kırpın: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

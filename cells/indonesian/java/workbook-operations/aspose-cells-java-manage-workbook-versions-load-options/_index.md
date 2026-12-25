@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengelola versi buku kerja Excel dan memuat opsi menggunakan Aspose.Cells untuk Java. Ikuti panduan langkah demi langkah ini untuk meningkatkan kemampuan penanganan data Anda dengan contoh-contoh praktis."
-"title": "Mengelola Versi Buku Kerja & Opsi Pemuatan di Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Mengelola Versi Buku Kerja & Opsi Pemuatan di Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

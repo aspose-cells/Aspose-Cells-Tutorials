@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách chuyển đổi dữ liệu Excel của bạn thành hình ảnh chất lượng cao bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tất cả các bước từ thiết lập đến kết xuất, đảm bảo trực quan hóa dữ liệu liền mạch."
-"title": "Cách kết xuất bảng tính Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách kết xuất bảng tính Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-shapes/aspose-cells-java-render-excel-sheets-images/"
 "weight": 1
 ---

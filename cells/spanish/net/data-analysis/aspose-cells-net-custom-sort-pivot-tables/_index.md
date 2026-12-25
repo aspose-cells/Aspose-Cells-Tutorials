@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a implementar la ordenación personalizada en tablas dinámicas con Aspose.Cells para .NET. Siga esta guía completa para optimizar el análisis de datos y la toma de decisiones."
-"title": "Ordenación personalizada en tablas dinámicas con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Ordenación personalizada en tablas dinámicas con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

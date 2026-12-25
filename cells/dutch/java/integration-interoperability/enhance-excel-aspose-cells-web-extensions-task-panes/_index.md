@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Ontdek hoe u uw Excel-werkmappen kunt verbeteren door webextensies en taakvensters toe te voegen met Aspose.Cells voor Java. Zo verbetert u de productiviteit en de interactie met gegevens."
-"title": "Verbeter Excel met Aspose.Cells&#58; integreer webextensies en taakvensters met behulp van Java"
+"title": "Verbeter Excel met Aspose.Cells: integreer webextensies en taakvensters met behulp van Java"
 "url": "/nl/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

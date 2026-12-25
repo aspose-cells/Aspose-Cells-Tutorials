@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Aspose.Cells voor Java gebruikt om Excel-werkmappen te laden en lettertype-informatie te extraheren. Beheers werkmapbewerkingen voor consistent ontwerp en documentanalyse."
-"title": "Lettertypen laden en extraheren uit Excel-bestanden met Aspose.Cells Java&#58; een complete handleiding"
+"title": "Lettertypen laden en extraheren uit Excel-bestanden met Aspose.Cells Java: een complete handleiding"
 "url": "/nl/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

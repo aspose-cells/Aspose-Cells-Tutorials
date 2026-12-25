@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Java में शक्तिशाली Aspose.Cells लाइब्रेरी का उपयोग करके विरासत Microsoft Excel फ़ाइलों को सहजता से खोलने का तरीका जानें। सेटअप, उपयोग और वास्तविक दुनिया के अनुप्रयोगों का अन्वेषण करें।"
-"title": "Aspose.Cells&#58; के साथ जावा में Excel 97/2003 फ़ाइलें खोलें एक व्यापक गाइड"
+"title": "Aspose.Cells: के साथ जावा में Excel 97/2003 फ़ाइलें खोलें एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/open-excel-97-2003-files-java-aspose-cells/"
 "weight": 1
 ---

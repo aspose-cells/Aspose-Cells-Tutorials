@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel fájlokat jól szervezett, tökéletesen illeszkedő oszlopokkal rendelkező PDF fájlokká az Aspose.Cells .NET segítségével. Egyszerűsítsd az adatkonverziós folyamatot még ma!"
-"title": "Excelből PDF-be konvertálás elsajátítása&#52; Aspose.Cells .NET a tökéletes oszlopillesztéshez"
+"title": "Excelből PDF-be konvertálás elsajátítása: Aspose.Cells .NET a tökéletes oszlopillesztéshez"
 "url": "/id/net/workbook-operations/excel-to-pdf-conversion-column-fitting-aspose-cells-net/"
 "weight": 1
 ---

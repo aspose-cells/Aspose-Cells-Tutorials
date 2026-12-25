@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak łatwo zarządzać plikami Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje operacje skoroszytu, dodawanie niestandardowych części XML i efektywne zapisywanie zmian."
-"title": "Opanuj zarządzanie plikami Excela za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj zarządzanie plikami Excela za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/excel-file-management-aspose-cells-net/"
 "weight": 1
 ---

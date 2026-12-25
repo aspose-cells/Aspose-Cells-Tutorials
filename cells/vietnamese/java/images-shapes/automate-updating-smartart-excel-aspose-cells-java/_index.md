@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động cập nhật đồ họa SmartArt trong Excel bằng Aspose.Cells for Java. Hợp lý hóa quy trình làm việc của bạn và nâng cao năng suất với hướng dẫn từng bước này."
-"title": "Tự động cập nhật đồ họa SmartArt trong Excel với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tự động cập nhật đồ họa SmartArt trong Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-shapes/automate-updating-smartart-excel-aspose-cells-java/"
 "weight": 1
 ---

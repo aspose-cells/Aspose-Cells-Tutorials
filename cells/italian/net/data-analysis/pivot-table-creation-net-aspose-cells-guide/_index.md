@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara a creare tabelle pivot in .NET con Aspose.Cells. Segui questa guida completa e migliora le tue capacità di analisi dei dati senza sforzo."
-"title": "Come creare tabelle pivot in .NET utilizzando Aspose.Cells&#58; una guida completa per l'analisi dei dati"
+"title": "Come creare tabelle pivot in .NET utilizzando Aspose.Cells: una guida completa per l'analisi dei dati"
 "url": "/it/net/data-analysis/pivot-table-creation-net-aspose-cells-guide/"
 "weight": 1
 ---

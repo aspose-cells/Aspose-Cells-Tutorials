@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tùy chỉnh biểu đồ Excel bằng Aspose.Cells for Java. Tắt ngắt dòng văn bản, tăng cường độ rõ ràng của nhãn dữ liệu và cải thiện khả năng hiển thị dữ liệu của bạn một cách dễ dàng."
-"title": "Tùy chỉnh biểu đồ Excel trong Java&#58; Làm chủ Aspose.Cells để trực quan hóa dữ liệu liền mạch"
+"title": "Tùy chỉnh biểu đồ Excel trong Java: Làm chủ Aspose.Cells để trực quan hóa dữ liệu liền mạch"
 "url": "/vi/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

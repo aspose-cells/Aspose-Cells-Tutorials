@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Учебник по коду для Aspose.Words Java"
-"title": "Автоматизация Excel с помощью Aspose.Cells&#58; Загрузка, сохранение, замена текста"
+"title": "Автоматизация Excel с помощью Aspose.Cells: Загрузка, сохранение, замена текста"
 "url": "/ru/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

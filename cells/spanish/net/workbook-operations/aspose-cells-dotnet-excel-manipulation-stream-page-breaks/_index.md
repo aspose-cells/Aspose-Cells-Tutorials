@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a usar Aspose.Cells para .NET para abrir y manipular archivos de Excel a través de FileStream, configurar saltos de página y mejorar sus habilidades de automatización de Excel."
-"title": "Domine la manipulación de archivos .NET de Excel con Aspose.Cells&#58; Guía de FileStream y saltos de página"
+"title": "Domine la manipulación de archivos .NET de Excel con Aspose.Cells: Guía de FileStream y saltos de página"
 "url": "/es/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

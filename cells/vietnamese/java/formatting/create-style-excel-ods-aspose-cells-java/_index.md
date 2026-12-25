@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tạo, định dạng và quản lý các tệp Excel và ODS theo chương trình bằng Aspose.Cells for Java. Tiết kiệm thời gian và giảm lỗi trong các tác vụ bảng tính của bạn."
-"title": "Tạo và định dạng tệp Excel/ODS bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo và định dạng tệp Excel/ODS bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/create-style-excel-ods-aspose-cells-java/"
 "weight": 1
 ---

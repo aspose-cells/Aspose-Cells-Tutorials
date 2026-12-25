@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a cargar hojas específicas desde archivos de Excel de forma eficiente con Aspose.Cells para .NET. Ideal para análisis de datos y generación de informes."
-"title": "Cómo cargar hojas específicas con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo cargar hojas específicas con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/worksheet-management/load-specific-sheets-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Set A4 Paper Size in Excel Using Aspose.Cells Java&#58; A Complete Guide"
+title: "Set A4 Paper Size in Excel Using Aspose.Cells Java: A Complete Guide"
 description: "Learn how to configure your Excel file for A4 paper size using Aspose.Cells Java. This guide covers setup, implementation, and best practices."
 date: "2025-04-09"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách cải thiện báo cáo Excel của bạn bằng mũi tên bằng Aspose.Cells for Java. Hoàn hảo cho việc trực quan hóa dữ liệu và biểu diễn sơ đồ."
-"title": "Làm chủ báo cáo Excel&#58; Thêm mũi tên vào Aspose.Cells cho Java"
+"title": "Làm chủ báo cáo Excel: Thêm mũi tên vào Aspose.Cells cho Java"
 "url": "/vi/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

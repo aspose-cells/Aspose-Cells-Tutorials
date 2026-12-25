@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak efektywnie ładować i zapisywać skoroszyty programu Excel jako pliki PDF jednostronicowe na arkusz przy użyciu Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie bez wykresów, opcje zapisywania i wskazówki dotyczące wydajności."
-"title": "Ładowanie i zapisywanie programu Excel w formacie PDF za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Ładowanie i zapisywanie programu Excel w formacie PDF za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

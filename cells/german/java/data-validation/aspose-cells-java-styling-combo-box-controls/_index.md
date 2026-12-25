@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben mit Aspose.Cells für Java automatisieren. Diese Anleitung behandelt die Zellformatierung und das Hinzufügen von Kombinationsfeldern zur Verbesserung Ihrer Tabellenkalkulationen."
-"title": "Beherrschung von Aspose.Cells Java&#58; Formatieren von Zellen und Hinzufügen von ComboBox-Steuerelementen für die Excel-Automatisierung"
+"title": "Beherrschung von Aspose.Cells Java: Formatieren von Zellen und Hinzufügen von ComboBox-Steuerelementen für die Excel-Automatisierung"
 "url": "/de/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

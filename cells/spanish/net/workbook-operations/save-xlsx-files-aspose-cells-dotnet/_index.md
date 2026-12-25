@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a guardar archivos de Excel mediante programación con Aspose.Cells para .NET. Esta guía completa abarca la configuración, ejemplos de código y prácticas recomendadas."
-"title": "Cómo guardar archivos XLSX con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo guardar archivos XLSX con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie ładować skoroszyty, uzyskiwać dostęp do komórek i śledzić poprzedniki komórek za pomocą Aspose.Cells dla .NET. Udoskonal swoje umiejętności manipulowania danymi dzięki naszemu kompleksowemu przewodnikowi."
-"title": "Operacje skoroszytu głównego w Aspose.Cells .NET&#58; Ładowanie plików Excel i śledzenie poprzedników komórek w sposób efektywny"
+"title": "Operacje skoroszytu głównego w Aspose.Cells .NET: Ładowanie plików Excel i śledzenie poprzedników komórek w sposób efektywny"
 "url": "/pl/net/workbook-operations/aspose-cells-net-master-workbook-operations/"
 "weight": 1
 ---

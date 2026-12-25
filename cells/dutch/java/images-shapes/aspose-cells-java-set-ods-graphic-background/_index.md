@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe je grafische achtergronden in ODS-bestanden instelt met Aspose.Cells voor Java. Verfraai je spreadsheets met professionele beelden en maak ze aantrekkelijker."
-"title": "Grafische achtergronden instellen in ODS-bestanden met Aspose.Cells Java&#58; een stapsgewijze handleiding"
+"title": "Grafische achtergronden instellen in ODS-bestanden met Aspose.Cells Java: een stapsgewijze handleiding"
 "url": "/nl/java/images-shapes/aspose-cells-java-set-ods-graphic-background/"
 "weight": 1
 ---

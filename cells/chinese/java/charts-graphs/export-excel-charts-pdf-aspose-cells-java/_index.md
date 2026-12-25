@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "学习如何使用 Aspose.Cells for Java 将 Excel 图表导出为自定义页面大小的高质量 PDF。按照本分步指南，提升您的文档演示效果。"
-"title": "使用 Aspose.Cells for Java 将 Excel 图表导出为 PDF&#58; 自定义页面大小指南"
+"title": "使用 Aspose.Cells for Java 将 Excel 图表导出为 PDF: 自定义页面大小指南"
 "url": "/zh/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/"
 "weight": 1
 ---

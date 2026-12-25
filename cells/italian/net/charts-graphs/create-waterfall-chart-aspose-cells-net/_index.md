@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare e personalizzare un grafico a cascata con Aspose.Cells per .NET. Segui questa guida passo passo per migliorare le tue competenze di visualizzazione dei dati."
-"title": "Come creare un grafico a cascata in .NET utilizzando Aspose.Cells&#58; una guida passo passo"
+"title": "Come creare un grafico a cascata in .NET utilizzando Aspose.Cells: una guida passo passo"
 "url": "/it/net/charts-graphs/create-waterfall-chart-aspose-cells-net/"
 "weight": 1
 ---

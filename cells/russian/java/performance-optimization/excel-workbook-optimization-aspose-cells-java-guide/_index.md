@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как оптимизировать книги Excel с помощью Aspose.Cells для Java. Это руководство охватывает повышение производительности, интеграцию проектов VBA и добавление зарегистрированных ссылок."
-"title": "Оптимизация рабочих книг Excel с помощью Aspose.Cells Java&#58; Производительность и улучшения VBA"
+"title": "Оптимизация рабочих книг Excel с помощью Aspose.Cells Java: Производительность и улучшения VBA"
 "url": "/ru/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/"
 "weight": 1
 ---

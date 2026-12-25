@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何透過使用 Aspose.Cells for .NET 對 VBA 專案進行數位簽章來增強 Excel 檔案的安全性。請按照本逐步指南取得安全、經過驗證的 Excel 檔案。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 對 Excel VBA 專案進行數位簽章完整指南"
+"title": "如何使用 Aspose.Cells for .NET: 對 Excel VBA 專案進行數位簽章完整指南"
 "url": "/zh-hant/net/security-protection/digitally-sign-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

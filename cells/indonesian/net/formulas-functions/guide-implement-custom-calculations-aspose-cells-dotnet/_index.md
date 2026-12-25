@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan perhitungan ala Excel dengan logika khusus menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Menerapkan Perhitungan Kustom di Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Perhitungan Kustom di Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

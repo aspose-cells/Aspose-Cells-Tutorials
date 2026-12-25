@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a actualizar eficientemente tablas dinámicas anidadas con Aspose.Cells para .NET. Optimice su flujo de trabajo de análisis de datos y mejore su productividad con nuestra guía paso a paso."
-"title": "Cómo actualizar tablas dinámicas anidadas con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo actualizar tablas dinámicas anidadas con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à maîtriser les formules matricielles avec Aspose.Cells pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications concrètes."
-"title": "Maîtriser les formules matricielles dans .NET avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtriser les formules matricielles dans .NET avec Aspose.Cells: un guide complet"
 "url": "/fr/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

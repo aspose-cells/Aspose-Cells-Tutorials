@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να αυτοματοποιείτε τις αντικαταστάσεις κειμένου σε αρχεία Excel χρησιμοποιώντας regex με το Aspose.Cells για Java. Αυτός ο οδηγός βήμα προς βήμα καλύπτει την αρχικοποίηση, τη διαμόρφωση και πρακτικές εφαρμογές."
-"title": "Πώς να εκτελέσετε αντικατάσταση Regex στο Excel χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να εκτελέσετε αντικατάσταση Regex στο Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/data-manipulation/regex-replacement-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

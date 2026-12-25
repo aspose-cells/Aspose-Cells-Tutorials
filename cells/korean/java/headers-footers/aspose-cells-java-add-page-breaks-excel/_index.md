@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java용 Aspose.Cells를 사용하여 Excel에서 페이지 나누기를 추가하는 방법을 알아보고, 효율적인 서식으로 데이터 표현을 향상시켜 보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에 페이지 나누기 추가하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에 페이지 나누기 추가하기: 종합 가이드"
 "url": "/ko/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

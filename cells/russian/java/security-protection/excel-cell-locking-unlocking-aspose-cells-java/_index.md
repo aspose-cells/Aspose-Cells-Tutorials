@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как защитить ваши книги Excel, заблокировав или разблокировав ячейки с помощью Aspose.Cells для Java. В этом руководстве описывается создание, изменение и защита рабочих листов с легкостью."
-"title": "Разблокировка и блокировка ячеек Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Разблокировка и блокировка ячеек Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

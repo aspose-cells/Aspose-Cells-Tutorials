@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Mejore sus gráficos de Excel con controles de etiquetas usando Aspose.Cells para .NET. Siga esta guía paso a paso para agregar anotaciones útiles y mejorar la visualización de datos."
-"title": "Cómo agregar un control de etiqueta a gráficos con Aspose.Cells para .NET&#58; Guía paso a paso"
+"title": "Cómo agregar un control de etiqueta a gráficos con Aspose.Cells para .NET: Guía paso a paso"
 "url": "/es/net/charts-graphs/add-label-control-charts-aspose-cells-net/"
 "weight": 1
 ---

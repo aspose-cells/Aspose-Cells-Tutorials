@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中建立和實作自訂函數。使用客製化計算來增強您的電子表格。"
-"title": "如何在 Aspose.Cells for .NET 中實作自訂函數&#58;逐步指南"
+"title": "如何在 Aspose.Cells for .NET 中實作自訂函數:逐步指南"
 "url": "/zh-hant/net/formulas-functions/implement-custom-functions-aspose-cells-net/"
 "weight": 1
 ---

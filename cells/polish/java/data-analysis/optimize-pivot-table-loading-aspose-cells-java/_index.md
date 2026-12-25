@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zoptymalizować ładowanie tabeli przestawnej za pomocą Aspose.Cells dla Java. Ten przewodnik obejmuje wydajne przetwarzanie danych, odświeżanie tabel dynamicznych i zwiększanie wydajności."
-"title": "Optymalizacja ładowania tabeli przestawnej w Javie przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Optymalizacja ładowania tabeli przestawnej w Javie przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/"
 "weight": 1
 ---

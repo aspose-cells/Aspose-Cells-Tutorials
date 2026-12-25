@@ -1,6 +1,6 @@
 ---
 "description": "Aprenda a crear, personalizar y automatizar gráficos impresionantes mediante programación utilizando Aspose.Cells para .NET."
-"title": "Gráficos y tablas de Excel&#58; visualización dinámica de datos"
+"title": "Gráficos y tablas de Excel: visualización dinámica de datos"
 "url": "/es/net/charts-graphs/"
 "weight": 9
 ---

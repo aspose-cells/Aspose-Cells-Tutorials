@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour .NET. Ce guide explique comment insérer des lignes et enregistrer efficacement des classeurs, idéal pour optimiser la gestion des données."
-"title": "Automatisez l'insertion et l'enregistrement de données Excel avec Aspose.Cells .NET &#58; un guide étape par étape"
+"title": "Automatisez l'insertion et l'enregistrement de données Excel avec Aspose.Cells .NET: un guide étape par étape"
 "url": "/fr/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

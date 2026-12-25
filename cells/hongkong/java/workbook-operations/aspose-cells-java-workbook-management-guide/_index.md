@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "學習使用 Aspose.Cells for Java 管理 Excel 工作簿版本和格式。檢索版本資訊、配置 Open XML 合規性等。"
-"title": "掌握 Aspose.Cells for Java 中的工作簿管理&#58;高效管理 Excel 版本和格式"
+"title": "掌握 Aspose.Cells for Java 中的工作簿管理:高效管理 Excel 版本和格式"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

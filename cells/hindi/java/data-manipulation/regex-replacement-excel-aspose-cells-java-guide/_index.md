@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जानें कि जावा के लिए Aspose.Cells के साथ regex का उपयोग करके Excel फ़ाइलों में टेक्स्ट प्रतिस्थापन को स्वचालित कैसे करें। यह चरण-दर-चरण मार्गदर्शिका आरंभीकरण, कॉन्फ़िगरेशन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में Regex प्रतिस्थापन कैसे करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में Regex प्रतिस्थापन कैसे करें: एक व्यापक गाइड"
 "url": "/hi/java/data-manipulation/regex-replacement-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

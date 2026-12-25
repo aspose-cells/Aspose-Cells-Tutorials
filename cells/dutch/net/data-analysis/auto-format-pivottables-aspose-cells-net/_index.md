@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-rapporten kunt verbeteren door draaitabellen automatisch op te maken met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Draaitabellen automatisch opmaken in Excel met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Draaitabellen automatisch opmaken in Excel met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

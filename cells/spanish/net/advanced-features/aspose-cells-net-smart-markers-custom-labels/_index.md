@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a usar Aspose.Cells para .NET para implementar marcadores inteligentes y personalizar etiquetas en informes de Excel. Optimice la generación de informes con el enlace dinámico de datos."
-"title": "Dominio de Aspose.Cells .NET&#58; Implementación de marcadores inteligentes y etiquetas personalizadas para informes dinámicos de Excel"
+"title": "Dominio de Aspose.Cells .NET: Implementación de marcadores inteligentes y etiquetas personalizadas para informes dinámicos de Excel"
 "url": "/es/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

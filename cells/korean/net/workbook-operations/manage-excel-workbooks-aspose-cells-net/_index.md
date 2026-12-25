@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells를 사용하여 .NET에서 Excel 통합 문서를 관리하는 방법을 알아보세요. 이 가이드에서는 인스턴스화, 셀 수정, 활성 시트 설정, SVG로 저장 방법을 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 통합 문서 관리 마스터하기&#58; 단계별 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 통합 문서 관리 마스터하기: 단계별 가이드"
 "url": "/ko/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

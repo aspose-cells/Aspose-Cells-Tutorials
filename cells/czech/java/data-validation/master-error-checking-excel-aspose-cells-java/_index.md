@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak spravovat možnosti kontroly chyb v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá vytvářením sešitů, přístupem k listům a efektivním ukládáním změn."
-"title": "Kontrola chyb v Excelu pomocí Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Kontrola chyb v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

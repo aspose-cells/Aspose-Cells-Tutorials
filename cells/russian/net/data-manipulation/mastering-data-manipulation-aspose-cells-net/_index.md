@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно управлять манипуляциями данными в .NET с помощью Aspose.Cells. Оптимизируйте экспорт книг Excel, сохраняя форматирование."
-"title": "Обработка основных данных в .NET с помощью Aspose.Cells&#58; Экспорт и форматирование рабочих книг Excel"
+"title": "Обработка основных данных в .NET с помощью Aspose.Cells: Экспорт и форматирование рабочих книг Excel"
 "url": "/ru/net/data-manipulation/mastering-data-manipulation-aspose-cells-net/"
 "weight": 1
 ---

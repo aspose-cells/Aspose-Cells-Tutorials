@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à charger, enregistrer et manipuler efficacement des formes dans des fichiers Excel avec Aspose.Cells pour Java. Ce tutoriel couvre tous les aspects, de la configuration de votre environnement à la gestion avancée des formes."
-"title": "Maîtriser la manipulation d'Excel avec Aspose.Cells en Java &#58; Charger, enregistrer et gérer les formes"
+"title": "Maîtriser la manipulation d'Excel avec Aspose.Cells en Java: Charger, enregistrer et gérer les formes"
 "url": "/fr/java/data-manipulation/excel-manipulation-aspose-cells-java-guide/"
 "weight": 1
 ---

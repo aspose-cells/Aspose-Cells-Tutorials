@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện tệp Excel của bạn bằng cách áp dụng hiệu ứng phát sáng bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tải sổ làm việc, sửa đổi hình dạng và lưu các thay đổi."
-"title": "Làm chủ hiệu ứng phát sáng Excel với Aspose.Cells .NET&#58; Hướng dẫn từng bước để định dạng và lưu thay đổi"
+"title": "Làm chủ hiệu ứng phát sáng Excel với Aspose.Cells .NET: Hướng dẫn từng bước để định dạng và lưu thay đổi"
 "url": "/vi/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

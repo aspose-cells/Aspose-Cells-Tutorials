@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come implementare i filtri automatici in Aspose.Cells per Java, semplificare l'analisi dei dati e migliorare la produttività. Segui questa guida completa con esempi pratici."
-"title": "Come implementare il filtro automatico in Aspose.Cells per Java&#58; una guida completa"
+"title": "Come implementare il filtro automatico in Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-analysis/autofilter-aspose-cells-java-guide/"
 "weight": 1
 ---

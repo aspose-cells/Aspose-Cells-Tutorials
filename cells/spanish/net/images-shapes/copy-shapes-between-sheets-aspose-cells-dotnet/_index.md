@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a copiar formas eficientemente entre hojas de cálculo de Excel con Aspose.Cells para .NET. Optimice sus tareas de visualización de datos y automatice procesos repetitivos."
-"title": "Copiar formas entre hojas de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Copiar formas entre hojas de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně načítat sešity, přistupovat k buňkám a sledovat precedenty buněk pomocí Aspose.Cells pro .NET. Vylepšete si dovednosti v manipulaci s daty s naším komplexním průvodcem."
-"title": "Operace se sešitem Master v Aspose.Cells .NET&#58; Načítání souborů Excelu a efektivní trasování precedentů buněk"
+"title": "Operace se sešitem Master v Aspose.Cells .NET: Načítání souborů Excelu a efektivní trasování precedentů buněk"
 "url": "/cs/net/workbook-operations/aspose-cells-net-master-workbook-operations/"
 "weight": 1
 ---

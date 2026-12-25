@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tải và lưu sổ làm việc Excel hiệu quả dưới dạng PDF một trang trên một tờ bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tải mà không có biểu đồ, tùy chọn lưu và mẹo về hiệu suất."
-"title": "Tải và lưu Excel dưới dạng PDF bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Tải và lưu Excel dưới dạng PDF bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

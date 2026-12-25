@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как скрыть рабочие листы в файлах Excel с помощью Aspose.Cells Java с помощью этого всеобъемлющего руководства. Следуйте пошаговым инструкциям и интегрируйте эти методы в свои проекты."
-"title": "Скройте рабочие листы Excel с помощью Aspose.Cells Java&#58; Пошаговое руководство"
+"title": "Скройте рабочие листы Excel с помощью Aspose.Cells Java: Пошаговое руководство"
 "url": "/ru/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

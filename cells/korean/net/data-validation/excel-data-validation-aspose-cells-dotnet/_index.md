@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 마스터 데이터 유효성 검사를 수행합니다. 유효성 검사를 자동화하고, 규칙을 구성하고, 데이터 무결성을 효율적으로 보장하는 방법을 알아봅니다."
-"title": "Aspose.Cells for .NET을 사용한 Excel 데이터 검증&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용한 Excel 데이터 검증: 종합 가이드"
 "url": "/ko/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

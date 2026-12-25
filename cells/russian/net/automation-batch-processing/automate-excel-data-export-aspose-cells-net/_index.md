@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать экспорт данных из Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается создание экземпляров рабочих книг, доступ к именованным диапазонам и экспорт данных с параметрами."
-"title": "Автоматизируйте экспорт данных Excel с помощью Aspose.Cells for .NET&#58; Пошаговое руководство"
+"title": "Автоматизируйте экспорт данных Excel с помощью Aspose.Cells for .NET: Пошаговое руководство"
 "url": "/ru/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/"
 "weight": 1
 ---

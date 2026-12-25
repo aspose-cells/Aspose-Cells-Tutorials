@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 設定和管理自訂串流提供者。增強 Java 應用程式中的檔案輸出路徑管理。"
-"title": "Aspose.Cells Java&#58;如何初始化自訂流提供者以實現高效率的檔案管理"
+"title": "Aspose.Cells Java:如何初始化自訂流提供者以實現高效率的檔案管理"
 "url": "/zh-hant/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a administrar las opciones de comprobación de errores en Excel con Aspose.Cells para Java. Esta guía abarca la creación de libros, el acceso a hojas de cálculo y la forma eficiente de guardar cambios."
-"title": "Cómo dominar la comprobación de errores en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Cómo dominar la comprobación de errores en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

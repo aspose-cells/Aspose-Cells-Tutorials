@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel yazdırma ayarlarında ustalaşın. Yazdırma alanlarını özelleştirmeyi, başlıkları yönetmeyi ve elektronik tablolarınızı verimli bir şekilde optimize etmeyi öğrenin."
-"title": "Aspose.Cells .NET&#58; ile Excel Yazdırma Seçeneklerinde Ustalaşma Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: ile Excel Yazdırma Seçeneklerinde Ustalaşma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

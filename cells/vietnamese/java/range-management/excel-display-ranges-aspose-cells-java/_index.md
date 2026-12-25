@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách quản lý và tối ưu hóa phạm vi hiển thị Excel bằng Aspose.Cells for Java. Nâng cao khả năng trực quan hóa dữ liệu của ứng dụng."
-"title": "Làm chủ phạm vi hiển thị Excel trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ phạm vi hiển thị Excel trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/range-management/excel-display-ranges-aspose-cells-java/"
 "weight": 1
 ---

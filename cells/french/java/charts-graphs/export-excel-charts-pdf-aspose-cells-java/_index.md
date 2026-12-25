@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Découvrez comment exporter des graphiques Excel au format PDF haute qualité avec des tailles de page personnalisées grâce à Aspose.Cells pour Java. Suivez ce guide étape par étape pour améliorer la présentation de vos documents."
-"title": "Exporter des graphiques Excel au format PDF à l'aide d'Aspose.Cells pour Java &#58; Guide des tailles de page personnalisées"
+"title": "Exporter des graphiques Excel au format PDF à l'aide d'Aspose.Cells pour Java: Guide des tailles de page personnalisées"
 "url": "/fr/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/"
 "weight": 1
 ---

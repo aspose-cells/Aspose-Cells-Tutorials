@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों से OLE ऑब्जेक्ट को कुशलतापूर्वक निकालने का तरीका जानें। यह मार्गदर्शिका सेटअप, निष्कर्षण चरणों और सर्वोत्तम प्रथाओं को कवर करती है।"
-"title": "जावा में Aspose.Cells का उपयोग करके Excel फ़ाइलों से OLE ऑब्जेक्ट्स निकालना&#58; एक व्यापक गाइड"
+"title": "जावा में Aspose.Cells का उपयोग करके Excel फ़ाइलों से OLE ऑब्जेक्ट्स निकालना: एक व्यापक गाइड"
 "url": "/hi/java/ole-objects-embedded-content/excel-ole-object-extraction-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "कस्टम लोड विकल्पों के साथ Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को कुशलतापूर्वक लोड करना सीखें। प्रदर्शन को बेहतर बनाएँ और बड़े डेटासेट को प्रभावी ढंग से प्रबंधित करें।"
-"title": "Aspose.Cells Java&#58; मास्टर कस्टम लोड विकल्पों में कुशल कार्यपुस्तिका लोडिंग"
+"title": "Aspose.Cells Java: मास्टर कस्टम लोड विकल्पों में कुशल कार्यपुस्तिका लोडिंग"
 "url": "/hi/java/workbook-operations/aspose-cells-java-load-options-efficiency/"
 "weight": 1
 ---

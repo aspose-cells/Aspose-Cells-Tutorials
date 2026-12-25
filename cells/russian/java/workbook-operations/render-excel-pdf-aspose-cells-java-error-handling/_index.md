@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как преобразовать файлы Excel в PDF с помощью Aspose.Cells для Java, с надежными стратегиями обработки ошибок. Идеально подходит для пакетной обработки и отчетности по данным."
-"title": "Преобразование Excel в PDF с обработкой ошибок с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Преобразование Excel в PDF с обработкой ошибок с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/workbook-operations/render-excel-pdf-aspose-cells-java-error-handling/"
 "weight": 1
 ---

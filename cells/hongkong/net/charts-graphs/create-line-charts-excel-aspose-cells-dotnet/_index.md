@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中建立動態折線圖。本逐步指南涵蓋設定、資料填入、圖表自訂和儲存您的工作。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中建立動態折線圖&#58;逐步指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中建立動態折線圖:逐步指南"
 "url": "/zh-hant/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

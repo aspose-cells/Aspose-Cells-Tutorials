@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u de Aspose.Cells-bibliotheek in Java kunt gebruiken om OpenDocument Spreadsheets (ODS) te verwerken en te bewerken. Deze handleiding behandelt de installatie, het laden van werkbladen, het extraheren van achtergrondinstellingen en het opslaan van afbeeldingen."
-"title": "Master Aspose.Cells Java voor ODS-bestanden&#58; een uitgebreide handleiding voor werkmapbewerkingen"
+"title": "Master Aspose.Cells Java voor ODS-bestanden: een uitgebreide handleiding voor werkmapbewerkingen"
 "url": "/nl/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de veri yönetimini ve grafik oluşturmayı nasıl kolaylaştıracağınızı öğrenin. Bu kılavuz, verileri ve grafikleri verimli bir şekilde entegre etme konusunda adım adım talimatlar sağlar."
-"title": "Aspose.Cells for .NET ile Excel'de Ana Veri ve Grafik Entegrasyonu&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET ile Excel'de Ana Veri ve Grafik Entegrasyonu: Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

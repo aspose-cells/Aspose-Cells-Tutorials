@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak programowo zapisywać pliki Excela za pomocą Aspose.Cells dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
-"title": "Jak zapisać pliki XLSX za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak zapisać pliki XLSX za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và định dạng sổ làm việc Excel bằng Aspose.Cells cho .NET. Làm chủ việc tạo sổ làm việc tự động với hướng dẫn từng bước này."
-"title": "Aspose.Cells .NET&#58; Cách tạo & định dạng sổ làm việc Excel theo chương trình"
+"title": "Aspose.Cells .NET: Cách tạo & định dạng sổ làm việc Excel theo chương trình"
 "url": "/vi/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

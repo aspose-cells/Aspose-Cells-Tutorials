@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi tệp Excel thành tệp PDF an toàn bằng Aspose.Cells cho .NET. Bảo vệ dữ liệu nhạy cảm bằng các tính năng bảo mật nâng cao chỉ trong vài bước."
-"title": "Chuyển đổi Excel sang PDF an toàn bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi Excel sang PDF an toàn bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/excel-to-pdf-security-aspose-cells-net/"
 "weight": 1
 ---

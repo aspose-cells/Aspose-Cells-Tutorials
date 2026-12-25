@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a validar firmas digitales en archivos Excel usando Aspose.Cells para Java, garantizando la integridad y seguridad de los datos con nuestra guía paso a paso."
-"title": "Cómo validar firmas digitales de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo validar firmas digitales de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

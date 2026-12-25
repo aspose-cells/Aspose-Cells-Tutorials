@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện báo cáo Excel của bạn bằng cách thêm dấu trang PDF có đích đến được đặt tên bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cài đặt, thiết lập và ví dụ mã thực tế."
-"title": "Cách tạo dấu trang PDF với các đích đến được đặt tên bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo dấu trang PDF với các đích đến được đặt tên bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/create-pdf-bookmarks-named-destinations-aspose-cells-dotnet/"
 "weight": 1
 ---

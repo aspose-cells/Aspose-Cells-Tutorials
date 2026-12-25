@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Poznaj ustawienia drukowania w programie Excel za pomocą Aspose.Cells dla .NET. Naucz się dostosowywać obszary drukowania, zarządzać nagłówkami i skutecznie optymalizować arkusze kalkulacyjne."
-"title": "Opcje drukowania w programie Excel z Aspose.Cells .NET&#58; Przewodnik kompleksowy"
+"title": "Opcje drukowania w programie Excel z Aspose.Cells .NET: Przewodnik kompleksowy"
 "url": "/pl/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells for Java 高效更新富文本单元格和字体设置。使用精准的格式化技术增强您的 Excel 文件管理。"
-"title": "Aspose.Cells Java&#58; 更新 Excel 单元格中的富文本和字体设置"
+"title": "Aspose.Cells Java: 更新 Excel 单元格中的富文本和字体设置"
 "url": "/zh/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

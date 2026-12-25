@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zarządzać arkuszami kalkulacyjnymi programu Excel i uzyskiwać do nich dostęp według nazwy za pomocą pakietu Aspose.Cells dla platformy .NET. Usprawnij swoje aplikacje .NET dzięki temu szczegółowemu przewodnikowi dotyczącemu efektywnego zarządzania arkuszami kalkulacyjnymi."
-"title": "Dostęp do arkuszy Excela według nazwy w .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Dostęp do arkuszy Excela według nazwy w .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/access-excel-sheets-by-name-aspose-cells-net/"
 "weight": 1
 ---

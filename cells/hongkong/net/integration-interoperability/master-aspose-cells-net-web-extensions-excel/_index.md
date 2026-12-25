@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 存取和管理 Excel 中的 Web 擴充資訊。使用強大的自動化功能增強您的 Excel 應用程式。"
-"title": "掌握 Aspose.Cells .NET for Excel Web Extensions&#58;綜合指南"
+"title": "掌握 Aspose.Cells .NET for Excel Web Extensions:綜合指南"
 "url": "/zh-hant/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

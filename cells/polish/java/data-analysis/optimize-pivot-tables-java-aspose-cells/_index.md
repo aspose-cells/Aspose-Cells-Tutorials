@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak optymalizować tabele przestawne w plikach Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje wszystko, od konfiguracji środowiska po modyfikowanie i odświeżanie pól danych."
-"title": "Optymalizacja tabel przestawnych w Javie przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Optymalizacja tabel przestawnych w Javie przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-analysis/optimize-pivot-tables-java-aspose-cells/"
 "weight": 1
 ---

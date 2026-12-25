@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 스타일링 및 이미지 삽입을 자동화하는 방법을 알아보세요. 손쉽게 데이터 프레젠테이션을 향상시켜 보세요."
-"title": "Aspose.Cells를 사용하여 Excel 자동화하기&#58; .NET에서 통합 문서 스타일 지정 및 이미지 삽입"
+"title": "Aspose.Cells를 사용하여 Excel 자동화하기: .NET에서 통합 문서 스타일 지정 및 이미지 삽입"
 "url": "/ko/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

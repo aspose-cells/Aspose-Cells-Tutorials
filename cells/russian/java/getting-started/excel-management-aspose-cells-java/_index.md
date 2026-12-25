@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как легко управлять файлами Excel с помощью Aspose.Cells для Java. Это всеобъемлющее руководство охватывает создание экземпляров, управление и сохранение рабочих книг с легкостью."
-"title": "Освоение управления Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Освоение управления Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/getting-started/excel-management-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 셀 색상별로 데이터를 정렬하는 방법을 알아보세요. 이 가이드에서는 설치, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 셀 색상별로 Excel 데이터를 정렬하는 방법&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 셀 색상별로 Excel 데이터를 정렬하는 방법: 종합 가이드"
 "url": "/ko/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

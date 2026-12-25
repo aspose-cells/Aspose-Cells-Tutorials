@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells के साथ Excel वर्कबुक को प्रबंधित करना सीखें। यह गाइड वर्कबुक इंस्टेंटिएशन, वर्कशीट एक्सेस, पेज सेटअप, प्रिंट टाइटल और बहुत कुछ को कवर करती है।"
-"title": "मास्टर Aspose.Cells Java&#58; कार्यपुस्तिका और कार्यपत्रक प्रबंधन के लिए व्यापक गाइड"
+"title": "मास्टर Aspose.Cells Java: कार्यपुस्तिका और कार्यपत्रक प्रबंधन के लिए व्यापक गाइड"
 "url": "/hi/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

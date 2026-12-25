@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách trích xuất các điểm kết nối hình dạng trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Trích xuất các điểm kết nối hình dạng bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất các điểm kết nối hình dạng bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-shapes/extract-shape-connection-points-aspose-cells-dotnet/"
 "weight": 1
 ---

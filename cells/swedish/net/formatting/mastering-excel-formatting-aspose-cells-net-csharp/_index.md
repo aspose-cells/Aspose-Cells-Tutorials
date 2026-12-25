@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar och förbättrar dina Excel-kalkylblad med Aspose.Cells för .NET. Den här steg-för-steg-guiden täcker formatering, villkorsstyrd stil och prestandatips."
-"title": "Bemästra datapresentationer med Aspose.Cells .NET&#58; En steg-för-steg-guide för att formatera Excel-celler i C#"
+"title": "Bemästra datapresentationer med Aspose.Cells .NET: En steg-för-steg-guide för att formatera Excel-celler i C#"
 "url": "/sv/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

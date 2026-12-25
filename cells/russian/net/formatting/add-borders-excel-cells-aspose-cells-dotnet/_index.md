@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как добавлять границы к ячейкам Excel с помощью Aspose.Cells для .NET с использованием C#. Улучшите визуальную привлекательность и читаемость ваших электронных таблиц."
-"title": "Как добавить границы к ячейкам Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Как добавить границы к ячейкам Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm siêu liên kết hiệu quả vào sổ làm việc Excel bằng Aspose.Cells .NET. Hướng dẫn này bao gồm các bước và kỹ thuật thiết yếu dành cho nhà phát triển."
-"title": "Thêm siêu liên kết trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước dành cho nhà phát triển"
+"title": "Thêm siêu liên kết trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước dành cho nhà phát triển"
 "url": "/vi/net/advanced-features/aspose-cells-net-add-hyperlinks-excel/"
 "weight": 1
 ---

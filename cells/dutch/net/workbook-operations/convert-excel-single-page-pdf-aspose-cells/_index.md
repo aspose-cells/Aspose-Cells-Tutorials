@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-bestanden converteert naar PDF's van één pagina met Aspose.Cells voor .NET. Stroomlijn uw gegevenspresentatie met deze gebruiksvriendelijke handleiding."
-"title": "Converteer Excel naar een PDF met één pagina met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer Excel naar een PDF met één pagina met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/convert-excel-single-page-pdf-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u efficiënt Excel-werkmappen kunt maken en wijzigen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, het maken van werkmappen, het wijzigen van cellen, het toewijzen van formules en meer."
-"title": "Excel-werkmapbewerkingen onder de knie krijgen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-werkmapbewerkingen onder de knie krijgen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/excel-workbook-creation-modification-aspose-cells-java/"
 "weight": 1
 ---

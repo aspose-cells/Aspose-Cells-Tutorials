@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja dan penambahan diagram garis yang dapat disesuaikan dengan contoh kode yang komprehensif."
-"title": "Menguasai Buku Kerja Aspose.Cells .NET&#58; & Diagram Garis dalam C#"
+"title": "Menguasai Buku Kerja Aspose.Cells .NET: & Diagram Garis dalam C#"
 "url": "/id/net/charts-graphs/mastering-aspose-cells-net-workbooks-charts/"
 "weight": 1
 ---

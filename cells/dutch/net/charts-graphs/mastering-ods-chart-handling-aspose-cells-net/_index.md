@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt ODS-grafieken kunt verwerken met Aspose.Cells voor .NET. Deze handleiding behandelt het laden, openen en ophalen van grafiekondertitels in uw .NET-toepassingen."
-"title": "Beheers ODS-grafiekverwerking met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheers ODS-grafiekverwerking met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Excel-Diagramme mit Aspose.Cells für Java anpassen. Deaktivieren Sie Textumbruch, verbessern Sie die Übersichtlichkeit von Datenbeschriftungen und optimieren Sie Ihre Datenvisualisierungen mühelos."
-"title": "Excel-Diagrammanpassung in Java&#58; Aspose.Cells für eine nahtlose Datenvisualisierung meistern"
+"title": "Excel-Diagrammanpassung in Java: Aspose.Cells für eine nahtlose Datenvisualisierung meistern"
 "url": "/de/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

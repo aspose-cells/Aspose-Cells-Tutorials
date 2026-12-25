@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt afbeeldingen uit Excel-bestanden kunt extraheren met Aspose.Cells voor .NET. Automatiseer uw workflow met deze gedetailleerde handleiding over het extraheren van afbeeldingen en bespaar tijd."
-"title": "Afbeeldingen uit Excel extraheren met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen uit Excel extraheren met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-shapes/extract-images-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

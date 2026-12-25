@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells Java kullanarak Excel dosyanızı A4 kağıt boyutu için nasıl yapılandıracağınızı öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Excel'de Aspose.Cells Java&#58;yı Kullanarak A4 Kağıt Boyutunu Ayarlama Tam Kılavuz"
+"title": "Excel'de Aspose.Cells Java:yı Kullanarak A4 Kağıt Boyutunu Ayarlama Tam Kılavuz"
 "url": "/tr/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

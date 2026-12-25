@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Ismerje meg, hogyan tölthet be, érhet el és kinyerhet szöveget Excel-munkafüzetekből az Aspose.Cells for Java használatával. Ez az útmutató mindent lefed a beállítástól a speciális funkciókig."
-"title": "Az Aspose.Cells Java-beli elsajátítása&#58; Szöveg hatékony betöltése és kinyerése Excel-munkafüzetekből"
+"title": "Az Aspose.Cells Java-beli elsajátítása: Szöveg hatékony betöltése és kinyerése Excel-munkafüzetekből"
 "url": "/hu/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

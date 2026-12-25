@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak wyodrębnić i zarządzać motywami z skoroszytów programu Excel przy użyciu Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
-"title": "Wyodrębnianie motywów Excela w Javie przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnianie motywów Excela w Javie przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

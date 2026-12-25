@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 自动设置 Excel 中的打印标题，确保页眉在每个打印页面上都可见。"
-"title": "掌握 Aspose.Cells .NET&#58; 在 Excel 工作簿中自动打印标题"
+"title": "掌握 Aspose.Cells .NET: 在 Excel 工作簿中自动打印标题"
 "url": "/zh/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

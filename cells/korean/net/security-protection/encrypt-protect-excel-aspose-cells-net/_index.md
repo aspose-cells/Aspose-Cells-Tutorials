@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 파일을 암호화하고 보호하는 방법을 알아보세요. 암호 보호 및 암호화 기술을 통해 데이터 보안을 강화하세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 파일 암호화 및 보안&#58; 데이터 보호를 위한 포괄적인 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 파일 암호화 및 보안: 데이터 보호를 위한 포괄적인 가이드"
 "url": "/ko/net/security-protection/encrypt-protect-excel-aspose-cells-net/"
 "weight": 1
 ---

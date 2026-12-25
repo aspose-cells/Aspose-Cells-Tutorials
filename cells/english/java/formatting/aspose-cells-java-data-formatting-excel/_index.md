@@ -1,5 +1,5 @@
 ---
-title: "Mastering Data Presentation in Excel&#58; Number and Custom Date Formatting with Aspose.Cells for Java"
+title: "Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java"
 description: "Learn how to apply number formats and custom date styles using Aspose.Cells for Java, enhancing data presentation in Excel spreadsheets."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zautomatyzować konwersję tabel Excela na zakresy za pomocą Aspose.Cells for Java. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby skutecznie zarządzać danymi."
-"title": "Konwertuj tabele Excela na zakresy za pomocą Aspose.Cells Java&#58; Przewodnik krok po kroku"
+"title": "Konwertuj tabele Excela na zakresy za pomocą Aspose.Cells Java: Przewodnik krok po kroku"
 "url": "/pl/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/"
 "weight": 1
 ---

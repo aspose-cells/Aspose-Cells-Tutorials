@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Manipulowanie skoroszytami i plikami PDF"
+"title": "Aspose.Cells .NET: Manipulowanie skoroszytami i plikami PDF"
 "url": "/pl/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

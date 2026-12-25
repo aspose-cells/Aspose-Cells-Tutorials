@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak alternatif satırlar için koşullu biçimlendirmeyi nasıl uygulayacağınızı öğrenin. Bu kolay takip edilebilir kılavuzla Excel raporlarınızı geliştirin."
-"title": "Master Aspose.Cells .NET&#58; Excel'deki Alternatif Satırlara Koşullu Biçimlendirmeyi Uygulayın"
+"title": "Master Aspose.Cells .NET: Excel'deki Alternatif Satırlara Koşullu Biçimlendirmeyi Uygulayın"
 "url": "/tr/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

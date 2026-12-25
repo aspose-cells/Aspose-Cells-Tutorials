@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à formater efficacement des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour .NET. Découvrez des fonctionnalités clés, des exemples pratiques et des conseils d'optimisation."
-"title": "Maîtriser la mise en forme des tableaux croisés dynamiques avec Aspose.Cells .NET &#58; un guide complet pour les analystes de données"
+"title": "Maîtriser la mise en forme des tableaux croisés dynamiques avec Aspose.Cells .NET: un guide complet pour les analystes de données"
 "url": "/fr/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

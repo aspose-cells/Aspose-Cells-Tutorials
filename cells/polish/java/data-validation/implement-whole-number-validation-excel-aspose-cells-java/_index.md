@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak wdrożyć walidację danych liczb całkowitych w programie Excel przy użyciu Aspose.Cells dla Java. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Implementacja walidacji danych liczb całkowitych w programie Excel za pomocą Aspose.Cells for Java&#58; Kompleksowy przewodnik"
+"title": "Implementacja walidacji danych liczb całkowitych w programie Excel za pomocą Aspose.Cells for Java: Kompleksowy przewodnik"
 "url": "/pl/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du kommer åt och manipulerar pivottabelldata i Excel-filer med Aspose.Cells och Java. Den här guiden behandlar installation, laddning av arbetsböcker, åtkomst till kalkylblad och mer."
-"title": "Behärska Aspose.Cells för Java &#50; Få åtkomst till pivottabelldata i Excel-filer"
+"title": "Behärska Aspose.Cells för Java: Få åtkomst till pivottabelldata i Excel-filer"
 "url": "/sv/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

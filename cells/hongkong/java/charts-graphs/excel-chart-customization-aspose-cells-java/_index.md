@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自訂 Excel 圖表。停用文字換行，增強資料標籤清晰度，並輕鬆改善資料視覺化。"
-"title": "Java 中的 Excel 圖表自訂&#58;掌握 Aspose.Cells 實現無縫資料視覺化"
+"title": "Java 中的 Excel 圖表自訂:掌握 Aspose.Cells 實現無縫資料視覺化"
 "url": "/zh-hant/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Освойте управление рабочими книгами Excel на Java с помощью этого подробного руководства по использованию Aspose.Cells для эффективного создания, стилизации и автоматизации задач Excel."
-"title": "Управление книгами Excel в Java&#58; полное руководство с использованием Aspose.Cells"
+"title": "Управление книгами Excel в Java: полное руководство с использованием Aspose.Cells"
 "url": "/ru/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

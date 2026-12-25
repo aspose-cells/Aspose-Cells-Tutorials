@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать установку формул в диапазонах с помощью Aspose.Cells для .NET. Эффективно оптимизируйте рабочие процессы Excel с помощью C#."
-"title": "Автоматизируйте задачи Excel с помощью Aspose.Cells .NET&#58; Установите формулы в диапазонах"
+"title": "Автоматизируйте задачи Excel с помощью Aspose.Cells .NET: Установите формулы в диапазонах"
 "url": "/ru/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

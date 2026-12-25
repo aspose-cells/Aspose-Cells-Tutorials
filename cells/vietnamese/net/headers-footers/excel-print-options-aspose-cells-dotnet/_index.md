@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Nắm vững cài đặt in Excel bằng Aspose.Cells cho .NET. Học cách tùy chỉnh vùng in, quản lý tiêu đề và tối ưu hóa bảng tính của bạn một cách hiệu quả."
-"title": "Làm chủ tùy chọn in Excel với Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ tùy chọn in Excel với Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

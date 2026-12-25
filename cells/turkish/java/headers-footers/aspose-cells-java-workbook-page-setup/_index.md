@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Çalışma kitapları oluşturmak, çalışma sayfaları eklemek ve sayfa numaralarını etkin bir şekilde özelleştirmek için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Cells Java&#58; Çalışma Kitabı Oluşturma ve Çalışma Sayfalarında Sayfa Numaraları Ayarlama"
+"title": "Aspose.Cells Java: Çalışma Kitabı Oluşturma ve Çalışma Sayfalarında Sayfa Numaraları Ayarlama"
 "url": "/tr/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

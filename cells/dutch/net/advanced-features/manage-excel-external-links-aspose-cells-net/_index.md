@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Leer hoe u externe koppelingen in Excel beheert met Aspose.Cells voor .NET. Deze handleiding behandelt het efficiënt laden, wijzigen en bijwerken van gegevensbronnen."
-"title": "Externe links in Excel onder de knie krijgen met Aspose.Cells .NET&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Externe links in Excel onder de knie krijgen met Aspose.Cells .NET: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

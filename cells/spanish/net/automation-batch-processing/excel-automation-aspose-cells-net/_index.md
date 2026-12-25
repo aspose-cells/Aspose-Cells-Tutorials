@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para .NET. Esta guía explica cómo crear libros, rellenar datos y configurar enlaces externos de forma eficiente."
-"title": "Automatización de Excel con Aspose.Cells .NET&#58; Crear libro y establecer vínculos externos"
+"title": "Automatización de Excel con Aspose.Cells .NET: Crear libro y establecer vínculos externos"
 "url": "/es/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Padroneggia la creazione e lo stile delle cartelle di lavoro di Excel utilizzando Aspose.Cells per Java. Impara ad automatizzare le attività di Excel, applicare stili WordArt e ottimizzare in modo efficiente grandi set di dati."
-"title": "Creazione e stile di cartelle di lavoro Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Creazione e stile di cartelle di lavoro Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/getting-started/excel-workbook-creation-aspose-cells-java/"
 "weight": 1
 ---

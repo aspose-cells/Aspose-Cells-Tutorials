@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Java 的 Aspose.Cells 存取和操作 Excel 檔案中的資料透視表資料。本指南涵蓋設定、載入工作簿、存取工作表等。"
-"title": "掌握 Aspose.Cells for Java&#58;存取 Excel 檔案中的資料透視表數據"
+"title": "掌握 Aspose.Cells for Java:存取 Excel 檔案中的資料透視表數據"
 "url": "/zh-hant/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

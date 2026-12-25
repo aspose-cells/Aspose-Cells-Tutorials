@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a administrar y analizar conexiones externas en libros de Excel con Aspose.Cells para Java. Optimice sus flujos de trabajo de integración de datos con esta guía completa."
-"title": "Aspose.Cells Java&#58; Dominando las conexiones de libros de Excel para la integración y el análisis de datos"
+"title": "Aspose.Cells Java: Dominando las conexiones de libros de Excel para la integración y el análisis de datos"
 "url": "/es/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

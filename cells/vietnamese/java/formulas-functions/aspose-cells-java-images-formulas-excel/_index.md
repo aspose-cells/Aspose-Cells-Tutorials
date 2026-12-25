@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để thêm hình ảnh và công thức vào bảng tính Excel, nâng cao kỹ năng tùy chỉnh bảng tính của bạn."
-"title": "Làm chủ Aspose.Cells Java&#58; Thêm hình ảnh và công thức vào sổ làm việc Excel"
+"title": "Làm chủ Aspose.Cells Java: Thêm hình ảnh và công thức vào sổ làm việc Excel"
 "url": "/vi/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

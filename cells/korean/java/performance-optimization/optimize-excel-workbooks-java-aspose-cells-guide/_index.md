@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells를 사용하여 Java에서 Excel 통합 문서를 최적화하여 성능을 향상시키고 메모리 사용량을 줄이는 방법을 알아보세요. 이 가이드에서는 통합 문서 구성, 워크시트 관리, 셀 병합, 하이퍼링크 및 효율적인 저장 기법을 다룹니다."
-"title": "Aspose.Cells를 사용하여 Java에서 Excel 통합 문서 최적화하기&#58; 성능 가이드"
+"title": "Aspose.Cells를 사용하여 Java에서 Excel 통합 문서 최적화하기: 성능 가이드"
 "url": "/ko/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

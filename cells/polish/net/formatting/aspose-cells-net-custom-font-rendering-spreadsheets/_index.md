@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak renderować arkusze kalkulacyjne z niestandardowymi czcionkami przy użyciu Aspose.Cells .NET. Ten przewodnik obejmuje ustawianie domyślnych czcionek, dostosowywanie wymiarów i zapewnianie spójnego formatowania na różnych platformach."
-"title": "Renderowanie arkuszy kalkulacyjnych z niestandardowymi czcionkami przy użyciu Aspose.Cells .NET&#58; Kompletny przewodnik"
+"title": "Renderowanie arkuszy kalkulacyjnych z niestandardowymi czcionkami przy użyciu Aspose.Cells .NET: Kompletny przewodnik"
 "url": "/pl/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

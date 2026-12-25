@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie ładować, uzyskiwać dostęp i analizować wykresy programu Excel przy użyciu Aspose.Cells dla platformy .NET. Rozszerz swoje możliwości wizualizacji danych dzięki temu szczegółowemu przewodnikowi."
-"title": "Ładowanie i analizowanie wykresów programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Ładowanie i analizowanie wykresów programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/load-analyze-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

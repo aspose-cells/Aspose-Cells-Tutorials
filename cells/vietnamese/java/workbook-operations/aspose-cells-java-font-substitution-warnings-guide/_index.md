@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách quản lý cảnh báo thay thế phông chữ khi chuyển đổi tệp Excel bằng Aspose.Cells for Java, đảm bảo tính toàn vẹn của tài liệu và tính nhất quán của bố cục."
-"title": "Quản lý cảnh báo thay thế phông chữ trong Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Quản lý cảnh báo thay thế phông chữ trong Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

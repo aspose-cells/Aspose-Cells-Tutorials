@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à imprimer des commentaires Excel avec Aspose.Cells pour Java. Configurez efficacement des options comme « Aucun commentaire », « En place » et « Fin de feuille »."
-"title": "Maîtrisez les options d'impression des commentaires Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtrisez les options d'impression des commentaires Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/headers-footers/excel-comment-printing-aspose-cells-java/"
 "weight": 1
 ---

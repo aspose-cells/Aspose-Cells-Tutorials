@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengelola versi dan format buku kerja Excel menggunakan Aspose.Cells untuk Java. Dapatkan info versi, konfigurasikan kepatuhan Open XML, dan banyak lagi."
-"title": "Kuasai Manajemen Buku Kerja di Aspose.Cells untuk Java&#58; Kelola Versi dan Format Excel Secara Efisien"
+"title": "Kuasai Manajemen Buku Kerja di Aspose.Cells untuk Java: Kelola Versi dan Format Excel Secara Efisien"
 "url": "/id/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

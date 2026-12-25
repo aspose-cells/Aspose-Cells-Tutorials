@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u uw Excel-spreadsheets kunt verbeteren met HTML-rijke tekst met Aspose.Cells voor Java. Deze handleiding biedt stapsgewijze instructies, praktische toepassingen en prestatietips."
-"title": "Hoe u HTML-rijke tekst in Excel kunt toevoegen met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Hoe u HTML-rijke tekst in Excel kunt toevoegen met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/add-html-rich-text-excel-aspose-cells-java/"
 "weight": 1
 ---

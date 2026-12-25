@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 輕鬆反白 Excel 中的相交範圍。本指南涵蓋安裝、程式碼實作和實際應用。"
-"title": "使用 Aspose.Cells .NET 在 Excel 中反白顯示相交範圍&#58;綜合指南"
+"title": "使用 Aspose.Cells .NET 在 Excel 中反白顯示相交範圍:綜合指南"
 "url": "/zh-hant/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

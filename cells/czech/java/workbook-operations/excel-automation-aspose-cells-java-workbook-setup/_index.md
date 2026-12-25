@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak automatizovat úlohy v Excelu konfigurací stránek sešitu a listu pomocí Aspose.Cells pro Javu. Zefektivněte své pracovní postupy zpracování dat."
-"title": "Automatizace Excelu&#58; Konfigurace stránek sešitu a listu pomocí Aspose.Cells v Javě"
+"title": "Automatizace Excelu: Konfigurace stránek sešitu a listu pomocí Aspose.Cells v Javě"
 "url": "/cs/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

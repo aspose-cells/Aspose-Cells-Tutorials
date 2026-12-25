@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": ".NET çalışma kitaplarını Aspose.Cells ile en iyi sayfa düzenini sağlayacak şekilde nasıl yapılandıracağınızı öğrenin ve elektronik tablolarınızın baskıya hazır olduğundan emin olun. Rapor oluşturma ve veri yönetimi için mükemmeldir."
-"title": "Aspose.Cells&#58; FitToPages Kılavuzunu Kullanarak Yazdırma İçin Bir .NET Çalışma Kitabını Yapılandırma ve Kaydetme"
+"title": "Aspose.Cells: FitToPages Kılavuzunu Kullanarak Yazdırma İçin Bir .NET Çalışma Kitabını Yapılandırma ve Kaydetme"
 "url": "/tr/net/headers-footers/configure-net-workbook-fittopages-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u uw Excel-werkmappen kunt beveiligen met schrijfbeveiliging en auteurstoewijzing met Aspose.Cells voor .NET. Verbeter de gegevensbeveiliging met behoud van verantwoording."
-"title": "Beveilig Excel-werkmappen in .NET&#58; schrijfbeveiliging en auteurstoewijzing implementeren met Aspose.Cells"
+"title": "Beveilig Excel-werkmappen in .NET: schrijfbeveiliging en auteurstoewijzing implementeren met Aspose.Cells"
 "url": "/nl/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

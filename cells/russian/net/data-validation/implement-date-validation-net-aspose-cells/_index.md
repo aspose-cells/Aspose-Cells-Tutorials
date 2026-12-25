@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как реализовать проверку даты в Excel с помощью .NET и Aspose.Cells для обеспечения целостности данных. Следуйте этому пошаговому руководству."
-"title": "Как реализовать проверку даты в .NET с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Как реализовать проверку даты в .NET с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/net/data-validation/implement-date-validation-net-aspose-cells/"
 "weight": 1
 ---

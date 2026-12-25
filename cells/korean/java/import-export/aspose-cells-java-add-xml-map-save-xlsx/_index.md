@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells Java를 사용하여 Excel 통합 문서에 XML 맵을 추가하고 XLSX 파일로 저장하는 방법을 알아보세요. 이 종합 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.Cells Java&#58; XML 맵을 추가하고 XLSX로 저장하는 방법(2023 가이드)"
+"title": "Aspose.Cells Java: XML 맵을 추가하고 XLSX로 저장하는 방법(2023 가이드)"
 "url": "/ko/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

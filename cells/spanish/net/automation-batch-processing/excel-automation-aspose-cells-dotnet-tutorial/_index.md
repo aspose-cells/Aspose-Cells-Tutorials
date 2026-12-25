@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la automatización de Excel con Aspose.Cells .NET. Aprenda a automatizar tareas repetitivas, configurar libros de trabajo y procesar marcadores inteligentes de forma eficiente."
-"title": "Automatización de Excel con Aspose.Cells .NET&#58; Guía completa para el procesamiento avanzado de Excel"
+"title": "Automatización de Excel con Aspose.Cells .NET: Guía completa para el procesamiento avanzado de Excel"
 "url": "/es/net/automation-batch-processing/excel-automation-aspose-cells-dotnet-tutorial/"
 "weight": 1
 ---

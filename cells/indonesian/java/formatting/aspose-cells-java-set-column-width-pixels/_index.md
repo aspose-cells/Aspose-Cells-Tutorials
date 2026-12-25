@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengatur lebar kolom dalam piksel dengan Aspose.Cells untuk Java. Panduan ini mencakup instalasi, contoh kode, dan aplikasi praktis."
-"title": "Mengatur Lebar Kolom dalam Piksel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Mengatur Lebar Kolom dalam Piksel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

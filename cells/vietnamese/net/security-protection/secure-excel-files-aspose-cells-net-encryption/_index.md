@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách bảo vệ dữ liệu nhạy cảm của bạn trong các tệp Excel bằng mã hóa mạnh với Aspose.Cells cho .NET. Bảo vệ tài liệu của bạn một cách hiệu quả."
-"title": "Bảo mật các tệp Excel bằng mã hóa mạnh mẽ bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Bảo mật các tệp Excel bằng mã hóa mạnh mẽ bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

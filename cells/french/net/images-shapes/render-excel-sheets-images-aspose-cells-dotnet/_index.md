@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment afficher facilement des feuilles Excel sous forme d'images avec Aspose.Cells pour .NET. Ce guide couvre l'installation, la configuration et la mise en œuvre pour des présentations visuellement attrayantes."
-"title": "Convertir des feuilles Excel en images à l'aide d'Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Convertir des feuilles Excel en images à l'aide d'Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/images-shapes/render-excel-sheets-images-aspose-cells-dotnet/"
 "weight": 1
 ---

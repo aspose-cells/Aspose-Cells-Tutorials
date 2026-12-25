@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Thao tác sổ làm việc & PDF"
+"title": "Aspose.Cells .NET: Thao tác sổ làm việc & PDF"
 "url": "/vi/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

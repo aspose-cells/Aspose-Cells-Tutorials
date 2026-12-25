@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u specifieke pagina's uit een Excel-werkmap kunt afdrukken met Aspose.Cells voor .NET. Deze handleiding behandelt technieken, configuratie-instellingen en tips voor probleemoplossing."
-"title": "Excel-afdrukken onder de knie krijgen met Aspose.Cells voor .NET&#58; een handleiding voor het afdrukken van specifieke werkmap- en werkbladpagina's"
+"title": "Excel-afdrukken onder de knie krijgen met Aspose.Cells voor .NET: een handleiding voor het afdrukken van specifieke werkmap- en werkbladpagina's"
 "url": "/nl/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi biểu đồ hình tròn Excel thành tệp hình ảnh bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm hướng dẫn từng bước, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi biểu đồ hình tròn Excel sang hình ảnh bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi biểu đồ hình tròn Excel sang hình ảnh bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

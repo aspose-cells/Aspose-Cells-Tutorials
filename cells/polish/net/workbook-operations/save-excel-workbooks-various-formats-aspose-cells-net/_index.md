@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zapisywać skoroszyty programu Excel w formatach XLS, XLSX, PDF i innych przy użyciu Aspose.Cells dla platformy .NET. Efektywnie optymalizuj przepływy pracy związane z danymi."
-"title": "Zapisywanie skoroszytów programu Excel w wielu formatach za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Zapisywanie skoroszytów programu Excel w wielu formatach za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuat dan memanipulasi buku kerja Excel dan PivotTable dengan Aspose.Cells untuk Java. Sederhanakan tugas analisis data Anda dengan mudah."
-"title": "Menguasai Aspose.Cells untuk Java&#58; Membuat Buku Kerja Excel & PivotTable Secara Efisien"
+"title": "Menguasai Aspose.Cells untuk Java: Membuat Buku Kerja Excel & PivotTable Secara Efisien"
 "url": "/id/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

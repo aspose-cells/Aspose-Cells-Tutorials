@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách triển khai công thức chia sẻ trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và nêu bật những lợi ích của việc tự động hóa các tác vụ Excel."
-"title": "Làm chủ công thức chia sẻ trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ công thức chia sẻ trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/formulas-functions/master-shared-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

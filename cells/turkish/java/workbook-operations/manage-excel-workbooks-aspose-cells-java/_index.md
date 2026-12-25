@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells kullanarak Java'da çalışma kitabı yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, dosyaları yüklemeyi, çalışma sayfalarına erişmeyi, dilimleyicileri kaldırmayı ve değişiklikleri kaydetmeyi kapsar."
-"title": "Excel Çalışma Kitaplarını ve Dilimleyicileri Aspose.Cells for Java ile Yönetin&#58; Kapsamlı Bir Kılavuz"
+"title": "Excel Çalışma Kitaplarını ve Dilimleyicileri Aspose.Cells for Java ile Yönetin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

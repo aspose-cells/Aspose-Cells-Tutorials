@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Un tutorial sul codice per Aspose.Cells Net"
-"title": "Automazione di Excel con Aspose.Cells&#58; crea e unisci intervalli"
+"title": "Automazione di Excel con Aspose.Cells: crea e unisci intervalli"
 "url": "/it/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

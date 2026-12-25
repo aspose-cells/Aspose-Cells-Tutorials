@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa trực quan hóa và thao tác dữ liệu Excel với Aspose.Cells cho .NET. Làm chủ định dạng có điều kiện, bộ biểu tượng và nhiều hơn nữa."
-"title": "Thao tác Excel trong .NET sử dụng Aspose.Cells&#58; Hướng dẫn toàn diện về Định dạng có điều kiện"
+"title": "Thao tác Excel trong .NET sử dụng Aspose.Cells: Hướng dẫn toàn diện về Định dạng có điều kiện"
 "url": "/vi/net/data-manipulation/mastering-excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

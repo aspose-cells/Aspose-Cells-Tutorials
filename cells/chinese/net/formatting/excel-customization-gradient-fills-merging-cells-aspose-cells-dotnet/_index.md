@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习如何使用 Aspose.Cells for .NET 通过渐变填充增强 Excel 报表，并通过合并单元格简化数据呈现。分步指南。"
-"title": "Excel 自定义&#58;如何使用 Aspose.Cells for .NET 应用渐变填充和合并单元格"
+"title": "Excel 自定义:如何使用 Aspose.Cells for .NET 应用渐变填充和合并单元格"
 "url": "/zh/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

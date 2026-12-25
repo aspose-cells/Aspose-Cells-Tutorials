@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動執行 Excel 標籤取代並將工作簿匯出為高品質 PDF。有效地簡化您的文件工作流程。"
-"title": "使用 Aspose.Cells for .NET&#58; 進行 Excel 標籤替換和 PDF 匯出綜合指南"
+"title": "使用 Aspose.Cells for .NET: 進行 Excel 標籤替換和 PDF 匯出綜合指南"
 "url": "/zh-hant/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

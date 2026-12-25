@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memutar teks di sel Excel menggunakan Aspose.Cells untuk Java. Sempurnakan lembar kerja Anda dengan keterbacaan dan desain yang lebih baik."
-"title": "Memutar Teks di Sel Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Memutar Teks di Sel Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

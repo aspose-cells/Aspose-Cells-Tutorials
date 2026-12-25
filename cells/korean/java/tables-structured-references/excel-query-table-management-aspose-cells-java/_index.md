@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 쿼리 테이블을 효과적으로 관리하는 방법(데이터 읽기, 수정 및 저장 포함)을 알아보세요. 데이터 워크플로를 간소화하세요."
-"title": "Java에서 Aspose.Cells를 활용한 Excel 쿼리 테이블 관리 마스터하기&#58; 종합 가이드"
+"title": "Java에서 Aspose.Cells를 활용한 Excel 쿼리 테이블 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/tables-structured-references/excel-query-table-management-aspose-cells-java/"
 "weight": 1
 ---

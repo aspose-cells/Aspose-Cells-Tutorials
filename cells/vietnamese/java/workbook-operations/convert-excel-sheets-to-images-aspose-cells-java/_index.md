@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi dễ dàng các bảng tính Excel thành hình ảnh chất lượng cao bằng Aspose.Cells for Java. Hoàn hảo cho các bài thuyết trình, báo cáo và tích hợp web."
-"title": "Chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells trong Java&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells trong Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/"
 "weight": 1
 ---

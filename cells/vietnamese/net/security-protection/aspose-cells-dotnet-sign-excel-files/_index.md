@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách bảo mật tệp Excel của bạn bằng chữ ký số bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm ký, xác thực và các biện pháp thực hành tốt nhất."
-"title": "Cách ký và xác thực tệp Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách ký và xác thực tệp Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/security-protection/aspose-cells-dotnet-sign-excel-files/"
 "weight": 1
 ---

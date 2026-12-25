@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du programmatiskt ställer in sidhuvuden och sidfot i Excel med Aspose.Cells för .NET. Den här guiden behandlar installation, konfiguration och praktiska tillämpningar."
-"title": "Ställ in sidhuvuden och sidfot i Excel med hjälp av Aspose.Cells .NET &#58; En steg-för-steg-guide"
+"title": "Ställ in sidhuvuden och sidfot i Excel med hjälp av Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

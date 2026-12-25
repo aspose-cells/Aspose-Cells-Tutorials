@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak ustawić tła graficzne w plikach ODS za pomocą Aspose.Cells dla Java. Ulepsz swoje arkusze kalkulacyjne za pomocą profesjonalnych wizualizacji i popraw ich atrakcyjność."
-"title": "Ustawianie tła graficznego w plikach ODS za pomocą Aspose.Cells Java&#58; Przewodnik krok po kroku"
+"title": "Ustawianie tła graficznego w plikach ODS za pomocą Aspose.Cells Java: Przewodnik krok po kroku"
 "url": "/pl/java/images-shapes/aspose-cells-java-set-ods-graphic-background/"
 "weight": 1
 ---

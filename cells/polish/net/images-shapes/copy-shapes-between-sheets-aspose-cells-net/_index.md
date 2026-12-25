@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować proces kopiowania obrazów, wykresów i kształtów między arkuszami kalkulacyjnymi programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego kompleksowego przewodnika."
-"title": "Jak kopiować kształty między arkuszami kalkulacyjnymi programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Jak kopiować kształty między arkuszami kalkulacyjnymi programu Excel za pomocą Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-shapes/copy-shapes-between-sheets-aspose-cells-net/"
 "weight": 1
 ---

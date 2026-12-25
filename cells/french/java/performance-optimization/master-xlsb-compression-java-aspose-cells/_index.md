@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à compresser efficacement des fichiers XLSB avec Java grâce à Aspose.Cells. Maîtrisez les niveaux de compression et optimisez les performances des grands ensembles de données Excel."
-"title": "Optimiser la compression XLSB en Java à l'aide d'Aspose.Cells &#58; un guide complet"
+"title": "Optimiser la compression XLSB en Java à l'aide d'Aspose.Cells: un guide complet"
 "url": "/fr/java/performance-optimization/master-xlsb-compression-java-aspose-cells/"
 "weight": 1
 ---

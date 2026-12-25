@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a configurar fórmulas de matriz, aplicar estilos numéricos, personalizar cálculos y guardar libros de trabajo de manera eficiente utilizando Aspose.Cells para Java."
-"title": "Domine las fórmulas de matriz de Excel con Aspose.Cells Java&#58; agilice los cálculos y el formato"
+"title": "Domine las fórmulas de matriz de Excel con Aspose.Cells Java: agilice los cálculos y el formato"
 "url": "/es/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

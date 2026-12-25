@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u moeiteloos afbeeldingen tussen werkbladen in Excel kunt kopiëren met behulp van de Aspose.Cells-bibliotheek met deze gedetailleerde Java-handleiding."
-"title": "Afbeeldingen kopiëren tussen werkbladen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen kopiëren tussen werkbladen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

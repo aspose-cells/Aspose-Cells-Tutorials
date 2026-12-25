@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u externe bronnen in Excel-werkmappen beheert met Aspose.Cells en aangepaste streamproviders gebruikt. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u een aangepaste streamprovider implementeert in Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u een aangepaste streamprovider implementeert in Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/import-export/implement-custom-stream-provider-aspose-cells-dotnet/"
 "weight": 1
 ---

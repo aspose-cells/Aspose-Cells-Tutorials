@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 슬라이서 차트를 PDF로 내보내는 방법을 알아보세요. 이 가이드에는 설정, 단계별 지침, 그리고 실용적인 활용법이 포함되어 있습니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel 슬라이서를 PDF로 내보내기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 슬라이서를 PDF로 내보내기: 종합 가이드"
 "url": "/ko/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

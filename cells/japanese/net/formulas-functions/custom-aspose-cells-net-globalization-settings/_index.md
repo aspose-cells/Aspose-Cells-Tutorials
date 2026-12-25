@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET を使ってセルの数式をカスタマイズする方法を、多言語アプリケーションのグローバリゼーション設定を中心に解説します。開発者向けの包括的なガイドです。"
-"title": "Aspose.Cells .NET のセルの数式のカスタマイズ&#58; グローバリゼーション設定ガイド"
+"title": "Aspose.Cells .NET のセルの数式のカスタマイズ: グローバリゼーション設定ガイド"
 "url": "/ja/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come creare e applicare elenchi di convalida dati in Excel utilizzando Aspose.Cells per Java. Garantisci l'integrità dei dati e riduci gli errori con questa guida completa."
-"title": "Come creare un elenco di convalida dati Excel con Aspose.Cells per Java&#58; una guida passo passo"
+"title": "Come creare un elenco di convalida dati Excel con Aspose.Cells per Java: una guida passo passo"
 "url": "/it/java/data-validation/excel-data-validation-aspose-cells-java/"
 "weight": 1
 ---

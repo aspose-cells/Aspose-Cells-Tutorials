@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar eficientemente libros y hojas de cálculo de Excel con Aspose.Cells para .NET. Este tutorial abarca la creación de instancias de libros, la combinación de celdas, el ajuste de texto y más."
-"title": "Domine la manipulación de libros de trabajo con Aspose.Cells para .NET&#58; una guía completa para la gestión de hojas de trabajo"
+"title": "Domine la manipulación de libros de trabajo con Aspose.Cells para .NET: una guía completa para la gestión de hojas de trabajo"
 "url": "/es/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

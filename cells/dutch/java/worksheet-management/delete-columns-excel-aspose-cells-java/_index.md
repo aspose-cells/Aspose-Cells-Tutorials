@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u kolommen uit een Excel-werkmap verwijdert met Aspose.Cells voor Java. Deze uitgebreide handleiding behandelt het laden, wijzigen en opslaan van werkmappen met gedetailleerde codevoorbeelden."
-"title": "Kolommen verwijderen in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Kolommen verwijderen in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

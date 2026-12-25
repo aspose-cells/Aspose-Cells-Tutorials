@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo, lưu và tải sổ làm việc Excel bằng Aspose.Cells for Java trực tiếp từ bộ nhớ. Tối ưu hóa quy trình làm việc của bạn với kích thước giấy tùy chỉnh và chuyển đổi PDF."
-"title": "Làm chủ Aspose.Cells Java&#58; Quản lý sổ làm việc hiệu quả trong bộ nhớ"
+"title": "Làm chủ Aspose.Cells Java: Quản lý sổ làm việc hiệu quả trong bộ nhớ"
 "url": "/vi/java/workbook-operations/aspose-cells-java-workbook-memory-management/"
 "weight": 1
 ---

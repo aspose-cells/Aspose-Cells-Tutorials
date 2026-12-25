@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarındaki harici bağlantıları nasıl yöneteceğinizi ve analiz edeceğinizi öğrenin. Bu kapsamlı kılavuzla veri bütünleştirme iş akışlarınızı kolaylaştırın."
-"title": "Aspose.Cells Java&#58; Veri Entegrasyonu ve Analizi için Excel Çalışma Kitabı Bağlantılarını Ustalaştırma"
+"title": "Aspose.Cells Java: Veri Entegrasyonu ve Analizi için Excel Çalışma Kitabı Bağlantılarını Ustalaştırma"
 "url": "/tr/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

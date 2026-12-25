@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 載入 Excel 工作簿並提取字體資訊。掌握設計一致性和文件分析的工作簿操作。"
-"title": "如何使用 Aspose.Cells Java 從 Excel 檔案載入和提取字體&#58;完整指南"
+"title": "如何使用 Aspose.Cells Java 從 Excel 檔案載入和提取字體:完整指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

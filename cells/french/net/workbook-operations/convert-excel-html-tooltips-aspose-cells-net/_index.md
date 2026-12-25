@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir des fichiers Excel en HTML interactif avec des info-bulles grâce à Aspose.Cells pour .NET. Améliorez votre expérience de partage de données en ligne."
-"title": "Convertir Excel en HTML avec des info-bulles à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Convertir Excel en HTML avec des info-bulles à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/"
 "weight": 1
 ---

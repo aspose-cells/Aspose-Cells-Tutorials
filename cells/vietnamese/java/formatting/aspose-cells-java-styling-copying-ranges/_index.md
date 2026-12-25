@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách định dạng và sao chép phạm vi bằng Aspose.Cells Java để trình bày dữ liệu Excel nâng cao. Hoàn hảo cho báo cáo tài chính và bộ dữ liệu khoa học."
-"title": "Trình bày dữ liệu chính&#58; Định dạng và sao chép phạm vi trong Aspose.Cells Java"
+"title": "Trình bày dữ liệu chính: Định dạng và sao chép phạm vi trong Aspose.Cells Java"
 "url": "/vi/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

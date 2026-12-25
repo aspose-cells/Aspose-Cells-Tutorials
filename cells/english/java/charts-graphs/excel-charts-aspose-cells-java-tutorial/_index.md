@@ -1,5 +1,5 @@
 ---
-title: "Creating and Customizing Excel Charts with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Creating and Customizing Excel Charts with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to create and customize charts in Excel using Aspose.Cells for Java. This guide covers setup, data input, chart customization, and saving your workbook."
 date: "2025-04-07"
 weight: 1

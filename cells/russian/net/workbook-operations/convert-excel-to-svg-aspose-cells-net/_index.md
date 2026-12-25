@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать рабочие листы Excel в масштабируемую векторную графику (SVG) с помощью Aspose.Cells для .NET. Следуйте этому пошаговому руководству, чтобы улучшить свои инструменты автоматизации документов."
-"title": "Конвертируйте Excel в SVG с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Конвертируйте Excel в SVG с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/"
 "weight": 1
 ---

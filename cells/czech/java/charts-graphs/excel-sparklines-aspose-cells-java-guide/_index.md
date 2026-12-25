@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak vytvářet a spravovat sparkliney v Excelu pomocí Aspose.Cells pro Javu. Vylepšete si přehled o datech s tímto podrobným návodem."
-"title": "Zvládnutí sparklines v Excelu v Javě s Aspose.Cells pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí sparklines v Excelu v Javě s Aspose.Cells pro Javu: Komplexní průvodce"
 "url": "/cs/java/charts-graphs/excel-sparklines-aspose-cells-java-guide/"
 "weight": 1
 ---

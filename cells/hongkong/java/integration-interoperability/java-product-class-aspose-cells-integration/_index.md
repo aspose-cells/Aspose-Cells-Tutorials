@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何實作 Java 產品類別並將其與 Aspose.Cells 整合以進行進階 Excel 操作。增強您的庫存管理或電子商務平台。"
-"title": "在 Java 中整合 Aspose.Cells&#58; Excel 操作的產品類別實現"
+"title": "在 Java 中整合 Aspose.Cells: Excel 操作的產品類別實現"
 "url": "/zh-hant/java/integration-interoperability/java-product-class-aspose-cells-integration/"
 "weight": 1
 ---

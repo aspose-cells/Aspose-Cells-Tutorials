@@ -1,5 +1,5 @@
 ---
-title: "How to Apply Themes to Excel Charts Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to apply themes to Excel charts using Aspose.Cells for .NET. This guide covers setup, theme application, and saving changes."
 date: "2025-04-05"
 weight: 1

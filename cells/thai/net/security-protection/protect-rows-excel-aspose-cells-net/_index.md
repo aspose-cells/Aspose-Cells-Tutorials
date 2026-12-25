@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "เรียนรู้วิธีป้องกันแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า เทคนิคการปลดล็อกและล็อก การป้องกันเวิร์กชีต และการใช้งานจริง"
-"title": "วิธีการป้องกันแถวใน Excel โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการป้องกันแถวใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

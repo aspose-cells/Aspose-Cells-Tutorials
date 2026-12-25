@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben mit Aspose.Cells für .NET automatisieren. Diese Anleitung behandelt das Erstellen von Arbeitsmappen, das Auffüllen von Daten und das effiziente Setzen externer Links."
-"title": "Excel-Automatisierung mit Aspose.Cells .NET&#58; Arbeitsmappe erstellen und externe Links festlegen"
+"title": "Excel-Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen und externe Links festlegen"
 "url": "/de/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

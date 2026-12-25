@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menyederhanakan penataan dan manipulasi data buku kerja Excel Anda menggunakan Aspose.Cells Java. Panduan ini mencakup inisialisasi, teknik penataan, dan penanganan data yang efisien."
-"title": "Menguasai Penataan Buku Kerja di Excel dengan Aspose.Cells Java&#58; Panduan Lengkap untuk Pengembang"
+"title": "Menguasai Penataan Buku Kerja di Excel dengan Aspose.Cells Java: Panduan Lengkap untuk Pengembang"
 "url": "/id/java/formatting/excel-workbook-styling-aspose-cells-java/"
 "weight": 1
 ---

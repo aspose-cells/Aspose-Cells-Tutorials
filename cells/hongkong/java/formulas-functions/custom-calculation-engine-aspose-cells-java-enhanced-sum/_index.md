@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Words Java 程式碼教程"
-"title": "Aspose.Cells Java 中的自訂計算&#58;增強 SUM 功能"
+"title": "Aspose.Cells Java 中的自訂計算:增強 SUM 功能"
 "url": "/zh-hant/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

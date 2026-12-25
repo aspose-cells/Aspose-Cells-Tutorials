@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a automatizar la sustitución de texto en archivos de Excel mediante expresiones regulares con Aspose.Cells para Java. Esta guía paso a paso abarca la inicialización, la configuración y sus aplicaciones prácticas."
-"title": "Cómo reemplazar expresiones regulares en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo reemplazar expresiones regulares en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-manipulation/regex-replacement-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

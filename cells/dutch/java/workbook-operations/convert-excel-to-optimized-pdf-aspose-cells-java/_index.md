@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-bestanden converteert naar geoptimaliseerde PDF's met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen, het instellen van optimalisatieopties en het opslaan als PDF."
-"title": "Converteer Excel naar geoptimaliseerde PDF met Aspose.Cells Java&#58; een stapsgewijze handleiding"
+"title": "Converteer Excel naar geoptimaliseerde PDF met Aspose.Cells Java: een stapsgewijze handleiding"
 "url": "/nl/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/"
 "weight": 1
 ---

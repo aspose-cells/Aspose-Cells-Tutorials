@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать, настраивать и сохранять книги Excel программным способом с помощью Aspose.Cells для .NET. Это руководство охватывает все, от настройки до сохранения вашей книги."
-"title": "Создание и сохранение книг Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Создание и сохранение книг Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/workbook-operations/create-save-workbook-aspose-cells-dotnet/"
 "weight": 1
 ---

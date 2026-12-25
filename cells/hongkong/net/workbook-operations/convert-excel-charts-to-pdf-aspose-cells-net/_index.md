@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 圖表轉換為高品質的 PDF。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 圖表轉換為 PDF完整指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 圖表轉換為 PDF完整指南"
 "url": "/zh-hant/net/workbook-operations/convert-excel-charts-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

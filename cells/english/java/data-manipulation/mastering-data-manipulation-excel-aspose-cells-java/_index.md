@@ -1,5 +1,5 @@
 ---
-title: "Mastering Data Manipulation in Excel with Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Mastering Data Manipulation in Excel with Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to efficiently manipulate data in Excel using Aspose.Cells for Java. This guide covers adding strings, numbers, dates, and more."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách làm chủ công thức mảng bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Làm chủ công thức mảng trong .NET với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ công thức mảng trong .NET với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

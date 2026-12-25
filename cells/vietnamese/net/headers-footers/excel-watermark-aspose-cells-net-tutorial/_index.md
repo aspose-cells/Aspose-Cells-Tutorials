@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm và tùy chỉnh hình mờ trong bảng tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các tính năng thiết lập, triển khai và bảo mật."
-"title": "Cách Thêm Hình Mờ Trong Excel Sử Dụng Aspose.Cells .NET&#58; Hướng Dẫn Toàn Diện"
+"title": "Cách Thêm Hình Mờ Trong Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện"
 "url": "/vi/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

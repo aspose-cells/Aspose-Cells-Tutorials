@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak zabezpečit soubory Excelu heslem a šifrováním pomocí Aspose.Cells pro Javu. Chraňte citlivá data bez námahy."
-"title": "Šifrování a ochrana sešitu Excelu pomocí Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Šifrování a ochrana sešitu Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/security-protection/excel-workbook-encryption-aspose-cells-java/"
 "weight": 1
 ---

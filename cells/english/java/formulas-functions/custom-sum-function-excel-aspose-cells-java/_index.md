@@ -1,5 +1,5 @@
 ---
-title: "Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations"
+title: "Custom SUM Function in Excel using Aspose.Cells Java: Enhance Your Calculations"
 description: "Learn how to extend the calculation engine with Aspose.Cells for Java, customizing Excel's SUM function by adding a constant value. Perfect for unique business calculations."
 date: "2025-04-08"
 weight: 1

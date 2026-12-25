@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare Excel con Aspose.Cells per .NET creando cartelle di lavoro, aggiungendo ListBox e salvando file. Perfetto per semplificare le attività di elaborazione dati."
-"title": "Automazione Excel&#58; creare una cartella di lavoro e aggiungere una casella di riepilogo utilizzando Aspose.Cells per .NET"
+"title": "Automazione Excel: creare una cartella di lavoro e aggiungere una casella di riepilogo utilizzando Aspose.Cells per .NET"
 "url": "/it/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

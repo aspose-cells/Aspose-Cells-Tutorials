@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक में पेज सेटअप बनाना, सहेजना और कस्टमाइज़ करना सीखें। रिपोर्ट और डेटा प्रोसेसिंग को स्वचालित करने के लिए बिल्कुल सही।"
-"title": "मास्टर Aspose.Cells Java&#58; प्रभावी पृष्ठ सेटअप के लिए Excel कार्यपुस्तिकाओं को इंस्टैंटिएटिंग और कॉन्फ़िगर करना"
+"title": "मास्टर Aspose.Cells Java: प्रभावी पृष्ठ सेटअप के लिए Excel कार्यपुस्तिकाओं को इंस्टैंटिएटिंग और कॉन्फ़िगर करना"
 "url": "/hi/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

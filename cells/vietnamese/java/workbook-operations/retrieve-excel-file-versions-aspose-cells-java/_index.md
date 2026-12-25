@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách lập trình để lấy các phiên bản tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tất cả các bước từ thiết lập đến triển khai, đảm bảo khả năng tương thích trên các định dạng Excel khác nhau."
-"title": "Cách lấy phiên bản tệp Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách lấy phiên bản tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/workbook-operations/retrieve-excel-file-versions-aspose-cells-java/"
 "weight": 1
 ---

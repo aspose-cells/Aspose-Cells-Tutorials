@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare la manipolazione dei grafici di Excel con Aspose.Cells per Java. Questa guida illustra come caricare, modificare e salvare i grafici in modo efficiente."
-"title": "Padroneggiare Aspose.Cells Java&#58; semplifica la manipolazione dei grafici Excel per sviluppatori e analisti"
+"title": "Padroneggiare Aspose.Cells Java: semplifica la manipolazione dei grafici Excel per sviluppatori e analisti"
 "url": "/it/java/charts-graphs/master-aspose-cells-java-excel-chart-manipulation/"
 "weight": 1
 ---

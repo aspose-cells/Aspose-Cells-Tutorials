@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come creare e gestire in modo efficiente cartelle di lavoro condivise utilizzando Aspose.Cells per Java. Migliora la collaborazione, gestisci i registri delle revisioni e semplifica i processi di gestione di Excel."
-"title": "Padroneggiare le cartelle di lavoro condivise in Java con Aspose.Cells&#58; una guida completa alla sicurezza e alla protezione"
+"title": "Padroneggiare le cartelle di lavoro condivise in Java con Aspose.Cells: una guida completa alla sicurezza e alla protezione"
 "url": "/it/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

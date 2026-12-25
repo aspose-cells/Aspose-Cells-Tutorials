@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u efficiënt tabbladen in Excel kunt verbergen of weergeven met Aspose.Cells voor .NET. Verbeter uw vaardigheden in spreadsheetbeheer en verbeter de bruikbaarheid."
-"title": "Excel-tabbladen verbergen of weergeven met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-tabbladen verbergen of weergeven met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

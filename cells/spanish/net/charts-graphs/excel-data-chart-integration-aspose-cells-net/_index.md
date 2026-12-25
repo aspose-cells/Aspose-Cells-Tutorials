@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a optimizar la gestión de datos y la creación de gráficos en Excel con Aspose.Cells para .NET. Esta guía proporciona instrucciones paso a paso para integrar datos y gráficos de forma eficiente."
-"title": "Integración de datos maestros y gráficos en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Integración de datos maestros y gráficos en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

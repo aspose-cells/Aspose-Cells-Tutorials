@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
-"title": "Excel-Automatisierung mit Aspose.Cells&#58; Bereiche erstellen und zusammenführen"
+"title": "Excel-Automatisierung mit Aspose.Cells: Bereiche erstellen und zusammenführen"
 "url": "/de/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

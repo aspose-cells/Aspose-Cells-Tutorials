@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel çalışma kitabını yüklemek ve çalışma sayfası parolalarını etkili bir şekilde doğrulamak için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin. Adım adım kılavuzumuzla veri güvenliğinde ustalaşın."
-"title": "Aspose.Cells Java&#58; Excel Sayfası Parolalarını Güvenli Şekilde Yükleyin ve Doğrulayın"
+"title": "Aspose.Cells Java: Excel Sayfası Parolalarını Güvenli Şekilde Yükleyin ve Doğrulayın"
 "url": "/tr/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

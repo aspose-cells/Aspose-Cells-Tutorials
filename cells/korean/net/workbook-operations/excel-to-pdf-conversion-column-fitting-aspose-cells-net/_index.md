@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET을 사용하여 Excel 파일을 열이 완벽하게 정렬된 PDF로 변환하는 방법을 알아보세요. 지금 바로 데이터 변환 프로세스를 간소화하세요!"
-"title": "Excel에서 PDF로 변환하는 법&#58; 완벽한 열 맞춤을 위한 Aspose.Cells .NET"
+"title": "Excel에서 PDF로 변환하는 법: 완벽한 열 맞춤을 위한 Aspose.Cells .NET"
 "url": "/ko/net/workbook-operations/excel-to-pdf-conversion-column-fitting-aspose-cells-net/"
 "weight": 1
 ---

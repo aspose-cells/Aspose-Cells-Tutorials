@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyalin data antar rentang di Excel secara efisien menggunakan Aspose.Cells untuk .NET. Kuasai manipulasi data tanpa mengubah format sumber."
-"title": "Menyalin Data di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menyalin Data di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/range-management/excel-aspose-cells-dotnet-copy-range-data/"
 "weight": 1
 ---

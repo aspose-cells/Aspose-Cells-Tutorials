@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a convertir archivos de Excel a HTML sin problemas con Aspose.Cells para Java. Esta guía explica las opciones de carga y guardado, y las prácticas recomendadas."
-"title": "Convierta Excel a HTML de forma eficiente con Aspose.Cells para Java&#58; una guía completa"
+"title": "Convierta Excel a HTML de forma eficiente con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/convert-excel-to-html-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie rozgrupować wiersze i kolumny w plikach Excela za pomocą Aspose.Cells for Java. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak rozgrupować wiersze i kolumny w programie Excel za pomocą Aspose.Cells Java&#58; Przewodnik krok po kroku"
+"title": "Jak rozgrupować wiersze i kolumny w programie Excel za pomocą Aspose.Cells Java: Przewodnik krok po kroku"
 "url": "/pl/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

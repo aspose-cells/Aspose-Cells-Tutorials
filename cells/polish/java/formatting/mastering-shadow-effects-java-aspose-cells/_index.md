@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak stosować efekty cienia do kształtów w programie Excel za pomocą Aspose.Cells for Java. Ulepsz swoje arkusze kalkulacyjne dzięki profesjonalnemu stylowi wizualnemu."
-"title": "Jak stosować efekty cienia w Javie za pomocą Aspose.Cells&#58; Kompletny przewodnik"
+"title": "Jak stosować efekty cienia w Javie za pomocą Aspose.Cells: Kompletny przewodnik"
 "url": "/pl/java/formatting/mastering-shadow-effects-java-aspose-cells/"
 "weight": 1
 ---

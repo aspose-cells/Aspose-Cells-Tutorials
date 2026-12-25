@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách quản lý và thao tác hiệu quả các phạm vi dữ liệu trong Excel bằng Aspose.Cells for Java. Lý tưởng để tự động hóa các báo cáo và xây dựng các ứng dụng dựa trên dữ liệu."
-"title": "Quản lý phạm vi Excel chuyên nghiệp với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý phạm vi Excel chuyên nghiệp với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/range-management/mastering-excel-range-management-aspose-cells-java/"
 "weight": 1
 ---

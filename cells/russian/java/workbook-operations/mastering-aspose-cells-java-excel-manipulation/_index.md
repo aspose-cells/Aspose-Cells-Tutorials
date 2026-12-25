@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Освойте Aspose.Cells для Java с помощью этого пошагового руководства по работе с книгами Excel. Узнайте, как эффективно применять лицензии, создавать и изменять книги."
-"title": "Aspose.Cells for Java&#58; Полное руководство по работе с книгами Excel"
+"title": "Aspose.Cells for Java: Полное руководство по работе с книгами Excel"
 "url": "/ru/java/workbook-operations/mastering-aspose-cells-java-excel-manipulation/"
 "weight": 1
 ---

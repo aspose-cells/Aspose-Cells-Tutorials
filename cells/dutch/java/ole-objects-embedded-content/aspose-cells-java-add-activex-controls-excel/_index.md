@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u ActiveX-besturingselementen in Excel-bestanden kunt integreren met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw spreadsheets te verbeteren met dynamische elementen."
-"title": "ActiveX-besturingselementen toevoegen aan Excel met Aspose.Cells Java&#58; een complete handleiding"
+"title": "ActiveX-besturingselementen toevoegen aan Excel met Aspose.Cells Java: een complete handleiding"
 "url": "/nl/java/ole-objects-embedded-content/aspose-cells-java-add-activex-controls-excel/"
 "weight": 1
 ---

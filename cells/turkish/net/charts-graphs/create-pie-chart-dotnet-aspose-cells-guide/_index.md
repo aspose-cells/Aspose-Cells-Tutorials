@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net için bir kod eğitimi"
-"title": "Aspose.Cells ile .NET'te Pasta Grafiği Oluşturun&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells ile .NET'te Pasta Grafiği Oluşturun: Tam Bir Kılavuz"
 "url": "/tr/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

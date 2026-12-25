@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a gestionar eficientemente gráficos ODS con Aspose.Cells para .NET. Esta guía explica cómo cargar, acceder y recuperar subtítulos de gráficos en sus aplicaciones .NET."
-"title": "Manejo de gráficos ODS con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Manejo de gráficos ODS con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

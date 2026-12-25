@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 텍스트 상자를 자동화하고 조작하는 방법을 알아보세요. 동적 보고서 생성 및 자동 데이터 입력 기술을 향상시켜 보세요."
-"title": "Aspose.Cells for Java를 활용한 Excel 텍스트 상자 편집 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 활용한 Excel 텍스트 상자 편집 마스터하기: 종합 가이드"
 "url": "/ko/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

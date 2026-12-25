@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come configurare Aspose.Cells per Java in modo da ignorare i fogli di lavoro nascosti durante l'esportazione, garantendo output di dati puliti e concisi."
-"title": "Come impedire l'esportazione di fogli di lavoro nascosti in Aspose.Cells Java&#58; una guida completa"
+"title": "Come impedire l'esportazione di fogli di lavoro nascosti in Aspose.Cells Java: una guida completa"
 "url": "/it/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

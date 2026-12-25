@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u uw Excel-werkmappen kunt beveiligen met Aspose.Cells in Java door schrijfbeveiliging toe te passen en een auteur in te stellen. Volg deze stapsgewijze handleiding voor verbeterde gegevensbeveiliging."
-"title": "Beveilig Excel-werkmappen met Aspose.Cells in Java&#58; pas schrijfbeveiliging en auteurschap toe"
+"title": "Beveilig Excel-werkmappen met Aspose.Cells in Java: pas schrijfbeveiliging en auteurschap toe"
 "url": "/nl/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

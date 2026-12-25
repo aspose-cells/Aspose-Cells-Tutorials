@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tối ưu hóa kết xuất Excel bằng Aspose.Cells cho .NET. Cải thiện căn chỉnh văn bản và độ chính xác trong PDF và hình ảnh bằng TextCrossType."
-"title": "Tối ưu hóa kết xuất Excel với Aspose.Cells .NET&#58; Căn chỉnh và độ chính xác của văn bản chính"
+"title": "Tối ưu hóa kết xuất Excel với Aspose.Cells .NET: Căn chỉnh và độ chính xác của văn bản chính"
 "url": "/vi/net/performance-optimization/optimize-excel-rendering-aspose-cells-net/"
 "weight": 1
 ---

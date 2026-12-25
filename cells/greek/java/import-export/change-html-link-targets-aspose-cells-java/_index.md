@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Μάθετε πώς να αλλάζετε στόχους υπερσυνδέσμων σε αρχεία Excel που εξάγονται ως HTML χρησιμοποιώντας το Aspose.Cells για Java. Βελτιώστε το SEO και την εμπειρία χρήστη."
-"title": "Αλλαγή στόχων συνδέσμων HTML χρησιμοποιώντας το Aspose.Cells σε Java&#58; Ένας πλήρης οδηγός"
+"title": "Αλλαγή στόχων συνδέσμων HTML χρησιμοποιώντας το Aspose.Cells σε Java: Ένας πλήρης οδηγός"
 "url": "/el/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

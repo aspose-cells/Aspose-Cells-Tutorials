@@ -1,6 +1,6 @@
 ---
 "description": "Domine el formato de documentos de Excel con Aspose.Cells para .NET. Aprenda a aplicar estilos, colores, fuentes, bordes y alineación para hojas de cálculo profesionales."
-"title": "Formato de Excel con Aspose.Cells para .NET&#58; estilos y más"
+"title": "Formato de Excel con Aspose.Cells para .NET: estilos y más"
 "url": "/es/net/formatting/"
 "weight": 10
 ---

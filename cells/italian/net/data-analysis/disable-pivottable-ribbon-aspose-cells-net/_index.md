@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come disattivare la barra multifunzione della tabella pivot in Excel utilizzando Aspose.Cells per .NET, migliorando la sicurezza dei dati e la semplicità dell'interfaccia utente."
-"title": "Disabilitare la barra multifunzione della tabella pivot in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Disabilitare la barra multifunzione della tabella pivot in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

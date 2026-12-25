@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie Ihre Excel-Arbeitsmappen mit Aspose.Cells in Java sichern, indem Sie Schreibschutz anwenden und einen Autor festlegen. Folgen Sie dieser Schritt-für-Schritt-Anleitung für mehr Datensicherheit."
-"title": "Sichern Sie Excel-Arbeitsmappen mit Aspose.Cells in Java&#58; Wenden Sie Schreibschutz und Autorisierung an"
+"title": "Sichern Sie Excel-Arbeitsmappen mit Aspose.Cells in Java: Wenden Sie Schreibschutz und Autorisierung an"
 "url": "/de/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

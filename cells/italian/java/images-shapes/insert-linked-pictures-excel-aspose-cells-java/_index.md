@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come inserire dinamicamente immagini collegate in file Excel utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, l'implementazione e la risoluzione dei problemi per un'integrazione perfetta."
-"title": "Come inserire immagini collegate in Excel utilizzando Aspose.Cells per Java&#58; una guida passo passo"
+"title": "Come inserire immagini collegate in Excel utilizzando Aspose.Cells per Java: una guida passo passo"
 "url": "/it/java/images-shapes/insert-linked-pictures-excel-aspose-cells-java/"
 "weight": 1
 ---

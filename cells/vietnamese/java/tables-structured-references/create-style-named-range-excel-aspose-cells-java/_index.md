@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tạo và định dạng các phạm vi được đặt tên trong Excel bằng Aspose.Cells for Java. Nâng cao khả năng quản lý dữ liệu của bạn với hướng dẫn từng bước này."
-"title": "Tạo & Định dạng Phạm vi được Đặt tên trong Excel Sử dụng Aspose.Cells cho Java&#58; Hướng dẫn Đầy đủ"
+"title": "Tạo & Định dạng Phạm vi được Đặt tên trong Excel Sử dụng Aspose.Cells cho Java: Hướng dẫn Đầy đủ"
 "url": "/vi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

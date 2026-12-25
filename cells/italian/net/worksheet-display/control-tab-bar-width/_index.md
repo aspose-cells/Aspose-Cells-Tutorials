@@ -1,5 +1,5 @@
 ---
-"description": "Scopri come controllare la larghezza della barra delle schede nei fogli di lavoro di Excel utilizzando Aspose.Cells per .NET&#58; una guida dettagliata ricca di esempi utili."
+"description": "Scopri come controllare la larghezza della barra delle schede nei fogli di lavoro di Excel utilizzando Aspose.Cells per .NET: una guida dettagliata ricca di esempi utili."
 "linktitle": "Controlla la larghezza della barra delle schede nel foglio di lavoro utilizzando Aspose.Cells"
 "second_title": "API di elaborazione Excel .NET Aspose.Cells"
 "title": "Controlla la larghezza della barra delle schede nel foglio di lavoro utilizzando Aspose.Cells"

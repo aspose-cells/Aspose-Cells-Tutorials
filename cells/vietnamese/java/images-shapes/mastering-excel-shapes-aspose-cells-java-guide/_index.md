@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách thao tác các hình dạng Excel phức tạp bằng Aspose.Cells for Java. Hoàn thiện kỹ năng tự động hóa báo cáo và nâng cao khả năng trực quan hóa."
-"title": "Làm chủ các hình dạng Excel trong Java với Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ các hình dạng Excel trong Java với Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/java/images-shapes/mastering-excel-shapes-aspose-cells-java-guide/"
 "weight": 1
 ---

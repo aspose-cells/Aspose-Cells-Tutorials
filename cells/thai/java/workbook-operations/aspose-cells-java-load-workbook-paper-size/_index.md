@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีใช้ Aspose.Cells สำหรับ Java เพื่อจัดการเวิร์กบุ๊ก Excel โดยการโหลดไฟล์ เข้าถึงเวิร์กชีต และตรวจสอบการตั้งค่าขนาดกระดาษ"
-"title": "การจัดการเวิร์กบุ๊กอย่างมืออาชีพใน Java&#58; โหลดและตรวจสอบขนาดกระดาษ Excel ด้วย Aspose.Cells"
+"title": "การจัดการเวิร์กบุ๊กอย่างมืออาชีพใน Java: โหลดและตรวจสอบขนาดกระดาษ Excel ด้วย Aspose.Cells"
 "url": "/th/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells .NET&#58; Master Workbook Operations & Globalization"
+title: "Excel Automation with Aspose.Cells .NET: Master Workbook Operations & Globalization"
 description: "Learn to automate Excel operations with Aspose.Cells for .NET, covering workbook management, globalization settings, and dynamic calculations."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à automatiser la création et la gestion de classeurs Excel avec Aspose.Cells pour Java. Ce guide couvre l'instanciation, l'enregistrement et la définition des propriétés de mise en page."
-"title": "Aspose.Cells Java &#58; Créer et enregistrer des classeurs Excel – Guide étape par étape"
+"title": "Aspose.Cells Java: Créer et enregistrer des classeurs Excel – Guide étape par étape"
 "url": "/fr/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

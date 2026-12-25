@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells với Java để xác định và thao tác các ô trong phạm vi được đặt tên trong bảng tính Excel một cách hiệu quả."
-"title": "Làm chủ Aspose.Cells Java&#58; Xác định các ô trong một phạm vi được đặt tên để xử lý dữ liệu Excel"
+"title": "Làm chủ Aspose.Cells Java: Xác định các ô trong một phạm vi được đặt tên để xử lý dữ liệu Excel"
 "url": "/vi/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

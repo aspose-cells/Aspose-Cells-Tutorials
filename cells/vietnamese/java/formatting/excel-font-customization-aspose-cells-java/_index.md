@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tùy chỉnh phông chữ Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách truy cập, sửa đổi và cập nhật cài đặt phông chữ trong các phần ô cụ thể."
-"title": "Tùy chỉnh phông chữ Excel bằng Aspose.Cells Java&#58; Truy cập và cập nhật các phần ô"
+"title": "Tùy chỉnh phông chữ Excel bằng Aspose.Cells Java: Truy cập và cập nhật các phần ô"
 "url": "/vi/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

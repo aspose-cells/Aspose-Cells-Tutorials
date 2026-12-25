@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer grafieken maken in Excel met Aspose.Cells voor Java. Leer hoe je werkmappen opzet, maakt, gegevens invoert, grafieken toevoegt, ze opmaakt en je werkmap effectief opslaat."
-"title": "Aspose.Cells voor Java&#58; uitgebreide handleiding voor het maken en opmaken van grafieken"
+"title": "Aspose.Cells voor Java: uitgebreide handleiding voor het maken en opmaken van grafieken"
 "url": "/nl/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將複雜的 Excel 檔案轉換為適合 Web 的 HTML 格式。本指南說明如何使用 HtmlSaveOptions 隱藏覆蓋內容，確保輸出具有視覺吸引力和功能性。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 將 Excel 檔案轉換為 HTML隱藏覆蓋內容"
+"title": "如何使用 Aspose.Cells for .NET: 將 Excel 檔案轉換為 HTML隱藏覆蓋內容"
 "url": "/zh-hant/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

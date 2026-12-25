@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tải sổ làm việc và tìm dữ liệu hiệu quả."
-"title": "Tự động hóa Excel với Aspose.Cells Java&#58; Tải & Tìm dữ liệu trong sổ làm việc"
+"title": "Tự động hóa Excel với Aspose.Cells Java: Tải & Tìm dữ liệu trong sổ làm việc"
 "url": "/vi/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

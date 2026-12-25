@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aspose.Cells Net 代码教程"
-"title": "Aspose.Cells .NET&#58; 操作工作簿和 PDF"
+"title": "Aspose.Cells .NET: 操作工作簿和 PDF"
 "url": "/zh/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus kördiagramokat vezető vonalakkal az Aspose.Cells for .NET segítségével. Kövesd ezt az útmutatót az adatvizualizációs készségeid fejlesztéséhez."
-"title": "Kördiagramok létrehozása vezető vonalakkal az Aspose.Cells .NET-ben&#58; Átfogó útmutató"
+"title": "Kördiagramok létrehozása vezető vonalakkal az Aspose.Cells .NET-ben: Átfogó útmutató"
 "url": "/hu/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

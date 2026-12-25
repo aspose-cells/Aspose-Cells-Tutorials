@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk .NET. Buat buku kerja, terapkan rumus seperti IFNA dan VLOOKUP, dan sederhanakan proses data Anda secara efisien."
-"title": "Otomatisasi Excel dengan Aspose.Cells .NET&#58; Menguasai Perhitungan Buku Kerja & Rumus"
+"title": "Otomatisasi Excel dengan Aspose.Cells .NET: Menguasai Perhitungan Buku Kerja & Rumus"
 "url": "/id/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan konversi tabel Excel ke rentang menggunakan Aspose.Cells untuk Java. Ikuti panduan lengkap ini untuk manajemen data yang efisien."
-"title": "Konversi Tabel Excel ke Rentang Menggunakan Aspose.Cells Java&#58; Panduan Langkah demi Langkah"
+"title": "Konversi Tabel Excel ke Rentang Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah"
 "url": "/id/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/"
 "weight": 1
 ---

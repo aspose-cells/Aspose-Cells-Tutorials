@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak ustawić kolejność stron do drukowania dokumentów programu Excel za pomocą Aspose.Cells .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać precyzyjną kontrolę nad układem wydruku skoroszytu."
-"title": "Jak skonfigurować kolejność stron w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak skonfigurować kolejność stron w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

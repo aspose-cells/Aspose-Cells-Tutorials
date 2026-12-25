@@ -1,5 +1,5 @@
 ---
-title: "Add References in VBA Projects Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Add References in VBA Projects Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly add registered references to your Excel VBA projects using Aspose.Cells for .NET. Streamline your automation tasks with this detailed guide."
 date: "2025-04-05"
 weight: 1

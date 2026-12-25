@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie wstawiać kolumny do plików Excela za pomocą Aspose.Cells dla .NET dzięki temu przewodnikowi krok po kroku. Udoskonal swoje umiejętności zarządzania arkuszami kalkulacyjnymi już dziś."
-"title": "Jak wstawić kolumnę do programu Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wstawić kolumnę do programu Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/insert-column-aspose-cells-net/"
 "weight": 1
 ---

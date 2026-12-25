@@ -1,5 +1,5 @@
 ---
-title: "Dynamic Excel Workbooks with Aspose.Cells .NET&#58; Automation & Batch Processing Guide"
+title: "Dynamic Excel Workbooks with Aspose.Cells .NET: Automation & Batch Processing Guide"
 description: "Learn how to create dynamic workbooks and tables using Aspose.Cells for .NET. Automate Excel tasks with advanced features like formula propagation."
 date: "2025-04-05"
 weight: 1

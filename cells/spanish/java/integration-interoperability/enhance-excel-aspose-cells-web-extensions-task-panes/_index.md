@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda cómo mejorar sus libros de Excel agregando extensiones web y paneles de tareas con Aspose.Cells para Java, mejorando la productividad y la interacción de datos."
-"title": "Mejore Excel con Aspose.Cells&#58; integre extensiones web y paneles de tareas mediante Java"
+"title": "Mejore Excel con Aspose.Cells: integre extensiones web y paneles de tareas mediante Java"
 "url": "/es/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

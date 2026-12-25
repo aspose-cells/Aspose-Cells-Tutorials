@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar Excel-uppgifter genom att lägga till en VBA-modul med Aspose.Cells för .NET. Öka produktiviteten och effektivisera arbetsflöden med den här omfattande guiden."
-"title": "Excel Automation&#50; Lägg till VBA-modul i Excel-arbetsböcker med Aspose.Cells för .NET"
+"title": "Excel Automation: Lägg till VBA-modul i Excel-arbetsböcker med Aspose.Cells för .NET"
 "url": "/sv/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

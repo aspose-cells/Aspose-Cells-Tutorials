@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan format kondisional dinamis di Excel dengan Aspose.Cells untuk .NET. Tingkatkan penyajian dan analisis data menggunakan skala warna, set ikon, dan sepuluh aturan teratas."
-"title": "Menguasai Pemformatan Bersyarat di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Menguasai Pemformatan Bersyarat di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

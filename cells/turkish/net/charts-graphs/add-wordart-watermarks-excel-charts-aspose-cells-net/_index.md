@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel grafiklerinizi WordArt filigranlarıyla nasıl geliştirebileceğinizi öğrenin. Verilerinizi etkili bir şekilde güvence altına alın ve markalayın."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel Grafiklerine WordArt Filigranları Ekleme Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel Grafiklerine WordArt Filigranları Ekleme Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "How to Set Excel Page Margins Using Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to programmatically set page margins in Excel using Aspose.Cells for Java. This guide covers creating workbooks, accessing worksheets, and configuring margins."
 date: "2025-04-09"
 weight: 1

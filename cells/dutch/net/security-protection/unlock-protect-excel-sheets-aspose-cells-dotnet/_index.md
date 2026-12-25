@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-sheets kunt ontgrendelen en beveiligen met Aspose.Cells in C#. Deze handleiding behandelt het ontgrendelen van alle kolommen, het vergrendelen van specifieke kolommen en het beveiligen van uw werkbladen."
-"title": "Ontgrendel en beveilig Excel-sheets met Aspose.Cells in C#&#58; een complete handleiding"
+"title": "Ontgrendel en beveilig Excel-sheets met Aspose.Cells in C#: een complete handleiding"
 "url": "/nl/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

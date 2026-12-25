@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "学习如何使用 Aspose.Cells for Java 在 Excel 中查找符合正则表达式的单元格。这份全面的指南将提升您的数据处理技能。"
-"title": "掌握 Aspose.Cells Java&#58; 在 Excel 中使用正则表达式查找单元格"
+"title": "掌握 Aspose.Cells Java: 在 Excel 中使用正则表达式查找单元格"
 "url": "/zh/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

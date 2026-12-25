@@ -1,5 +1,5 @@
 ---
-title: "Mastering .NET Data Integration with Aspose.Cells&#58; Smart Markers and XML Loading Techniques"
+title: "Mastering .NET Data Integration with Aspose.Cells: Smart Markers and XML Loading Techniques"
 description: "Learn how to seamlessly integrate XML data into Excel workbooks using Aspose.Cells for .NET. This guide covers smart markers, XML loading, and practical applications."
 date: "2025-04-05"
 weight: 1

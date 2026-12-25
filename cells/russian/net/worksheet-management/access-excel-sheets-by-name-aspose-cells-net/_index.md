@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как управлять и получать доступ к рабочим листам Excel по имени с помощью Aspose.Cells для .NET. Оптимизируйте свои приложения .NET с помощью этого подробного руководства по эффективному управлению рабочими листами."
-"title": "Доступ к таблицам Excel по имени в .NET с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Доступ к таблицам Excel по имени в .NET с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/net/worksheet-management/access-excel-sheets-by-name-aspose-cells-net/"
 "weight": 1
 ---

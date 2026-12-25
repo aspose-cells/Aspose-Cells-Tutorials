@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать файлы Excel в одностраничные PDF-файлы с помощью Aspose.Cells для .NET. Оптимизируйте представление данных с помощью этого простого руководства."
-"title": "Преобразование Excel в одностраничный PDF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Преобразование Excel в одностраничный PDF с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/workbook-operations/convert-excel-single-page-pdf-aspose-cells/"
 "weight": 1
 ---

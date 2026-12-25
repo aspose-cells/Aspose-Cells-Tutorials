@@ -1,5 +1,5 @@
 ---
-title: "Master TextBox Editing in Excel with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Master TextBox Editing in Excel with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to automate and manipulate text boxes in Excel using Aspose.Cells for Java. Enhance your skills in dynamic report generation and automated data entry."
 date: "2025-04-07"
 weight: 1

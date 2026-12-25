@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการสร้างและควบคุม PivotTables ของ Excel ให้เป็นอัตโนมัติโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการโหลดเวิร์กบุ๊ก การกำหนดค่าผลรวม ตัวเลือกการเรียงลำดับ และการบันทึกการเปลี่ยนแปลงอย่างมีประสิทธิภาพ"
-"title": "เชี่ยวชาญ PivotTables ของ Excel ด้วย Aspose.Cells ใน .NET&#58; โหลด เรียงลำดับ และบันทึก"
+"title": "เชี่ยวชาญ PivotTables ของ Excel ด้วย Aspose.Cells ใน .NET: โหลด เรียงลำดับ และบันทึก"
 "url": "/th/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

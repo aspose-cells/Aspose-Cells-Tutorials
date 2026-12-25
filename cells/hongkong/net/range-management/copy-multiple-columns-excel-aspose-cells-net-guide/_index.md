@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "透過本詳細指南了解如何使用 Aspose.Cells for .NET 在 Excel 中有效地複製多列。增強您的資料管理任務並提高生產力。"
-"title": "使用 Aspose.Cells .NET 在 Excel 中複製多列&#58;綜合指南"
+"title": "使用 Aspose.Cells .NET 在 Excel 中複製多列:綜合指南"
 "url": "/zh-hant/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

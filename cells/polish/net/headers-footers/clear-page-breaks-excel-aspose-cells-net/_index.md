@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak usuwać podziały stron w arkuszach kalkulacyjnych programu Excel za pomocą Aspose.Cells dla .NET, korzystając z tego przewodnika krok po kroku. Idealne do zapewnienia płynnego układu dokumentów."
-"title": "Wyczyść podziały stron w programie Excel za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyczyść podziały stron w programie Excel za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

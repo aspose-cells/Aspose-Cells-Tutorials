@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a detectar ejes de gráficos con Aspose.Cells para .NET. Esta guía explica la configuración, la identificación de ejes principales y secundarios en C# y las prácticas recomendadas."
-"title": "Detección de ejes de gráficos maestros con Aspose.Cells .NET&#58; una guía completa"
+"title": "Detección de ejes de gráficos maestros con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

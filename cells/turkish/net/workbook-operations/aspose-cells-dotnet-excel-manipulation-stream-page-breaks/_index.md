@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET'i kullanarak Excel dosyalarını FileStream aracılığıyla nasıl açacağınızı ve düzenleyeceğinizi, sayfa sonlarını nasıl yapılandıracağınızı ve Excel otomasyon becerilerinizi nasıl geliştireceğinizi öğrenin."
-"title": "Aspose.Cells&#58; FileStream ve Sayfa Sonları Kılavuzu ile .NET Excel Dosya İşlemede Ustalaşın"
+"title": "Aspose.Cells: FileStream ve Sayfa Sonları Kılavuzu ile .NET Excel Dosya İşlemede Ustalaşın"
 "url": "/tr/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

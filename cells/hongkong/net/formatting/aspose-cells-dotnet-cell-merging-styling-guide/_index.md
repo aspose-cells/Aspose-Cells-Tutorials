@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 合併儲存格和套用樣式。使用自訂字體、顏色和合併儲存格功能增強您的 Excel 自動化。"
-"title": "Aspose.Cells for .NET&#58;掌握 Excel 工作簿中的儲存格合併與樣式"
+"title": "Aspose.Cells for .NET:掌握 Excel 工作簿中的儲存格合併與樣式"
 "url": "/zh-hant/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

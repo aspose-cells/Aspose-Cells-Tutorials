@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tanuld meg, hogyan számíthatod ki egy munkalap méretezési tényezőjét az Aspose.Cells for .NET segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót, hogy Excel tartalmaid tökéletesen illeszkedjenek a nyomtatott oldalakra."
-"title": "Oldalbeállítás skálázási tényezőjének kiszámítása az Aspose.Cells .NET-ben&#58; Teljes útmutató"
+"title": "Oldalbeállítás skálázási tényezőjének kiszámítása az Aspose.Cells .NET-ben: Teljes útmutató"
 "url": "/hu/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

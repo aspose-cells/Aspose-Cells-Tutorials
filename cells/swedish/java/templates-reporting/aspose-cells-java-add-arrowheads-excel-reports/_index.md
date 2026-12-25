@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du förbättrar dina Excel-rapporter med pilar med hjälp av Aspose.Cells för Java. Perfekt för datavisualisering och diagram."
-"title": "Bemästra Excel-rapporter &#5; Lägga till pilspetsar i Aspose.Cells för Java"
+"title": "Bemästra Excel-rapporter: Lägga till pilspetsar i Aspose.Cells för Java"
 "url": "/sv/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как управлять проверкой данных Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, обработку рабочей книги и эффективное сохранение изменений."
-"title": "Проверка данных Excel в Java с использованием Aspose.Cells&#58; Подробное руководство"
+"title": "Проверка данных Excel в Java с использованием Aspose.Cells: Подробное руководство"
 "url": "/ru/java/data-validation/excel-validations-aspose-cells-java/"
 "weight": 1
 ---

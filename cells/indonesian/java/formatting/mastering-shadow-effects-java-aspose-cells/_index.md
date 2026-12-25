@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menerapkan efek bayangan pada bentuk Excel menggunakan Aspose.Cells untuk Java. Sempurnakan lembar kerja Anda dengan gaya visual profesional."
-"title": "Cara Menerapkan Efek Bayangan di Java Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Cara Menerapkan Efek Bayangan di Java Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/formatting/mastering-shadow-effects-java-aspose-cells/"
 "weight": 1
 ---

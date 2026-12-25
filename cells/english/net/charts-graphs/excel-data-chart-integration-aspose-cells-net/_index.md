@@ -1,5 +1,5 @@
 ---
-title: "Master Data & Chart Integration in Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Master Data & Chart Integration in Excel with Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to streamline data management and chart creation in Excel using Aspose.Cells for .NET. This guide provides step-by-step instructions on integrating data and charts efficiently."
 date: "2025-04-05"
 weight: 1

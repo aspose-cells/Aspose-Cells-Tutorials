@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak skutecznie automatyzować zadania programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje operacje na plikach, manipulację arkuszami kalkulacyjnymi i najlepsze praktyki."
-"title": "Opanowanie automatyzacji programu Excel w środowisku .NET z Aspose.Cells&#58; Kompleksowy przewodnik po wydajnym przetwarzaniu wsadowym"
+"title": "Opanowanie automatyzacji programu Excel w środowisku .NET z Aspose.Cells: Kompleksowy przewodnik po wydajnym przetwarzaniu wsadowym"
 "url": "/pl/net/automation-batch-processing/excel-automation-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Bu detaylı Java kılavuzuyla Aspose.Cells kütüphanesini kullanarak Excel'de sayfalar arasında resimleri zahmetsizce nasıl kopyalayacağınızı öğrenin."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Sayfalar Arası Resimleri Kopyalama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Sayfalar Arası Resimleri Kopyalama: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

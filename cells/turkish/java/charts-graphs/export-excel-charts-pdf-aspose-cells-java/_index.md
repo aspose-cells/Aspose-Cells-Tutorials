@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel grafiklerini özel sayfa boyutlarıyla yüksek kaliteli PDF'ler olarak nasıl dışa aktaracağınızı öğrenin. Belge sunumlarınızı geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells for Java'yı Kullanarak Excel Grafiklerini PDF'e Aktarın&#58; Özel Sayfa Boyutları Kılavuzu"
+"title": "Aspose.Cells for Java'yı Kullanarak Excel Grafiklerini PDF'e Aktarın: Özel Sayfa Boyutları Kılavuzu"
 "url": "/tr/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/"
 "weight": 1
 ---

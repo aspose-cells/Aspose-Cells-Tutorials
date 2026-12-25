@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel dosyalarındaki hassas verilerinizi güçlü şifreleme kullanarak nasıl koruyacağınızı öğrenin. Belgelerinizi etkili bir şekilde güvenceye alın."
-"title": "Aspose.Cells for .NET Kullanarak Güçlü Şifrelemeyle Güvenli Excel Dosyaları&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Güçlü Şifrelemeyle Güvenli Excel Dosyaları: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

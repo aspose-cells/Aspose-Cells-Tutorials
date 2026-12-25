@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja, pemformatan data, dan penyimpanan, yang akan meningkatkan produktivitas Anda."
-"title": "Otomatisasi Excel dengan Aspose.Cells .NET&#58; Buat, Format, dan Simpan Buku Kerja Secara Efisien"
+"title": "Otomatisasi Excel dengan Aspose.Cells .NET: Buat, Format, dan Simpan Buku Kerja Secara Efisien"
 "url": "/id/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

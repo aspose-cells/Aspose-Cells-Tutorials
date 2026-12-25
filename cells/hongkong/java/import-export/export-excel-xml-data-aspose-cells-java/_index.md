@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 檔案匯出 XML 資料。本指南說明如何有效地載入工作簿和匯出 XML 地圖。"
-"title": "使用 Java 中的 Aspose.Cells 從 Excel 匯出 XML 資料&#58;逐步指南"
+"title": "使用 Java 中的 Aspose.Cells 從 Excel 匯出 XML 資料:逐步指南"
 "url": "/zh-hant/java/import-export/export-excel-xml-data-aspose-cells-java/"
 "weight": 1
 ---

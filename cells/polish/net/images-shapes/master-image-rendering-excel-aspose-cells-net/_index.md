@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować arkusze Excela na obrazy wysokiej jakości z precyzyjną kontrolą pikseli przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje ustawienia, konfigurację i techniki renderowania."
-"title": "Renderowanie obrazów głównych w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Renderowanie obrazów głównych w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-shapes/master-image-rendering-excel-aspose-cells-net/"
 "weight": 1
 ---

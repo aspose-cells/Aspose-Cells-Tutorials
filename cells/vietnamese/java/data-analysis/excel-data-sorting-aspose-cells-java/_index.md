@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động sắp xếp dữ liệu trong Excel bằng Aspose.Cells for Java. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và các tùy chọn sắp xếp nâng cao."
-"title": "Tự động sắp xếp dữ liệu Excel trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tự động sắp xếp dữ liệu Excel trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/excel-data-sorting-aspose-cells-java/"
 "weight": 1
 ---

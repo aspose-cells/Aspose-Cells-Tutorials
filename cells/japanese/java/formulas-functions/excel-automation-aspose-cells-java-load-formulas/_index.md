@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Javaを使用してExcelタスクを自動化する方法を学びましょう。このガイドでは、ワークブックの読み込みと共有数式の効率的な適用について説明します。"
-"title": "Java での Excel 自動化&#58; Aspose.Cells を使用してワークブックを読み込み、共有数式を適用する"
+"title": "Java での Excel 自動化: Aspose.Cells を使用してワークブックを読み込み、共有数式を適用する"
 "url": "/ja/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서에서 외부 링크를 관리하고 표시하는 방법을 알아보세요. 이 가이드에서는 설정, 통합 문서 로드, 링크 반복 작업에 대해 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 외부 링크 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 외부 링크 마스터하기: 종합 가이드"
 "url": "/ko/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar datavisualisering och manipulation i Excel med Aspose.Cells för .NET. Bemästra villkorsstyrd formatering, ikonuppsättningar och mer."
-"title": "Excel-manipulation i .NET med Aspose.Cells &#58; En omfattande guide till villkorsstyrd formatering"
+"title": "Excel-manipulation i .NET med Aspose.Cells: En omfattande guide till villkorsstyrd formatering"
 "url": "/sv/net/data-manipulation/mastering-excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

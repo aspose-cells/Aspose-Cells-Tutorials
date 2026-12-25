@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tải, sửa đổi và lưu tệp Excel theo chương trình bằng Aspose.Cells cho .NET. Nắm vững các thao tác trên sổ làm việc với hướng dẫn từng bước này."
-"title": "Cách tải và sửa đổi tệp Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tải và sửa đổi tệp Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/load-modify-excel-aspose-cells-net/"
 "weight": 1
 ---

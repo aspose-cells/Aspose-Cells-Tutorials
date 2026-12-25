@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中建立和套用資料驗證清單。透過本綜合指南確保資料完整性並減少錯誤。"
-"title": "如何使用 Aspose.Cells for Java 建立 Excel 資料驗證清單&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for Java 建立 Excel 資料驗證清單:逐步指南"
 "url": "/zh-hant/java/data-validation/excel-data-validation-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come automatizzare la conversione delle tabelle di Excel in intervalli utilizzando Aspose.Cells per Java. Segui questa guida completa per una gestione efficiente dei dati."
-"title": "Convertire le tabelle di Excel in intervalli utilizzando Aspose.Cells Java&#58; una guida passo passo"
+"title": "Convertire le tabelle di Excel in intervalli utilizzando Aspose.Cells Java: una guida passo passo"
 "url": "/it/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/"
 "weight": 1
 ---

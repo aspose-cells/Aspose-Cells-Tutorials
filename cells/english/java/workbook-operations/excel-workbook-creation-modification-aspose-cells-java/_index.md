@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Workbook Operations with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Mastering Excel Workbook Operations with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently create and modify Excel workbooks using Aspose.Cells for Java. This guide covers setup, workbook creation, cell modification, formula assignment, and more."
 date: "2025-04-08"
 weight: 1

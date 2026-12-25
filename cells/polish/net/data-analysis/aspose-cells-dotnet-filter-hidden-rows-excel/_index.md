@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Filtruj ukryte wiersze w programie Excel"
+"title": "Aspose.Cells .NET: Filtruj ukryte wiersze w programie Excel"
 "url": "/pl/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как использовать Aspose.Cells для Java для создания объединенных диапазонов в Excel, улучшая представление данных и удобочитаемость."
-"title": "Создание диапазона объединения в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Создание диапазона объединения в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/range-management/create-union-range-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a automatizar o processamento de arquivos do Excel usando o Aspose.Cells para Java. Este guia aborda como carregar, modificar e salvar pastas de trabalho com eficiência."
-"title": "Manipulação de pastas de trabalho do Excel em Java com Aspose.Cells&#58; um guia completo"
+"title": "Manipulação de pastas de trabalho do Excel em Java com Aspose.Cells: um guia completo"
 "url": "/pt/java/workbook-operations/excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

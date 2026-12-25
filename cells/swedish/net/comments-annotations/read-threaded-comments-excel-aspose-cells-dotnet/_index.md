@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du effektivt läser trådade kommentarer från Excel-filer med Aspose.Cells för .NET, vilket förbättrar dina datahanterings- och samarbetsfärdigheter."
-"title": "Läs trådade kommentarer i Excel med hjälp av Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Läs trådade kommentarer i Excel med hjälp av Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du använder Aspose.Cells med Java för att effektivt identifiera och manipulera celler inom namngivna områden i Excel-kalkylblad."
-"title": "Behärska Aspose.Cells Java&#50; Identifiera celler i ett namngivet område för Excel-datamanipulation"
+"title": "Behärska Aspose.Cells Java: Identifiera celler i ett namngivet område för Excel-datamanipulation"
 "url": "/sv/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

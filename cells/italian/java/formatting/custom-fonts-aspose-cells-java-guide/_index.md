@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come garantire un rendering coerente delle cartelle di lavoro di Excel con font personalizzati utilizzando Aspose.Cells per Java. Questa guida illustra installazione, configurazione e applicazioni pratiche."
-"title": "Implementazione di font personalizzati in Aspose.Cells per Java&#58; una guida completa al rendering coerente delle cartelle di lavoro"
+"title": "Implementazione di font personalizzati in Aspose.Cells per Java: una guida completa al rendering coerente delle cartelle di lavoro"
 "url": "/it/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

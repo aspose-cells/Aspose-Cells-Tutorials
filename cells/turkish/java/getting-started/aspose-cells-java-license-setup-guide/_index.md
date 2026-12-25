@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Kapsamlı kılavuzumuzla Aspose.Cells Java lisansınızı kurma ve doğrulama konusunda uzmanlaşın. Gelişmiş özelliklere zahmetsizce tam erişim sağlayın."
-"title": "Aspose.Cells Java Lisans Kurulumu ve Doğrulaması&#58; Tam Kılavuz"
+"title": "Aspose.Cells Java Lisans Kurulumu ve Doğrulaması: Tam Kılavuz"
 "url": "/tr/java/getting-started/aspose-cells-java-license-setup-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare l'importazione di dati da array in Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e il salvataggio efficiente delle cartelle di lavoro."
-"title": "Come importare array in Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come importare array in Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/import-export/import-arrays-excel-aspose-cells-net/"
 "weight": 1
 ---

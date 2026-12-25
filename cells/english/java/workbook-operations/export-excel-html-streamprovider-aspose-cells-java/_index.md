@@ -1,5 +1,5 @@
 ---
-title: "Export Excel to HTML using IStreamProvider & Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently export Excel files to HTML in Java using the IStreamProvider interface with Aspose.Cells. This guide covers setup, configuration, and practical applications."
 date: "2025-04-09"
 weight: 1

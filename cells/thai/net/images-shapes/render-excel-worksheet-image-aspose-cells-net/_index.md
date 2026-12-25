@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการแปลงเวิร์กชีต Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า ตัวเลือกการเรนเดอร์ และการใช้งานจริง"
-"title": "แปลงแผ่นงาน Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "แปลงแผ่นงาน Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Prevent Exporting Hidden Worksheets in Aspose.Cells Java&#58; A Complete Guide"
+title: "How to Prevent Exporting Hidden Worksheets in Aspose.Cells Java: A Complete Guide"
 description: "Learn how to configure Aspose.Cells for Java to skip hidden worksheets during export, ensuring clean and concise data outputs."
 date: "2025-04-08"
 weight: 1

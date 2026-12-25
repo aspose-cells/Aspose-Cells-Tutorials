@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "透過本綜合指南了解如何使用 Aspose.Cells for Java 有效地載入、操作和儲存 Excel 檔案。"
-"title": "掌握 Aspose.Cells for Java&#58;高效載入和保存 Excel 文件"
+"title": "掌握 Aspose.Cells for Java:高效載入和保存 Excel 文件"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-save-excel-files/"
 "weight": 1
 ---

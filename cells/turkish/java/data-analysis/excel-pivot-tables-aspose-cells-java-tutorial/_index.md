@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel'de pivot tablolarını Aspose.Cells for Java ile nasıl yükleyeceğinizi, değiştireceğinizi ve kaydedeceğinizi öğrenin. Veri analizi, otomatik raporlama ve BI panoları için idealdir."
-"title": "Aspose.Cells for Java'yı kullanarak Excel'de Pivot Tabloları Ustalaştırma&#58; Veri Analizine Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java'yı kullanarak Excel'de Pivot Tabloları Ustalaştırma: Veri Analizine Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się konfigurować katalogi i stylizować skoroszyty programu Excel za pomocą Aspose.Cells w .NET. Ten przewodnik obejmuje instalację, zarządzanie katalogami i stylizowanie skoroszytów z praktycznymi przykładami."
-"title": "Konfiguracja katalogu Master Aspose.Cells .NET&#58; i stylizacja skoroszytu dla automatyzacji programu Excel"
+"title": "Konfiguracja katalogu Master Aspose.Cells .NET: i stylizacja skoroszytu dla automatyzacji programu Excel"
 "url": "/pl/net/formatting/master-aspose-cells-dotnet-directory-setup-workbook-styling/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u het kopiëren van meerdere kolommen in een Excel-werkblad kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, implementatie en probleemoplossing."
-"title": "Meerdere kolommen kopiëren in Excel met Aspose.Cells Java&#58; een complete handleiding"
+"title": "Meerdere kolommen kopiëren in Excel met Aspose.Cells Java: een complete handleiding"
 "url": "/nl/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

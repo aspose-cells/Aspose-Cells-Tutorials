@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naucz się ustawiać formuły tablicowe, stosować style liczbowe, dostosowywać obliczenia i efektywnie zapisywać skoroszyty, korzystając z Aspose.Cells dla Java."
-"title": "Opanuj formuły tablicowe programu Excel dzięki Aspose.Cells Java&#58; Usprawnij obliczenia i formatowanie"
+"title": "Opanuj formuły tablicowe programu Excel dzięki Aspose.Cells Java: Usprawnij obliczenia i formatowanie"
 "url": "/pl/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

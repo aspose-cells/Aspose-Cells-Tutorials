@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u efficiënt gegroepeerde opmerkingen uit Excel-bestanden kunt lezen met Aspose.Cells voor .NET. Zo verbetert u uw vaardigheden op het gebied van gegevensbeheer en samenwerking."
-"title": "Geneste opmerkingen lezen in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Geneste opmerkingen lezen in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

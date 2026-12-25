@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ việc xuất bảng tính Excel sang HTML bằng Aspose.Cells cho .NET. Tìm hiểu cách thiết lập giấy phép, tối ưu hóa hiệu suất và duy trì siêu liên kết một cách liền mạch."
-"title": "Xuất Excel sang HTML trong .NET với Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Xuất Excel sang HTML trong .NET với Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/"
 "weight": 1
 ---

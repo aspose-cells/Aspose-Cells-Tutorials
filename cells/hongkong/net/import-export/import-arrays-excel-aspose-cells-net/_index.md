@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動將資料從陣列匯入 Excel。本指南涵蓋設定、實施和有效保存您的工作簿。"
-"title": "如何使用 Aspose.Cells for .NET 將陣列匯入 Excel&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 將陣列匯入 Excel:逐步指南"
 "url": "/zh-hant/net/import-export/import-arrays-excel-aspose-cells-net/"
 "weight": 1
 ---

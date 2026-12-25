@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать добавление флажков в Excel с помощью Aspose.Cells для Java. Следуйте этому пошаговому руководству, чтобы повысить производительность и оптимизировать задачи проверки данных."
-"title": "Как добавить флажок в Excel с помощью Aspose.Cells для Java&#58; пошаговое руководство"
+"title": "Как добавить флажок в Excel с помощью Aspose.Cells для Java: пошаговое руководство"
 "url": "/ru/java/data-validation/add-checkbox-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen en het berekenen van de tekstbreedte in cellen."
-"title": "Excel-automatisering met Aspose.Cells voor .NET&#58; werkmap laden en tekstbreedte berekenen"
+"title": "Excel-automatisering met Aspose.Cells voor .NET: werkmap laden en tekstbreedte berekenen"
 "url": "/nl/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

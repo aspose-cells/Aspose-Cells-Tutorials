@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习如何使用 Aspose.Cells for .NET 合并单元格并应用样式。使用自定义字体、颜色和合并单元格功能增强您的 Excel 自动化功能。"
-"title": "Aspose.Cells for .NET&#58; 掌握Excel工作簿中的单元格合并和样式"
+"title": "Aspose.Cells for .NET: 掌握Excel工作簿中的单元格合并和样式"
 "url": "/zh/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

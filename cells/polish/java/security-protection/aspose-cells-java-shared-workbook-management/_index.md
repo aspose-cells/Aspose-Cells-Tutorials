@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak wydajnie tworzyć i zarządzać współdzielonymi skoroszytami za pomocą Aspose.Cells for Java. Ulepsz współpracę, prowadź dzienniki rewizji i usprawnij procesy zarządzania programem Excel."
-"title": "Opanowanie współdzielonych skoroszytów w Javie z Aspose.Cells&#58; Kompleksowy przewodnik po zabezpieczeniach i ochronie"
+"title": "Opanowanie współdzielonych skoroszytów w Javie z Aspose.Cells: Kompleksowy przewodnik po zabezpieczeniach i ochronie"
 "url": "/pl/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

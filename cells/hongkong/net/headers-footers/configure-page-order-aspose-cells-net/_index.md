@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells .NET 設定列印 Excel 文件的頁面順序。依照本逐步指南可以精確控制工作簿的列印佈局。"
-"title": "如何使用 Aspose.Cells .NET&#58; 在 Excel 中設定頁面順序綜合指南"
+"title": "如何使用 Aspose.Cells .NET: 在 Excel 中設定頁面順序綜合指南"
 "url": "/zh-hant/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

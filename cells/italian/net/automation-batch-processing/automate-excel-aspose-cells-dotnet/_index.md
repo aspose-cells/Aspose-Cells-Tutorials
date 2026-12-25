@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare le attività di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la creazione di cartelle di lavoro, l'applicazione di formule e altro ancora."
-"title": "Automatizzare le attività di Excel in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Automatizzare le attività di Excel in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/automation-batch-processing/automate-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

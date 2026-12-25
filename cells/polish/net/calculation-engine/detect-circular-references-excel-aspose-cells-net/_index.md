@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wykrywać odwołania cykliczne w plikach Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Wykrywanie odwołań cyklicznych w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Wykrywanie odwołań cyklicznych w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calculation-engine/detect-circular-references-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Manage Excel Workbooks and Slicers with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Manage Excel Workbooks and Slicers with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to automate workbook management in Java using Aspose.Cells. This guide covers loading files, accessing worksheets, removing slicers, and saving changes."
 date: "2025-04-08"
 weight: 1

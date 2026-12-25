@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
-"description": "Domine la automatización de Excel con Aspose.Cells para Java&#58; cargue libros y obtenga resultados de tablas de consulta. Aumente la productividad en el procesamiento, la generación de informes y la integración de datos."
-"title": "Automatización de Excel&#58; Carga de libros y consulta de tablas con Aspose.Cells Java para una gestión de datos eficiente"
+"description": "Domine la automatización de Excel con Aspose.Cells para Java: cargue libros y obtenga resultados de tablas de consulta. Aumente la productividad en el procesamiento, la generación de informes y la integración de datos."
+"title": "Automatización de Excel: Carga de libros y consulta de tablas con Aspose.Cells Java para una gestión de datos eficiente"
 "url": "/es/java/workbook-operations/excel-automation-aspose-cells-java-workbook-query-tables/"
 "weight": 1
 ---

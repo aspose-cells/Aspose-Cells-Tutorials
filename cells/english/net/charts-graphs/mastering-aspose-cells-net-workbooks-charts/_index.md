@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells .NET&#58; Workbooks & Line Charts in C#"
+title: "Mastering Aspose.Cells .NET: Workbooks & Line Charts in C#"
 description: "Learn how to automate Excel tasks using Aspose.Cells for .NET. This guide covers creating workbooks and adding customizable line charts with comprehensive code examples."
 date: "2025-04-05"
 weight: 1

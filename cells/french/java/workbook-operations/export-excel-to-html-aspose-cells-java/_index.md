@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Découvrez comment exporter des fichiers Excel au format HTML avec Aspose.Cells pour Java, en tirant parti des options personnalisées et des fonctionnalités de conversion de documents robustes."
-"title": "Exporter Excel au format HTML à l'aide d'Aspose.Cells pour Java &#58; un guide complet"
+"title": "Exporter Excel au format HTML à l'aide d'Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/workbook-operations/export-excel-to-html-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara membuat dan mengelola bookmark PDF menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pemuatan buku kerja, konfigurasi bookmark, dan ekspor sebagai PDF."
-"title": "Cara Membuat Bookmark PDF di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Cara Membuat Bookmark PDF di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/workbook-operations/guide-create-pdf-bookmarks-java-aspose-cells/"
 "weight": 1
 ---

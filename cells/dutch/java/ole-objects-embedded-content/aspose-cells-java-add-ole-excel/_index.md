@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u bestanden naadloos in Excel-spreadsheets kunt integreren als OLE-objecten met Aspose.Cells voor Java. Verbeter uw gegevensmanipulatietaken effectief."
-"title": "OLE-objecten toevoegen aan Excel met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "OLE-objecten toevoegen aan Excel met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/ole-objects-embedded-content/aspose-cells-java-add-ole-excel/"
 "weight": 1
 ---

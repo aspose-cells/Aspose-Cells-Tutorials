@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện tài liệu Excel của bạn bằng cách thêm đầu mũi tên bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Cách Thêm Mũi Tên Vào Excel Với Aspose.Cells Cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Mũi Tên Vào Excel Với Aspose.Cells Cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/images-shapes/add-arrowheads-excel-aspose-cells-net/"
 "weight": 1
 ---

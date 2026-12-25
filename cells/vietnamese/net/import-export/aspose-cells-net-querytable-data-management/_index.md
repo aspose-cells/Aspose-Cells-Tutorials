@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Quản lý dữ liệu QueryTable trong Excel"
+"title": "Aspose.Cells .NET: Quản lý dữ liệu QueryTable trong Excel"
 "url": "/vi/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

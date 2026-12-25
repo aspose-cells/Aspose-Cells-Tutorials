@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Découvrez comment extraire et enregistrer une image d'arrière-plan ODS à l'aide d'Aspose.Cells pour .NET avec ce guide complet."
-"title": "Extraire l'image d'arrière-plan ODS à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Extraire l'image d'arrière-plan ODS à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-taken kunt automatiseren door werkmap- en werkbladpagina's te configureren met Aspose.Cells voor Java. Stroomlijn uw workflows voor gegevensverwerking efficiënt."
-"title": "Excel-automatisering&#58; werkmap- en werkbladpagina's configureren met Aspose.Cells Java"
+"title": "Excel-automatisering: werkmap- en werkbladpagina's configureren met Aspose.Cells Java"
 "url": "/nl/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

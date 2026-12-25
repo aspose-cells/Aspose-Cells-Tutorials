@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-bestanden kunt beveiligen met digitale handtekeningen met Aspose.Cells voor .NET. Deze handleiding behandelt ondertekening, validatie en aanbevolen procedures."
-"title": "Hoe u Excel-bestanden ondertekent en valideert met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Hoe u Excel-bestanden ondertekent en valideert met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/security-protection/aspose-cells-dotnet-sign-excel-files/"
 "weight": 1
 ---

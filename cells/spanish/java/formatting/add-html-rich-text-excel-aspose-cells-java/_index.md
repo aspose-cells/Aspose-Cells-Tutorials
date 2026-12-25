@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a mejorar sus hojas de cálculo de Excel con texto enriquecido con HTML usando Aspose.Cells para Java. Esta guía ofrece instrucciones paso a paso, aplicaciones prácticas y consejos de rendimiento."
-"title": "Cómo agregar texto enriquecido con HTML en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo agregar texto enriquecido con HTML en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/add-html-rich-text-excel-aspose-cells-java/"
 "weight": 1
 ---

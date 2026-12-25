@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Découvrez comment intégrer Aspose.Cells pour .NET dans votre projet pour créer des aperçus avant impression de classeurs et de feuilles de calcul, améliorant ainsi la qualité de présentation de vos applications."
-"title": "Aspose.Cells .NET &#58; implémenter l'aperçu avant impression pour les classeurs et feuilles de calcul Excel"
+"title": "Aspose.Cells .NET: implémenter l'aperçu avant impression pour les classeurs et feuilles de calcul Excel"
 "url": "/fr/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

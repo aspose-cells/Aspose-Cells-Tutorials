@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 사용자 지정 로직을 통해 Excel 유사 계산을 개선하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Cells for .NET에서 사용자 정의 계산 구현하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET에서 사용자 정의 계산 구현하기: 종합 가이드"
 "url": "/ko/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel वर्कबुक लोड करने और वर्कशीट प्रकारों की पहचान करने के लिए Java के लिए Aspose.Cells का उपयोग करना सीखें। इस व्यापक गाइड के साथ वर्कबुक संचालन में महारत हासिल करें।"
-"title": "Aspose.Cells Java&#58; प्रभावी कार्यपुस्तिका प्रबंधन के लिए Excel कार्यपत्रक प्रकारों को लोड और पहचानें"
+"title": "Aspose.Cells Java: प्रभावी कार्यपुस्तिका प्रबंधन के लिए Excel कार्यपत्रक प्रकारों को लोड और पहचानें"
 "url": "/hi/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

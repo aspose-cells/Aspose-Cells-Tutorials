@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать задачи Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается загрузка рабочих книг и эффективный поиск данных."
-"title": "Автоматизация Excel с помощью Aspose.Cells Java&#58; Загрузка и поиск данных в рабочих книгах"
+"title": "Автоматизация Excel с помощью Aspose.Cells Java: Загрузка и поиск данных в рабочих книгах"
 "url": "/ru/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

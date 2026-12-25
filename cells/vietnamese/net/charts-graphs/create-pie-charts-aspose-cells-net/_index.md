@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo biểu đồ hình tròn động với các đường dẫn bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn này để nâng cao kỹ năng trực quan hóa dữ liệu của bạn."
-"title": "Tạo biểu đồ hình tròn có đường dẫn trong Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ hình tròn có đường dẫn trong Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

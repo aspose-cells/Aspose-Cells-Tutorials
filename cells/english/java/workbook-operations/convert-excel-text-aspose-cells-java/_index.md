@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to Text Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Convert Excel to Text Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to seamlessly convert Excel sheets to text using Aspose.Cells for Java. This guide covers installation, configuration, and practical applications."
 date: "2025-04-07"
 weight: 1

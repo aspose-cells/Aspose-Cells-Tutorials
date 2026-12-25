@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net에 대한 코드 튜토리얼"
-"title": "Aspose.Cells .NET&#58; Excel에서 QueryTable 데이터 관리"
+"title": "Aspose.Cells .NET: Excel에서 QueryTable 데이터 관리"
 "url": "/ko/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

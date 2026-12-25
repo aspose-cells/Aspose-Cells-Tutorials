@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการสร้างเวิร์กบุ๊ก Excel อัตโนมัติโดยใช้ Aspose.Cells สำหรับ .NET เพิ่มแผนภูมิและรูปทรงแบบโต้ตอบได้อย่างง่ายดาย"
-"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells&#58; สร้างแผนภูมิและรูปร่างใน .NET"
+"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells: สร้างแผนภูมิและรูปร่างใน .NET"
 "url": "/th/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

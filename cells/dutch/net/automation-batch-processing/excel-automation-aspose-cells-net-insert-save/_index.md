@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer Excel-taken automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het efficiënt invoegen van rijen en opslaan van werkmappen, perfect voor het stroomlijnen van gegevensbeheer."
-"title": "Automatiseer het invoegen en opslaan in Excel met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Automatiseer het invoegen en opslaan in Excel met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

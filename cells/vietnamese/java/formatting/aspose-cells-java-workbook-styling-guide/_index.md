@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tạo và định dạng sổ làm việc Excel. Hướng dẫn này bao gồm cách tạo sổ làm việc, kỹ thuật định dạng và ứng dụng thực tế."
-"title": "Làm chủ kiểu dáng sổ làm việc trong Java với Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ kiểu dáng sổ làm việc trong Java với Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/aspose-cells-java-workbook-styling-guide/"
 "weight": 1
 ---

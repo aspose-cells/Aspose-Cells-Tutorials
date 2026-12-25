@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 最佳化 Excel 工作簿。本指南涵蓋效能增強、VBA 專案整合以及新增註冊引用。"
-"title": "使用 Aspose.Cells Java 掌握 Excel 工作簿優化&#58;效能與 VBA 增強功能"
+"title": "使用 Aspose.Cells Java 掌握 Excel 工作簿優化:效能與 VBA 增強功能"
 "url": "/zh-hant/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/"
 "weight": 1
 ---

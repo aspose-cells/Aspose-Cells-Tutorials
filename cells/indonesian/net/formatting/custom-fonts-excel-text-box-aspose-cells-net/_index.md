@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengatur font khusus di kotak teks Excel menggunakan Aspose.Cells for .NET. Kuasai gaya font dan tingkatkan daya tarik visual laporan Excel Anda."
-"title": "Menggunakan Font Kustom di Kotak Teks Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menggunakan Font Kustom di Kotak Teks Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

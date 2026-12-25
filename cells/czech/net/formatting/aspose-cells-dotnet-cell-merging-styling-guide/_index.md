@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak sloučit buňky a aplikovat styly pomocí Aspose.Cells pro .NET. Vylepšete automatizaci Excelu pomocí vlastních písem, barev a funkcí pro sloučené buňky."
-"title": "Aspose.Cells pro .NET&#58; Zvládnutí slučování a stylování buněk v sešitech aplikace Excel"
+"title": "Aspose.Cells pro .NET: Zvládnutí slučování a stylování buněk v sešitech aplikace Excel"
 "url": "/cs/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

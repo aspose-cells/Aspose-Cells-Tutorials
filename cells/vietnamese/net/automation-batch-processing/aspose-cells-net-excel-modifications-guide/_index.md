@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động sửa đổi tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tải, chèn cột và lưu bảng tính hiệu quả."
-"title": "Tự động hóa các sửa đổi Excel với Aspose.Cells trong .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa các sửa đổi Excel với Aspose.Cells trong .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/automation-batch-processing/aspose-cells-net-excel-modifications-guide/"
 "weight": 1
 ---

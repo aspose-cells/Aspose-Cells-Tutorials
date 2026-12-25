@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du effektivt uppdaterar RTF-celler och teckensnittsinställningar med Aspose.Cells för Java. Förbättra din Excel-filhantering med exakta formateringstekniker."
-"title": "Aspose.Cells Java&#5; Uppdatera RTF- och teckensnittsinställningar i Excel-celler"
+"title": "Aspose.Cells Java: Uppdatera RTF- och teckensnittsinställningar i Excel-celler"
 "url": "/sv/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

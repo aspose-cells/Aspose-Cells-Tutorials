@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chia văn bản thành các cột hiệu quả bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách chuyển đổi văn bản thành cột trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Cách chuyển đổi văn bản thành cột trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/data-manipulation/aspose-cells-net-text-to-columns/"
 "weight": 1
 ---

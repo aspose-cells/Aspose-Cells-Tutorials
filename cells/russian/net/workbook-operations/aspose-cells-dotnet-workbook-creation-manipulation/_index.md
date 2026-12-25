@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно создавать и управлять книгами Excel в ваших приложениях .NET с помощью Aspose.Cells. Это руководство охватывает настройку, создание книги, обработку данных, вставку изображений и обработку ошибок."
-"title": "Aspose.Cells .NET&#58; Создавайте и управляйте книгами Excel с легкостью"
+"title": "Aspose.Cells .NET: Создавайте и управляйте книгами Excel с легкостью"
 "url": "/ru/net/workbook-operations/aspose-cells-dotnet-workbook-creation-manipulation/"
 "weight": 1
 ---

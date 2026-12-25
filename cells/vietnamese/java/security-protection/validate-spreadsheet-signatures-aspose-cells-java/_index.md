@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách xác thực chữ ký số trong tệp Excel bằng Aspose.Cells cho Java, đảm bảo tính toàn vẹn và bảo mật của dữ liệu với hướng dẫn từng bước của chúng tôi."
-"title": "Cách xác thực chữ ký số Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách xác thực chữ ký số Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

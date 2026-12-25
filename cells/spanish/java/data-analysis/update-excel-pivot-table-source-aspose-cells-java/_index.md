@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a actualizar los datos de origen de una tabla dinámica en Excel con Aspose.Cells para Java, manteniendo la configuración. Esta guía abarca la configuración, ejemplos de código y prácticas recomendadas."
-"title": "Cómo actualizar el código fuente de una tabla dinámica de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo actualizar el código fuente de una tabla dinámica de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/"
 "weight": 1
 ---

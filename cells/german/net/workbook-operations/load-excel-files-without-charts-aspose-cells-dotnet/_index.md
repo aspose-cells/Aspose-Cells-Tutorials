@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel-Dateien ohne Diagrammdaten laden, die Leistung verbessern und Ressourcen sparen."
-"title": "Effiziente Excel-Dateiverwaltung&#58; Laden Sie Dateien ohne Diagramme mit Aspose.Cells .NET"
+"title": "Effiziente Excel-Dateiverwaltung: Laden Sie Dateien ohne Diagramme mit Aspose.Cells .NET"
 "url": "/de/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

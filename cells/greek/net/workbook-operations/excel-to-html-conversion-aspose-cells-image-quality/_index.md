@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ένα σεμινάριο κώδικα για το Aspose.Cells Net"
-"title": "Μετατροπή Excel σε HTML&#58; Βελτιστοποίηση ποιότητας εικόνας με το Aspose.Cells"
+"title": "Μετατροπή Excel σε HTML: Βελτιστοποίηση ποιότητας εικόνας με το Aspose.Cells"
 "url": "/el/net/workbook-operations/excel-to-html-conversion-aspose-cells-image-quality/"
 "weight": 1
 ---

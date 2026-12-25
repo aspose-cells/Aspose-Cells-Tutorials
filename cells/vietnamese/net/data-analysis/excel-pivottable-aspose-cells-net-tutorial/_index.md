@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa và làm chủ Excel PivotTables bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tải sổ làm việc, cấu hình tổng, tùy chọn sắp xếp và lưu thay đổi hiệu quả."
-"title": "Làm chủ Excel PivotTables với Aspose.Cells trong .NET&#58; Tải, Sắp xếp & Lưu"
+"title": "Làm chủ Excel PivotTables với Aspose.Cells trong .NET: Tải, Sắp xếp & Lưu"
 "url": "/vi/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

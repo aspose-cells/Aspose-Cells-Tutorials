@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak ustawiać i pobierać rozmiary papieru, takie jak A4, A3, A2 i Letter, używając Aspose.Cells dla Java. Ten przewodnik obejmuje wszystko, od konfiguracji po zaawansowane konfiguracje."
-"title": "Konfiguracja głównego rozmiaru papieru w Aspose.Cells Java&#58; Łatwa konfiguracja nagłówków i stopek"
+"title": "Konfiguracja głównego rozmiaru papieru w Aspose.Cells Java: Łatwa konfiguracja nagłówków i stopek"
 "url": "/pl/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET을 사용하여 Excel 파일 크기를 줄이는 방법을 알아보세요. 이 가이드에서는 최적화된 데이터 관리를 위한 설정, 압축 수준 및 성능 분석에 대해 다룹니다."
-"title": "Excel 파일 크기 줄이기&#58; Aspose.Cells .NET 압축 수준으로 통합 문서 최적화"
+"title": "Excel 파일 크기 줄이기: Aspose.Cells .NET 압축 수준으로 통합 문서 최적화"
 "url": "/ko/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

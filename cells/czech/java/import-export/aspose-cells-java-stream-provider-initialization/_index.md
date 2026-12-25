@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak nastavit a spravovat vlastního poskytovatele streamu pomocí Aspose.Cells pro Javu. Vylepšete správu výstupních cest souborů v aplikacích Java."
-"title": "Aspose.Cells Java&#58; Jak inicializovat vlastního poskytovatele streamu pro efektivní správu souborů"
+"title": "Aspose.Cells Java: Jak inicializovat vlastního poskytovatele streamu pro efektivní správu souborů"
 "url": "/cs/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

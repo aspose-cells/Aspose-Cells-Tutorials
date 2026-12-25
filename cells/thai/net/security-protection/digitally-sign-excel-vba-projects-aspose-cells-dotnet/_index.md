@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีปรับปรุงความปลอดภัยของไฟล์ Excel ของคุณด้วยการลงนามโครงการ VBA แบบดิจิทัลด้วย Aspose.Cells สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อรักษาความปลอดภัยไฟล์ Excel ที่ผ่านการตรวจสอบ"
-"title": "วิธีการลงนามดิจิทัลในโครงการ Excel VBA โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการลงนามดิจิทัลในโครงการ Excel VBA โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/security-protection/digitally-sign-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

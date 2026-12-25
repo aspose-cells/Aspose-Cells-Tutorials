@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "Automate Excel Conditional Formatting Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to automate conditional formatting in Excel with Aspose.Cells for Java. Streamline your workflow and enhance productivity by applying dynamic rules efficiently."
 date: "2025-04-07"
 weight: 1

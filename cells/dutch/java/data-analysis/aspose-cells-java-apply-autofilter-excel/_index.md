@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-filtering kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt het initialiseren van werkmappen, het toepassen van automatische filters en het efficiënt opslaan van gefilterde gegevens."
-"title": "Automatiseer Excel-filtering met Aspose.Cells in Java&#58; een uitgebreide handleiding voor de implementatie van AutoFilter"
+"title": "Automatiseer Excel-filtering met Aspose.Cells in Java: een uitgebreide handleiding voor de implementatie van AutoFilter"
 "url": "/nl/java/data-analysis/aspose-cells-java-apply-autofilter-excel/"
 "weight": 1
 ---

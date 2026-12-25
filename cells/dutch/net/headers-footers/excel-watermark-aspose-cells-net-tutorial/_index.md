@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u watermerken in Excel-sheets kunt toevoegen en aanpassen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en beveiligingsfuncties."
-"title": "Watermerken toevoegen in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Watermerken toevoegen in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

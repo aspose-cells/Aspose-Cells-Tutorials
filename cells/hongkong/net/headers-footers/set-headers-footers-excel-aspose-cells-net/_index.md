@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 以程式設計方式在 Excel 中設定頁首和頁尾。本指南涵蓋安裝、設定和實際應用。"
-"title": "使用 Aspose.Cells .NET 在 Excel 中設定頁首和頁尾&#58;逐步指南"
+"title": "使用 Aspose.Cells .NET 在 Excel 中設定頁首和頁尾:逐步指南"
 "url": "/zh-hant/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

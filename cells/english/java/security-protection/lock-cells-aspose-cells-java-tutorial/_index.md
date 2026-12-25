@@ -1,5 +1,5 @@
 ---
-title: "Lock Cells in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Lock Cells in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to lock cells in Excel workbooks with Aspose.Cells for Java. Secure your data with step-by-step instructions and best practices."
 date: "2025-04-09"
 weight: 1

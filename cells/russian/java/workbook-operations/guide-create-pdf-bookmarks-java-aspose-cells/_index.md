@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как создавать и управлять закладками PDF с помощью Aspose.Cells для Java. В этом руководстве рассматривается загрузка рабочих книг, настройка закладок и экспорт в формате PDF."
-"title": "Как создать закладки PDF в Java с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Как создать закладки PDF в Java с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/java/workbook-operations/guide-create-pdf-bookmarks-java-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come formattare efficacemente le tabelle pivot in Excel utilizzando Aspose.Cells per .NET. Scopri le funzionalità principali, esempi pratici e suggerimenti per l'ottimizzazione."
-"title": "Formattazione delle tabelle pivot con Aspose.Cells .NET&#58; una guida completa per gli analisti di dati"
+"title": "Formattazione delle tabelle pivot con Aspose.Cells .NET: una guida completa per gli analisti di dati"
 "url": "/it/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

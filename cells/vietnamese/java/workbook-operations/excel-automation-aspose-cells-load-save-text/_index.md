@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Hướng dẫn mã cho Aspose.Words Java"
-"title": "Tự động hóa Excel với Aspose.Cells&#58; Tải, Lưu, Thay thế Văn bản"
+"title": "Tự động hóa Excel với Aspose.Cells: Tải, Lưu, Thay thế Văn bản"
 "url": "/vi/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

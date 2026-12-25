@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách áp dụng định dạng có điều kiện bằng Aspose.Cells for Java để nâng cao khả năng trực quan hóa dữ liệu và tạo báo cáo Excel chuyên nghiệp."
-"title": "Làm chủ Định dạng có điều kiện trong Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ Định dạng có điều kiện trong Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/aspose-cells-java-conditional-formatting-tutorial/"
 "weight": 1
 ---

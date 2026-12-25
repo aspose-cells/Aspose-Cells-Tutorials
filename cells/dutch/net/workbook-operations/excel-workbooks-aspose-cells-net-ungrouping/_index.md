@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen efficiënt kunt beheren met Aspose.Cells voor .NET. Deze tutorial behandelt het openen van bestanden, het opheffen van de groepering van rijen/kolommen en het optimaliseren van uw omgeving."
-"title": "Excel-werkmappen in .NET beheren&#58; rijen en kolommen openen en degroeperen met Aspose.Cells"
+"title": "Excel-werkmappen in .NET beheren: rijen en kolommen openen en degroeperen met Aspose.Cells"
 "url": "/nl/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

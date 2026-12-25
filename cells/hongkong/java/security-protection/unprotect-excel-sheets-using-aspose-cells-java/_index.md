@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Java 中的 Aspose.Cells 取消保護 Excel 工作表。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Cells for Java 取消保護 Excel 工作表&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for Java 取消保護 Excel 工作表:逐步指南"
 "url": "/zh-hant/java/security-protection/unprotect-excel-sheets-using-aspose-cells-java/"
 "weight": 1
 ---

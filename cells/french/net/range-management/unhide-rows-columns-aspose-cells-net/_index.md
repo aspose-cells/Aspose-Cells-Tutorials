@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à afficher efficacement des lignes et des colonnes dans Excel avec Aspose.Cells pour .NET. Ce guide couvre tous les aspects, de la configuration de votre environnement à l'optimisation des performances."
-"title": "Afficher les lignes et les colonnes dans Excel avec Aspose.Cells pour .NET &#58; guide complet"
+"title": "Afficher les lignes et les colonnes dans Excel avec Aspose.Cells pour .NET: guide complet"
 "url": "/fr/net/range-management/unhide-rows-columns-aspose-cells-net/"
 "weight": 1
 ---

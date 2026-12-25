@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come migliorare i tuoi report Excel formattando automaticamente le tabelle pivot con Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Formattazione automatica delle tabelle pivot in Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Formattazione automatica delle tabelle pivot in Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

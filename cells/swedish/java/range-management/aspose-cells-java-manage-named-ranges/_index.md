@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du skapar, hanterar och manipulerar namngivna områden med Aspose.Cells för Java. Den här handledningen guidar dig genom att konfigurera din miljö och bemästra viktiga funktioner med kodexempel."
-"title": "Aspose.Cells Java&#58; Skapa och hantera namngivna områden i Excel-filer"
+"title": "Aspose.Cells Java: Skapa och hantera namngivna områden i Excel-filer"
 "url": "/sv/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

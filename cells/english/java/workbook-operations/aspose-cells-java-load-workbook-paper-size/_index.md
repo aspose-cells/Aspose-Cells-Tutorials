@@ -1,5 +1,5 @@
 ---
-title: "Master Workbook Management in Java&#58; Load and Check Excel Paper Size with Aspose.Cells"
+title: "Master Workbook Management in Java: Load and Check Excel Paper Size with Aspose.Cells"
 description: "Learn how to use Aspose.Cells for Java to manage Excel workbooks by loading files, accessing worksheets, and checking paper size settings."
 date: "2025-04-09"
 weight: 1

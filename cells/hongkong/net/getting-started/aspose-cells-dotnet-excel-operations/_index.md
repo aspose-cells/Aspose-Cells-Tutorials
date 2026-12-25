@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 尋找並計算 Excel 檔案中的儲存格。本指南涵蓋載入工作簿、搜尋儲存格值和公式計算。"
-"title": "要掌握 Aspose.Cells for .NET&#58; Excel 操作變得簡單"
+"title": "要掌握 Aspose.Cells for .NET: Excel 操作變得簡單"
 "url": "/zh-hant/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

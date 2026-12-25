@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan kezelheti és elemezheti a külső kapcsolatokat Excel-munkafüzetekben az Aspose.Cells for Java használatával. Egyszerűsítse adatintegrációs munkafolyamatait ezzel az átfogó útmutatóval."
-"title": "Aspose.Cells Java&#58; Excel munkafüzet-kapcsolatok elsajátítása adatintegrációhoz és -elemzéshez"
+"title": "Aspose.Cells Java: Excel munkafüzet-kapcsolatok elsajátítása adatintegrációhoz és -elemzéshez"
 "url": "/hu/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

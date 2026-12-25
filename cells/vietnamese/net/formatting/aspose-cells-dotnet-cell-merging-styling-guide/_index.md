@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách hợp nhất các ô và áp dụng các kiểu bằng Aspose.Cells cho .NET. Nâng cao khả năng tự động hóa Excel của bạn với các phông chữ, màu sắc tùy chỉnh và các chức năng hợp nhất ô."
-"title": "Aspose.Cells cho .NET&#58; Làm chủ việc hợp nhất và định dạng ô trong sổ làm việc Excel"
+"title": "Aspose.Cells cho .NET: Làm chủ việc hợp nhất và định dạng ô trong sổ làm việc Excel"
 "url": "/vi/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

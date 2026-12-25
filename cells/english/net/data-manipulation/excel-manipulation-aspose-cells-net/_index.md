@@ -1,5 +1,5 @@
 ---
-title: "Excel File Manipulation with Aspose.Cells .NET&#58; Load, Save, and Modify Shapes"
+title: "Excel File Manipulation with Aspose.Cells .NET: Load, Save, and Modify Shapes"
 description: "Master Excel file manipulation using Aspose.Cells for .NET. Learn to load, save, and modify shapes in Excel files effortlessly."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la aplicación de subtotales en Excel usando Aspose.Cells para Java, mejorando sus tareas de análisis de datos con facilidad."
-"title": "Automatizar subtotales de Excel en Java con Aspose.Cells&#58; una guía completa"
+"title": "Automatizar subtotales de Excel en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/data-analysis/aspose-cells-java-subtotals-data-automation/"
 "weight": 1
 ---

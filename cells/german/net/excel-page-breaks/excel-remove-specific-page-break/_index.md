@@ -1,8 +1,8 @@
 ---
 "description": "In dieser umfassenden Schritt-für-Schritt-Anleitung erfahren Sie ganz einfach, wie Sie mit Aspose.Cells für .NET bestimmte Seitenumbrüche aus Excel-Dateien entfernen."
-"linktitle": "Excel&#58; Bestimmten Seitenumbruch entfernen"
+"linktitle": "Excel: Bestimmten Seitenumbruch entfernen"
 "second_title": "Aspose.Cells für .NET API-Referenz"
-"title": "Excel&#58; Bestimmten Seitenumbruch entfernen"
+"title": "Excel: Bestimmten Seitenumbruch entfernen"
 "url": "/de/net/excel-page-breaks/excel-remove-specific-page-break/"
 "weight": 30
 ---

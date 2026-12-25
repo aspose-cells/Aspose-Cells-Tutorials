@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 合併 Excel 中的儲存格。本指南涵蓋有效資料呈現的設定、實施和最佳實務。"
-"title": "如何使用 Aspose.Cells .NET 合併 Excel 儲存格&#58;開發者指南"
+"title": "如何使用 Aspose.Cells .NET 合併 Excel 儲存格:開發者指南"
 "url": "/zh-hant/net/cell-operations/excel-cell-merging-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách lập trình thiết lập tiêu đề và chân trang trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cài đặt, cấu hình và ứng dụng thực tế."
-"title": "Đặt Header & Footer trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Đặt Header & Footer trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

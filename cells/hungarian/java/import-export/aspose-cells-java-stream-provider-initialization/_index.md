@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan állíthat be és kezelhet egyéni adatfolyam-szolgáltatót az Aspose.Cells for Java segítségével. Fejlessze a fájlkimeneti útvonal kezelését Java alkalmazásokban."
-"title": "Aspose.Cells Java&#58; Hogyan inicializáljunk egyéni adatfolyam-szolgáltatót a hatékony fájlkezelés érdekében"
+"title": "Aspose.Cells Java: Hogyan inicializáljunk egyéni adatfolyam-szolgáltatót a hatékony fájlkezelés érdekében"
 "url": "/hu/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

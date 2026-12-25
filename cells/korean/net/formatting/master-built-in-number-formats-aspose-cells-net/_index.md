@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 기본 숫자 서식을 적용하는 방법을 알아보세요. 이 가이드에서는 C#을 사용하여 Excel 파일에 날짜, 백분율 및 통화 서식을 적용하는 방법을 다루며, 이를 통해 정확한 데이터 표현을 보장합니다."
-"title": "Aspose.Cells for .NET의 내장 숫자 형식 마스터하기&#58; C#을 사용한 Excel 서식 지정에 대한 포괄적인 가이드"
+"title": "Aspose.Cells for .NET의 내장 숫자 형식 마스터하기: C#을 사용한 Excel 서식 지정에 대한 포괄적인 가이드"
 "url": "/ko/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

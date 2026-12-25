@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a cambiar eficientemente el color de fuente en archivos de Excel con Aspose.Cells para Java. Este tutorial paso a paso lo explica todo, desde la configuración hasta la implementación."
-"title": "Cómo cambiar el color de fuente en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo cambiar el color de fuente en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/change-font-color-aspose-cells-java-tutorial/"
 "weight": 1
 ---

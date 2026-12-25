@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Impara ad automatizzare la stampa di Excel con Aspose.Cells per Java. Questa guida illustra la creazione di cartelle di lavoro, l'accesso ai fogli di lavoro e l'automazione della stampa per semplificare i flussi di lavoro dei documenti."
-"title": "Automatizzare la stampa di Excel in Java&#58; guida completa all'utilizzo di Aspose.Cells per intestazioni e piè di pagina"
+"title": "Automatizzare la stampa di Excel in Java: guida completa all'utilizzo di Aspose.Cells per intestazioni e piè di pagina"
 "url": "/it/java/headers-footers/automate-excel-printing-aspose-cells-java/"
 "weight": 1
 ---

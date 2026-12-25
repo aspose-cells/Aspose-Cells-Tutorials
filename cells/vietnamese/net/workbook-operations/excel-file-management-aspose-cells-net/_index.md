@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý tệp Excel dễ dàng bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các thao tác sổ làm việc, thêm các phần XML tùy chỉnh và lưu các thay đổi một cách hiệu quả."
-"title": "Quản lý tập tin Excel chuyên nghiệp bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý tập tin Excel chuyên nghiệp bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/excel-file-management-aspose-cells-net/"
 "weight": 1
 ---

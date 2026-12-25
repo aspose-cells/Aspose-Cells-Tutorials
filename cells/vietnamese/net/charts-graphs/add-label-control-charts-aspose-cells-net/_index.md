@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Cải thiện biểu đồ Excel của bạn bằng các điều khiển nhãn sử dụng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để thêm chú thích có ý nghĩa và cải thiện khả năng trực quan hóa dữ liệu."
-"title": "Thêm điều khiển nhãn vào biểu đồ bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm điều khiển nhãn vào biểu đồ bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/add-label-control-charts-aspose-cells-net/"
 "weight": 1
 ---

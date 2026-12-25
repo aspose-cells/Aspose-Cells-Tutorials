@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells for Java 简化您的 Excel 工作流程，实现自定义加载过滤器并将工作表导出为高质量图像。非常适合高效处理大型数据集。"
-"title": "Aspose.Cells Java&#58; 实现自定义加载过滤器并将 Excel 工作表导出为图像"
+"title": "Aspose.Cells Java: 实现自定义加载过滤器并将 Excel 工作表导出为图像"
 "url": "/zh/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Processing in .NET with Aspose.Cells&#58; Performance Guide"
+title: "Optimize Excel Processing in .NET with Aspose.Cells: Performance Guide"
 description: "Learn how to enhance performance when processing large Excel files using Aspose.Cells for .NET. This guide covers efficient workbook loading and formula calculation optimization."
 date: "2025-04-05"
 weight: 1

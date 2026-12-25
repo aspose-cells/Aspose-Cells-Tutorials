@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการกำหนดสูตรในช่วงอัตโนมัติด้วย Aspose.Cells สำหรับ .NET ปรับปรุงเวิร์กโฟลว์ Excel ของคุณอย่างมีประสิทธิภาพโดยใช้ C#"
-"title": "ทำให้งาน Excel เป็นอัตโนมัติโดยใช้ Aspose.Cells .NET&#58; กำหนดสูตรในช่วง"
+"title": "ทำให้งาน Excel เป็นอัตโนมัติโดยใช้ Aspose.Cells .NET: กำหนดสูตรในช่วง"
 "url": "/th/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

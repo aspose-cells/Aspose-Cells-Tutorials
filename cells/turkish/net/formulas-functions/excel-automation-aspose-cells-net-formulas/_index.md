@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net için bir kod eğitimi"
-"title": "Excel Automation&#58; Formüller için Aspose.Cells .NET"
+"title": "Excel Automation: Formüller için Aspose.Cells .NET"
 "url": "/tr/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

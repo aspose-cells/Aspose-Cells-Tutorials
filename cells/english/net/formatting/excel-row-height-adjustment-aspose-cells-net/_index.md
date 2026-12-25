@@ -1,5 +1,5 @@
 ---
-title: "Adjust Excel Row Height Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Adjust Excel Row Height Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to dynamically adjust row heights in Excel files using Aspose.Cells for .NET, enhancing data presentation and readability."
 date: "2025-04-05"
 weight: 1

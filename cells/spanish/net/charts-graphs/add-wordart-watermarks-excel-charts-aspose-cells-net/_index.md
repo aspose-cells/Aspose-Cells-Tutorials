@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus gráficos de Excel con marcas de agua de WordArt usando Aspose.Cells para .NET. Proteja y marque sus datos eficazmente."
-"title": "Cómo agregar marcas de agua de WordArt a gráficos de Excel con Aspose.Cells .NET&#58; una guía paso a paso"
+"title": "Cómo agregar marcas de agua de WordArt a gráficos de Excel con Aspose.Cells .NET: una guía paso a paso"
 "url": "/es/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

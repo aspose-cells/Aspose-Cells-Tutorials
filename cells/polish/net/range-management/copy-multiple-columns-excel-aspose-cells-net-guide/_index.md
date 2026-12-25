@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie kopiować wiele kolumn w programie Excel za pomocą Aspose.Cells dla .NET dzięki temu szczegółowemu przewodnikowi. Ulepsz swoje zadania związane z zarządzaniem danymi i zwiększ produktywność."
-"title": "Kopiowanie wielu kolumn w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Kopiowanie wielu kolumn w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

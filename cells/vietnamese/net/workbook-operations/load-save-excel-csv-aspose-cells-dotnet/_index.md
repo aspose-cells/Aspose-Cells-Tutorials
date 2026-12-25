@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả sổ làm việc Excel thành tệp CSV bằng Aspose.Cells cho .NET, bao gồm cả việc cắt khoảng trắng ở đầu."
-"title": "Chuyển đổi Excel sang CSV bằng Aspose.Cells .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi Excel sang CSV bằng Aspose.Cells .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/"
 "weight": 1
 ---

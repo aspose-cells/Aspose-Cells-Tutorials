@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 儲存格中的 HTML 字串匯出到 DataTable。本綜合指南涵蓋安裝、設定和實施。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 HTML 字串從 Excel 匯出到 DataTable逐步指南"
+"title": "使用 Aspose.Cells for .NET: 將 HTML 字串從 Excel 匯出到 DataTable逐步指南"
 "url": "/zh-hant/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/"
 "weight": 1
 ---

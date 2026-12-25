@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à styliser et copier des plages avec Aspose.Cells Java pour une présentation optimisée des données Excel. Idéal pour les rapports financiers et les ensembles de données scientifiques."
-"title": "Présentation des données principales &#58; style et copie de plages dans Aspose.Cells Java"
+"title": "Présentation des données principales: style et copie de plages dans Aspose.Cells Java"
 "url": "/fr/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

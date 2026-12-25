@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Beheers de beveiliging van Excel-bestanden door te leren hoe u versleutelde werkmappen laadt en wachtwoorden valideert met Aspose.Cells in .NET. Verbeter uw gegevensbescherming moeiteloos."
-"title": "Excel-bestandsbeveiliging&#58; wachtwoorden laden en valideren met Aspose.Cells voor .NET"
+"title": "Excel-bestandsbeveiliging: wachtwoorden laden en valideren met Aspose.Cells voor .NET"
 "url": "/nl/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 보고서에 사용자 지정 테마 색상을 적용하는 방법을 알아보세요. 이 종합 가이드를 따라 맞춤형 색 구성표를 효과적으로 적용해 보세요."
-"title": "Aspose.Cells Java에서 사용자 정의 테마 색상 마스터하기&#58; 완전 가이드"
+"title": "Aspose.Cells Java에서 사용자 정의 테마 색상 마스터하기: 완전 가이드"
 "url": "/ko/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

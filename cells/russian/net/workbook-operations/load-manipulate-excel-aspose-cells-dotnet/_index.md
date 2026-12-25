@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как загружать, получать доступ и управлять файлами Excel с помощью Aspose.Cells для .NET. Оптимизируйте свой рабочий процесс с помощью эффективных операций с книгами."
-"title": "Мастер управления файлами Excel&#58; загрузка и обработка с помощью Aspose.Cells для .NET"
+"title": "Мастер управления файлами Excel: загрузка и обработка с помощью Aspose.Cells для .NET"
 "url": "/ru/net/workbook-operations/load-manipulate-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

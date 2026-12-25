@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Opanuj zaawansowane funkcje drukowania w programie Excel, korzystając z Aspose.Cells .NET. Włącz linie siatki, drukuj nagłówki i inne funkcje, aby ulepszyć prezentację danych."
-"title": "Drukowanie w programie Excel za pomocą Aspose.Cells .NET&#58; Ulepszone nagłówki i stopki w celu lepszej prezentacji danych"
+"title": "Drukowanie w programie Excel za pomocą Aspose.Cells .NET: Ulepszone nagłówki i stopki w celu lepszej prezentacji danych"
 "url": "/pl/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

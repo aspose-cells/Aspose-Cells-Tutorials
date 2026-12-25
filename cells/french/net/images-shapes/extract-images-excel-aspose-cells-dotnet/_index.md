@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à extraire efficacement des images de fichiers Excel avec Aspose.Cells pour .NET. Automatisez votre flux de travail grâce à ce guide détaillé sur l'extraction d'images et gagnez du temps."
-"title": "Extraire des images d'Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Extraire des images d'Excel à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/images-shapes/extract-images-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

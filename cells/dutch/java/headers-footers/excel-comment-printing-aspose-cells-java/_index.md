@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-opmerkingen kunt afdrukken met Aspose.Cells voor Java. Configureer opties zoals Geen opmerkingen, Op de juiste plaats en Einde werkblad effectief."
-"title": "Beheers de afdrukopties voor Excel-opmerkingen in Java met Aspose.Cells&#58; een complete gids"
+"title": "Beheers de afdrukopties voor Excel-opmerkingen in Java met Aspose.Cells: een complete gids"
 "url": "/nl/java/headers-footers/excel-comment-printing-aspose-cells-java/"
 "weight": 1
 ---

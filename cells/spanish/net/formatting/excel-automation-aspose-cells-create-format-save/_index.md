@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para .NET. Esta guía abarca la creación de libros, el formato de datos y el guardado, mejorando así su productividad."
-"title": "Automatización de Excel con Aspose.Cells .NET&#58; cree, formatee y guarde libros de trabajo de manera eficiente"
+"title": "Automatización de Excel con Aspose.Cells .NET: cree, formatee y guarde libros de trabajo de manera eficiente"
 "url": "/es/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

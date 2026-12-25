@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel'de dinamik koşullu biçimlendirmeyi uygulamayı öğrenin. Renk ölçekleri, simge kümeleri ve ilk on kuralı kullanarak veri sunumunu ve analizini geliştirin."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de Koşullu Biçimlendirmeyi Öğrenin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de Koşullu Biçimlendirmeyi Öğrenin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

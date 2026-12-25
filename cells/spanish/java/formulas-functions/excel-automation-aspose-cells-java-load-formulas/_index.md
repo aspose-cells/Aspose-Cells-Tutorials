@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para Java. Esta guía explica cómo cargar libros y aplicar fórmulas compartidas de forma eficiente."
-"title": "Automatización de Excel en Java&#58; Cargar libros y aplicar fórmulas compartidas con Aspose.Cells"
+"title": "Automatización de Excel en Java: Cargar libros y aplicar fórmulas compartidas con Aspose.Cells"
 "url": "/es/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

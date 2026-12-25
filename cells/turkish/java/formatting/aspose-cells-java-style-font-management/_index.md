@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarındaki stilleri ve yazı tiplerini nasıl yöneteceğinizi öğrenin. Bu kılavuz çalışma kitabı kurulumunu, stil oluşturmayı ve yazı tipi özelleştirmesini kapsar."
-"title": "Java için Aspose.Cells'i Ustalaştırma&#58; Gelişmiş Excel Stil ve Yazı Tipi Yönetimi Kılavuzu"
+"title": "Java için Aspose.Cells'i Ustalaştırma: Gelişmiş Excel Stil ve Yazı Tipi Yönetimi Kılavuzu"
 "url": "/tr/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ thao tác tệp Excel bằng Aspose.Cells cho .NET. Học cách tải, lưu và sửa đổi hình dạng trong tệp Excel một cách dễ dàng."
-"title": "Thao tác tệp Excel với Aspose.Cells .NET&#58; Tải, Lưu và Sửa đổi Hình dạng"
+"title": "Thao tác tệp Excel với Aspose.Cells .NET: Tải, Lưu và Sửa đổi Hình dạng"
 "url": "/vi/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

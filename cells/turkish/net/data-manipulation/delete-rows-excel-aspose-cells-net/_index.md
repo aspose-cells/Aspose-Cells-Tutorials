@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET kullanarak bir Excel dosyasından birden fazla satırı etkili bir şekilde nasıl sileceğinizi öğrenin. Bu kılavuz, kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Cells .NET ile Excel'de Birden Fazla Satırı Silin&#58; Veri İşleme İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET ile Excel'de Birden Fazla Satırı Silin: Veri İşleme İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

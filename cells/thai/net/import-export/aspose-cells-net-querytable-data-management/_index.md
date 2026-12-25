@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; จัดการข้อมูล QueryTable ใน Excel"
+"title": "Aspose.Cells .NET: จัดการข้อมูล QueryTable ใน Excel"
 "url": "/th/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

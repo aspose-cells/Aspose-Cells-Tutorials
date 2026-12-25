@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel çalışma kitaplarını yönetmek için Aspose.Cells for Java'yı kullanarak dosyaları yüklemeyi, çalışma sayfalarına erişmeyi ve kağıt boyutu ayarlarını kontrol etmeyi öğrenin."
-"title": "Java'da Ana Çalışma Kitabı Yönetimi&#58; Aspose.Cells ile Excel Kağıt Boyutunu Yükleyin ve Kontrol Edin"
+"title": "Java'da Ana Çalışma Kitabı Yönetimi: Aspose.Cells ile Excel Kağıt Boyutunu Yükleyin ve Kontrol Edin"
 "url": "/tr/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

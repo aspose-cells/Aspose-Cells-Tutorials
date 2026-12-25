@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells for Java&#58; Advanced Excel Style & Font Management Guide"
+title: "Mastering Aspose.Cells for Java: Advanced Excel Style & Font Management Guide"
 description: "Learn how to manage styles and fonts in Excel files using Aspose.Cells for Java. This guide covers workbook setup, style creation, and font customization."
 date: "2025-04-08"
 weight: 1

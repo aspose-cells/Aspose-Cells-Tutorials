@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a abrir archivos de Excel cifrados con Aspose.Cells para Java. Esta guía ofrece instrucciones paso a paso, consejos y aplicaciones prácticas para gestionar libros de trabajo protegidos."
-"title": "Desbloquear archivos cifrados de Excel con Aspose.Cells en Java&#58; una guía completa"
+"title": "Desbloquear archivos cifrados de Excel con Aspose.Cells en Java: una guía completa"
 "url": "/es/java/security-protection/open-encrypted-excel-files-aspose-cells-java/"
 "weight": 1
 ---

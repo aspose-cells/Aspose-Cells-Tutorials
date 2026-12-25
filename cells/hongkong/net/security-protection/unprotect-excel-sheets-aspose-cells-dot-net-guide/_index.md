@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 取消保護並管理 Excel 工作表。請按照我們的逐步指南來簡化資料存取和處理。"
-"title": "如何使用 Aspose.Cells for .NET 取消保護 Excel 工作表&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for .NET 取消保護 Excel 工作表:綜合指南"
 "url": "/zh-hant/net/security-protection/unprotect-excel-sheets-aspose-cells-dot-net-guide/"
 "weight": 1
 ---

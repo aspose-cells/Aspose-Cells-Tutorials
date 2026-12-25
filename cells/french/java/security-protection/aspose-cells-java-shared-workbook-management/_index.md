@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à créer et gérer efficacement des classeurs partagés avec Aspose.Cells pour Java. Améliorez la collaboration, gérez les journaux de révision et rationalisez vos processus de gestion Excel."
-"title": "Maîtriser les classeurs partagés en Java avec Aspose.Cells &#58; un guide complet sur la sécurité et la protection"
+"title": "Maîtriser les classeurs partagés en Java avec Aspose.Cells: un guide complet sur la sécurité et la protection"
 "url": "/fr/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

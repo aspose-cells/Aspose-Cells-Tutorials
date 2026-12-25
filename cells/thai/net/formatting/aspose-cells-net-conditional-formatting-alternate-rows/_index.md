@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีใช้การจัดรูปแบบตามเงื่อนไขสำหรับแถวสลับโดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงรายงาน Excel ของคุณด้วยคู่มือที่ทำตามได้ง่ายนี้"
-"title": "เชี่ยวชาญ Aspose.Cells .NET&#58; ใช้การจัดรูปแบบตามเงื่อนไขเพื่อสลับแถวใน Excel"
+"title": "เชี่ยวชาญ Aspose.Cells .NET: ใช้การจัดรูปแบบตามเงื่อนไขเพื่อสลับแถวใน Excel"
 "url": "/th/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

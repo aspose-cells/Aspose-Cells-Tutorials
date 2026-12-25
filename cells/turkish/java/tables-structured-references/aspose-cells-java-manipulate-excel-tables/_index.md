@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel tablolarını nasıl düzenleyeceğinizi öğrenin. Bu kılavuz, tablo verilerinin kurulumunu, erişimini, değiştirilmesini ve verimli bir şekilde kaydedilmesini kapsar."
-"title": "Aspose.Cells Java&#58; Hücreler Aracılığıyla Excel Tablo İşlemlerinde Ustalaşma"
+"title": "Aspose.Cells Java: Hücreler Aracılığıyla Excel Tablo İşlemlerinde Ustalaşma"
 "url": "/tr/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

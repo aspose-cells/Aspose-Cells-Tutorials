@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 셀의 텍스트를 회전하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 셀의 텍스트 회전하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 셀의 텍스트 회전하기: 완벽한 가이드"
 "url": "/ko/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

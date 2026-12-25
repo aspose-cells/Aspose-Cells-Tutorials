@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-werkmapversies en -indelingen beheert met Aspose.Cells voor Java. Haal versiegegevens op, configureer Open XML-compatibiliteit en meer."
-"title": "Beheer werkmapbeheer in Aspose.Cellen voor Java&#58; beheer Excel-versies en -indelingen efficiënt"
+"title": "Beheer werkmapbeheer in Aspose.Cellen voor Java: beheer Excel-versies en -indelingen efficiënt"
 "url": "/nl/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

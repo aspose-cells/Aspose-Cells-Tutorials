@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memanfaatkan Aspose.Cells untuk Java untuk membuat laporan Excel yang dinamis dengan rentang bernama dan rumus yang kompleks. Tingkatkan tugas pengelolaan data Anda secara efisien."
-"title": "Kuasai Laporan Excel Dinamis Menggunakan Aspose.Cells Java&#58; Rentang Bernama & Rumus Kompleks"
+"title": "Kuasai Laporan Excel Dinamis Menggunakan Aspose.Cells Java: Rentang Bernama & Rumus Kompleks"
 "url": "/id/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/"
 "weight": 1
 ---

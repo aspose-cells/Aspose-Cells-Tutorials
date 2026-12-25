@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java ile Excel sorgu tablolarını etkili bir şekilde nasıl yöneteceğinizi öğrenin; verileri okuma, değiştirme ve kaydetme dahil. Veri iş akışlarınızı kolaylaştırın."
-"title": "Java'da Aspose.Cells Kullanarak Excel Sorgu Tablosu Yönetiminde Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Java'da Aspose.Cells Kullanarak Excel Sorgu Tablosu Yönetiminde Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/tables-structured-references/excel-query-table-management-aspose-cells-java/"
 "weight": 1
 ---

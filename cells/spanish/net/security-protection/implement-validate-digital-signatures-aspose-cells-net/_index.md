@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a implementar y validar firmas digitales de forma segura en .NET con Aspose.Cells. Esta guía abarca la configuración, la firma, la validación y las prácticas recomendadas."
-"title": "Implementar y validar firmas digitales en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Implementar y validar firmas digitales en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/security-protection/implement-validate-digital-signatures-aspose-cells-net/"
 "weight": 1
 ---

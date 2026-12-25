@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie konwertować skoroszyty programu Excel do formatu PDF za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, obliczenia formuł i kroki konwersji."
-"title": "Aspose.Cells Java&#58; Kompleksowy przewodnik po konwersji skoroszytów programu Excel do formatu PDF"
+"title": "Aspose.Cells Java: Kompleksowy przewodnik po konwersji skoroszytów programu Excel do formatu PDF"
 "url": "/pl/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/"
 "weight": 1
 ---

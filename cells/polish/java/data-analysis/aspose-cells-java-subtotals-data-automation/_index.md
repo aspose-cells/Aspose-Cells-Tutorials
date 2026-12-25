@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zautomatyzować stosowanie sum częściowych w programie Excel za pomocą pakietu Aspose.Cells for Java, dzięki czemu z łatwością usprawnisz zadania związane z analizą danych."
-"title": "Automatyzacja sum częściowych w programie Excel w języku Java przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja sum częściowych w programie Excel w języku Java przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-analysis/aspose-cells-java-subtotals-data-automation/"
 "weight": 1
 ---

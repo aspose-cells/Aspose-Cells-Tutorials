@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm việc tải sổ làm việc và tính toán chiều rộng văn bản trong các ô."
-"title": "Tự động hóa Excel với Aspose.Cells cho .NET&#58; Tải sổ làm việc và tính chiều rộng văn bản"
+"title": "Tự động hóa Excel với Aspose.Cells cho .NET: Tải sổ làm việc và tính chiều rộng văn bản"
 "url": "/vi/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

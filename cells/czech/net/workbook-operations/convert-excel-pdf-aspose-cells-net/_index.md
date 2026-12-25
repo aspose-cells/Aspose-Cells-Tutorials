@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně převádět soubory Excelu do PDF pomocí Aspose.Cells .NET. Tento tutoriál se zabývá procesy nastavení, načítání a převodu s příklady kódu."
-"title": "Komplexní průvodce&#58; Převod Excelu do PDF pomocí Aspose.Cells .NET"
+"title": "Komplexní průvodce: Převod Excelu do PDF pomocí Aspose.Cells .NET"
 "url": "/cs/net/workbook-operations/convert-excel-pdf-aspose-cells-net/"
 "weight": 1
 ---

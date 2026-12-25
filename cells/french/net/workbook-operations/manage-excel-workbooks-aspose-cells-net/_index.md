@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer des classeurs Excel dans .NET avec Aspose.Cells. Ce guide couvre l'instanciation, la modification des cellules, la définition des feuilles actives et l'enregistrement au format SVG."
-"title": "Maîtrisez la gestion des classeurs Excel avec Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Maîtrisez la gestion des classeurs Excel avec Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

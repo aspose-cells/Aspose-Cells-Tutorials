@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel to PDF Conversion&#58; Aspose.Cells .NET for Perfect Column Fitting"
+title: "Mastering Excel to PDF Conversion: Aspose.Cells .NET for Perfect Column Fitting"
 description: "Learn how to convert Excel files into well-organized PDFs with perfectly fitted columns using Aspose.Cells .NET. Streamline your data conversion process today!"
 date: "2025-04-05"
 weight: 1

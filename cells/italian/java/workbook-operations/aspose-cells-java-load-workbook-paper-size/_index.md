@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come utilizzare Aspose.Cells per Java per gestire le cartelle di lavoro di Excel caricando file, accedendo ai fogli di lavoro e verificando le impostazioni del formato della carta."
-"title": "Gestione delle cartelle di lavoro principali in Java&#58; caricamento e controllo delle dimensioni della carta Excel con Aspose.Cells"
+"title": "Gestione delle cartelle di lavoro principali in Java: caricamento e controllo delle dimensioni della carta Excel con Aspose.Cells"
 "url": "/it/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

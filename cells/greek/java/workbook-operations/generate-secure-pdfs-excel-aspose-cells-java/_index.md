@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Μάθετε πώς να δημιουργείτε ασφαλή PDF από αρχεία Excel χρησιμοποιώντας το Aspose.Cells για Java. Αυτός ο οδηγός καλύπτει τον ορισμό κωδικών πρόσβασης, δικαιωμάτων και τη βελτιστοποίηση της απόδοσης."
-"title": "Δημιουργήστε ασφαλή PDF από το Excel χρησιμοποιώντας το Aspose.Cells Java&#58; Ένας πλήρης οδηγός"
+"title": "Δημιουργήστε ασφαλή PDF από το Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός"
 "url": "/el/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

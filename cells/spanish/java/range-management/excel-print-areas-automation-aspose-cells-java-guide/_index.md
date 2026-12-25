@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a automatizar las áreas de impresión de Excel con Aspose.Cells para Java. Domine la manipulación de libros de trabajo y agilice sus informes eficientemente."
-"title": "Automatizar las áreas de impresión de Excel con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Automatizar las áreas de impresión de Excel con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/range-management/excel-print-areas-automation-aspose-cells-java-guide/"
 "weight": 1
 ---

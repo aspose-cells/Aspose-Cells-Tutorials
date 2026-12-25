@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-sheets naadloos als afbeeldingen kunt weergeven met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, configuratie en implementatie voor visueel aantrekkelijke presentaties."
-"title": "Converteer Excel-sheets naar afbeeldingen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Converteer Excel-sheets naar afbeeldingen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-shapes/render-excel-sheets-images-aspose-cells-dotnet/"
 "weight": 1
 ---

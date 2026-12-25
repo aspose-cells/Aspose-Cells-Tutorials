@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการคัดลอกแถวในสเปรดชีต Excel โดยอัตโนมัติโดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือ C# ฉบับสมบูรณ์นี้ ปรับปรุงการจัดการข้อมูลและประสิทธิภาพการทำงานของคุณ"
-"title": "วิธีการคัดลอกแถวใน Excel โดยใช้ Aspose.Cells สำหรับ .NET&#58; AC# Guide"
+"title": "วิธีการคัดลอกแถวใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: AC# Guide"
 "url": "/th/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

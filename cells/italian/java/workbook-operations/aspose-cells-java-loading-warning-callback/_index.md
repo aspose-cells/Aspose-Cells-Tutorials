@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come utilizzare Aspose.Cells per Java per caricare file Excel con un callback di avviso, garantendo l'elaborazione fluida di cartelle di lavoro complesse."
-"title": "Aspose.Cells Java&#58; implementa il callback di avviso per il caricamento delle cartelle di lavoro di Excel"
+"title": "Aspose.Cells Java: implementa il callback di avviso per il caricamento delle cartelle di lavoro di Excel"
 "url": "/it/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

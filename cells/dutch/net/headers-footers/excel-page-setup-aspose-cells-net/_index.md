@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer de afmetingen van pagina-instellingen in Excel onder de knie te krijgen met Aspose.Cells voor .NET. Deze handleiding behandelt het instellen en ophalen van papierformaten zoals A2, A3, A4 en Letter."
-"title": "Excel-pagina-instelling beheersen in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Excel-pagina-instelling beheersen in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers/excel-page-setup-aspose-cells-net/"
 "weight": 1
 ---

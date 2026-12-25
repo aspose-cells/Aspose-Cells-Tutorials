@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengonversi diagram pai Excel menjadi file gambar menggunakan Aspose.Cells for .NET. Panduan ini mencakup petunjuk langkah demi langkah, contoh kode, dan praktik terbaik."
-"title": "Mengubah Diagram Lingkaran Excel menjadi Gambar Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengubah Diagram Lingkaran Excel menjadi Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

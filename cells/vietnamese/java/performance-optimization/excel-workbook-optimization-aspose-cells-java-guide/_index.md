@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tối ưu hóa sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm các cải tiến về hiệu suất, tích hợp dự án VBA và thêm tham chiếu đã đăng ký."
-"title": "Tối ưu hóa sổ làm việc Excel với Aspose.Cells Java&#58; Cải tiến hiệu suất và VBA"
+"title": "Tối ưu hóa sổ làm việc Excel với Aspose.Cells Java: Cải tiến hiệu suất và VBA"
 "url": "/vi/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/"
 "weight": 1
 ---

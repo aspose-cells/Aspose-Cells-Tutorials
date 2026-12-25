@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서의 외부 연결을 관리하고 분석하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 데이터 통합 워크플로를 간소화하세요."
-"title": "Aspose.Cells Java&#58; 데이터 통합 및 분석을 위한 Excel 통합 문서 연결 마스터링"
+"title": "Aspose.Cells Java: 데이터 통합 및 분석을 위한 Excel 통합 문서 연결 마스터링"
 "url": "/ko/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

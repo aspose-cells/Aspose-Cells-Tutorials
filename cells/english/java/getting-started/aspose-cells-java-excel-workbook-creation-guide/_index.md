@@ -1,5 +1,5 @@
 ---
-title: "Create and Manage Excel Workbooks with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Create and Manage Excel Workbooks with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Master creating and managing Excel workbooks in Java using Aspose.Cells. This guide covers setup, workbook creation, named ranges, and real-world applications."
 date: "2025-04-08"
 weight: 1

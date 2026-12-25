@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells와 Java를 사용하여 Excel 워크시트를 고품질 이미지로 변환하는 방법을 알아보세요. 이 종합 가이드에서는 설정, 구성 및 실제 활용 방법을 다룹니다."
-"title": "Java에서 Excel을 이미지로 변환하는 방법&#58; Aspose.Cells를 사용한 단계별 가이드"
+"title": "Java에서 Excel을 이미지로 변환하는 방법: Aspose.Cells를 사용한 단계별 가이드"
 "url": "/ko/java/workbook-operations/excel-image-conversion-aspose-cells-java/"
 "weight": 1
 ---

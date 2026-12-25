@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak manipulovat se sešity aplikace Excel v Javě pomocí Aspose.Cells. Tato příručka se zabývá inicializací sešitů, přidáváním listů a obrázků, nastavením pozic obrázků a efektivním ukládáním souborů."
-"title": "Průvodce Aspose.Cells v Javě&#58; Zvládnutí manipulace se sešitem v Excelu"
+"title": "Průvodce Aspose.Cells v Javě: Zvládnutí manipulace se sešitem v Excelu"
 "url": "/cs/java/workbook-operations/aspose-cells-java-excel-manipulation-guide/"
 "weight": 1
 ---

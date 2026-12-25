@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động tính tổng trên nhiều trang tính Excel bằng cách sử dụng các phạm vi được đặt tên và Aspose.Cells cho Java. Làm chủ quy trình xử lý dữ liệu hiệu quả."
-"title": "Tổng hợp các giá trị với các phạm vi được đặt tên trong Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Tổng hợp các giá trị với các phạm vi được đặt tên trong Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

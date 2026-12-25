@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u uw Excel-werkmappen kunt beveiligen door cellen te vergrendelen of ontgrendelen met Aspose.Cells voor Java. Deze handleiding behandelt het eenvoudig maken, wijzigen en beveiligen van werkbladen."
-"title": "Excel-cellen ontgrendelen en vergrendelen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-cellen ontgrendelen en vergrendelen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

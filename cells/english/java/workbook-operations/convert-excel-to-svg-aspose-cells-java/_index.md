@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Convert Excel Sheets to SVG using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to seamlessly convert Excel workbooks into scalable SVG files with this step-by-step guide on using Aspose.Cells for Java, perfect for web applications and presentations."
 date: "2025-04-07"
 weight: 1

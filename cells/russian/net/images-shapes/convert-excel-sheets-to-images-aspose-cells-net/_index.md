@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать листы Excel в изображения с помощью Aspose.Cells for .NET. В этом руководстве рассматривается загрузка рабочих книг, рендеринг листов в форматах JPEG или PNG и их эффективное сохранение."
-"title": "Преобразование таблиц Excel в изображения с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Преобразование таблиц Excel в изображения с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/images-shapes/convert-excel-sheets-to-images-aspose-cells-net/"
 "weight": 1
 ---

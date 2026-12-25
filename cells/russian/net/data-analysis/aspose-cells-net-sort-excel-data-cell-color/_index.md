@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как сортировать данные в Excel по цвету ячеек с помощью Aspose.Cells для .NET. Это руководство охватывает установку, реализацию и практическое применение."
-"title": "Как сортировать данные Excel по цвету ячеек с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Как сортировать данные Excel по цвету ячеек с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

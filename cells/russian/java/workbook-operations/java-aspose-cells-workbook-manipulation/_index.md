@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Освойте манипуляции с рабочими книгами в Java с помощью Aspose.Cells. Научитесь легко получать доступ, изменять и сохранять файлы Excel."
-"title": "Обработка книги Java Excel с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Обработка книги Java Excel с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/workbook-operations/java-aspose-cells-workbook-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีจัดการไฟล์ Excel XLSB โดยใช้ Aspose.Cells สำหรับ Java บทช่วยสอนนี้ครอบคลุมการโหลด การแก้ไขการเชื่อมต่อฐานข้อมูล และการบันทึกการเปลี่ยนแปลงอย่างมีประสิทธิภาพ"
-"title": "เชี่ยวชาญการจัดการไฟล์ Excel XLSB ใน Java ด้วย Aspose.Cells&#58; โหลดและแก้ไขการเชื่อมต่อ DB"
+"title": "เชี่ยวชาญการจัดการไฟล์ Excel XLSB ใน Java ด้วย Aspose.Cells: โหลดและแก้ไขการเชื่อมต่อ DB"
 "url": "/th/java/workbook-operations/excel-xlsb-management-aspose-cells-java/"
 "weight": 1
 ---

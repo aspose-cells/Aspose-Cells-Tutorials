@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel raporlarını degrade dolgularla nasıl geliştireceğinizi ve hücreleri birleştirerek veri sunumunu nasıl kolaylaştıracağınızı öğrenin. Adım adım bir kılavuz."
-"title": "Excel Özelleştirmesi&#58; .NET için Aspose.Cells Kullanarak Gradyan Dolguları Nasıl Uygulanır ve Hücreler Nasıl Birleştirilir"
+"title": "Excel Özelleştirmesi: .NET için Aspose.Cells Kullanarak Gradyan Dolguları Nasıl Uygulanır ve Hücreler Nasıl Birleştirilir"
 "url": "/tr/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

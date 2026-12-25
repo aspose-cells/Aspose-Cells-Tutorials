@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách thao tác dữ liệu hiệu quả trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách thêm chuỗi, số, ngày tháng và nhiều hơn nữa."
-"title": "Làm chủ việc xử lý dữ liệu trong Excel với Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc xử lý dữ liệu trong Excel với Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-manipulation/mastering-data-manipulation-excel-aspose-cells-java/"
 "weight": 1
 ---

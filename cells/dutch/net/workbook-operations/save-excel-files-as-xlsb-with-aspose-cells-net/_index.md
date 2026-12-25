@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-bestanden opslaat als XLSB-bestand met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Excel-bestanden opslaan als XLSB-indeling met Aspose.Cells .NET&#58; een complete handleiding"
+"title": "Excel-bestanden opslaan als XLSB-indeling met Aspose.Cells .NET: een complete handleiding"
 "url": "/nl/net/workbook-operations/save-excel-files-as-xlsb-with-aspose-cells-net/"
 "weight": 1
 ---

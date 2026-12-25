@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách in các trang cụ thể từ sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các kỹ thuật, cài đặt cấu hình và mẹo khắc phục sự cố."
-"title": "Làm chủ việc in Excel với Aspose.Cells cho .NET&#58; Hướng dẫn in các trang bảng tính và sổ làm việc cụ thể"
+"title": "Làm chủ việc in Excel với Aspose.Cells cho .NET: Hướng dẫn in các trang bảng tính và sổ làm việc cụ thể"
 "url": "/vi/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à gérer et imprimer efficacement des classeurs Excel avec Aspose.Cells pour .NET. Ce guide couvre le chargement, le rendu et l'impression de feuilles de calcul avec des paramètres personnalisés."
-"title": "Maîtrisez l'impression Excel dans .NET avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtrisez l'impression Excel dans .NET avec Aspose.Cells: un guide complet"
 "url": "/fr/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

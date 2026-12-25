@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je een spinner-besturingselement toevoegt in Excel met Aspose.Cells voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Spinner-besturingselement toevoegen aan Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Spinner-besturingselement toevoegen aan Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-shapes/add-spinner-control-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

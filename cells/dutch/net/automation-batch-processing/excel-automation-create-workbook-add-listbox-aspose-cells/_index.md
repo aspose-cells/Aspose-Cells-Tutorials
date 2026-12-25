@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel kunt automatiseren met Aspose.Cells voor .NET door werkmappen te maken, keuzelijsten toe te voegen en bestanden op te slaan. Perfect voor het stroomlijnen van uw gegevensverwerkingstaken."
-"title": "Excel-automatisering&#58; een werkmap maken en een keuzelijst toevoegen met Aspose.Cells voor .NET"
+"title": "Excel-automatisering: een werkmap maken en een keuzelijst toevoegen met Aspose.Cells voor .NET"
 "url": "/nl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

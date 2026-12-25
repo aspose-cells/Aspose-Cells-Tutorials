@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à utiliser Aspose.Cells pour .NET pour implémenter une mise en forme conditionnelle avancée dans Excel. Ce guide aborde la création de classeurs, l'application de règles et l'amélioration de la présentation des données."
-"title": "Maîtrisez Aspose.Cells .NET pour la mise en forme conditionnelle Excel &#58; un guide complet"
+"title": "Maîtrisez Aspose.Cells .NET pour la mise en forme conditionnelle Excel: un guide complet"
 "url": "/fr/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

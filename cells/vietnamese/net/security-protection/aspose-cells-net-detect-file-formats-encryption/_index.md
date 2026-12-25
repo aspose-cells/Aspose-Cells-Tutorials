@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách phát hiện định dạng tệp và kiểm tra mã hóa trong tệp Excel bằng Aspose.Cells cho .NET. Tối ưu hóa quản lý dữ liệu và đảm bảo tuân thủ bảo mật."
-"title": "Phát hiện định dạng tệp và mã hóa với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Phát hiện định dạng tệp và mã hóa với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/aspose-cells-net-detect-file-formats-encryption/"
 "weight": 1
 ---

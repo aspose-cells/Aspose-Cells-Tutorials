@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как интегрировать элементы управления ActiveX в файлы Excel с помощью Aspose.Cells для Java. Следуйте этому пошаговому руководству, чтобы улучшить свои электронные таблицы с помощью динамических элементов."
-"title": "Как добавить элементы управления ActiveX в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Как добавить элементы управления ActiveX в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/ole-objects-embedded-content/aspose-cells-java-add-activex-controls-excel/"
 "weight": 1
 ---

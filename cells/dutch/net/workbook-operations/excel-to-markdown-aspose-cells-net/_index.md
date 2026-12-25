@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-spreadsheets efficiënt kunt converteren naar markdown-indeling met Aspose.Cells voor .NET. Zo wordt de integriteit van de gegevens gewaarborgd en worden de prestaties geoptimaliseerd."
-"title": "Converteer Excel naar Markdown met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Converteer Excel naar Markdown met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/excel-to-markdown-aspose-cells-net/"
 "weight": 1
 ---

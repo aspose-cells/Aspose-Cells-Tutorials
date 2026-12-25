@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara memangkas spasi yang berlebihan dari data HTML secara efisien menggunakan Aspose.Cells untuk .NET, yang akan meningkatkan keterampilan manipulasi dan impor data Excel Anda."
-"title": "Memangkas Spasi yang Berlebihan dari HTML menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Memangkas Spasi yang Berlebihan dari HTML menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

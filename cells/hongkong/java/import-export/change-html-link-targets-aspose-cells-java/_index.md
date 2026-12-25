@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 變更匯出為 HTML 的 Excel 檔案中的超連結目標。增強 SEO 和使用者體驗。"
-"title": "使用 Java 中的 Aspose.Cells 更改 HTML 連結目標&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 更改 HTML 連結目標:綜合指南"
 "url": "/zh-hant/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

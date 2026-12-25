@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de yinelenen sütunları nasıl işleyeceğinizi öğrenin. Çalışma kitabı oluşturmayı otomatikleştirin, verileri yönetin ve sorunsuz bir şekilde dışa aktarın."
-"title": "Aspose.Cells .NET&#58; Excel Çalışma Kitaplarındaki Yinelenen Sütunları Verimli Şekilde Yönetin"
+"title": "Aspose.Cells .NET: Excel Çalışma Kitaplarındaki Yinelenen Sütunları Verimli Şekilde Yönetin"
 "url": "/tr/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

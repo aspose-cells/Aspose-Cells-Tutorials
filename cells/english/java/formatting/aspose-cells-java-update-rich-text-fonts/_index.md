@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Update Rich Text and Font Settings in Excel Cells"
+title: "Aspose.Cells Java: Update Rich Text and Font Settings in Excel Cells"
 description: "Learn how to effectively update rich text cells and font settings using Aspose.Cells for Java. Enhance your Excel file management with precise formatting techniques."
 date: "2025-04-08"
 weight: 1

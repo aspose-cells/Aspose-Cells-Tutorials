@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come unire più file Excel in uno solo e rinominare i fogli in sequenza utilizzando Aspose.Cells per .NET. Migliora la produttività e semplifica i flussi di lavoro con questa guida completa."
-"title": "Come unire e rinominare fogli Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come unire e rinominare fogli Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile Excel'de alt toplam oluşturmayı nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Alt Toplamlar Oluşturma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Alt Toplamlar Oluşturma: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-analysis/create-subtotals-excel-aspose-cells-java/"
 "weight": 1
 ---

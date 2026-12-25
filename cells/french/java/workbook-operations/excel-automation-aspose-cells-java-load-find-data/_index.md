@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour Java. Ce guide explique comment charger des classeurs et trouver efficacement des données."
-"title": "Automatisation Excel avec Aspose.Cells Java &#58; Charger et rechercher des données dans des classeurs"
+"title": "Automatisation Excel avec Aspose.Cells Java: Charger et rechercher des données dans des classeurs"
 "url": "/fr/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

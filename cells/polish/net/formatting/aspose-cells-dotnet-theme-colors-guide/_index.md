@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wykorzystać kolory motywu Aspose.Cells w aplikacjach .NET, aby ulepszyć styl Excela i tworzyć atrakcyjne wizualnie arkusze kalkulacyjne. Postępuj zgodnie z tym przewodnikiem krok po kroku."
-"title": "Master Aspose.Cells .NET Theme Colors&#58; Kompleksowy przewodnik po stylach programu Excel"
+"title": "Master Aspose.Cells .NET Theme Colors: Kompleksowy przewodnik po stylach programu Excel"
 "url": "/pl/net/formatting/aspose-cells-dotnet-theme-colors-guide/"
 "weight": 1
 ---

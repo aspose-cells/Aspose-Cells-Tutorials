@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Opanowanie Aspose.Cells .NET&#58; Usuwanie arkuszy i obsługa strumieni"
+"title": "Opanowanie Aspose.Cells .NET: Usuwanie arkuszy i obsługa strumieni"
 "url": "/pl/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

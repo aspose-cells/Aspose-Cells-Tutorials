@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à gérer la visibilité de la barre de défilement dans les fichiers Excel avec Aspose.Cells pour .NET. Améliorez l'expérience utilisateur et optimisez les performances grâce à notre guide étape par étape."
-"title": "Contrôler les barres de défilement d'Excel avec Aspose.Cells .NET&#58; Un guide complet pour les développeurs"
+"title": "Contrôler les barres de défilement d'Excel avec Aspose.Cells .NET: Un guide complet pour les développeurs"
 "url": "/fr/net/advanced-features/excel-scroll-bar-aspose-cells-net/"
 "weight": 1
 ---

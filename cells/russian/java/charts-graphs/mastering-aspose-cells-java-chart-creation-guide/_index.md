@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Мастер создания диаграмм в Excel с помощью Aspose.Cells для Java. Узнайте, как настраивать, создавать рабочие книги, вводить данные, добавлять диаграммы, форматировать их и эффективно сохранять рабочие книги."
-"title": "Aspose.Cells for Java&#58; Полное руководство по созданию и форматированию диаграмм"
+"title": "Aspose.Cells for Java: Полное руководство по созданию и форматированию диаграмм"
 "url": "/ru/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

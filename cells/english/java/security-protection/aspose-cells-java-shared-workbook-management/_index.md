@@ -1,5 +1,5 @@
 ---
-title: "Mastering Shared Workbooks in Java with Aspose.Cells&#58; A Comprehensive Guide to Security & Protection"
+title: "Mastering Shared Workbooks in Java with Aspose.Cells: A Comprehensive Guide to Security & Protection"
 description: "Learn how to efficiently create and manage shared workbooks using Aspose.Cells for Java. Enhance collaboration, maintain revision logs, and streamline your Excel management processes."
 date: "2025-04-09"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá stylováním buněk a přidáváním ovládacích prvků pole se seznamem, čímž vylepšíte své tabulky."
-"title": "Zvládnutí Aspose.Cells&#58; Stylování buněk v Javě a přidávání ovládacích prvků ComboBox pro automatizaci Excelu"
+"title": "Zvládnutí Aspose.Cells: Stylování buněk v Javě a přidávání ovládacích prvků ComboBox pro automatizaci Excelu"
 "url": "/cs/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

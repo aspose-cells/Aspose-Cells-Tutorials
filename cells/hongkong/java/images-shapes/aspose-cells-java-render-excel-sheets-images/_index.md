@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 資料轉換為高品質影像。本指南涵蓋從設定到渲染的所有步驟，確保無縫資料視覺化。"
-"title": "如何使用 Aspose.Cells for Java 將 Excel 工作表渲染為圖像&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 將 Excel 工作表渲染為圖像:綜合指南"
 "url": "/zh-hant/java/images-shapes/aspose-cells-java-render-excel-sheets-images/"
 "weight": 1
 ---

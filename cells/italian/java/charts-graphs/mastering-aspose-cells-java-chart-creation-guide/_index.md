@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Creazione di grafici master in Excel utilizzando Aspose.Cells per Java. Scopri come impostare, creare cartelle di lavoro, inserire dati, aggiungere grafici, formattarli e salvare la cartella di lavoro in modo efficace."
-"title": "Aspose.Cells per Java&#58; guida completa alla creazione e alla formattazione di grafici"
+"title": "Aspose.Cells per Java: guida completa alla creazione e alla formattazione di grafici"
 "url": "/it/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

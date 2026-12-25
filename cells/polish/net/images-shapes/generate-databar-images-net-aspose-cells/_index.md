@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak generować dynamiczne paski danych za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania dla ulepszonej wizualizacji danych."
-"title": "Generowanie pasków danych w .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Generowanie pasków danych w .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/images-shapes/generate-databar-images-net-aspose-cells/"
 "weight": 1
 ---

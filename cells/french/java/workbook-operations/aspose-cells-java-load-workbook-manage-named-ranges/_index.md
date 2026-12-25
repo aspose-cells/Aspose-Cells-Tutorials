@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à automatiser les tâches Excel en Java avec Aspose.Cells. Ce guide explique comment charger des classeurs et gérer efficacement les plages nommées."
-"title": "Maîtriser les opérations du classeur en Java &#58; Charger des fichiers Excel et gérer des plages nommées avec Aspose.Cells"
+"title": "Maîtriser les opérations du classeur en Java: Charger des fichiers Excel et gérer des plages nommées avec Aspose.Cells"
 "url": "/fr/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

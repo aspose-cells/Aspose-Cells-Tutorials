@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-tabellen bewerkt met Aspose.Cells voor Java. Deze handleiding behandelt het efficiënt instellen, openen, wijzigen en opslaan van tabelgegevens."
-"title": "Aspose.Cells Java&#58; Excel-tabelmanipulatie via cellen onder de knie krijgen"
+"title": "Aspose.Cells Java: Excel-tabelmanipulatie via cellen onder de knie krijgen"
 "url": "/nl/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

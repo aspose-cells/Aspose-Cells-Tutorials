@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengatur header dan footer secara terprogram di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup instalasi, konfigurasi, dan aplikasi praktis."
-"title": "Mengatur Header & Footer di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengatur Header & Footer di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

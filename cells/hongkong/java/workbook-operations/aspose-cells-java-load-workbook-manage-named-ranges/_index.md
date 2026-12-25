@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells 在 Java 中自動執行 Excel 任務。本指南涵蓋如何載入工作簿以及如何有效地管理命名範圍。"
-"title": "掌握 Java 中的工作簿操作&#58;使用 Aspose.Cells 載入 Excel 檔案並管理命名範圍"
+"title": "掌握 Java 中的工作簿操作:使用 Aspose.Cells 載入 Excel 檔案並管理命名範圍"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

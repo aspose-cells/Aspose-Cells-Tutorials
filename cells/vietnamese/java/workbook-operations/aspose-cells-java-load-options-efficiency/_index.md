@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tải sổ làm việc Excel hiệu quả bằng Aspose.Cells for Java với các tùy chọn tải tùy chỉnh. Nâng cao hiệu suất và quản lý các tập dữ liệu lớn một cách hiệu quả."
-"title": "Tải sổ làm việc hiệu quả trong Aspose.Cells Java&#58; Tùy chọn tải tùy chỉnh chính"
+"title": "Tải sổ làm việc hiệu quả trong Aspose.Cells Java: Tùy chọn tải tùy chỉnh chính"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-options-efficiency/"
 "weight": 1
 ---

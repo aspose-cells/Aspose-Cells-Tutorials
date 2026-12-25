@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u foutcontroleopties in Excel beheert met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, het openen van werkbladen en het efficiënt opslaan van wijzigingen."
-"title": "Leer hoe u fouten in Excel kunt controleren met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Leer hoe u fouten in Excel kunt controleren met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

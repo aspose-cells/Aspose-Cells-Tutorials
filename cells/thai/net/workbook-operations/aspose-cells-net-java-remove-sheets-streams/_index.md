@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Cells Net"
-"title": "เรียนรู้ Aspose.Cells .NET&#58; การลบชีตและการจัดการสตรีม"
+"title": "เรียนรู้ Aspose.Cells .NET: การลบชีตและการจัดการสตรีม"
 "url": "/th/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

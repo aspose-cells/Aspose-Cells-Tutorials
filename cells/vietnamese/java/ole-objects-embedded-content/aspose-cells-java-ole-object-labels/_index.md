@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sửa đổi và xác minh nhãn đối tượng OLE trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã hóa và ứng dụng thực tế."
-"title": "Sửa đổi & Xác minh Nhãn Đối tượng OLE trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn Toàn diện"
+"title": "Sửa đổi & Xác minh Nhãn Đối tượng OLE trong Excel bằng Aspose.Cells Java: Hướng dẫn Toàn diện"
 "url": "/vi/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara menghapus pemisah halaman di lembar kerja Excel menggunakan Aspose.Cells for .NET dengan panduan langkah demi langkah ini. Sempurna untuk memastikan tata letak dokumen yang mulus."
-"title": "Cara Menghapus Page Break di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menghapus Page Break di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

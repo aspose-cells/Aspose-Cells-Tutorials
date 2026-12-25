@@ -1,5 +1,5 @@
 ---
-title: "Master Text Effects Shadows in Excel using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Master Text Effects Shadows in Excel using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to add text effects shadows to shapes and TextBoxes in Excel using Aspose.Cells for Java. Enhance your spreadsheets with dynamic visual elements."
 date: "2025-04-08"
 weight: 1

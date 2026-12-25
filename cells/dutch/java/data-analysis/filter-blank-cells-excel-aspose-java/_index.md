@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u lege cellen efficiënt uit uw Excel-datasets filtert met Aspose.Cells voor Java. Stroomlijn uw data-analyse met deze stapsgewijze handleiding."
-"title": "Lege cellen in Excel filteren met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Lege cellen in Excel filteren met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/data-analysis/filter-blank-cells-excel-aspose-java/"
 "weight": 1
 ---

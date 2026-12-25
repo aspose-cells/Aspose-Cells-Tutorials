@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do tworzenia zakresów unii w programie Excel, co poprawia prezentację danych i ich czytelność."
-"title": "Tworzenie zakresu Unii w programie Excel przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Tworzenie zakresu Unii w programie Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/range-management/create-union-range-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Освойте инициализацию и стилизацию рабочих книг Excel с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройки рабочей книги, изменение ячеек и методы стилизации."
-"title": "Инициализация книги Excel и стилизация ячеек с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Инициализация книги Excel и стилизация ячеек с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

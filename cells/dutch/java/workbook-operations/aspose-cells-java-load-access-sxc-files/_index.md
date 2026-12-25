@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je naadloos oude SXC-bestanden kunt laden en bewerken met Aspose.Cells voor Java. Deze handleiding behandelt alles van installatie tot toegang tot werkbladen en cellen."
-"title": "Hoe u SXC-bestanden kunt laden en openen met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Hoe u SXC-bestanden kunt laden en openen met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/aspose-cells-java-load-access-sxc-files/"
 "weight": 1
 ---

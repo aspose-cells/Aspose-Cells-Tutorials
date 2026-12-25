@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment automatiser l'exportation de données depuis Excel avec Aspose.Cells pour .NET. Ce guide aborde l'instanciation de classeurs, l'accès aux plages nommées et l'exportation de données avec options."
-"title": "Automatiser l'exportation de données Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Automatiser l'exportation de données Excel à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/"
 "weight": 1
 ---

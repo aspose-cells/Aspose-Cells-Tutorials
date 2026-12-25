@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare, gestire e manipolare cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la gestione delle directory, le operazioni sulle cartelle di lavoro e le tecniche di stile."
-"title": "Padroneggia la gestione delle cartelle di lavoro di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggia la gestione delle cartelle di lavoro di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/workbook-operations/excel-workbook-management-aspose-cells-net/"
 "weight": 1
 ---

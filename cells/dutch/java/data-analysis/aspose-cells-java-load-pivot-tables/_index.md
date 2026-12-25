@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Aspose.Cells voor Java gebruikt om Excel-werkmappen te laden, draaitabellen te openen en vernieuwingsinformatie op te halen. Stroomlijn uw data-analyse met onze stapsgewijze handleiding."
-"title": "Master Aspose.Cells voor Java&#58; efficiënt draaitabellen laden en openen in Excel"
+"title": "Master Aspose.Cells voor Java: efficiënt draaitabellen laden en openen in Excel"
 "url": "/nl/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

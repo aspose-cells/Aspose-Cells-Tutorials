@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 효율적으로 관리하고 인쇄하는 방법을 알아보세요. 이 가이드에서는 사용자 지정 설정을 사용하여 워크시트를 로드, 렌더링 및 인쇄하는 방법을 다룹니다."
-"title": "Aspose.Cells를 사용하여 .NET에서 Excel 인쇄 마스터하기&#58; 포괄적인 가이드"
+"title": "Aspose.Cells를 사용하여 .NET에서 Excel 인쇄 마스터하기: 포괄적인 가이드"
 "url": "/ko/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

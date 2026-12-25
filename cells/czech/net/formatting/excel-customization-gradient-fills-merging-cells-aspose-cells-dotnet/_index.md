@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak vylepšit excelové sestavy pomocí přechodových výplní a zefektivnit prezentaci dat sloučením buněk pomocí Aspose.Cells pro .NET. Podrobný návod."
-"title": "Přizpůsobení Excelu&#58; Jak použít přechodové výplně a sloučit buňky pomocí Aspose.Cells pro .NET"
+"title": "Přizpůsobení Excelu: Jak použít přechodové výplně a sloučit buňky pomocí Aspose.Cells pro .NET"
 "url": "/cs/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

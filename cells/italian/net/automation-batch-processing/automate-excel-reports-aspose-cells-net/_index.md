@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come automatizzare la generazione dinamica di report Excel utilizzando Aspose.Cells per .NET. Questa guida illustra l'installazione, l'elaborazione dei modelli e le applicazioni pratiche."
-"title": "Automatizza i report di Excel con Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Automatizza i report di Excel con Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/automation-batch-processing/automate-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

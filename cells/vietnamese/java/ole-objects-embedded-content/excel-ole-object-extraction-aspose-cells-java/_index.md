@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách trích xuất hiệu quả các đối tượng OLE từ các tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, các bước trích xuất và các biện pháp thực hành tốt nhất."
-"title": "Trích xuất các đối tượng OLE từ các tệp Excel bằng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất các đối tượng OLE từ các tệp Excel bằng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/ole-objects-embedded-content/excel-ole-object-extraction-aspose-cells-java/"
 "weight": 1
 ---

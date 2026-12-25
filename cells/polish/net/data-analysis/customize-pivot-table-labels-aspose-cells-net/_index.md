@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dostosować etykiety tabeli przestawnej za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje zastępowanie ustawień domyślnych, implementację funkcji globalizacji i zapisywanie jako pliki PDF."
-"title": "Dostosowywanie etykiet tabeli przestawnej w .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Dostosowywanie etykiet tabeli przestawnej w .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/customize-pivot-table-labels-aspose-cells-net/"
 "weight": 1
 ---

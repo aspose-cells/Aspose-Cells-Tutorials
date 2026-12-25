@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak optymalizować slicery programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów, konfigurowanie właściwości slicera i zapisywanie plików."
-"title": "Optymalizacja fragmentatorów programu Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Optymalizacja fragmentatorów programu Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
-"description": "Lär dig hur du effektivt hämtar unika ID&#58;n för kalkylblad med Aspose.Cells för Java. Den här guiden behandlar installation, användning och praktiska tillämpningar."
-"title": "Hämta unika ID&#58;n för kalkylblad med Aspose.Cells för Java – en omfattande guide"
+"description": "Lär dig hur du effektivt hämtar unika ID:n för kalkylblad med Aspose.Cells för Java. Den här guiden behandlar installation, användning och praktiska tillämpningar."
+"title": "Hämta unika ID:n för kalkylblad med Aspose.Cells för Java – en omfattande guide"
 "url": "/sv/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

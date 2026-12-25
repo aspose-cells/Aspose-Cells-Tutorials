@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Мастер определения формата файла в Excel, Word и PowerPoint с помощью Aspose.Cells для .NET. Узнайте, как эффективно автоматизировать обработку документов."
-"title": "Определение форматов файлов с помощью Aspose.Cells .NET&#58; Полное руководство по операциям с рабочими книгами"
+"title": "Определение форматов файлов с помощью Aspose.Cells .NET: Полное руководство по операциям с рабочими книгами"
 "url": "/ru/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

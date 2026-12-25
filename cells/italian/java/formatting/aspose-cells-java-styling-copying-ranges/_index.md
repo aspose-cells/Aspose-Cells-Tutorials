@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come formattare e copiare intervalli utilizzando Aspose.Cells Java per una presentazione avanzata dei dati in Excel. Perfetto per report finanziari e set di dati scientifici."
-"title": "Presentazione dei dati master&#58; stile e copia degli intervalli in Aspose.Cells Java"
+"title": "Presentazione dei dati master: stile e copia degli intervalli in Aspose.Cells Java"
 "url": "/it/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

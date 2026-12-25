@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak adlandırılmış hedeflere sahip PDF yer imleri ekleyerek Excel raporlarınızı nasıl geliştireceğinizi öğrenin. Bu kılavuz, kurulum, ayarlama ve pratik kod örneklerini kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Adlandırılmış Hedeflerle PDF Yer İmleri Nasıl Oluşturulur Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Adlandırılmış Hedeflerle PDF Yer İmleri Nasıl Oluşturulur Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/create-pdf-bookmarks-named-destinations-aspose-cells-dotnet/"
 "weight": 1
 ---

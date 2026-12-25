@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-bestanden efficiënt naar CSV-formaat converteert met Aspose.Cells voor Java. Deze handleiding behandelt het laden, configureren en opslaan van werkmappen met gedetailleerde stappen."
-"title": "Excel laden en opslaan als CSV met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel laden en opslaan als CSV met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/"
 "weight": 1
 ---

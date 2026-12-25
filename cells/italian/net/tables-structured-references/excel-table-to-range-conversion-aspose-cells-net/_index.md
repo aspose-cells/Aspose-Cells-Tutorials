@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come convertire in modo efficiente le tabelle di Excel in intervalli utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, le tecniche di conversione e le applicazioni pratiche."
-"title": "Convertire le tabelle di Excel in intervalli utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Convertire le tabelle di Excel in intervalli utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/tables-structured-references/excel-table-to-range-conversion-aspose-cells-net/"
 "weight": 1
 ---

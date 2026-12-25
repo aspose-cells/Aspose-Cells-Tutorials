@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 管理 Excel 工作簿中的 Web 查詢。透過這個詳細的教學增強您的資料處理能力。"
-"title": "掌握 Aspose.Cells Java 在 Excel 中進行 Web 查詢的方法&#58;綜合指南"
+"title": "掌握 Aspose.Cells Java 在 Excel 中進行 Web 查詢的方法:綜合指南"
 "url": "/zh-hant/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

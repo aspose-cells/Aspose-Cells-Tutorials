@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menyempurnakan laporan Excel Anda dengan menambahkan bentuk lengkung dengan isian gradien menggunakan Aspose.Cells untuk Java. Ikuti panduan lengkap ini untuk membuat dokumen yang menarik secara visual."
-"title": "Meningkatkan Laporan Excel&#58; Menambahkan Bentuk Lengkung dengan Gradien Menggunakan Aspose.Cells untuk Java"
+"title": "Meningkatkan Laporan Excel: Menambahkan Bentuk Lengkung dengan Gradien Menggunakan Aspose.Cells untuk Java"
 "url": "/id/java/images-shapes/aspose-cells-java-arc-shapes-gradients-excel/"
 "weight": 1
 ---

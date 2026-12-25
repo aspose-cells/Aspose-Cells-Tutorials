@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 高效檢索工作表唯一 ID。本指南涵蓋設定、使用和實際應用。"
-"title": "使用 Aspose.Cells for Java 檢索工作表唯一 ID&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 檢索工作表唯一 ID:綜合指南"
 "url": "/zh-hant/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

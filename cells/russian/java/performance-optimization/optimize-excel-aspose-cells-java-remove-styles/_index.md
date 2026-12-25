@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно удалять неиспользуемые стили из файлов Excel с помощью Aspose.Cells Java, повышая производительность и уменьшая размер файла."
-"title": "Оптимизируйте файлы Excel&#58; удалите неиспользуемые стили с помощью Aspose.Cells Java для повышения производительности"
+"title": "Оптимизируйте файлы Excel: удалите неиспользуемые стили с помощью Aspose.Cells Java для повышения производительности"
 "url": "/ru/java/performance-optimization/optimize-excel-aspose-cells-java-remove-styles/"
 "weight": 1
 ---

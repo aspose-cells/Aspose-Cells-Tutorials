@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells Java 將 Excel 檔案配置為 A4 紙張大小。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.Cells Java 在 Excel 中設定 A4 紙張尺寸&#58;完整指南"
+"title": "使用 Aspose.Cells Java 在 Excel 中設定 A4 紙張尺寸:完整指南"
 "url": "/zh-hant/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

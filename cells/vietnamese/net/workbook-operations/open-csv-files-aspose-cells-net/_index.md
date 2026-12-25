@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách mở và quản lý tệp CSV hiệu quả bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, sử dụng và tối ưu hóa hiệu suất."
-"title": "Cách mở tệp CSV bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách mở tệp CSV bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/open-csv-files-aspose-cells-net/"
 "weight": 1
 ---

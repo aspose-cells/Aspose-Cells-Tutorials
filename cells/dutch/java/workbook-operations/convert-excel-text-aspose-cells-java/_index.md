@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-sheets naadloos naar tekst kunt converteren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Converteer Excel naar tekst met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Converteer Excel naar tekst met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

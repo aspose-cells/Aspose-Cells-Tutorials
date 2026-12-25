@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation in .NET&#58; Using Aspose.Cells for FileStream Creation and Worksheet Protection"
+title: "Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection"
 description: "Learn how to automate Excel tasks with Aspose.Cells in .NET by creating file streams and applying worksheet protection. Perfect for developers seeking efficient data management solutions."
 date: "2025-04-06"
 weight: 1

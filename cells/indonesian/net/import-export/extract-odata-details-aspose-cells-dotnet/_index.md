@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengekstrak detail OData dengan Aspose.Cells for .NET menggunakan C#. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Cara Mengekstrak Detail OData Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengekstrak Detail OData Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/import-export/extract-odata-details-aspose-cells-dotnet/"
 "weight": 1
 ---

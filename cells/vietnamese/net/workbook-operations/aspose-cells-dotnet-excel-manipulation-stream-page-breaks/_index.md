@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells cho .NET để mở và thao tác với các tệp Excel thông qua FileStream, cấu hình ngắt trang và nâng cao kỹ năng tự động hóa Excel của bạn."
-"title": "Làm chủ thao tác tệp Excel .NET với Aspose.Cells&#58; FileStream & Hướng dẫn ngắt trang"
+"title": "Làm chủ thao tác tệp Excel .NET với Aspose.Cells: FileStream & Hướng dẫn ngắt trang"
 "url": "/vi/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

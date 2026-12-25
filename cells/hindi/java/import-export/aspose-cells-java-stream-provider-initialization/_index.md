@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java के लिए Aspose.Cells के साथ कस्टम स्ट्रीम प्रदाता को सेट अप और प्रबंधित करना सीखें। Java अनुप्रयोगों में अपने फ़ाइल आउटपुट पथ प्रबंधन को बेहतर बनाएँ।"
-"title": "Aspose.Cells Java&#58; कुशल फ़ाइल प्रबंधन के लिए कस्टम स्ट्रीम प्रदाता को कैसे आरंभ करें"
+"title": "Aspose.Cells Java: कुशल फ़ाइल प्रबंधन के लिए कस्टम स्ट्रीम प्रदाता को कैसे आरंभ करें"
 "url": "/hi/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan manipulasi bagan di Excel menggunakan Aspose.Cells untuk .NET. Sederhanakan alur kerja Anda dan tingkatkan produktivitas dengan panduan lengkap ini."
-"title": "Otomatiskan Manipulasi Bagan Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Otomatiskan Manipulasi Bagan Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/excel-chart-manipulation-aspose-cells-net/"
 "weight": 1
 ---

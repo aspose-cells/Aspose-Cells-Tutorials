@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dostosowywać etykiety wykresów w programie Excel przy użyciu Aspose.Cells dla .NET. Ulepsz swoje prezentacje danych, dostosowując wykresy do różnych kontekstów kulturowych."
-"title": "Dostosuj etykiety wykresów programu Excel za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Dostosuj etykiety wykresów programu Excel za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/charts-graphs/customize-chart-labels-aspose-cells-dotnet/"
 "weight": 1
 ---

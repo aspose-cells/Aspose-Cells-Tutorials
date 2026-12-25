@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come caricare file Excel e impostare tempi di creazione personalizzati per i PDF utilizzando Aspose.Cells in .NET. Migliora in modo efficiente i tuoi flussi di lavoro di gestione dei documenti."
-"title": "Padroneggiare Aspose.Cells&#58; caricare file Excel e impostare l'ora di creazione PDF in .NET"
+"title": "Padroneggiare Aspose.Cells: caricare file Excel e impostare l'ora di creazione PDF in .NET"
 "url": "/it/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

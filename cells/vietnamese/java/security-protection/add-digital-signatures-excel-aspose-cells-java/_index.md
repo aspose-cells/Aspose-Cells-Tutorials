@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách thêm chữ ký số vào tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, tải sổ làm việc và tạo chữ ký số an toàn."
-"title": "Thêm chữ ký số vào tệp Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thêm chữ ký số vào tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/add-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

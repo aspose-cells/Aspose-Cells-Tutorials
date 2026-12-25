@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Excel-Schriftarten mit Aspose.Cells für Java anpassen. Diese Anleitung behandelt den Zugriff, die Änderung und Aktualisierung von Schrifteinstellungen in bestimmten Zellbereichen."
-"title": "Excel-Schriftartanpassung mit Aspose.Cells Java&#58; Zugriff und Aktualisierung von Zellabschnitten"
+"title": "Excel-Schriftartanpassung mit Aspose.Cells Java: Zugriff und Aktualisierung von Zellabschnitten"
 "url": "/de/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

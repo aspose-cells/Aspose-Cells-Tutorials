@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 輕鬆自動化和格式化 Excel 檔案。本指南涵蓋工作簿建立、儲存格格式和儲存技術。"
-"title": "如何使用 Aspose.Cells for Java 建立和格式化 Excel 儲存格&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for Java 建立和格式化 Excel 儲存格:逐步指南"
 "url": "/zh-hant/java/formatting/aspose-cells-java-excel-automation-guide/"
 "weight": 1
 ---

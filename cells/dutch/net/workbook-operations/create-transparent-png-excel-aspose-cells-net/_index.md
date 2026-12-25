@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-spreadsheets kunt converteren naar transparante PNG-afbeeldingen met Aspose.Cells voor .NET, waarmee u de mogelijkheden voor uw gegevenspresentatie kunt verbeteren."
-"title": "Transparante PNG's maken vanuit Excel met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Transparante PNG's maken vanuit Excel met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/create-transparent-png-excel-aspose-cells-net/"
 "weight": 1
 ---

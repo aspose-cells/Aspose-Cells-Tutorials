@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách làm chủ định dạng dữ liệu trong Java với Aspose.Cells. Hướng dẫn này bao gồm thiết lập, kiểu tùy chỉnh, định dạng có điều kiện và nhiều hơn nữa."
-"title": "Định dạng dữ liệu chính trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Định dạng dữ liệu chính trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/mastering-data-formatting-java-aspose-cells/"
 "weight": 1
 ---

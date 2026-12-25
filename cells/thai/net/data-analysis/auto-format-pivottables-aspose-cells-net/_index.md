@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีปรับปรุงรายงาน Excel ของคุณโดยจัดรูปแบบ PivotTable โดยอัตโนมัติโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การนำไปใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "การจัดรูปแบบ PivotTables อัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การจัดรูปแบบ PivotTables อัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

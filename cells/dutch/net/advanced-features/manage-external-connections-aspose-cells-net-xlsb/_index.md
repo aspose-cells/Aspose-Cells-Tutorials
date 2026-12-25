@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u externe verbindingen in XLSB-bestanden beheert met Aspose.Cells voor .NET. Deze handleiding behandelt het efficiënt lezen, wijzigen en opslaan van databaseverbindingen."
-"title": "Externe verbindingen beheren in XLSB-bestanden met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Externe verbindingen beheren in XLSB-bestanden met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

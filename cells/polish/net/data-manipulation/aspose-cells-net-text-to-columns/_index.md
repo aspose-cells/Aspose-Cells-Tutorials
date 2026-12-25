@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie dzielić tekst na kolumny za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak konwertować tekst na kolumny w .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Jak konwertować tekst na kolumny w .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/data-manipulation/aspose-cells-net-text-to-columns/"
 "weight": 1
 ---

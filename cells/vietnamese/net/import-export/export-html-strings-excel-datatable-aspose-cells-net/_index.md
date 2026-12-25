@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất chuỗi HTML từ ô Excel vào DataTable bằng Aspose.Cells cho .NET. Hướng dẫn toàn diện này bao gồm cài đặt, thiết lập và triển khai."
-"title": "Xuất chuỗi HTML từ Excel sang DataTable bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Xuất chuỗi HTML từ Excel sang DataTable bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/"
 "weight": 1
 ---

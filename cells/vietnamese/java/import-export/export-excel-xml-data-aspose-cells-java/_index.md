@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách xuất dữ liệu XML từ tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tải sổ làm việc và xuất bản đồ XML hiệu quả."
-"title": "Xuất dữ liệu XML từ Excel bằng Aspose.Cells trong Java&#58; Hướng dẫn từng bước"
+"title": "Xuất dữ liệu XML từ Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước"
 "url": "/vi/java/import-export/export-excel-xml-data-aspose-cells-java/"
 "weight": 1
 ---

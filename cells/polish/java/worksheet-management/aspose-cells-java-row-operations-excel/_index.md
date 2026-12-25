@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Opanuj operacje wierszowe w programie Excel za pomocą Aspose.Cells dla języka Java. Naucz się efektywnie wstawiać i usuwać wiersze, optymalizując zadania związane z zarządzaniem danymi."
-"title": "Efektywne zarządzanie wierszami w programie Excel przy użyciu Aspose.Cells for Java&#58; Wstawianie i usuwanie wierszy"
+"title": "Efektywne zarządzanie wierszami w programie Excel przy użyciu Aspose.Cells for Java: Wstawianie i usuwanie wierszy"
 "url": "/pl/java/worksheet-management/aspose-cells-java-row-operations-excel/"
 "weight": 1
 ---

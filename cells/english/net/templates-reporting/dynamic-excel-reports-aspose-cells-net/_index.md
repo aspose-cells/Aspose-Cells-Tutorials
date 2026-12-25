@@ -1,5 +1,5 @@
 ---
-title: "Master Dynamic Excel Reporting&#58; Smart Markers & Charts with Aspose.Cells for .NET"
+title: "Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET"
 description: "Learn how to automate dynamic Excel reports using Aspose.Cells for .NET, featuring smart markers and powerful charts."
 date: "2025-04-05"
 weight: 1

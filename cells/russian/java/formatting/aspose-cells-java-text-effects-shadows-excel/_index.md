@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как добавлять текстовые эффекты теней к фигурам и текстовым полям в Excel с помощью Aspose.Cells для Java. Улучшите свои электронные таблицы с помощью динамических визуальных элементов."
-"title": "Мастер текстовых эффектов теней в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Мастер текстовых эффектов теней в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

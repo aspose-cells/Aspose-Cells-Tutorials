@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการปรับปรุงเวิร์กบุ๊ก Excel โดยการลงทะเบียนและเรียกใช้ UDF โดยใช้ Aspose.Cells สำหรับ .NET เชี่ยวชาญฟังก์ชันที่กำหนดเองและเพิ่มประสิทธิภาพการประมวลผลข้อมูลของคุณ"
-"title": "ขยาย Excel ด้วย Aspose.Cells&#58; ลงทะเบียนและเรียกใช้ฟังก์ชันที่ผู้ใช้กำหนด (UDF) ใน .NET"
+"title": "ขยาย Excel ด้วย Aspose.Cells: ลงทะเบียนและเรียกใช้ฟังก์ชันที่ผู้ใช้กำหนด (UDF) ใน .NET"
 "url": "/th/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

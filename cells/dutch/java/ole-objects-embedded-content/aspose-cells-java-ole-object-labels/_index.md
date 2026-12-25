@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u OLE-objectlabels in Excel kunt wijzigen en verifiëren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "OLE-objectlabels wijzigen en verifiëren in Excel met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "OLE-objectlabels wijzigen en verifiëren in Excel met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

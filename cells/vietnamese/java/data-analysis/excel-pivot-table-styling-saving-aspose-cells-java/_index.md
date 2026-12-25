@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Làm chủ nghệ thuật tự động hóa kiểu bảng trục Excel và lưu bằng Aspose.Cells for Java. Hướng dẫn này bao gồm việc tạo sổ làm việc, ứng dụng kiểu và nhiều hơn nữa."
-"title": "Tự động hóa việc định dạng và lưu bảng Pivot Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa việc định dạng và lưu bảng Pivot Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/"
 "weight": 1
 ---

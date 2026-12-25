@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java untuk membuat rentang gabungan di Excel, meningkatkan penyajian dan keterbacaan data."
-"title": "Membuat Rentang Gabungan di Excel menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Membuat Rentang Gabungan di Excel menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/range-management/create-union-range-excel-aspose-cells-java/"
 "weight": 1
 ---

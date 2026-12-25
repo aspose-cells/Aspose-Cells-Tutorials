@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come utilizzare la libreria Aspose.Cells in Java per elaborare e manipolare fogli di calcolo OpenDocument (ODS). Questa guida illustra la configurazione, il caricamento dei fogli di lavoro, l'estrazione delle impostazioni di sfondo e il salvataggio delle immagini."
-"title": "Master Aspose.Cells Java per file ODS&#58; una guida completa alle operazioni della cartella di lavoro"
+"title": "Master Aspose.Cells Java per file ODS: una guida completa alle operazioni della cartella di lavoro"
 "url": "/it/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

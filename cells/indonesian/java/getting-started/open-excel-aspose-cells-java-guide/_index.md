@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuka dan memanipulasi file Excel dengan mudah di aplikasi Java Anda menggunakan Aspose.Cells. Panduan lengkap ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/getting-started/open-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

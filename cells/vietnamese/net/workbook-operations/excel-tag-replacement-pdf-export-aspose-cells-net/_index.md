@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động thay thế thẻ Excel và xuất sổ làm việc dưới dạng PDF chất lượng cao bằng Aspose.Cells cho .NET. Tối ưu hóa quy trình làm việc tài liệu của bạn một cách hiệu quả."
-"title": "Thay thế thẻ Excel & Xuất PDF bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thay thế thẻ Excel & Xuất PDF bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

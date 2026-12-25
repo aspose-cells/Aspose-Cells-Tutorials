@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sắp xếp dữ liệu hiệu quả trong Excel bằng tiêu chí kép với Aspose.Cells for Java. Hướng dẫn toàn diện này bao gồm mọi thứ từ thiết lập đến lưu các tệp đã sắp xếp."
-"title": "Sắp xếp dữ liệu kép hiệu quả trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Sắp xếp dữ liệu kép hiệu quả trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/"
 "weight": 1
 ---

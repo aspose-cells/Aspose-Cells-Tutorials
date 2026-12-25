@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать проверку данных в Excel с помощью Aspose.Cells с Java. В этом руководстве рассматривается создание рабочей книги, настройка проверки данных и лучшие практики для обеспечения целостности данных."
-"title": "Мастер проверки данных Excel на Java с использованием Aspose.Cells&#58; Полное руководство"
+"title": "Мастер проверки данных Excel на Java с использованием Aspose.Cells: Полное руководство"
 "url": "/ru/java/data-validation/excel-data-validation-java-aspose-cells-tutorial/"
 "weight": 1
 ---

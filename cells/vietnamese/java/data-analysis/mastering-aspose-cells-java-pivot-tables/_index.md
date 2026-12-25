@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tải, làm mới, sắp xếp và ẩn hàng hiệu quả trong bảng trục bằng Aspose.Cells for Java. Nâng cao kỹ năng phân tích dữ liệu của bạn ngay hôm nay."
-"title": "Làm chủ tối ưu hóa bảng Pivot trong Java với kỹ thuật sắp xếp và làm mới Aspose.Cells&#58;"
+"title": "Làm chủ tối ưu hóa bảng Pivot trong Java với kỹ thuật sắp xếp và làm mới Aspose.Cells:"
 "url": "/vi/java/data-analysis/mastering-aspose-cells-java-pivot-tables/"
 "weight": 1
 ---

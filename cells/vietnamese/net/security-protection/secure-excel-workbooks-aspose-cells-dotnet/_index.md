@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bảo vệ và hủy bảo vệ sổ làm việc, quản lý thuộc tính và đảm bảo tính toàn vẹn của dữ liệu bằng Aspose.Cells cho .NET trong các ứng dụng .NET của bạn."
-"title": "Cách bảo mật sổ làm việc Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách bảo mật sổ làm việc Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/secure-excel-workbooks-aspose-cells-dotnet/"
 "weight": 1
 ---

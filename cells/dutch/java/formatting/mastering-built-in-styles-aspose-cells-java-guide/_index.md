@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Verbeter de visuele aantrekkingskracht van uw Excel-rapporten met deze handleiding over het toepassen van ingebouwde stijlen met Aspose.Cells voor Java. Perfect voor ontwikkelaars die de presentatie van spreadsheets willen verbeteren."
-"title": "Beheers ingebouwde stijlen in Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers ingebouwde stijlen in Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 탭을 효율적으로 숨기거나 표시하는 방법을 알아보세요. 스프레드시트 관리 기술을 향상시키고 사용성을 개선해 보세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 탭 숨기기 또는 표시하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 탭 숨기기 또는 표시하기: 종합 가이드"
 "url": "/ko/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

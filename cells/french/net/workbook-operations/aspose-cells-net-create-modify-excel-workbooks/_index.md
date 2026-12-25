@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Maîtrisez la création et la modification de classeurs Excel avec Aspose.Cells .NET. Ce guide couvre la création de classeurs, la manipulation de cellules, les effets de texte comme l'exposant et l'enregistrement efficace."
-"title": "Tutoriel Aspose.Cells .NET &#58; Comment créer et modifier facilement des classeurs Excel"
+"title": "Tutoriel Aspose.Cells .NET: Comment créer et modifier facilement des classeurs Excel"
 "url": "/fr/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

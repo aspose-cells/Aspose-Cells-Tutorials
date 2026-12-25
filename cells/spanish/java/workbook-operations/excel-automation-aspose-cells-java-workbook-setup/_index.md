@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a automatizar tareas de Excel configurando páginas de libros y hojas de cálculo con Aspose.Cells para Java. Optimice sus flujos de trabajo de procesamiento de datos."
-"title": "Automatización de Excel&#58; Configurar páginas de libros y hojas de cálculo con Aspose.Cells Java"
+"title": "Automatización de Excel: Configurar páginas de libros y hojas de cálculo con Aspose.Cells Java"
 "url": "/es/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

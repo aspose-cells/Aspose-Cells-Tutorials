@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a automatizar y optimizar la gestión de archivos de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar, modificar y guardar libros de trabajo de forma eficiente."
-"title": "Domine la manipulación de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Domine la manipulación de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/getting-started/excel-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

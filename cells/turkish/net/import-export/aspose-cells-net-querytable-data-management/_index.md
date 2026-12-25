@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net için bir kod eğitimi"
-"title": "Aspose.Cells .NET&#58; Excel'de QueryTable Verilerini Yönetin"
+"title": "Aspose.Cells .NET: Excel'de QueryTable Verilerini Yönetin"
 "url": "/tr/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

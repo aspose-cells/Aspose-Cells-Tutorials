@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 檔案轉換為最佳化的 PDF。本指南涵蓋載入工作簿、設定最佳化選項以及儲存為 PDF。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 轉換為優化 PDF逐步指南"
+"title": "使用 Aspose.Cells Java: 將 Excel 轉換為優化 PDF逐步指南"
 "url": "/zh-hant/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/"
 "weight": 1
 ---

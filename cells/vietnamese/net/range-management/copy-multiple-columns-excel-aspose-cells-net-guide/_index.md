@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sao chép hiệu quả nhiều cột trong Excel bằng Aspose.Cells cho .NET với hướng dẫn chi tiết này. Nâng cao nhiệm vụ quản lý dữ liệu của bạn và cải thiện năng suất."
-"title": "Sao chép nhiều cột trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Sao chép nhiều cột trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

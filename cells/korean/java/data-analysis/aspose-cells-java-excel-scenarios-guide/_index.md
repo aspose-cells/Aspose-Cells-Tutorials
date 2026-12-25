@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 데이터 시나리오를 자동화하고 관리하는 방법을 알아보세요. 이 가이드에서는 Excel 시나리오를 프로그래밍 방식으로 생성, 관리 및 저장하는 단계별 지침을 제공합니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel 시나리오 만들기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 시나리오 만들기: 종합 가이드"
 "url": "/ko/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

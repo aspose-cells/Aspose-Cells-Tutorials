@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak exportovat data z Excelových souborů pomocí Aspose.Cells .NET v tomto komplexním průvodci. Zvládněte inicializaci sešitu, přístup k pracovnímu listu a přizpůsobitelnou extrakci dat."
-"title": "Export dat z Excelu pomocí Aspose.Cells .NET&#58; Kompletní průvodce bezproblémovým exportem dat"
+"title": "Export dat z Excelu pomocí Aspose.Cells .NET: Kompletní průvodce bezproblémovým exportem dat"
 "url": "/cs/net/import-export/export-excel-data-aspose-cells-net-guide/"
 "weight": 1
 ---

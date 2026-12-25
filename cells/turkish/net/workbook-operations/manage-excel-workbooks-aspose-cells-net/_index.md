@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells kullanarak .NET'te Excel çalışma kitaplarını nasıl yöneteceğinizi öğrenin. Bu kılavuz, örnekleme, hücre değişikliği, etkin sayfalar ayarlama ve SVG olarak kaydetmeyi kapsar."
-"title": "Aspose.Cells for .NET ile Excel Çalışma Kitabı Yönetiminde Ustalaşın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET ile Excel Çalışma Kitabı Yönetiminde Ustalaşın: Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

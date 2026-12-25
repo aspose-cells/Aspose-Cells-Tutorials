@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come proteggere le tue cartelle di lavoro Excel utilizzando Aspose.Cells in Java applicando la protezione da scrittura e impostando un autore. Segui questa guida passo passo per una maggiore sicurezza dei dati."
-"title": "Proteggere le cartelle di lavoro di Excel con Aspose.Cells in Java&#58; applicare protezione da scrittura e paternità"
+"title": "Proteggere le cartelle di lavoro di Excel con Aspose.Cells in Java: applicare protezione da scrittura e paternità"
 "url": "/it/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

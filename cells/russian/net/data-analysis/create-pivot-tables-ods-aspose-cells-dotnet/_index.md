@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать и управлять сводными таблицами в файлах OpenDocument Spreadsheet (ODS) с помощью Aspose.Cells для .NET. Это руководство содержит пошаговое руководство с примерами кода."
-"title": "Создание сводных таблиц в файлах ODS с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Создание сводных таблиц в файлах ODS с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

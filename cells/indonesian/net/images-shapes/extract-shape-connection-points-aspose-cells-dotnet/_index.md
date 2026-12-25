@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengekstrak titik koneksi bentuk di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan kode, dan aplikasi praktis."
-"title": "Ekstrak Titik Koneksi Bentuk Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Ekstrak Titik Koneksi Bentuk Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-shapes/extract-shape-connection-points-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Add Borders to Excel Cells Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to add borders to Excel cells with Aspose.Cells for .NET using C#. Enhance your spreadsheets' visual appeal and readability."
 date: "2025-04-05"
 weight: 1

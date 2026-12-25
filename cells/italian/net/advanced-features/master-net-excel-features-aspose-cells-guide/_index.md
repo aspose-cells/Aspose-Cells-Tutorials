@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Migliora la tua applicazione .NET con funzionalità avanzate di Excel utilizzando Aspose.Cells. Scopri come configurare le directory, gestire i fogli di lavoro e proteggere i dati."
-"title": "Padroneggia le funzionalità di Excel .NET con Aspose.Cells&#58; una guida completa"
+"title": "Padroneggia le funzionalità di Excel .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/advanced-features/master-net-excel-features-aspose-cells-guide/"
 "weight": 1
 ---

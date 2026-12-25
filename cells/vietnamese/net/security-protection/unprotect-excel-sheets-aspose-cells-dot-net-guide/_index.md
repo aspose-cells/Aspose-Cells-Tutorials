@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bỏ bảo vệ và quản lý bảng tính Excel bằng Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để hợp lý hóa việc truy cập và xử lý dữ liệu."
-"title": "Cách bỏ bảo vệ trang tính Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách bỏ bảo vệ trang tính Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/unprotect-excel-sheets-aspose-cells-dot-net-guide/"
 "weight": 1
 ---

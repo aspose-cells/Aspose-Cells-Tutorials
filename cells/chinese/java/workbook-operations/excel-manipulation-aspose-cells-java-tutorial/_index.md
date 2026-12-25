@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "学习如何使用 Aspose.Cells for Java 以编程方式创建、操作和设置 Excel 工作簿的样式。本教程内容全面，涵盖工作簿实例化、工作表访问和单元格样式设置。"
-"title": "掌握使用 Aspose.Cells for Java 进行 Excel 操作&#58; 工作簿操作和单元格样式教程"
+"title": "掌握使用 Aspose.Cells for Java 进行 Excel 操作: 工作簿操作和单元格样式教程"
 "url": "/zh/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/"
 "weight": 1
 ---

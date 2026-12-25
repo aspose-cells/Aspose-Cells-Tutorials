@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как эффективно скрывать или отображать вкладки в Excel с помощью Aspose.Cells для .NET. Улучшите свои навыки управления электронными таблицами и улучшите удобство использования."
-"title": "Скрытие или отображение вкладок Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Скрытие или отображение вкладок Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

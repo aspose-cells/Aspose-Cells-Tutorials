@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 링크된 그림을 Excel 파일에 동적으로 삽입하는 방법을 알아보세요. 이 가이드에서는 원활한 통합을 위한 설정, 구현 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel에 연결된 그림을 삽입하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에 연결된 그림을 삽입하는 방법: 단계별 가이드"
 "url": "/ko/java/images-shapes/insert-linked-pictures-excel-aspose-cells-java/"
 "weight": 1
 ---

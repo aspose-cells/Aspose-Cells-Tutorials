@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách ẩn hàng và cột hiệu quả trong bảng tính Excel bằng Aspose.Cells với Java. Nâng cao kỹ năng quản lý dữ liệu của bạn ngay hôm nay!"
-"title": "Ẩn hàng và cột trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Ẩn hàng và cột trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/worksheet-management/hide-rows-columns-aspose-cells-java/"
 "weight": 1
 ---

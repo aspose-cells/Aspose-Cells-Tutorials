@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "تعرّف على كيفية أتمتة مهام Excel باستخدام Aspose.Cells لـ Java. يتناول هذا الدليل تحميل المصنفات وتطبيق الصيغ المشتركة بكفاءة."
-"title": "أتمتة Excel في Java&#58; تحميل المصنفات وتطبيق الصيغ المشتركة باستخدام Aspose.Cells"
+"title": "أتمتة Excel في Java: تحميل المصنفات وتطبيق الصيغ المشتركة باستخدام Aspose.Cells"
 "url": "/ar/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

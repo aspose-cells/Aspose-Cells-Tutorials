@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 自動執行 Excel 任務。本指南涵蓋單元格樣式和新增組合框控件，以增強您的電子表格。"
-"title": "掌握 Aspose.Cells Java&#58;為 Excel 自動化設定儲存格樣式並新增組合框控制項"
+"title": "掌握 Aspose.Cells Java:為 Excel 自動化設定儲存格樣式並新增組合框控制項"
 "url": "/zh-hant/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

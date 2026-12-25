@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a personalizar las leyendas de gráficos con Aspose.Cells para Java. Esta guía explica cómo configurar el texto de la leyenda, integrar la biblioteca y optimizar las visualizaciones de datos."
-"title": "Cómo configurar el texto de la leyenda de un gráfico en Aspose.Cells Java&#58; una guía completa"
+"title": "Cómo configurar el texto de la leyenda de un gráfico en Aspose.Cells Java: una guía completa"
 "url": "/es/java/charts-graphs/set-chart-legend-text-aspose-cells-java/"
 "weight": 1
 ---

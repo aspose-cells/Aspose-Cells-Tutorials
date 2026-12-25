@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการสร้างระบบอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET โดยการสร้างเวิร์กบุ๊ก เพิ่ม ListBox และบันทึกไฟล์ เหมาะอย่างยิ่งสำหรับการปรับปรุงกระบวนการประมวลผลข้อมูลของคุณ"
-"title": "การทำงานอัตโนมัติของ Excel&#58; สร้างเวิร์กบุ๊กและเพิ่มรายการกล่องโดยใช้ Aspose.Cells สำหรับ .NET"
+"title": "การทำงานอัตโนมัติของ Excel: สร้างเวิร์กบุ๊กและเพิ่มรายการกล่องโดยใช้ Aspose.Cells สำหรับ .NET"
 "url": "/th/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

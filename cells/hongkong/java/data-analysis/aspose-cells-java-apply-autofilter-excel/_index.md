@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 自動執行 Excel 篩選。本指南涵蓋工作簿初始化、自動過濾器應用以及有效保存過濾資料。"
-"title": "使用 Java 中的 Aspose.Cells 自動執行 Excel 篩選&#58;自動篩選實作綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 自動執行 Excel 篩選:自動篩選實作綜合指南"
 "url": "/zh-hant/java/data-analysis/aspose-cells-java-apply-autofilter-excel/"
 "weight": 1
 ---

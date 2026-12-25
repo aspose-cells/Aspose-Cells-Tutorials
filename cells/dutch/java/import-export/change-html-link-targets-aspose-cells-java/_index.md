@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u hyperlinkdoelen wijzigt in Excel-bestanden die als HTML zijn geëxporteerd met Aspose.Cells voor Java. Verbeter SEO en de gebruikerservaring."
-"title": "HTML-linkdoelen wijzigen met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "HTML-linkdoelen wijzigen met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

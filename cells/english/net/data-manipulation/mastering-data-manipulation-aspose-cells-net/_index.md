@@ -1,5 +1,5 @@
 ---
-title: "Master Data Manipulation in .NET with Aspose.Cells&#58; Export and Format Excel Workbooks"
+title: "Master Data Manipulation in .NET with Aspose.Cells: Export and Format Excel Workbooks"
 description: "Learn how to efficiently manage data manipulation in .NET using Aspose.Cells. Streamline your Excel workbook exports while maintaining formatting."
 date: "2025-04-05"
 weight: 1

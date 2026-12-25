@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak odczytywać, modyfikować i zapisywać tabele zapytań programu Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij przepływ pracy związany z zarządzaniem danymi."
-"title": "Opanuj tabele zapytań programu Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj tabele zapytań programu Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables-structured-references/excel-query-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menghapus pemisah halaman horizontal dan vertikal di Excel dengan Aspose.Cells untuk Java. Sederhanakan persiapan dokumen Anda dengan panduan terperinci ini."
-"title": "Cara Menghapus Page Break di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menghapus Page Break di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

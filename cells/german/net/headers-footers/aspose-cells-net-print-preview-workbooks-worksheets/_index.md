@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Erfahren Sie, wie Sie Aspose.Cells für .NET in Ihr Projekt integrieren, um Druckvorschauen von Arbeitsmappen und Arbeitsblättern zu erstellen und so die Präsentationsqualität in Ihren Anwendungen zu verbessern."
-"title": "Aspose.Cells .NET&#58; Implementieren Sie die Druckvorschau für Excel-Arbeitsmappen und -Arbeitsblätter"
+"title": "Aspose.Cells .NET: Implementieren Sie die Druckvorschau für Excel-Arbeitsmappen und -Arbeitsblätter"
 "url": "/de/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

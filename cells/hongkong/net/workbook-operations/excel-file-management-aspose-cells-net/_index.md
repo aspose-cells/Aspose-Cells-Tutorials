@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 輕鬆管理 Excel 檔案。本指南涵蓋工作簿操作、新增自訂 XML 部分以及有效儲存變更。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 檔案管理綜合指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 檔案管理綜合指南"
 "url": "/zh-hant/net/workbook-operations/excel-file-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 工作表轉換為 JPEG 影像。本指南涵蓋載入工作簿、將工作表轉換為圖片以及最佳化效能。"
-"title": "使用 Aspose.Cells 在 Java 中將 Excel 工作表轉換為 JPEG&#58;逐步指南"
+"title": "使用 Aspose.Cells 在 Java 中將 Excel 工作表轉換為 JPEG:逐步指南"
 "url": "/zh-hant/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

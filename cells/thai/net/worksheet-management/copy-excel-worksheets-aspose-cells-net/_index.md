@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "เรียนรู้วิธีการคัดลอกเวิร์กชีตระหว่างเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงการจัดการข้อมูลของคุณด้วยบทช่วยสอนโดยละเอียดนี้"
-"title": "คัดลอกแผ่นงาน Excel ระหว่างสมุดงานโดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "คัดลอกแผ่นงาน Excel ระหว่างสมุดงานโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/worksheet-management/copy-excel-worksheets-aspose-cells-net/"
 "weight": 1
 ---

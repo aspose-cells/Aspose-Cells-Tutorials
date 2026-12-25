@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la copia de columnas en Excel con Aspose.Cells para Java. Optimice su flujo de trabajo y aumente su productividad con esta guía fácil de seguir."
-"title": "Copiar columnas de Excel de forma eficiente con Aspose.Cells para Java&#58; una guía completa"
+"title": "Copiar columnas de Excel de forma eficiente con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/range-management/copy-excel-columns-aspose-cells-java/"
 "weight": 1
 ---

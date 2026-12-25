@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à automatiser les tâches Excel en configurant les pages de classeurs et de feuilles de calcul avec Aspose.Cells pour Java. Optimisez efficacement vos flux de traitement de données."
-"title": "Automatisation Excel &#58; Configurer les pages de classeur et de feuille de calcul avec Aspose.Cells Java"
+"title": "Automatisation Excel: Configurer les pages de classeur et de feuille de calcul avec Aspose.Cells Java"
 "url": "/fr/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

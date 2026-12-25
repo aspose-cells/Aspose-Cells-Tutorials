@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ việc thêm và định dạng chú thích trong tệp Excel với Aspose.Cells cho .NET. Làm theo hướng dẫn toàn diện của chúng tôi để cải thiện bảng tính của bạn theo chương trình."
-"title": "Cách triển khai và định dạng chú thích Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai và định dạng chú thích Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan bagan Excel Anda dengan tanda air WordArt menggunakan Aspose.Cells for .NET. Amankan dan beri merek pada data Anda secara efektif."
-"title": "Menambahkan Tanda Air WordArt ke Bagan Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Tanda Air WordArt ke Bagan Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

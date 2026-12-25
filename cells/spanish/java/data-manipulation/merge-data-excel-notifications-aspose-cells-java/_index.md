@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la combinación de datos en Excel utilizando Aspose.Cells para Java, completo con notificaciones en tiempo real e integración de marcadores inteligentes."
-"title": "Combinar datos en Excel con notificaciones mediante Aspose.Cells Java&#58; una guía completa"
+"title": "Combinar datos en Excel con notificaciones mediante Aspose.Cells Java: una guía completa"
 "url": "/es/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

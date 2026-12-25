@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare la formattazione condizionale in Excel con Aspose.Cells per Java. Semplifica il tuo flusso di lavoro e aumenta la produttività applicando regole dinamiche in modo efficiente."
-"title": "Automatizzare la formattazione condizionale di Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Automatizzare la formattazione condizionale di Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/"
 "weight": 1
 ---

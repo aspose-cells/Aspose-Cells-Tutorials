@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 작업을 자동화하고 간소화하는 방법을 알아보세요. 이 가이드에서는 통합 문서 생성, 셀 스타일 지정, 효율적인 통합 문서 저장 방법을 다룹니다."
-"title": "Aspose.Cells를 사용하여 Java에서 Excel 조작 마스터하기&#58; 통합 문서 작업에 대한 포괄적인 가이드"
+"title": "Aspose.Cells를 사용하여 Java에서 Excel 조작 마스터하기: 통합 문서 작업에 대한 포괄적인 가이드"
 "url": "/ko/java/workbook-operations/excel-manipulation-java-aspose-cells-guide/"
 "weight": 1
 ---

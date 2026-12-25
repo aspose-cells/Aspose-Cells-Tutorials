@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a personalizar las etiquetas de tablas dinámicas con Aspose.Cells para .NET. Esta guía explica cómo anular la configuración predeterminada, implementar funciones de globalización y guardar como PDF."
-"title": "Personalizar las etiquetas de la tabla dinámica en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Personalizar las etiquetas de la tabla dinámica en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/data-analysis/customize-pivot-table-labels-aspose-cells-net/"
 "weight": 1
 ---

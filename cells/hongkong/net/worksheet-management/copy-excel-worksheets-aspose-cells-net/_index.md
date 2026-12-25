@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 工作簿之間有效率地複製工作表。透過這個詳細的教學簡化您的資料管理。"
-"title": "使用 Aspose.Cells for .NET 在工作簿之間複製 Excel 工作表&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在工作簿之間複製 Excel 工作表:綜合指南"
 "url": "/zh-hant/net/worksheet-management/copy-excel-worksheets-aspose-cells-net/"
 "weight": 1
 ---

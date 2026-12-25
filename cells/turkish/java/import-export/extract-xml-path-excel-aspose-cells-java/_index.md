@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel tablolarından XML yollarının nasıl çıkarılacağını öğrenin. Bu kılavuz, sorunsuz veri entegrasyonu için kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'den XML Yolunu Çıkarma Adım Adım Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'den XML Yolunu Çıkarma Adım Adım Kılavuz"
 "url": "/tr/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

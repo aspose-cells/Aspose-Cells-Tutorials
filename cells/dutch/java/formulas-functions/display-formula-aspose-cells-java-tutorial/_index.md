@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je Aspose.Cells voor Java gebruikt om formules in Excel-werkbladen weer te geven met deze stapsgewijze tutorial. Perfect voor ontwikkelaars die Excel-taken automatiseren."
-"title": "Hoe u werkbladformules kunt weergeven met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u werkbladformules kunt weergeven met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formulas-functions/display-formula-aspose-cells-java-tutorial/"
 "weight": 1
 ---

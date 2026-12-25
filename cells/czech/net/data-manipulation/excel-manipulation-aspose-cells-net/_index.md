@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Zvládněte manipulaci s excelovými soubory pomocí Aspose.Cells pro .NET. Naučte se bez námahy načítat, ukládat a upravovat tvary v excelových souborech."
-"title": "Manipulace s excelovými soubory pomocí Aspose.Cells .NET&#58; načítání, ukládání a úprava tvarů"
+"title": "Manipulace s excelovými soubory pomocí Aspose.Cells .NET: načítání, ukládání a úprava tvarů"
 "url": "/cs/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

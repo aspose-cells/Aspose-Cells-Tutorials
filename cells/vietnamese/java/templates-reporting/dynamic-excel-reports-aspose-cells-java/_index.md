@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tận dụng Aspose.Cells for Java để tạo báo cáo Excel động với các phạm vi được đặt tên và công thức phức tạp. Nâng cao hiệu quả các tác vụ quản lý dữ liệu của bạn."
-"title": "Làm chủ báo cáo Excel động bằng cách sử dụng Aspose.Cells Java&#58; Phạm vi được đặt tên & Công thức phức tạp"
+"title": "Làm chủ báo cáo Excel động bằng cách sử dụng Aspose.Cells Java: Phạm vi được đặt tên & Công thức phức tạp"
 "url": "/vi/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/"
 "weight": 1
 ---

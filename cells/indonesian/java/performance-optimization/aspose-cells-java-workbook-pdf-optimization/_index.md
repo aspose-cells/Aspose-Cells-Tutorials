@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengoptimalkan pembuatan buku kerja dan mengonfigurasi opsi PDF dengan Aspose.Cells untuk Java. Sederhanakan pengelolaan berkas Excel Anda hari ini."
-"title": "Optimalkan Buku Kerja Excel & PDF Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Optimalkan Buku Kerja Excel & PDF Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

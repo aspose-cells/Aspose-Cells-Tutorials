@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come eliminare in modo efficiente gli spazi ridondanti dai dati HTML utilizzando Aspose.Cells per .NET, migliorando le tue competenze di importazione e manipolazione dei dati Excel."
-"title": "Come eliminare gli spazi ridondanti da HTML usando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come eliminare gli spazi ridondanti da HTML usando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

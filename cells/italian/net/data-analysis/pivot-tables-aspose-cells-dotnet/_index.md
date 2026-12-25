@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare, formattare e analizzare i dati in modo efficiente con le tabelle pivot utilizzando Aspose.Cells per .NET. Questa guida copre tutto, dalla configurazione alle funzionalità avanzate."
-"title": "Come creare e formattare tabelle pivot utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come creare e formattare tabelle pivot utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-analysis/pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

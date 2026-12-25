@@ -1,5 +1,5 @@
 ---
-title: "Style Excel Cells Easily with Aspose.Cells .NET&#58; A Complete Guide for C# Developers"
+title: "Style Excel Cells Easily with Aspose.Cells .NET: A Complete Guide for C# Developers"
 description: "Learn how to effortlessly style Excel cells using Aspose.Cells for .NET. This guide covers creating and applying styles in C#, perfect for automating your Excel reports."
 date: "2025-04-05"
 weight: 1

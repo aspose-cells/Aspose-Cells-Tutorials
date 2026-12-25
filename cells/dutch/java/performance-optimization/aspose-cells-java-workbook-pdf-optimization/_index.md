@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ontdek hoe u het maken van werkmappen optimaliseert en PDF-opties configureert met Aspose.Cells voor Java. Stroomlijn uw Excel-bestandsbeheer vandaag nog."
-"title": "Excel-werkmappen en pdf's optimaliseren met Aspose.Cells Java&#58; een complete handleiding"
+"title": "Excel-werkmappen en pdf's optimaliseren met Aspose.Cells Java: een complete handleiding"
 "url": "/nl/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

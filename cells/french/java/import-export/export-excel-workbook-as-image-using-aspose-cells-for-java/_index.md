@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à convertir des classeurs Excel en images avec Aspose.Cells pour Java. Ce guide couvre l'installation, la configuration et la personnalisation des images avec des exemples pratiques."
-"title": "Exporter un classeur Excel sous forme d'image à l'aide d'Aspose.Cells pour Java &#58; un guide étape par étape"
+"title": "Exporter un classeur Excel sous forme d'image à l'aide d'Aspose.Cells pour Java: un guide étape par étape"
 "url": "/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

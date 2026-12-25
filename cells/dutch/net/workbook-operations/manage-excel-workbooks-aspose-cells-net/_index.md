@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen in .NET beheert met Aspose.Cells. Deze handleiding behandelt het maken van instantiaties, het wijzigen van cellen, het instellen van actieve werkbladen en het opslaan als SVG."
-"title": "Beheer Excel-werkmappen met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Beheer Excel-werkmappen met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

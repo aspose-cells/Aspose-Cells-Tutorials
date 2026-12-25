@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a cargar, acceder y extraer texto de libros de Excel de forma eficiente con Aspose.Cells para Java. Esta guía abarca todo, desde la configuración hasta las funciones avanzadas."
-"title": "Dominando Aspose.Cells para Java&#58; Carga y extrae texto de libros de Excel de forma eficiente"
+"title": "Dominando Aspose.Cells para Java: Carga y extrae texto de libros de Excel de forma eficiente"
 "url": "/es/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

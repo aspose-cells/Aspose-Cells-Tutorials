@@ -1,5 +1,5 @@
 ---
-title: "Master ODS Chart Handling with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Master ODS Chart Handling with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently handle ODS charts using Aspose.Cells for .NET. This guide covers loading, accessing, and retrieving chart subtitles in your .NET applications."
 date: "2025-04-05"
 weight: 1

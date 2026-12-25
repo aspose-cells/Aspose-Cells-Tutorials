@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Ismerd meg, hogyan oldhatod fel és védheted meg az Excel-táblázatokat az Aspose.Cells segítségével C#-ban. Ez az útmutató az összes oszlop feloldását, bizonyos oszlopok zárolását és a munkalapok biztonságossá tételét ismerteti."
-"title": "Excel-táblázatok feloldása és védelme az Aspose.Cells használatával C#-ben&#58; Teljes körű útmutató"
+"title": "Excel-táblázatok feloldása és védelme az Aspose.Cells használatával C#-ben: Teljes körű útmutató"
 "url": "/hu/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a aplicar formato condicional dinámico en Excel con Aspose.Cells para .NET. Mejore la presentación y el análisis de datos con escalas de color, conjuntos de iconos y reglas de los diez primeros."
-"title": "Domine el formato condicional en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Domine el formato condicional en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come modificare in modo efficiente i collegamenti ipertestuali nelle cartelle di lavoro di Excel con Aspose.Cells per .NET. Questa guida illustra configurazione, implementazione e best practice."
-"title": "Modificare i collegamenti ipertestuali della cartella di lavoro utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Modificare i collegamenti ipertestuali della cartella di lavoro utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/advanced-features/edit-hyperlinks-excel-aspose-csharp-guide/"
 "weight": 1
 ---

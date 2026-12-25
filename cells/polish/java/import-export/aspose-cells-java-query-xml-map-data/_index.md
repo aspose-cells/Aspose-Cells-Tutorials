@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak skutecznie wyszukiwać dane mapy XML połączone z plikami Excela przy użyciu Aspose.Cells dla Java. Popraw swoje umiejętności zarządzania danymi dzięki naszemu kompleksowemu przewodnikowi."
-"title": "Opanowanie Aspose.Cells Java&#58; Zapytanie i manipulowanie danymi mapy XML w programie Excel"
+"title": "Opanowanie Aspose.Cells Java: Zapytanie i manipulowanie danymi mapy XML w programie Excel"
 "url": "/pl/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

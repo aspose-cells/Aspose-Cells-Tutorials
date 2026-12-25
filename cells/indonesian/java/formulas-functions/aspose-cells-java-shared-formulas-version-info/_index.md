@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengelola rumus bersama di buku kerja Excel secara efisien menggunakan Aspose.Cells untuk Java, termasuk menampilkan info versi dan menetapkan batas baris."
-"title": "Master Aspose.Cells untuk Java&#58; Mengelola Rumus Bersama dan Info Versi"
+"title": "Master Aspose.Cells untuk Java: Mengelola Rumus Bersama dan Info Versi"
 "url": "/id/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

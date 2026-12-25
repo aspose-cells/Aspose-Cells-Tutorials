@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment implémenter un tri personnalisé dans les tableaux croisés dynamiques avec Aspose.Cells pour .NET. Suivez ce guide complet pour optimiser l'analyse des données et la prise de décision."
-"title": "Tri personnalisé dans les tableaux croisés dynamiques à l'aide d'Aspose.Cells pour .NET &#58; guide étape par étape"
+"title": "Tri personnalisé dans les tableaux croisés dynamiques à l'aide d'Aspose.Cells pour .NET: guide étape par étape"
 "url": "/fr/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

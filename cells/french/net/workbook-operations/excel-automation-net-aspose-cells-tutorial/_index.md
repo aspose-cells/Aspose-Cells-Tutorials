@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser les tâches Excel avec .NET et Aspose.Cells. Ce guide explique comment ouvrir, écrire et enregistrer efficacement des classeurs."
-"title": "Automatisation Excel dans .NET &#58; Ouvrir, écrire et enregistrer des classeurs avec Aspose.Cells"
+"title": "Automatisation Excel dans .NET: Ouvrir, écrire et enregistrer des classeurs avec Aspose.Cells"
 "url": "/fr/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện sổ làm việc Excel của bạn bằng các hình cung tùy chỉnh bằng Aspose.Cells cho .NET. Làm theo hướng dẫn toàn diện của chúng tôi để triển khai dễ dàng."
-"title": "Cách Thêm Hình Vòng Cung trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách Thêm Hình Vòng Cung trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/add-arc-shapes-excel-aspose-cells/"
 "weight": 1
 ---

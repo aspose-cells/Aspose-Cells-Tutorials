@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 有效地將 Excel 檔案轉換為 CSV 格式。本指南介紹了載入、設定和儲存工作簿的詳細步驟。"
-"title": "如何使用 Aspose.Cells for Java&#58; 載入 Excel 並將其儲存為 CSV綜合指南"
+"title": "如何使用 Aspose.Cells for Java: 載入 Excel 並將其儲存為 CSV綜合指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-save-excel-csv/"
 "weight": 1
 ---

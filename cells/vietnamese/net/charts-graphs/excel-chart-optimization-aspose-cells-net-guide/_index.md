@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tối ưu hóa biểu đồ Excel bằng Aspose.Cells .NET để thay đổi kích thước nhãn dữ liệu, cải thiện khả năng quản lý bảng tính và nâng cao chất lượng bài thuyết trình."
-"title": "Tối ưu hóa biểu đồ Excel với Aspose.Cells .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tối ưu hóa biểu đồ Excel với Aspose.Cells .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

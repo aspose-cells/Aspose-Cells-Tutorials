@@ -1,5 +1,5 @@
 ---
-title: "How to Add ActiveX Controls to Excel Using Aspose.Cells Java&#58; A Complete Guide"
+title: "How to Add ActiveX Controls to Excel Using Aspose.Cells Java: A Complete Guide"
 description: "Learn how to integrate ActiveX controls into Excel files using Aspose.Cells for Java. Follow this step-by-step guide to enhance your spreadsheets with dynamic elements."
 date: "2025-04-08"
 weight: 1

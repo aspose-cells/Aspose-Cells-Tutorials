@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à créer des tableaux professionnels et des graphiques dynamiques avec Aspose.Cells pour Java. Ce guide couvre la configuration, la mise en œuvre et les applications professionnelles concrètes avec des exemples clairs."
-"title": "Maîtriser la manipulation d'Excel avec Java &#58; création de tableaux et de graphiques"
+"title": "Maîtriser la manipulation d'Excel avec Java: création de tableaux et de graphiques"
 "url": "/fr/java/integration-interoperability/excel-manipulation-java-aspose-cells/"
 "weight": 1
 ---

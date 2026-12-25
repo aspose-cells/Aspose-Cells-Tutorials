@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie zarządzać i wyodrębniać obiekty OLE osadzone w plikach Excela przy użyciu Aspose.Cells for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zapewnić bezproblemową integrację."
-"title": "Wyodrębnij i zapisz obiekty OLE z programu Excel za pomocą Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Wyodrębnij i zapisz obiekty OLE z programu Excel za pomocą Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/ole-objects-embedded-content/aspose-cells-java-extract-save-ole-objects/"
 "weight": 1
 ---

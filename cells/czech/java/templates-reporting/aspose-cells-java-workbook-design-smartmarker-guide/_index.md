@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro Javu. Zjednodušte své reporty založené na datech pomocí SmartMarkers a optimalizujte výkon."
-"title": "Průvodce Aspose.Cells v Javě&#58; Návrh hlavního sešitu a automatizace SmartMarker"
+"title": "Průvodce Aspose.Cells v Javě: Návrh hlavního sešitu a automatizace SmartMarker"
 "url": "/cs/java/templates-reporting/aspose-cells-java-workbook-design-smartmarker-guide/"
 "weight": 1
 ---

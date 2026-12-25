@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và quản lý các bảng trục trong các tệp Bảng tính OpenDocument (ODS) bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước với các ví dụ về mã."
-"title": "Tạo bảng Pivot trong tệp ODS bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo bảng Pivot trong tệp ODS bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Ontdek hoe u Aspose.Cells voor .NET in uw project kunt integreren om afdrukvoorbeelden van werkmappen en werkbladen te maken en zo de presentatiekwaliteit in uw toepassingen te verbeteren."
-"title": "Aspose.Cells .NET&#58; Implementeer afdrukvoorbeeld voor Excel-werkmappen en werkbladen"
+"title": "Aspose.Cells .NET: Implementeer afdrukvoorbeeld voor Excel-werkmappen en werkbladen"
 "url": "/nl/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

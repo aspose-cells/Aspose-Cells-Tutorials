@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar libros y calcular el ancho del texto en las celdas."
-"title": "Automatización de Excel con Aspose.Cells para .NET&#58; Cargar libro y calcular el ancho del texto"
+"title": "Automatización de Excel con Aspose.Cells para .NET: Cargar libro y calcular el ancho del texto"
 "url": "/es/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

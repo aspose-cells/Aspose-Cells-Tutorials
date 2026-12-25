@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du utökar beräkningsmotorn med Aspose.Cells för Java, och anpassar Excels SUM-funktion genom att lägga till ett konstant värde. Perfekt för unika affärsberäkningar."
-"title": "Anpassad SUM-funktion i Excel med Aspose.Cells Java &#5; Förbättra dina beräkningar"
+"title": "Anpassad SUM-funktion i Excel med Aspose.Cells Java: Förbättra dina beräkningar"
 "url": "/sv/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

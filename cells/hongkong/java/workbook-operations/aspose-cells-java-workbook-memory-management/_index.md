@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 直接從記憶體建立、儲存和載入 Excel 工作簿。透過自訂紙張尺寸和 PDF 轉換簡化您的工作流程。"
-"title": "掌握 Aspose.Cells Java&#58;記憶體中的高效率工作簿管理"
+"title": "掌握 Aspose.Cells Java:記憶體中的高效率工作簿管理"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-workbook-memory-management/"
 "weight": 1
 ---

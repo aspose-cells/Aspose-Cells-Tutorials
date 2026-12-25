@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java XML-Kartendaten, die mit Excel-Dateien verknüpft sind, effizient abfragen. Verbessern Sie Ihre Datenverwaltungsfähigkeiten mit unserem umfassenden Leitfaden."
-"title": "Aspose.Cells Java beherrschen&#58; Abfragen und Bearbeiten von XML-Map-Daten in Excel"
+"title": "Aspose.Cells Java beherrschen: Abfragen und Bearbeiten von XML-Map-Daten in Excel"
 "url": "/de/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

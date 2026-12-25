@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 文字方塊中設定自訂字體。掌握字體樣式並增強 Excel 報表的視覺吸引力。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 文字方塊中使用自訂字體&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 文字方塊中使用自訂字體:綜合指南"
 "url": "/zh-hant/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

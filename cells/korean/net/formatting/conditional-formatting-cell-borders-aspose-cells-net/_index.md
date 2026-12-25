@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 셀 테두리를 조건부로 설정하는 방법을 알아보세요. 특정 조건에 따라 점선 테두리를 적용하여 데이터 표현을 향상시켜 보세요."
-"title": "Aspose.Cells를 사용하여 .NET에서 조건부 셀 테두리 설정하기&#58; 완전한 가이드"
+"title": "Aspose.Cells를 사용하여 .NET에서 조건부 셀 테두리 설정하기: 완전한 가이드"
 "url": "/ko/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

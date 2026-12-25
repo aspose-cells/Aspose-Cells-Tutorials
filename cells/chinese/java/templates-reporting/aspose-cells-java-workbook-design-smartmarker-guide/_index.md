@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自动执行 Excel 任务。使用 SmartMarkers 简化数据驱动的报表并优化性能。"
-"title": "Aspose.Cells Java 指南&#58;主工作簿设计和 SmartMarker 自动化"
+"title": "Aspose.Cells Java 指南:主工作簿设计和 SmartMarker 自动化"
 "url": "/zh/java/templates-reporting/aspose-cells-java-workbook-design-smartmarker-guide/"
 "weight": 1
 ---

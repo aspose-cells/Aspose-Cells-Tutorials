@@ -1,5 +1,5 @@
 ---
-title: "Managing Font Substitution Warnings in Aspose.Cells for Java&#58; A Complete Guide"
+title: "Managing Font Substitution Warnings in Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to manage font substitution warnings when converting Excel files with Aspose.Cells for Java, ensuring document integrity and layout consistency."
 date: "2025-04-09"
 weight: 1

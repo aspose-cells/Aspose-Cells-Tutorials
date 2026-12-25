@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Een codetutorial voor Aspose.Cells Net"
-"title": "Excel-automatisering met Aspose.Cells&#58; bereiken maken en samenvoegen"
+"title": "Excel-automatisering met Aspose.Cells: bereiken maken en samenvoegen"
 "url": "/nl/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

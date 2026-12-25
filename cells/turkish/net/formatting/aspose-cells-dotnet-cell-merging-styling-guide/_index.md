@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak hücreleri birleştirmeyi ve stilleri uygulamayı öğrenin. Özel yazı tipleri, renkler ve birleştirilmiş hücre işlevleriyle Excel otomasyonunuzu geliştirin."
-"title": "Aspose.Cells for .NET&#58; Excel Çalışma Kitaplarında Hücre Birleştirme ve Şekillendirmede Ustalaşma"
+"title": "Aspose.Cells for .NET: Excel Çalışma Kitaplarında Hücre Birleştirme ve Şekillendirmede Ustalaşma"
 "url": "/tr/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

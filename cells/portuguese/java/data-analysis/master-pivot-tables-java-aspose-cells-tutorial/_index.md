@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a criar e gerenciar tabelas dinâmicas com eficiência em Java usando Aspose.Cells. Este guia passo a passo aborda tudo, desde a configuração até técnicas avançadas de análise de dados."
-"title": "Domine Tabelas Dinâmicas em Java com Aspose.Cells&#58; Um Guia Completo para Análise de Dados"
+"title": "Domine Tabelas Dinâmicas em Java com Aspose.Cells: Um Guia Completo para Análise de Dados"
 "url": "/pt/java/data-analysis/master-pivot-tables-java-aspose-cells-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak dodawać komentarze do tabel programu Excel za pomocą Aspose.Cells .NET dzięki temu kompleksowemu przewodnikowi. Ulepsz swoje arkusze kalkulacyjne, aby lepiej zarządzać danymi i współpracować."
-"title": "Dodawanie komentarzy do tabel programu Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Dodawanie komentarzy do tabel programu Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/comments-annotations/aspose-cells-net-add-comments-excel-tables/"
 "weight": 1
 ---

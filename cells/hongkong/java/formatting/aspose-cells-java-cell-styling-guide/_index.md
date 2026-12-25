@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 設定 Excel 儲存格樣式。本指南涵蓋工作簿操作、儲存格樣式技術和效能技巧。"
-"title": "使用 Aspose.Cells for Java 掌握 Excel 儲存格樣式&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 掌握 Excel 儲存格樣式:綜合指南"
 "url": "/zh-hant/java/formatting/aspose-cells-java-cell-styling-guide/"
 "weight": 1
 ---

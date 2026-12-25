@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a configurar márgenes de página en Excel mediante programación con Aspose.Cells para Java. Esta guía explica cómo crear libros, acceder a hojas de cálculo y configurar márgenes."
-"title": "Cómo configurar los márgenes de página de Excel con Aspose.Cells en Java&#58; una guía completa"
+"title": "Cómo configurar los márgenes de página de Excel con Aspose.Cells en Java: una guía completa"
 "url": "/es/java/headers-footers/master-excel-page-margins-aspose-cells-java/"
 "weight": 1
 ---

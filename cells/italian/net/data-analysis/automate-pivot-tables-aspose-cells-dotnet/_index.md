@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare le modifiche alle tabelle pivot nelle cartelle di lavoro di Excel con Aspose.Cells per .NET. Questa guida illustra come caricare, configurare e salvare le modifiche in modo efficiente."
-"title": "Automatizzare le tabelle pivot in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Automatizzare le tabelle pivot in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-analysis/automate-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

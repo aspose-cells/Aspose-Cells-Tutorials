@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách thay đổi ID trang tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất để quản lý trang tính hiệu quả."
-"title": "Cách thay đổi ID trang tính Excel trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Cách thay đổi ID trang tính Excel trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/"
 "weight": 1
 ---

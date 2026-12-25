@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xác định loại giá trị X và Y trong biểu đồ Excel bằng Aspose.Cells cho .NET. Nâng cao kỹ năng phân tích dữ liệu của bạn với hướng dẫn từng bước này."
-"title": "Phát hiện các loại giá trị X & Y trong biểu đồ .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Phát hiện các loại giá trị X & Y trong biểu đồ .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/detect-x-y-value-types-in-dotnet-charts-using-aspose-cells/"
 "weight": 1
 ---

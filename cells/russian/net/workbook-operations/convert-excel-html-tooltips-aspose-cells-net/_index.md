@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать файлы Excel в интерактивный HTML с подсказками, используя Aspose.Cells для .NET. Улучшите свой опыт обмена данными в Интернете."
-"title": "Преобразование Excel в HTML с подсказками с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Преобразование Excel в HTML с подсказками с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/"
 "weight": 1
 ---

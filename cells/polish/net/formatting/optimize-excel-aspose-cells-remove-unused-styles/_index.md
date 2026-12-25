@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak optymalizować skoroszyty programu Excel za pomocą Aspose.Cells dla .NET, usuwając nieużywane style, zmniejszając rozmiar pliku i poprawiając wydajność aplikacji. Idealne do analizy danych, sprawozdawczości finansowej i zautomatyzowanych przepływów pracy."
-"title": "Zoptymalizuj wydajność programu Excel za pomocą Aspose.Cells&#58; Usuń nieużywane style i zwiększ wydajność"
+"title": "Zoptymalizuj wydajność programu Excel za pomocą Aspose.Cells: Usuń nieużywane style i zwiększ wydajność"
 "url": "/pl/net/formatting/optimize-excel-aspose-cells-remove-unused-styles/"
 "weight": 1
 ---

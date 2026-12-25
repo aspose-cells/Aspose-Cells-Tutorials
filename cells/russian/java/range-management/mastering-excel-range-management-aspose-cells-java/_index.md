@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно управлять и манипулировать диапазонами данных в Excel с помощью Aspose.Cells для Java. Идеально подходит для автоматизации отчетов и создания приложений, управляемых данными."
-"title": "Освойте управление диапазонами Excel с помощью Aspose.Cells for Java&#58; Полное руководство"
+"title": "Освойте управление диапазонами Excel с помощью Aspose.Cells for Java: Полное руководство"
 "url": "/ru/java/range-management/mastering-excel-range-management-aspose-cells-java/"
 "weight": 1
 ---

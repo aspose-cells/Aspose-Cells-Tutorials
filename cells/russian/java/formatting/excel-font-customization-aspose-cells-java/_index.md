@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как настроить шрифты Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается доступ, изменение и обновление настроек шрифта в определенных частях ячеек."
-"title": "Настройка шрифта Excel с помощью Aspose.Cells Java&#58; Доступ и обновление частей ячеек"
+"title": "Настройка шрифта Excel с помощью Aspose.Cells Java: Доступ и обновление частей ячеек"
 "url": "/ru/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

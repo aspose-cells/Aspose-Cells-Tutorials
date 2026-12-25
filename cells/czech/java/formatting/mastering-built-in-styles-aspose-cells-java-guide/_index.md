@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Vylepšete vizuální atraktivitu svých excelových sestav s tímto průvodcem, jak používat vestavěné styly pomocí Aspose.Cells pro Javu. Ideální pro vývojáře, kteří chtějí vylepšit prezentaci tabulek."
-"title": "Zvládnutí vestavěných stylů v Aspose.Cells pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí vestavěných stylů v Aspose.Cells pro Javu: Komplexní průvodce"
 "url": "/cs/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

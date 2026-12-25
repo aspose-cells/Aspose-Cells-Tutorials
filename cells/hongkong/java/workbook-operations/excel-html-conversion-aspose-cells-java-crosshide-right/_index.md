@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 檔案轉換為 HTML，並利用 CrossHideRight 方法有效地處理覆寫內容。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 轉換為 HTML掌握 CrossHideRight 技巧"
+"title": "使用 Aspose.Cells Java: 將 Excel 轉換為 HTML掌握 CrossHideRight 技巧"
 "url": "/zh-hant/java/workbook-operations/excel-html-conversion-aspose-cells-java-crosshide-right/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Enhance Excel Line Charts with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Enhance Excel Line Charts with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to enhance and customize Excel line charts using Aspose.Cells for .NET. This guide covers adding series, customizing elements, and practical applications."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习使用 Aspose.Cells for .NET 自动化 Excel 操作，涵盖工作簿管理、全球化设置和动态计算。"
-"title": "使用 Aspose.Cells .NET 实现 Excel 自动化&#58; 主工作簿操作和全球化"
+"title": "使用 Aspose.Cells .NET 实现 Excel 自动化: 主工作簿操作和全球化"
 "url": "/zh/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

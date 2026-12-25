@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Manipulation in .NET using Aspose.Cells&#58; A Step-by-Step Guide"
+title: "Master Excel Manipulation in .NET using Aspose.Cells: A Step-by-Step Guide"
 description: "Learn how to automate and enhance your Excel workflows with Aspose.Cells for .NET. This guide covers workbook initialization, worksheet modification, and more."
 date: "2025-04-05"
 weight: 1

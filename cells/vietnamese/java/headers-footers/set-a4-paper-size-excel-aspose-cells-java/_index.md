@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách cấu hình tệp Excel của bạn cho khổ giấy A4 bằng Aspose.Cells Java. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Đặt kích thước giấy A4 trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Đặt kích thước giấy A4 trong Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

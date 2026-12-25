@@ -1,5 +1,5 @@
 ---
-title: "Set Excel Worksheet Tab Color Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "Set Excel Worksheet Tab Color Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to customize worksheet tab colors in Excel with Aspose.Cells for Java. This guide covers setup, coding, and practical applications."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować i modyfikować makra VBA w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje sprawdzanie podpisów, modyfikowanie modułów i najlepsze praktyki."
-"title": "Modyfikuj kod VBA w programie Excel za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Modyfikuj kod VBA w programie Excel za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/advanced-features/modify-vba-code-excel-aspose-cells-net/"
 "weight": 1
 ---

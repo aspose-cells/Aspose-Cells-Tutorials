@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल फ़ाइलों को XPS प्रारूप में कुशलतापूर्वक निर्यात करना सीखें। यह व्यापक गाइड लोडिंग, सेटिंग विकल्प और रेंडरिंग वर्कबुक को कवर करता है।"
-"title": "Java के लिए Aspose.Cells के साथ Excel को XPS में निर्यात करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.Cells के साथ Excel को XPS में निर्यात करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/workbook-operations/aspose-cells-java-export-excel-xps/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du anpassar Excel-teckensnitt med Aspose.Cells för Java. Den här guiden beskriver hur du kommer åt, ändrar och uppdaterar teckensnittsinställningar inom specifika celldelar."
-"title": "Anpassning av Excel-teckensnitt med Aspose.Cells Java&#50; Åtkomst och uppdatering av celldelar"
+"title": "Anpassning av Excel-teckensnitt med Aspose.Cells Java: Åtkomst och uppdatering av celldelar"
 "url": "/sv/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

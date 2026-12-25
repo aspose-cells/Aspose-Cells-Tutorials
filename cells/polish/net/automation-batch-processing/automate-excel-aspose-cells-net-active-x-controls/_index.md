@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Dowiedz się, jak zautomatyzować tworzenie skoroszytów programu Excel, dodawać interaktywne kontrolki ActiveX i zapisywać je za pomocą Aspose.Cells dla .NET. Idealne do zwiększania produktywności w środowiskach opartych na danych."
-"title": "Automatyzacja skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Tworzenie i zarządzanie kontrolkami ActiveX"
+"title": "Automatyzacja skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET: Tworzenie i zarządzanie kontrolkami ActiveX"
 "url": "/pl/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

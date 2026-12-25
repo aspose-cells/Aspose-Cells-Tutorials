@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt hanterar Excel-arbetsböcker med Aspose.Cells för .NET. Den här handledningen beskriver hur du öppnar filer, delar upp rader/kolumner och optimerar din miljö."
-"title": "Bemästra Excel-arbetsböcker i .NET &#50; Öppna och dela upp rader och kolumner med Aspose.Cells"
+"title": "Bemästra Excel-arbetsböcker i .NET: Öppna och dela upp rader och kolumner med Aspose.Cells"
 "url": "/sv/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

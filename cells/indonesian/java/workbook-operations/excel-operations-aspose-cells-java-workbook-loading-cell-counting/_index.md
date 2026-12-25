@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengelola file Excel dengan mudah menggunakan Aspose.Cells untuk Java, termasuk memuat buku kerja dan menghitung sel. Sempurna untuk mengotomatiskan tugas analisis data."
-"title": "Operasi Excel yang Efisien di Java&#58; Memuat Buku Kerja dan Menghitung Sel dengan Aspose.Cells"
+"title": "Operasi Excel yang Efisien di Java: Memuat Buku Kerja dan Menghitung Sel dengan Aspose.Cells"
 "url": "/id/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

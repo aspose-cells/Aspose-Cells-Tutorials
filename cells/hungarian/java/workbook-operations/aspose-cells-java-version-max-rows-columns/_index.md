@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tanuld meg, hogyan ellenőrizheted az Aspose.Cells Java verzióját, és hogyan határozhatod meg a maximális sorok/oszlopok számát XLS/XLSX formátumokban. Sajátítsd el a munkafüzetek működését Maven/Gradle beállításokkal."
-"title": "Aspose.Cells Java-hoz&#58; Verzióellenőrzés és Excel-korlátok (XLS/XLSX)"
+"title": "Aspose.Cells Java-hoz: Verzióellenőrzés és Excel-korlátok (XLS/XLSX)"
 "url": "/hu/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

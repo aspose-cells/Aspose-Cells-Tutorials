@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını nasıl verimli bir şekilde yöneteceğinizi öğrenin. Bu eğitim dosyaları açmayı, satırları/sütunları gruplandırmayı kaldırmayı ve ortamınızı iyileştirmeyi kapsar."
-"title": ".NET&#58;te Excel Çalışma Kitaplarında Ustalaşın ve Aspose.Cells ile Satırları ve Sütunları Açın ve Gruplandırın"
+"title": ".NET:te Excel Çalışma Kitaplarında Ustalaşın ve Aspose.Cells ile Satırları ve Sütunları Açın ve Gruplandırın"
 "url": "/tr/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

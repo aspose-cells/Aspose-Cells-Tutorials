@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel with Aspose.Cells&#58; Styling Workbooks and Inserting Images in .NET"
+title: "Automate Excel with Aspose.Cells: Styling Workbooks and Inserting Images in .NET"
 description: "Learn how to automate Excel workbook styling and image insertion using Aspose.Cells for .NET. Enhance your data presentations effortlessly."
 date: "2025-04-05"
 weight: 1

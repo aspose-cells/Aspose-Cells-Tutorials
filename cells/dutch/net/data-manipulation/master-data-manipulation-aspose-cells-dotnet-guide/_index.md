@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u datagestuurde taken kunt automatiseren met Aspose.Cells voor .NET. Gebruik hoofdgegevenstabellen, slimme markeringen en naadloze rapportgeneratie."
-"title": "Uitgebreide handleiding&#58; gegevensmanipulatie met Aspose.Cells .NET"
+"title": "Uitgebreide handleiding: gegevensmanipulatie met Aspose.Cells .NET"
 "url": "/nl/net/data-manipulation/master-data-manipulation-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

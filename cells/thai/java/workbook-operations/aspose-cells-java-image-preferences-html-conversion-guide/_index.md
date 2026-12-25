@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีตั้งค่ารูปภาพในการแปลง HTML โดยใช้ Aspose.Cells สำหรับ Java คำแนะนำนี้จะช่วยให้ได้ภาพที่มีคุณภาพสูงเมื่อแปลงไฟล์ Excel ที่ซับซ้อน"
-"title": "Aspose.Cells Java&#58; วิธีการตั้งค่ารูปภาพเพื่อการแปลง HTML ของไฟล์ Excel"
+"title": "Aspose.Cells Java: วิธีการตั้งค่ารูปภาพเพื่อการแปลง HTML ของไฟล์ Excel"
 "url": "/th/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

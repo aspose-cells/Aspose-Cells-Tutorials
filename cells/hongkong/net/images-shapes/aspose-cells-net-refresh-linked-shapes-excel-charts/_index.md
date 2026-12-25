@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 和 C# 重新整理 Excel 圖表中的連結形狀。完善您的動態資料表示技能。"
-"title": "Aspose.Cells .NET&#58;使用 C# 高效率刷新 Excel 圖表連結形狀"
+"title": "Aspose.Cells .NET:使用 C# 高效率刷新 Excel 圖表連結形狀"
 "url": "/zh-hant/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать листы Excel в высококачественные изображения TIFF с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются настройка, конфигурация и рендеринг с помощью сжатия LZW."
-"title": "Преобразование таблиц Excel в изображения TIFF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Преобразование таблиц Excel в изображения TIFF с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/workbook-operations/render-excel-sheets-tiff-images-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách quản lý và truy cập bảng tính Excel theo tên với Aspose.Cells cho .NET. Tối ưu hóa các ứng dụng .NET của bạn với hướng dẫn chi tiết này về quản lý bảng tính hiệu quả."
-"title": "Truy cập các trang tính Excel theo tên trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Truy cập các trang tính Excel theo tên trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/access-excel-sheets-by-name-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak snadno spravovat soubory Excelu pomocí Aspose.Cells pro Javu. Tato komplexní příručka se zabývá snadným vytvářením instancí, manipulací a ukládáním sešitů."
-"title": "Zvládnutí správy Excelu s Aspose.Cells pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí správy Excelu s Aspose.Cells pro Javu: Komplexní průvodce"
 "url": "/cs/java/getting-started/excel-management-aspose-cells-java/"
 "weight": 1
 ---

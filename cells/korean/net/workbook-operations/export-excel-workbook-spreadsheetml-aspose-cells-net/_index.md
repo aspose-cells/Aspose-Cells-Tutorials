@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 XML 기반 SpreadsheetML 형식으로 내보내는 방법을 알아보세요. 이 자세한 가이드를 통해 데이터 관리 워크플로를 간소화하세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 SpreadsheetML로 내보내기&#58; 포괄적인 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 SpreadsheetML로 내보내기: 포괄적인 가이드"
 "url": "/ko/net/workbook-operations/export-excel-workbook-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

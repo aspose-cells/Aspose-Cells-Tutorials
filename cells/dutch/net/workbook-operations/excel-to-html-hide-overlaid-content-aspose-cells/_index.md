@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u complexe Excel-bestanden kunt converteren naar webvriendelijke HTML-formaten met Aspose.Cells voor .NET. Deze handleiding behandelt het verbergen van overlappende content met HtmlSaveOptions, wat zorgt voor visueel aantrekkelijke en functionele resultaten."
-"title": "Excel-bestanden naar HTML converteren met Aspose.Cells voor .NET&#58; overlappende inhoud verbergen"
+"title": "Excel-bestanden naar HTML converteren met Aspose.Cells voor .NET: overlappende inhoud verbergen"
 "url": "/nl/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a copiar eficientemente rangos con nombre en archivos de Excel usando Aspose.Cells para .NET con esta guía completa. Domine la gestión de rangos y mejore sus habilidades de manipulación de datos."
-"title": "Copiar rangos con nombre en C# usando Aspose.Cells&#58; guía paso a paso"
+"title": "Copiar rangos con nombre en C# usando Aspose.Cells: guía paso a paso"
 "url": "/es/net/range-management/copy-named-ranges-csharp-aspose-cells-guide/"
 "weight": 1
 ---

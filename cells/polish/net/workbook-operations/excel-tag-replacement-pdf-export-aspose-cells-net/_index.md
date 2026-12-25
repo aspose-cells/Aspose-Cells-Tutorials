@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować zastępowanie tagów w programie Excel i eksportować skoroszyty jako wysokiej jakości pliki PDF przy użyciu Aspose.Cells for .NET. Usprawnij skutecznie przepływy pracy nad dokumentami."
-"title": "Zastępowanie tagów programu Excel i eksportowanie plików PDF przy użyciu Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Zastępowanie tagów programu Excel i eksportowanie plików PDF przy użyciu Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-opmerkingen beheert en verwijdert met Aspose.Cells voor Java. Automatiseer de gegevensverwerking met onze stapsgewijze handleiding voor het beheer van opmerkingen."
-"title": "Master Aspose.Cells Java&#58; efficiënt beheer van Excel-opmerkingen"
+"title": "Master Aspose.Cells Java: efficiënt beheer van Excel-opmerkingen"
 "url": "/nl/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện và tùy chỉnh biểu đồ đường Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách thêm chuỗi, tùy chỉnh các thành phần và ứng dụng thực tế."
-"title": "Cải thiện biểu đồ đường Excel với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cải thiện biểu đồ đường Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/enhance-excel-line-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

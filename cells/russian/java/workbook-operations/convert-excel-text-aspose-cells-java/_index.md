@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как легко преобразовать листы Excel в текст с помощью Aspose.Cells для Java. Это руководство охватывает установку, настройку и практическое применение."
-"title": "Преобразование Excel в текст с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Преобразование Excel в текст с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

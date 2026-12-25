@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tải, lưu và thao tác hiệu quả các hình dạng trong tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập môi trường của bạn đến quản lý hình dạng nâng cao."
-"title": "Làm chủ thao tác Excel với Aspose.Cells trong Java&#58; Tải, Lưu và Quản lý Hình dạng"
+"title": "Làm chủ thao tác Excel với Aspose.Cells trong Java: Tải, Lưu và Quản lý Hình dạng"
 "url": "/vi/java/data-manipulation/excel-manipulation-aspose-cells-java-guide/"
 "weight": 1
 ---

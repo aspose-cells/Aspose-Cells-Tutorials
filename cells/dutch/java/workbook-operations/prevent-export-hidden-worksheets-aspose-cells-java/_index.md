@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Aspose.Cells voor Java zo kunt configureren dat verborgen werkbladen tijdens het exporteren worden overgeslagen. Zo krijgt u schone en beknopte gegevensuitvoer."
-"title": "Hoe u kunt voorkomen dat verborgen werkbladen in Aspose.Cells Java worden geëxporteerd&#58; een complete handleiding"
+"title": "Hoe u kunt voorkomen dat verborgen werkbladen in Aspose.Cells Java worden geëxporteerd: een complete handleiding"
 "url": "/nl/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

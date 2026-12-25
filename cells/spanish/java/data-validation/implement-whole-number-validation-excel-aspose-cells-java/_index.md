@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a implementar la validación de datos de números enteros en Excel con Aspose.Cells para Java. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Implemente la validación de datos de números enteros en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Implemente la validación de datos de números enteros en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Aspose.Cells .NET gebruikt om formules in Excel-werkmappen efficiënt weer te geven. Deze handleiding behandelt de installatie, bewerking van werkmappen en praktische toepassingen."
-"title": "Formules weergeven in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding voor efficiënt werkmapbeheer"
+"title": "Formules weergeven in Excel met Aspose.Cells .NET: een uitgebreide handleiding voor efficiënt werkmapbeheer"
 "url": "/nl/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

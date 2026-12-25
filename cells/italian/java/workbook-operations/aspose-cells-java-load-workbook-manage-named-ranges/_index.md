@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare le attività di Excel in Java utilizzando Aspose.Cells. Questa guida illustra come caricare cartelle di lavoro e gestire in modo efficiente gli intervalli denominati."
-"title": "Padroneggiare le operazioni delle cartelle di lavoro in Java&#58; caricare file Excel e gestire intervalli denominati con Aspose.Cells"
+"title": "Padroneggiare le operazioni delle cartelle di lavoro in Java: caricare file Excel e gestire intervalli denominati con Aspose.Cells"
 "url": "/it/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

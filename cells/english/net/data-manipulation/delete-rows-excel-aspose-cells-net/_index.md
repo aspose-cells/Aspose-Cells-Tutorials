@@ -1,5 +1,5 @@
 ---
-title: "Delete Multiple Rows in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Manipulation"
+title: "Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation"
 description: "Learn how to efficiently delete multiple rows from an Excel file using Aspose.Cells .NET. This guide covers installation, implementation, and best practices."
 date: "2025-04-05"
 weight: 1

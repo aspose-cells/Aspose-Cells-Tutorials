@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการสร้างวัตถุข้อมูลแบบห่อหุ้มที่ปลอดภัยและมีประสิทธิภาพใน Java โดยใช้ Aspose.Cells เพื่อการจัดการไฟล์ Excel ขั้นสูง"
-"title": "การนำ Encapsulated Data Objects ไปใช้ใน Java ด้วย Aspose.Cells&#58; คู่มือฉบับสมบูรณ์"
+"title": "การนำ Encapsulated Data Objects ไปใช้ใน Java ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/integration-interoperability/java-encapsulation-aspose-cells-guide/"
 "weight": 1
 ---

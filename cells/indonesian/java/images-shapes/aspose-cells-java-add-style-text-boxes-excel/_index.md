@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menambahkan dan memberi gaya pada kotak teks di Excel menggunakan Aspose.Cells untuk Java. Sempurnakan laporan Anda dengan anotasi kustom, hyperlink, dan banyak lagi."
-"title": "Tutorial Java Aspose.Cells&#58; Menambahkan dan Menata Kotak Teks di Excel"
+"title": "Tutorial Java Aspose.Cells: Menambahkan dan Menata Kotak Teks di Excel"
 "url": "/id/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

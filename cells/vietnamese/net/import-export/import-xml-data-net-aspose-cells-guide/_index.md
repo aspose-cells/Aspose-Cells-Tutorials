@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách nhập dữ liệu XML vào Excel một cách liền mạch bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách nhập dữ liệu XML vào Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách nhập dữ liệu XML vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/import-export/import-xml-data-net-aspose-cells-guide/"
 "weight": 1
 ---

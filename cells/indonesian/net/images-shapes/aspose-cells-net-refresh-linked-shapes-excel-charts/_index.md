@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyegarkan bentuk yang ditautkan dalam bagan Excel menggunakan Aspose.Cells untuk .NET dan C#. Sempurnakan keterampilan representasi data dinamis Anda."
-"title": "Aspose.Cells .NET&#58; Menyegarkan Bentuk Terkait Bagan Excel Secara Efisien dengan C#"
+"title": "Aspose.Cells .NET: Menyegarkan Bentuk Terkait Bagan Excel Secara Efisien dengan C#"
 "url": "/id/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

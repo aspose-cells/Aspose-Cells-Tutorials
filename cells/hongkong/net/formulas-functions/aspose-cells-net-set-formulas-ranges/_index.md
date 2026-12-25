@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動設定範圍內的公式。使用 C# 有效率簡化您的 Excel 工作流程。"
-"title": "使用 Aspose.Cells .NET 自動執行 Excel 任務&#58;在範圍內設定公式"
+"title": "使用 Aspose.Cells .NET 自動執行 Excel 任務:在範圍內設定公式"
 "url": "/zh-hant/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om Excel-werkmappen te maken en vorm te geven. Deze handleiding behandelt het maken van werkmappen, stylingtechnieken en praktische toepassingen."
-"title": "Werkboekstyling in Java onder de knie krijgen met Aspose.Cells&#58; een complete gids"
+"title": "Werkboekstyling in Java onder de knie krijgen met Aspose.Cells: een complete gids"
 "url": "/nl/java/formatting/aspose-cells-java-workbook-styling-guide/"
 "weight": 1
 ---

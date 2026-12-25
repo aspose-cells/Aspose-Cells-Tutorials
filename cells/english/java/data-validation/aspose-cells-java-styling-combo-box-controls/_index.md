@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Styling Cells & Adding ComboBox Controls for Excel Automation"
+title: "Mastering Aspose.Cells Java: Styling Cells & Adding ComboBox Controls for Excel Automation"
 description: "Learn how to automate Excel tasks using Aspose.Cells for Java. This guide covers cell styling and adding combo box controls, enhancing your spreadsheets."
 date: "2025-04-07"
 weight: 1

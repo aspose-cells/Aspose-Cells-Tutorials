@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Query Tables Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Master Excel Query Tables Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to read, modify, and save Excel Query Tables with Aspose.Cells for .NET. Streamline your data management workflow."
 date: "2025-04-05"
 weight: 1

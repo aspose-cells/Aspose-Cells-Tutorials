@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-bestanden naadloos kunt openen en bewerken in uw Java-applicaties met Aspose.Cells. Deze uitgebreide handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Een Excel-bestand openen met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Een Excel-bestand openen met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/getting-started/open-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

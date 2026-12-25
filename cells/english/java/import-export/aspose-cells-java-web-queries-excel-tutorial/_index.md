@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells Java for Web Queries in Excel&#58; A Comprehensive Guide"
+title: "Master Aspose.Cells Java for Web Queries in Excel: A Comprehensive Guide"
 description: "Learn how to use Aspose.Cells for Java to manage web queries in Excel workbooks. Enhance your data processing with this detailed tutorial."
 date: "2025-04-09"
 weight: 1

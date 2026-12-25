@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và cấu hình sổ làm việc có biểu đồ bằng Aspose.Cells .NET, nâng cao khả năng trực quan hóa dữ liệu của bạn một cách liền mạch."
-"title": "Aspose.Cells .NET&#58; Tạo sổ làm việc & biểu đồ cho Excel tự động hóa"
+"title": "Aspose.Cells .NET: Tạo sổ làm việc & biểu đồ cho Excel tự động hóa"
 "url": "/vi/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

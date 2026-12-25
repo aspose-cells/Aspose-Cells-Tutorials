@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Words Java 程式碼教程"
-"title": "指南&#58; Aspose.Cells Java許可證和Excel任務"
+"title": "指南: Aspose.Cells Java許可證和Excel任務"
 "url": "/zh-hant/java/getting-started/aspose-cells-java-license-excel-operations-guide/"
 "weight": 1
 ---

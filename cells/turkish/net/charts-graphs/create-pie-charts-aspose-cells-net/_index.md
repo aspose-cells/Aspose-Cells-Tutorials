@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak lider çizgileriyle dinamik pasta grafikleri oluşturmayı öğrenin. Veri görselleştirme becerilerinizi geliştirmek için bu kılavuzu izleyin."
-"title": "Aspose.Cells .NET&#58;te Lider Çizgileriyle Pasta Grafikleri Oluşturma Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:te Lider Çizgileriyle Pasta Grafikleri Oluşturma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

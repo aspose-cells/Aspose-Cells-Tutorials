@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie Ihre Excel-Berichte mit Aspose.Cells für Java mit Pfeilspitzen erweitern. Perfekt für die Datenvisualisierung und diagrammatische Darstellungen."
-"title": "Excel-Berichte meistern&#58; Hinzufügen von Pfeilspitzen in Aspose.Cells für Java"
+"title": "Excel-Berichte meistern: Hinzufügen von Pfeilspitzen in Aspose.Cells für Java"
 "url": "/de/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

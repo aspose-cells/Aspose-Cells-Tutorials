@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara melakukan perhitungan langsung secara efisien di Excel dengan Aspose.Cells for .NET. Otomatiskan pemrosesan rumus dan tingkatkan manajemen data."
-"title": "Rumus Perhitungan Langsung di Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Rumus Perhitungan Langsung di Excel menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Учебник по коду для Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Создание и управление книгами Excel"
+"title": "Aspose.Cells .NET: Создание и управление книгами Excel"
 "url": "/ru/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

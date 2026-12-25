@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý các kịch bản Excel theo chương trình bằng Aspose.Cells cho .NET, nâng cao kỹ năng phân tích dữ liệu và tự động hóa của bạn."
-"title": "Quản lý tình huống Excel chuyên nghiệp với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý tình huống Excel chuyên nghiệp với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

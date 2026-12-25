@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengatur rumus bersama secara efisien di beberapa baris menggunakan Aspose.Cells untuk .NET. Tingkatkan kinerja dan kemudahan perawatan operasi Excel Anda."
-"title": "Mengoptimalkan Operasi Excel di .NET dengan Aspose.Cells&#58; Menguasai Rumus Bersama"
+"title": "Mengoptimalkan Operasi Excel di .NET dengan Aspose.Cells: Menguasai Rumus Bersama"
 "url": "/id/net/performance-optimization/optimize-aspose-cells-net-shared-formulas/"
 "weight": 1
 ---

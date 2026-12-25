@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xử lý các cột trùng lặp trong Excel bằng Aspose.Cells cho .NET. Tự động tạo sổ làm việc, quản lý dữ liệu và xuất dữ liệu một cách liền mạch."
-"title": "Aspose.Cells .NET&#58; Quản lý hiệu quả các cột trùng lặp trong sổ làm việc Excel"
+"title": "Aspose.Cells .NET: Quản lý hiệu quả các cột trùng lặp trong sổ làm việc Excel"
 "url": "/vi/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak opanować formatowanie danych w Javie za pomocą Aspose.Cells. Ten przewodnik obejmuje konfigurację, niestandardowe style, formatowanie warunkowe i wiele więcej."
-"title": "Formatowanie danych głównych w Javie przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Formatowanie danych głównych w Javie przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/formatting/mastering-data-formatting-java-aspose-cells/"
 "weight": 1
 ---

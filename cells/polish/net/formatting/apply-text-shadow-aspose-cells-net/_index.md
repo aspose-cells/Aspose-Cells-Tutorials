@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dodawać efekty cienia tekstu w raportach programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, konfigurację i przykłady kodu."
-"title": "Jak zastosować cień tekstu w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Jak zastosować cień tekstu w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

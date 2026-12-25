@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować i udoskonalić formatowanie kolumn w programie Excel za pomocą pakietu Aspose.Cells for .NET, zapewniając spójność i wydajność arkuszy kalkulacyjnych."
-"title": "Automatyzacja formatowania kolumn w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja formatowania kolumn w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/formatting/excel-column-formatting-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak přistupovat k datům kontingenčních tabulek v souborech Excelu a jak s nimi manipulovat pomocí Aspose.Cells v Javě. Tato příručka se zabývá nastavením, načítáním sešitů, přístupem k pracovním listům a dalšími informacemi."
-"title": "Zvládnutí Aspose.Cells pro Javu&#58; Přístup k datům kontingenčních tabulek v souborech Excelu"
+"title": "Zvládnutí Aspose.Cells pro Javu: Přístup k datům kontingenčních tabulek v souborech Excelu"
 "url": "/cs/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

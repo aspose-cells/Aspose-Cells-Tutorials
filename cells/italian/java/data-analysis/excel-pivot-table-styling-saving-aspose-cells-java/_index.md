@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Impara a automatizzare lo stile e il salvataggio delle tabelle pivot di Excel utilizzando Aspose.Cells per Java. Questa guida illustra la creazione di cartelle di lavoro, l'applicazione di stili e altro ancora."
-"title": "Automatizza lo stile e il salvataggio delle tabelle pivot di Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Automatizza lo stile e il salvataggio delle tabelle pivot di Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/"
 "weight": 1
 ---

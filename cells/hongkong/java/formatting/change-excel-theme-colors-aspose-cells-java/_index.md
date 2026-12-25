@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 以程式設計方式變更 Excel 檔案中的主題顏色。請按照本逐步指南來增強電子表格的外觀並保持品牌一致性。"
-"title": "如何使用 Aspose.Cells for Java 更改 Excel 主題顏色&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 更改 Excel 主題顏色:綜合指南"
 "url": "/zh-hant/java/formatting/change-excel-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come estrarre e salvare un'immagine di sfondo ODS utilizzando Aspose.Cells per .NET con questa guida completa."
-"title": "Estrarre l'immagine di sfondo ODS utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Estrarre l'immagine di sfondo ODS utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

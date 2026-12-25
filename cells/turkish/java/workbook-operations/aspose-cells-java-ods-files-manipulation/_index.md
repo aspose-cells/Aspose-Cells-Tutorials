@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java'da Aspose.Cells kütüphanesini kullanarak OpenDocument E-Tablolarını (ODS) işlemeyi ve düzenlemeyi öğrenin. Bu kılavuz, kurulumu, çalışma sayfalarını yüklemeyi, arka plan ayarlarını çıkarmayı ve görüntüleri kaydetmeyi kapsar."
-"title": "ODS Dosyaları için Aspose.Cells Java'da Ustalaşın&#58; Çalışma Kitabı İşlemlerine Kapsamlı Bir Kılavuz"
+"title": "ODS Dosyaları için Aspose.Cells Java'da Ustalaşın: Çalışma Kitabı İşlemlerine Kapsamlı Bir Kılavuz"
 "url": "/tr/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

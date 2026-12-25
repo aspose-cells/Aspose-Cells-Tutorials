@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować eksportowanie danych z programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje tworzenie wystąpień skoroszytów, dostęp do nazwanych zakresów i eksportowanie danych z opcjami."
-"title": "Automatyzacja eksportu danych z programu Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Automatyzacja eksportu danych z programu Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/"
 "weight": 1
 ---

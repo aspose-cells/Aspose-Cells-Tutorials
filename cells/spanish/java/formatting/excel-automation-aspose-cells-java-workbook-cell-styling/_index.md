@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar libros de Excel y aplicar estilos a celdas con Aspose.Cells en Java. Esta guía abarca la creación de libros, la gestión de hojas de cálculo y el estilo de celdas."
-"title": "Automatización de Excel con Aspose.Cells para Java&#58; Guía de estilo de libros y celdas"
+"title": "Automatización de Excel con Aspose.Cells para Java: Guía de estilo de libros y celdas"
 "url": "/es/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

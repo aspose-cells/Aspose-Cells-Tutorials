@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare e personalizzare caselle di testo in Excel utilizzando Aspose.Cells per .NET, migliorando interattività e funzionalità."
-"title": "Gestire le caselle di testo in Excel con Aspose.Cells .NET&#58; una guida completa"
+"title": "Gestire le caselle di testo in Excel con Aspose.Cells .NET: una guida completa"
 "url": "/it/net/images-shapes/excel-text-boxes-aspose-cells-net/"
 "weight": 1
 ---

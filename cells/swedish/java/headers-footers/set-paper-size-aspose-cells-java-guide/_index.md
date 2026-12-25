@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du ställer in och hämtar pappersstorlekar som A4, A3, A2 och Letter med Aspose.Cells för Java. Den här guiden täcker allt från installation till avancerade konfigurationer."
-"title": "Inställning av huvudpappersstorlek i Aspose.Cells Java &#50; Konfigurera sidhuvuden och sidfot enkelt"
+"title": "Inställning av huvudpappersstorlek i Aspose.Cells Java: Konfigurera sidhuvuden och sidfot enkelt"
 "url": "/sv/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 透過資料透視表有效地建立、格式化和分析資料。本指南涵蓋了從設定到高級功能的所有內容。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 建立和格式化資料透視表綜合指南"
+"title": "如何使用 Aspose.Cells for .NET: 建立和格式化資料透視表綜合指南"
 "url": "/zh-hant/net/data-analysis/pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

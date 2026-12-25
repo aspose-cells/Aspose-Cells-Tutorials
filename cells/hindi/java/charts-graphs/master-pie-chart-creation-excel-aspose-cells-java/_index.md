@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells के साथ Excel में पाई चार्ट बनाना और कस्टमाइज़ करना सीखें। अपने डेटा विज़ुअलाइज़ेशन कौशल को बढ़ाने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पाई चार्ट बनाएं&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पाई चार्ट बनाएं: एक व्यापक गाइड"
 "url": "/hi/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

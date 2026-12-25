@@ -1,5 +1,5 @@
 ---
-title: "Efficient Dual-Sort Data in Excel Using Aspose.Cells for Java&#58; A Step-by-Step Guide"
+title: "Efficient Dual-Sort Data in Excel Using Aspose.Cells for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently sort data in Excel using dual-criteria with Aspose.Cells for Java. This comprehensive guide covers everything from setup to saving sorted files."
 date: "2025-04-07"
 weight: 1

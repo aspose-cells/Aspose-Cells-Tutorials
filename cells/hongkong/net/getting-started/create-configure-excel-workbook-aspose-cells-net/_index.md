@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 建立、設定和管理 Excel 工作簿。本指南涵蓋安裝、工作簿建立、資料輸入、字型自訂和目錄管理。"
-"title": "如何使用 Aspose.Cells .NET&#58; 建立和設定 Excel 工作簿逐步指南"
+"title": "如何使用 Aspose.Cells .NET: 建立和設定 Excel 工作簿逐步指南"
 "url": "/zh-hant/net/getting-started/create-configure-excel-workbook-aspose-cells-net/"
 "weight": 1
 ---

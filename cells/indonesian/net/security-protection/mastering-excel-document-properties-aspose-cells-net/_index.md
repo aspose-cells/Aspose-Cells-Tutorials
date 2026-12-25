@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola dan menyesuaikan properti dokumen dalam file Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga penggunaan tingkat lanjut."
-"title": "Menguasai Properti Dokumen Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Properti Dokumen Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile şelale grafiği oluşturmayı ve özelleştirmeyi öğrenin. Veri görselleştirme becerilerinizi geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells&#58;i Kullanarak .NET'te Şelale Grafiği Nasıl Oluşturulur Adım Adım Kılavuz"
+"title": "Aspose.Cells:i Kullanarak .NET'te Şelale Grafiği Nasıl Oluşturulur Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/create-waterfall-chart-aspose-cells-net/"
 "weight": 1
 ---

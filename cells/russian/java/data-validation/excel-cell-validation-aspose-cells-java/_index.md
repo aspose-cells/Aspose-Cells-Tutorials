@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как реализовать проверку ячеек Excel с помощью Aspose.Cells в Java. В этом руководстве рассматривается загрузка рабочих книг, применение правил данных и обеспечение точности."
-"title": "Проверка ячеек Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Проверка ячеек Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

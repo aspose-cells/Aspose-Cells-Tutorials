@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel grafiklerine temaların nasıl uygulanacağını öğrenin. Bu kılavuz kurulum, tema uygulaması ve değişiklikleri kaydetmeyi kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel Grafiklerine Temalar Nasıl Uygulanır Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel Grafiklerine Temalar Nasıl Uygulanır Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak sprawnie otwierać pliki rozdzielone tabulatorami za pomocą Aspose.Cells dla .NET w projektach C#. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, konfiguracji i wydajności."
-"title": "Jak otwierać pliki rozdzielone tabulatorami za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak otwierać pliki rozdzielone tabulatorami za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/open-tab-delimited-files-aspose-cells-net/"
 "weight": 1
 ---

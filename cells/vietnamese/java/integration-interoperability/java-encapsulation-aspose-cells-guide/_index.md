@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tạo các đối tượng dữ liệu được đóng gói an toàn và hiệu quả trong Java bằng cách sử dụng Aspose.Cells để thao tác với tệp Excel nâng cao."
-"title": "Triển khai các đối tượng dữ liệu được đóng gói trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Triển khai các đối tượng dữ liệu được đóng gói trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/integration-interoperability/java-encapsulation-aspose-cells-guide/"
 "weight": 1
 ---

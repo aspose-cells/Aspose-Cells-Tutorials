@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u datumvalidatie in Excel implementeert met behulp van .NET en Aspose.Cells voor gegevensintegriteit. Volg deze stapsgewijze handleiding."
-"title": "Hoe u datumvalidatie implementeert in .NET met behulp van Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Hoe u datumvalidatie implementeert in .NET met behulp van Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/data-validation/implement-date-validation-net-aspose-cells/"
 "weight": 1
 ---

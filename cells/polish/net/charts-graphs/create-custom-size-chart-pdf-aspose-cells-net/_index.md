@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak używać Aspose.Cells dla .NET do tworzenia wykresów PDF z niestandardowymi rozmiarami stron. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć przygotowywanie dokumentów i raportowanie."
-"title": "Tworzenie niestandardowej tabeli rozmiarów w formacie PDF za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie niestandardowej tabeli rozmiarów w formacie PDF za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/"
 "weight": 1
 ---

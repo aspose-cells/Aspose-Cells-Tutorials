@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 작업을 자동화하는 방법을 알아보세요. 이 가이드에서는 통합 문서를 로드하고 공유 수식을 효율적으로 적용하는 방법을 다룹니다."
-"title": "Java에서 Excel 자동화&#58; Aspose.Cells를 사용하여 통합 문서 로드 및 공유 수식 적용"
+"title": "Java에서 Excel 자동화: Aspose.Cells를 사용하여 통합 문서 로드 및 공유 수식 적용"
 "url": "/ko/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

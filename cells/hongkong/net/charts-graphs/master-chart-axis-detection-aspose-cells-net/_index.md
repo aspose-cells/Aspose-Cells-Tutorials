@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 偵測圖表軸。本指南涵蓋了 C# 中的設定、識別主軸和次軸以及最佳實踐。"
-"title": "使用 Aspose.Cells .NET&#58; 進行主圖表軸檢測綜合指南"
+"title": "使用 Aspose.Cells .NET: 進行主圖表軸檢測綜合指南"
 "url": "/zh-hant/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 新增帶有命名目標的 PDF 書籤來增強您的 Excel 報表。本指南涵蓋安裝、設定和實際程式碼範例。"
-"title": "如何使用 Aspose.Cells .NET&#58; 建立帶有命名目標的 PDF 書籤逐步指南"
+"title": "如何使用 Aspose.Cells .NET: 建立帶有命名目標的 PDF 書籤逐步指南"
 "url": "/zh-hant/net/workbook-operations/create-pdf-bookmarks-named-destinations-aspose-cells-dotnet/"
 "weight": 1
 ---

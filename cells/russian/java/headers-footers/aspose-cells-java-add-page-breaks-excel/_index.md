@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как добавлять разрывы страниц в Excel с помощью Aspose.Cells для Java, улучшая представление данных с помощью эффективного форматирования."
-"title": "Добавьте разрывы страниц в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Добавьте разрывы страниц в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

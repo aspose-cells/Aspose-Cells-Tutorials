@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come importare facilmente dati XML in Excel utilizzando Aspose.Cells per .NET. Questa guida dettagliata illustra la configurazione, gli esempi di codice e le best practice."
-"title": "Come importare dati XML in Excel con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come importare dati XML in Excel con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/import-export/import-xml-data-net-aspose-cells-guide/"
 "weight": 1
 ---

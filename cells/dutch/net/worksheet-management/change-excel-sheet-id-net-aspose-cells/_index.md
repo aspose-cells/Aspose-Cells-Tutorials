@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-sheet-ID's kunt wijzigen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures voor efficiënt werkbladbeheer."
-"title": "Hoe u Excel-blad-ID's in .NET kunt wijzigen met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Hoe u Excel-blad-ID's in .NET kunt wijzigen met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/"
 "weight": 1
 ---

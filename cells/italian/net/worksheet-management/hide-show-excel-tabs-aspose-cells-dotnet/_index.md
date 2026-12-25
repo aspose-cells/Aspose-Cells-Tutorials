@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come nascondere o visualizzare in modo efficiente le schede in Excel con Aspose.Cells per .NET. Migliora le tue competenze di gestione dei fogli di calcolo e migliora l'usabilità."
-"title": "Nascondere o visualizzare le schede di Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Nascondere o visualizzare le schede di Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

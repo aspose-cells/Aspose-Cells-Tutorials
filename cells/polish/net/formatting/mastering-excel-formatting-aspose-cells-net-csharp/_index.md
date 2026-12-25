@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować i ulepszyć arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik krok po kroku obejmuje formatowanie, styl warunkowy i wskazówki dotyczące wydajności."
-"title": "Opanowanie prezentacji danych za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku po formatowaniu komórek programu Excel w języku C#"
+"title": "Opanowanie prezentacji danych za pomocą Aspose.Cells .NET: Przewodnik krok po kroku po formatowaniu komórek programu Excel w języku C#"
 "url": "/pl/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

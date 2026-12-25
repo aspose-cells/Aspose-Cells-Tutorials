@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Bemästra filformatidentifiering i Excel, Word och PowerPoint med Aspose.Cells för .NET. Lär dig hur du automatiserar dokumentbehandling effektivt."
-"title": "Identifiera filformat med Aspose.Cells .NET&#58; En omfattande guide för arbetsboksoperationer"
+"title": "Identifiera filformat med Aspose.Cells .NET: En omfattande guide för arbetsboksoperationer"
 "url": "/sv/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

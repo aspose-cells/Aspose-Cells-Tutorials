@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk .NET untuk mengotomatiskan pengaturan judul cetak di Excel, memastikan tajuk tetap terlihat di setiap halaman yang dicetak."
-"title": "Menguasai Aspose.Cells .NET&#58; Mengotomatiskan Judul Cetak di Buku Kerja Excel"
+"title": "Menguasai Aspose.Cells .NET: Mengotomatiskan Judul Cetak di Buku Kerja Excel"
 "url": "/id/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

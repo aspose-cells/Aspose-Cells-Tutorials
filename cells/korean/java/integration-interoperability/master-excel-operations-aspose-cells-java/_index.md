@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 통합 문서 로드, 글로벌화 옵션 설정, 소계 추가, 수식 계산, 열 자동 맞춤 등 Excel 작업을 자동화하는 방법을 알아보세요."
-"title": "Aspose.Cells를 활용한 Java 기반 Excel 자동화 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells를 활용한 Java 기반 Excel 자동화 마스터하기: 완벽한 가이드"
 "url": "/ko/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Automation in Java Using Aspose.Cells&#58; A Complete Guide"
+title: "Master Excel Automation in Java Using Aspose.Cells: A Complete Guide"
 description: "Learn to automate Excel tasks with Aspose.Cells for Java, including loading workbooks, setting globalization options, adding subtotals, calculating formulas, and auto-fitting columns."
 date: "2025-04-08"
 weight: 1

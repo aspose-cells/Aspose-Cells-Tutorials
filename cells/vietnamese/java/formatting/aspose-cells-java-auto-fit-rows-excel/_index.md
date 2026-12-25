@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tự động điều chỉnh chiều cao hàng trong sổ làm việc Excel, đảm bảo dữ liệu được trình bày gọn gàng và dễ đọc."
-"title": "Tự động điều chỉnh các hàng trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tự động điều chỉnh các hàng trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/aspose-cells-java-auto-fit-rows-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie rozdzielić komórki w plikach Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, wykrywanie i rozłączanie połączonych komórek z przykładami kodu."
-"title": "Rozdzielanie komórek Excela w Javie za pomocą Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Rozdzielanie komórek Excela w Javie za pomocą Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/java/range-management/unmerge-excel-cells-aspose-cells-java-guide/"
 "weight": 1
 ---

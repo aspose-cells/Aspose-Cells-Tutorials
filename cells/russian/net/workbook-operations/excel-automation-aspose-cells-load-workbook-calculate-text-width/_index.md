@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать задачи Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается загрузка рабочих книг и расчет ширины текста в ячейках."
-"title": "Автоматизация Excel с помощью Aspose.Cells для .NET&#58; Загрузка рабочей книги и расчет ширины текста"
+"title": "Автоматизация Excel с помощью Aspose.Cells для .NET: Загрузка рабочей книги и расчет ширины текста"
 "url": "/ru/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java Zellen mit Regex-Mustern in Excel finden. Verbessern Sie Ihre Datenmanipulationsfähigkeiten mit diesem umfassenden Leitfaden."
-"title": "Beherrschung von Aspose.Cells Java&#58; Zellen mit regulären Ausdrücken in Excel suchen"
+"title": "Beherrschung von Aspose.Cells Java: Zellen mit regulären Ausdrücken in Excel suchen"
 "url": "/de/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

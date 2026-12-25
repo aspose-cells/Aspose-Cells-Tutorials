@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile grafik eksenlerinin nasıl algılanacağını öğrenin. Bu kılavuz, C# dilinde birincil ve ikincil eksenlerin kurulumunu, tanımlanmasını ve en iyi uygulamaları kapsar."
-"title": "Aspose.Cells .NET&#58; Kullanarak Ana Grafik Eksen Algılama Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Ana Grafik Eksen Algılama Kapsamlı Bir Kılavuz"
 "url": "/tr/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

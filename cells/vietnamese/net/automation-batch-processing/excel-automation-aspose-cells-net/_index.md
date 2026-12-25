@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tạo sổ làm việc, điền dữ liệu và thiết lập liên kết ngoài hiệu quả."
-"title": "Tự động hóa Excel với Aspose.Cells .NET&#58; Tạo sổ làm việc & Đặt liên kết ngoài"
+"title": "Tự động hóa Excel với Aspose.Cells .NET: Tạo sổ làm việc & Đặt liên kết ngoài"
 "url": "/vi/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

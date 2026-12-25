@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come filtrare in modo efficiente le celle vuote dai tuoi dataset Excel utilizzando Aspose.Cells per Java. Semplifica la tua analisi dei dati con questa guida passo passo."
-"title": "Come filtrare le celle vuote in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come filtrare le celle vuote in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-analysis/filter-blank-cells-excel-aspose-java/"
 "weight": 1
 ---

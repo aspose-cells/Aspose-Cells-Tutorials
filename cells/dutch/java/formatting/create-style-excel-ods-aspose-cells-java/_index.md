@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel- en ODS-bestanden programmatisch kunt maken, vormgeven en beheren met Aspose.Cells voor Java. Bespaar tijd en verminder fouten in uw spreadsheettaken."
-"title": "Excel/ODS-bestanden maken en stylen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel/ODS-bestanden maken en stylen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting/create-style-excel-ods-aspose-cells-java/"
 "weight": 1
 ---

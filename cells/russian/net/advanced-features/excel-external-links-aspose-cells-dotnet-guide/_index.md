@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как управлять и отображать внешние ссылки в книгах Excel с помощью Aspose.Cells for .NET. В этом руководстве рассматриваются настройка, загрузка книг и итерация по ссылкам."
-"title": "Освоение внешних ссылок Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Освоение внешних ссылок Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

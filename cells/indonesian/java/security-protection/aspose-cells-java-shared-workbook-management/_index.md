@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara membuat dan mengelola buku kerja bersama secara efisien menggunakan Aspose.Cells untuk Java. Tingkatkan kolaborasi, kelola log revisi, dan sederhanakan proses manajemen Excel Anda."
-"title": "Menguasai Buku Kerja Bersama di Java dengan Aspose.Cells&#58; Panduan Lengkap tentang Keamanan & Perlindungan"
+"title": "Menguasai Buku Kerja Bersama di Java dengan Aspose.Cells: Panduan Lengkap tentang Keamanan & Perlindungan"
 "url": "/id/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

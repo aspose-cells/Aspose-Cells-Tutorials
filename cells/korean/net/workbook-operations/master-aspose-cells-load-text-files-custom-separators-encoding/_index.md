@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells를 사용하여 .NET에서 사용자 지정 구분 기호와 인코딩을 적용한 텍스트 파일을 효율적으로 로드하는 방법을 알아보세요. CSV 및 기타 구분 기호 형식을 처리하는 데 적합합니다."
-"title": "Aspose.Cells for .NET을 사용하여 사용자 정의 구분 기호가 있는 텍스트 파일 로드하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 사용자 정의 구분 기호가 있는 텍스트 파일 로드하기: 종합 가이드"
 "url": "/ko/net/workbook-operations/master-aspose-cells-load-text-files-custom-separators-encoding/"
 "weight": 1
 ---

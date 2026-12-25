@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengimplementasikan penanda pintar dan rumus di Aspose.Cells untuk Java, meningkatkan otomatisasi Excel dengan fungsionalitas spreadsheet yang tangguh."
-"title": "Menguasai Aspose.Cells Java&#58; Menerapkan Penanda Cerdas & Rumus untuk Otomatisasi Excel"
+"title": "Menguasai Aspose.Cells Java: Menerapkan Penanda Cerdas & Rumus untuk Otomatisasi Excel"
 "url": "/id/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

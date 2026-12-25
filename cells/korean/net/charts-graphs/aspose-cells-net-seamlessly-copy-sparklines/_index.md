@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "C#을 사용하여 Aspose.Cells .NET을 사용하여 Excel에서 스파크라인을 효율적으로 복사하는 방법을 알아보세요. 코드 예제와 모범 사례가 포함된 이 자세한 가이드를 통해 프로세스를 완벽하게 익혀보세요."
-"title": "Aspose.Cells .NET을 사용하여 Excel에서 스파크라인을 복사하는 방법&#58; C# 개발자를 위한 종합 가이드"
+"title": "Aspose.Cells .NET을 사용하여 Excel에서 스파크라인을 복사하는 방법: C# 개발자를 위한 종합 가이드"
 "url": "/ko/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

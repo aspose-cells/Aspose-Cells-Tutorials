@@ -1,5 +1,5 @@
 ---
-title: "Extend Excel with Aspose.Cells&#58; Register and Call User-Defined Functions (UDFs) in .NET"
+title: "Extend Excel with Aspose.Cells: Register and Call User-Defined Functions (UDFs) in .NET"
 description: "Learn how to enhance Excel workbooks by registering and calling UDFs using Aspose.Cells for .NET. Master custom functions and boost your data processing efficiency."
 date: "2025-04-05"
 weight: 1

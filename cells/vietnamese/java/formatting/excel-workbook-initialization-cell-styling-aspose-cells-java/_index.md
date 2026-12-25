@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Làm chủ việc khởi tạo và định dạng sổ làm việc Excel với Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập sổ làm việc, sửa đổi ô và các kỹ thuật định dạng."
-"title": "Khởi tạo sổ làm việc Excel & định dạng ô bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Khởi tạo sổ làm việc Excel & định dạng ô bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

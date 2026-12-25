@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u het maken en opmaken van Excel-werkmappen in Java kunt automatiseren met Aspose.Cells. Deze handleiding behandelt de installatie, bewerking van werkmappen en technieken voor celopmaak."
-"title": "Aspose.Cells voor Java&#58; hoe u efficiënt Excel-werkmappen maakt en opmaakt"
+"title": "Aspose.Cells voor Java: hoe u efficiënt Excel-werkmappen maakt en opmaakt"
 "url": "/nl/java/getting-started/aspose-cells-java-workbook-creation-guide/"
 "weight": 1
 ---

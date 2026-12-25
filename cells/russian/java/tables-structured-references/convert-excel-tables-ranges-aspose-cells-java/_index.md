@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как автоматизировать преобразование таблиц Excel в диапазоны с помощью Aspose.Cells для Java. Следуйте этому всеобъемлющему руководству для эффективного управления данными."
-"title": "Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells Java&#58; Пошаговое руководство"
+"title": "Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells Java: Пошаговое руководство"
 "url": "/ru/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tự động cấu hình lệnh in trong tệp Excel bằng Aspose.Cells for Java với hướng dẫn chi tiết này. Tối ưu hóa quy trình làm việc của bạn một cách hiệu quả."
-"title": "Tự động hóa lệnh in Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa lệnh in Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

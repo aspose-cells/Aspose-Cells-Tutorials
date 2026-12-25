@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách kiểm tra phiên bản Aspose.Cells cho Java và tải các tệp Excel có bản đồ XML nhúng. Hướng dẫn này cung cấp hướng dẫn từng bước để quản lý dữ liệu liền mạch."
-"title": "Aspose.Cells Java&#58; Cách kiểm tra phiên bản và tải bản đồ XML trong tệp Excel"
+"title": "Aspose.Cells Java: Cách kiểm tra phiên bản và tải bản đồ XML trong tệp Excel"
 "url": "/vi/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

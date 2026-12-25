@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zabezpieczyć określone kolumny w arkuszu kalkulacyjnym programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurowanie środowiska, blokowanie kolumn i ochronę arkuszy kalkulacyjnych."
-"title": "Zabezpieczanie kolumn programu Excel w środowisku .NET przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Zabezpieczanie kolumn programu Excel w środowisku .NET przy użyciu Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/net/security-protection/secure-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

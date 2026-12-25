@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a exportar gráficos de Excel como gráficos vectoriales escalables con Aspose.Cells para .NET. Esta guía abarca la instalación, configuración y aplicaciones prácticas."
-"title": "Exportar gráficos de Excel a SVG con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Exportar gráficos de Excel a SVG con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/import-export/export-excel-charts-svg-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Implement Whole Number Data Validation in Excel with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Implement Whole Number Data Validation in Excel with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to implement whole number data validation in Excel using Aspose.Cells for Java. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-07"
 weight: 1

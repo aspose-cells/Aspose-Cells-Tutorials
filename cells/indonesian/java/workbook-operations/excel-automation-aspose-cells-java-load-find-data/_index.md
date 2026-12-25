@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk Java. Panduan ini membahas cara memuat buku kerja dan menemukan data secara efisien."
-"title": "Otomatisasi Excel dengan Aspose.Cells Java&#58; Memuat & Menemukan Data dalam Buku Kerja"
+"title": "Otomatisasi Excel dengan Aspose.Cells Java: Memuat & Menemukan Data dalam Buku Kerja"
 "url": "/id/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

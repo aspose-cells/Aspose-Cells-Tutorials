@@ -1,5 +1,5 @@
 ---
-title: "Set Graphic Backgrounds in ODS Files Using Aspose.Cells Java&#58; A Step-by-Step Guide"
+title: "Set Graphic Backgrounds in ODS Files Using Aspose.Cells Java: A Step-by-Step Guide"
 description: "Learn how to set graphic backgrounds in ODS files using Aspose.Cells for Java. Enhance your spreadsheets with professional visuals and improve their appeal."
 date: "2025-04-09"
 weight: 1

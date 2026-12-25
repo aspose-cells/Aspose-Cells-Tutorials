@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как создавать и заполнять книги Excel пользовательскими данными с помощью Aspose.Cells для Java. Эффективно оптимизируйте свой рабочий процесс."
-"title": "Создание книги Excel с помощью Aspose.Cells в Java&#58; пошаговое руководство"
+"title": "Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство"
 "url": "/ru/java/getting-started/create-excel-workbook-aspose-cells-java/"
 "weight": 1
 ---

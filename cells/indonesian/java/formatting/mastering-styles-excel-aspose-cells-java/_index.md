@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara membuat dan menerapkan gaya khusus secara terprogram ke berkas Excel Anda menggunakan Aspose.Cells untuk Java. Tingkatkan keterbacaan dan integrasikan dengan lancar ke dalam alur kerja manajemen data Anda."
-"title": "Menguasai Gaya Excel di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Gaya Excel di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/formatting/mastering-styles-excel-aspose-cells-java/"
 "weight": 1
 ---

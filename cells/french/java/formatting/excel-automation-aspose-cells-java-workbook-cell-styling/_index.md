@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à automatiser les classeurs Excel et à styliser les cellules avec Aspose.Cells en Java. Ce guide couvre la création de classeurs, la gestion des feuilles de calcul et le style des cellules."
-"title": "Automatisation d'Excel avec Aspose.Cells pour Java &#58; Guide de style des classeurs et des cellules"
+"title": "Automatisation d'Excel avec Aspose.Cells pour Java: Guide de style des classeurs et des cellules"
 "url": "/fr/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

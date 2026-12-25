@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a usar Aspose.Cells para Java para cargar libros de Excel y extraer información de fuentes. Domine las operaciones de libros para lograr la coherencia del diseño y el análisis de documentos."
-"title": "Cómo cargar y extraer fuentes de archivos de Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Cómo cargar y extraer fuentes de archivos de Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

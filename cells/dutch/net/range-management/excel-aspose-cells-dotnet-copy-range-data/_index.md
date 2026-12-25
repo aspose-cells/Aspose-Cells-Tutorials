@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt gegevens tussen bereiken in Excel kunt kopiëren met Aspose.Cells voor .NET. Bewerk hoofdgegevens zonder de bronopmaak te wijzigen."
-"title": "Gegevens kopiëren in Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Gegevens kopiëren in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/range-management/excel-aspose-cells-dotnet-copy-range-data/"
 "weight": 1
 ---

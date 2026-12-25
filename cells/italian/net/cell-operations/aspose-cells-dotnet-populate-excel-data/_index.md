@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come popolare i dati nelle celle di Excel utilizzando Aspose.Cells per .NET. Questa guida include istruzioni di configurazione, esempi di codice e suggerimenti sulle prestazioni."
-"title": "Come popolare le celle di Excel con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come popolare le celle di Excel con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/cell-operations/aspose-cells-dotnet-populate-excel-data/"
 "weight": 1
 ---

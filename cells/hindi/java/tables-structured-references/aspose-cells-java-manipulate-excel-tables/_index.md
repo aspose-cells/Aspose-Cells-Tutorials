@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel तालिकाओं में हेरफेर करना सीखें। यह मार्गदर्शिका सेटअप, एक्सेसिंग, संशोधन और तालिका डेटा को कुशलतापूर्वक सहेजने को कवर करती है।"
-"title": "Aspose.Cells Java&#58; सेल के माध्यम से एक्सेल टेबल हेरफेर में महारत हासिल करना"
+"title": "Aspose.Cells Java: सेल के माध्यम से एक्सेल टेबल हेरफेर में महारत हासिल करना"
 "url": "/hi/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการทำงานอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการสร้างเวิร์กบุ๊ก การเติมข้อมูล และการตั้งค่าลิงก์ภายนอกอย่างมีประสิทธิภาพ"
-"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET&#58; สร้างเวิร์กบุ๊กและตั้งค่าลิงก์ภายนอก"
+"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: สร้างเวิร์กบุ๊กและตั้งค่าลิงก์ภายนอก"
 "url": "/th/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

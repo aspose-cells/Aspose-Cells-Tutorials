@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à créer des classeurs et des tableaux dynamiques avec Aspose.Cells pour .NET. Automatisez vos tâches Excel grâce à des fonctionnalités avancées comme la propagation de formules."
-"title": "Classeurs Excel dynamiques avec Aspose.Cells .NET &#58; Guide d'automatisation et de traitement par lots"
+"title": "Classeurs Excel dynamiques avec Aspose.Cells .NET: Guide d'automatisation et de traitement par lots"
 "url": "/fr/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

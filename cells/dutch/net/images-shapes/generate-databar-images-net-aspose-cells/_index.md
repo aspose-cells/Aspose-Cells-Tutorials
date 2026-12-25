@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dynamische gegevensbalken genereert met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen voor verbeterde datavisualisatie."
-"title": "Genereer gegevensbalken in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Genereer gegevensbalken in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/images-shapes/generate-databar-images-net-aspose-cells/"
 "weight": 1
 ---

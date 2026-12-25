@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как защитить файлы Excel с помощью Aspose.Cells в Java. В этом руководстве описывается безопасная загрузка, доступ, защита и сохранение рабочих листов."
-"title": "Защитите свои файлы Excel в Java&#58; Руководство по использованию Aspose.Cells для защиты рабочих листов"
+"title": "Защитите свои файлы Excel в Java: Руководство по использованию Aspose.Cells для защиты рабочих листов"
 "url": "/ru/java/security-protection/excel-file-protection-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar el filtrado personalizado en archivos de Excel con Aspose.Cells para .NET. Esta guía ofrece instrucciones paso a paso y recomendaciones."
-"title": "Implementar filtros personalizados en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Implementar filtros personalizados en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/implement-custom-filters-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

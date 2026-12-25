@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách lập trình biểu đồ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tải, truy cập và thao tác biểu đồ hiệu quả."
-"title": "Làm chủ biểu đồ Excel trong .NET&#58; Hướng dẫn toàn diện với Aspose.Cells"
+"title": "Làm chủ biểu đồ Excel trong .NET: Hướng dẫn toàn diện với Aspose.Cells"
 "url": "/vi/net/charts-graphs/mastering-excel-charts-net-aspose-cells/"
 "weight": 1
 ---

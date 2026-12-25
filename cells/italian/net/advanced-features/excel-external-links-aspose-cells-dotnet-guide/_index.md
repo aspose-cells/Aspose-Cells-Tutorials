@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come gestire e visualizzare i collegamenti esterni nelle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, il caricamento delle cartelle di lavoro e l'iterazione dei collegamenti."
-"title": "Padroneggiare i collegamenti esterni di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggiare i collegamenti esterni di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à créer et gérer efficacement des classeurs Excel dans vos applications .NET grâce à Aspose.Cells. Ce guide couvre la configuration, la création de classeurs, la manipulation des données, l'insertion d'images et la gestion des erreurs."
-"title": "Aspose.Cells .NET &#58; créez et manipulez facilement des classeurs Excel"
+"title": "Aspose.Cells .NET: créez et manipulez facilement des classeurs Excel"
 "url": "/fr/net/workbook-operations/aspose-cells-dotnet-workbook-creation-manipulation/"
 "weight": 1
 ---

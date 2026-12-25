@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động sửa đổi bảng trục trong sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tải, cấu hình và lưu các thay đổi một cách hiệu quả."
-"title": "Tự động hóa Bảng Pivot trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa Bảng Pivot trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/automate-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

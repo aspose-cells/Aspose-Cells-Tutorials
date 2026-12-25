@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für Java verwalten. Diese Anleitung behandelt die Instanziierung von Arbeitsmappen, den Zugriff auf Arbeitsblätter, Seiteneinstellungen, Drucktitel und mehr."
-"title": "Master Aspose.Cells Java&#58; Umfassender Leitfaden zur Arbeitsmappen- und Arbeitsblattverwaltung"
+"title": "Master Aspose.Cells Java: Umfassender Leitfaden zur Arbeitsmappen- und Arbeitsblattverwaltung"
 "url": "/de/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

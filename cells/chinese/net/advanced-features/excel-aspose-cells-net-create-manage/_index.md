@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习使用 Aspose.Cells for .NET 创建、管理和自动化 Excel 工作簿。非常适合需要高效数据处理的高级用户。"
-"title": "掌握 Aspose.Cells for .NET&#58; 高级 Excel 工作簿和单元格管理"
+"title": "掌握 Aspose.Cells for .NET: 高级 Excel 工作簿和单元格管理"
 "url": "/zh/net/advanced-features/excel-aspose-cells-net-create-manage/"
 "weight": 1
 ---

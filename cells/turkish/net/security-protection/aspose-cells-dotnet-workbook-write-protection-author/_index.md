@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarınızı yazma koruması ve yazar atıfı ile nasıl güvence altına alacağınızı öğrenin. Hesap verebilirliği korurken veri güvenliğini artırın."
-"title": ".NET'te Güvenli Excel Çalışma Kitapları&#58; Aspose.Cells Kullanarak Yazma Koruması ve Yazar Atıfı Uygulayın"
+"title": ".NET'te Güvenli Excel Çalışma Kitapları: Aspose.Cells Kullanarak Yazma Koruması ve Yazar Atıfı Uygulayın"
 "url": "/tr/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

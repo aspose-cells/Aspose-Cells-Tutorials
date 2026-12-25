@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách xóa ngắt trang trong bảng tính Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Hoàn hảo để đảm bảo bố cục tài liệu liền mạch."
-"title": "Xóa ngắt trang trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xóa ngắt trang trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

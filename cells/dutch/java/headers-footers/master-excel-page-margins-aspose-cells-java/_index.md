@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u programmatisch paginamarges in Excel kunt instellen met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, het openen van werkbladen en het configureren van marges."
-"title": "Hoe u Excel-paginamarges instelt met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Hoe u Excel-paginamarges instelt met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers/master-excel-page-margins-aspose-cells-java/"
 "weight": 1
 ---

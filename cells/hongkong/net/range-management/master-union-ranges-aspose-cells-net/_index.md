@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中有效地統一和設定範圍樣式。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中合併範圍&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中合併範圍:綜合指南"
 "url": "/zh-hant/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

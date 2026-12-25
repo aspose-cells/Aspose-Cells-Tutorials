@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net के लिए एक कोड ट्यूटोरियल"
-"title": "एक्सेल ऑटोमेशन&#58; Aspose.Cells .NET फॉर फॉर्मूला"
+"title": "एक्सेल ऑटोमेशन: Aspose.Cells .NET फॉर फॉर्मूला"
 "url": "/hi/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

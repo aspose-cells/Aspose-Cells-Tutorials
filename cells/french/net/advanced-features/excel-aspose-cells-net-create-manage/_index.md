@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à créer, gérer et automatiser des classeurs Excel avec Aspose.Cells pour .NET. Idéal pour les utilisateurs avancés recherchant une gestion efficace des données."
-"title": "Maîtrisez Aspose.Cells pour .NET &#58; classeur Excel avancé et gestion des cellules"
+"title": "Maîtrisez Aspose.Cells pour .NET: classeur Excel avancé et gestion des cellules"
 "url": "/fr/net/advanced-features/excel-aspose-cells-net-create-manage/"
 "weight": 1
 ---

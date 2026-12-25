@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menyiapkan dan mengelola penyedia aliran kustom dengan Aspose.Cells untuk Java. Tingkatkan pengelolaan jalur keluaran file Anda dalam aplikasi Java."
-"title": "Aspose.Cells Java&#58; Cara Menginisialisasi Penyedia Aliran Kustom untuk Manajemen File yang Efisien"
+"title": "Aspose.Cells Java: Cara Menginisialisasi Penyedia Aliran Kustom untuk Manajemen File yang Efisien"
 "url": "/id/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

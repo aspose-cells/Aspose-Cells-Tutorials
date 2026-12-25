@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie importować dane z formułami do arkuszy kalkulacyjnych programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, obiekty niestandardowe w języku C# i integrację formuł."
-"title": "Importowanie danych z formułami do programu Excel przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Importowanie danych z formułami do programu Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

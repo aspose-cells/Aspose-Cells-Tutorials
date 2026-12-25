@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile hücre kenarlıklarını koşullu olarak nasıl ayarlayacağınızı öğrenin. Belirli ölçütlere göre kesikli kenarlıklar uygulayarak veri sunumunuzu geliştirin."
-"title": ".NET'te Aspose.Cells Kullanarak Koşullu Hücre Kenarlıkları Ayarlama&#58; Tam Bir Kılavuz"
+"title": ".NET'te Aspose.Cells Kullanarak Koşullu Hücre Kenarlıkları Ayarlama: Tam Bir Kılavuz"
 "url": "/tr/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

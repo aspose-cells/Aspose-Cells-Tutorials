@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как вращать текст в ячейках Excel с помощью Aspose.Cells для Java. Улучшите свои электронные таблицы с помощью улучшенной читаемости и дизайна."
-"title": "Поворот текста в ячейках Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Поворот текста в ячейках Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

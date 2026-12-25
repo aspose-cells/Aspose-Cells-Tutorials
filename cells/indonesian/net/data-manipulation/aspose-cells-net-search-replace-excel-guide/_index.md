@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan tugas pencarian dan penggantian di Excel dengan Aspose.Cells untuk .NET, yang meningkatkan efisiensi manajemen data."
-"title": "Pencarian dan Penggantian Secara Efisien di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Pengembang"
+"title": "Pencarian dan Penggantian Secara Efisien di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Pengembang"
 "url": "/id/net/data-manipulation/aspose-cells-net-search-replace-excel-guide/"
 "weight": 1
 ---

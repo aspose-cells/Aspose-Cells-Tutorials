@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak vytvářet a upravovat sešity aplikace Excel pomocí nástroje Aspose.Cells pro .NET. Zvládněte automatické generování sešitů s tímto podrobným návodem."
-"title": "Aspose.Cells .NET&#58; Jak programově vytvářet a upravovat styly sešitů aplikace Excel"
+"title": "Aspose.Cells .NET: Jak programově vytvářet a upravovat styly sešitů aplikace Excel"
 "url": "/cs/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

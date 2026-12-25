@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u thema's uit Excel-werkmappen kunt extraheren en beheren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "Excel-thema's extraheren in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Excel-thema's extraheren in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

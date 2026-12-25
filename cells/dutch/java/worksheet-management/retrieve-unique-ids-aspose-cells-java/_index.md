@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u efficiënt unieke ID's van werkbladen kunt ophalen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, het gebruik en praktische toepassingen."
-"title": "Unieke ID's van werkbladen ophalen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Unieke ID's van werkbladen ophalen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

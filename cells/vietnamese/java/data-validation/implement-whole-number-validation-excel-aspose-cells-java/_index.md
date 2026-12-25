@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách triển khai xác thực dữ liệu số nguyên trong Excel bằng Aspose.Cells for Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Triển khai xác thực dữ liệu số nguyên trong Excel với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Triển khai xác thực dữ liệu số nguyên trong Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

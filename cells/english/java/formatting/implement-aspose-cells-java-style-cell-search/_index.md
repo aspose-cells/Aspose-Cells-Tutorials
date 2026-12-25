@@ -1,5 +1,5 @@
 ---
-title: "Implement Aspose.Cells for Java&#58; Mastering Style-Based Cell Search in Excel"
+title: "Implement Aspose.Cells for Java: Mastering Style-Based Cell Search in Excel"
 description: "Learn how to automate style-based cell searches in Excel using Aspose.Cells for Java. This guide covers setup, searching by style, and modifying cells programmatically."
 date: "2025-04-08"
 weight: 1

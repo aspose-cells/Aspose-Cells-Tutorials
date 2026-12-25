@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u geneste draaitabellen efficiënt kunt vernieuwen met Aspose.Cells voor .NET. Stroomlijn uw workflow voor data-analyse en verbeter uw productiviteit met onze stapsgewijze handleiding."
-"title": "Geneste draaitabellen vernieuwen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Geneste draaitabellen vernieuwen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

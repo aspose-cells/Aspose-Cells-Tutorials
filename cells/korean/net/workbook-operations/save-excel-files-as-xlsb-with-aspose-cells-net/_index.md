@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 파일을 XLSB 형식으로 저장하는 방법을 알아보세요. 이 가이드에서는 설치, 코드 예제, 그리고 실제 활용 사례를 다룹니다."
-"title": "Aspose.Cells .NET을 사용하여 Excel 파일을 XLSB 형식으로 저장하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells .NET을 사용하여 Excel 파일을 XLSB 형식으로 저장하기: 완벽한 가이드"
 "url": "/ko/net/workbook-operations/save-excel-files-as-xlsb-with-aspose-cells-net/"
 "weight": 1
 ---

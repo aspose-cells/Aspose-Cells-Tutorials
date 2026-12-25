@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengidentifikasi tipe nilai X dan Y dalam bagan Excel dengan Aspose.Cells for .NET. Tingkatkan keterampilan analisis data Anda dengan panduan langkah demi langkah ini."
-"title": "Mendeteksi Tipe Nilai X & Y dalam Bagan .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Mendeteksi Tipe Nilai X & Y dalam Bagan .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/charts-graphs/detect-x-y-value-types-in-dotnet-charts-using-aspose-cells/"
 "weight": 1
 ---

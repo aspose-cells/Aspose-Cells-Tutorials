@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Научитесь печатать комментарии Excel с помощью Aspose.Cells for Java. Эффективно настройте такие параметры, как «Без комментариев», «На месте» и «В конце листа»."
-"title": "Освойте параметры печати комментариев Excel в Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте параметры печати комментариев Excel в Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/headers-footers/excel-comment-printing-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Paper Size Setup in Aspose.Cells Java&#58; Configure Headers & Footers Easily"
+title: "Master Paper Size Setup in Aspose.Cells Java: Configure Headers & Footers Easily"
 description: "Learn how to set and retrieve paper sizes like A4, A3, A2, and Letter using Aspose.Cells for Java. This guide covers everything from setup to advanced configurations."
 date: "2025-04-09"
 weight: 1

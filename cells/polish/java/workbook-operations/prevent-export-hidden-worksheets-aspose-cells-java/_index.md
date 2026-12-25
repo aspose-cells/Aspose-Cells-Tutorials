@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skonfigurować Aspose.Cells dla języka Java, aby pomijał ukryte arkusze podczas eksportu, zapewniając przejrzyste i zwięzłe dane wyjściowe."
-"title": "Jak zapobiec eksportowaniu ukrytych arkuszy kalkulacyjnych w Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Jak zapobiec eksportowaniu ukrytych arkuszy kalkulacyjnych w Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

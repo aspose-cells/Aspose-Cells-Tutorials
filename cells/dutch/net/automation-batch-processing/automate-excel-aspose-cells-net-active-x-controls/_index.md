@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Leer hoe u het aanmaken van Excel-werkmappen automatiseert, interactieve ActiveX-besturingselementen toevoegt en deze opslaat met Aspose.Cells voor .NET. Perfect voor het verbeteren van de productiviteit in datagestuurde omgevingen."
-"title": "Automatiseer Excel-werkmappen met Aspose.Cells voor .NET&#58; ActiveX-besturingselementen maken en beheren"
+"title": "Automatiseer Excel-werkmappen met Aspose.Cells voor .NET: ActiveX-besturingselementen maken en beheren"
 "url": "/nl/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan dan memanipulasi buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja, pemformatan sel kustom, penerapan rumus, dan banyak lagi."
-"title": "Otomatisasi Buku Kerja Excel dengan Aspose.Cells .NET&#58; Menguasai Buku Kerja Excel dalam C#"
+"title": "Otomatisasi Buku Kerja Excel dengan Aspose.Cells .NET: Menguasai Buku Kerja Excel dalam C#"
 "url": "/id/net/automation-batch-processing/excel-workbook-automation-aspose-cells-net/"
 "weight": 1
 ---

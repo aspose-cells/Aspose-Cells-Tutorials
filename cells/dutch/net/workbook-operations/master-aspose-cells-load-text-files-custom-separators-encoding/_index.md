@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je tekstbestanden efficiënt laadt met aangepaste scheidingstekens en codering in .NET met Aspose.Cells. Perfect voor het verwerken van CSV's en andere gescheiden formaten."
-"title": "Tekstbestanden laden met aangepaste scheidingstekens met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Tekstbestanden laden met aangepaste scheidingstekens met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/master-aspose-cells-load-text-files-custom-separators-encoding/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách phân tích hiệu quả sổ làm việc Excel với Aspose.Cells for Java. Hướng dẫn này bao gồm việc tải sổ làm việc, lặp lại các bảng tính và kiểm tra hình dạng và các ô đã khởi tạo."
-"title": "Phân tích Workbook & Worksheet trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Phân tích Workbook & Worksheet trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

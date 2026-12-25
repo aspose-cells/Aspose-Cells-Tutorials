@@ -1,5 +1,5 @@
 ---
-title: "Set Column Width in Pixels Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "Set Column Width in Pixels Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to set column width in pixels with Aspose.Cells for Java. This guide covers installation, code examples, and practical applications."
 date: "2025-04-08"
 weight: 1

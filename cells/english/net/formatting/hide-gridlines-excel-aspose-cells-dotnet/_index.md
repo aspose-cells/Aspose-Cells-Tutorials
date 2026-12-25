@@ -1,5 +1,5 @@
 ---
-title: "Hide Gridlines in Excel using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Hide Gridlines in Excel using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to hide gridlines in Excel spreadsheets using Aspose.Cells for .NET. Follow this step-by-step guide to enhance your data presentation."
 date: "2025-04-06"
 weight: 1

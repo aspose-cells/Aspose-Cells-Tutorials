@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel görevlerini nasıl otomatikleştireceğinizi öğrenin. Çalışma kitapları oluşturun, IFNA ve VLOOKUP gibi formüller uygulayın ve veri süreçlerinizi verimli bir şekilde kolaylaştırın."
-"title": "Aspose.Cells .NET&#58; ile Excel Otomasyonu Çalışma Kitabı ve Formül Hesaplamalarında Ustalaşma"
+"title": "Aspose.Cells .NET: ile Excel Otomasyonu Çalışma Kitabı ve Formül Hesaplamalarında Ustalaşma"
 "url": "/tr/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

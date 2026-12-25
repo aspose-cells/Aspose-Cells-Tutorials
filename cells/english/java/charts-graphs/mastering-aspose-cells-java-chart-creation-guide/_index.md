@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells for Java&#58; Comprehensive Guide to Creating and Formatting Charts"
+title: "Aspose.Cells for Java: Comprehensive Guide to Creating and Formatting Charts"
 description: "Master chart creation in Excel using Aspose.Cells for Java. Learn how to set up, create workbooks, enter data, add charts, format them, and save your workbook effectively."
 date: "2025-04-08"
 weight: 1

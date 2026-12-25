@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarından metni nasıl verimli bir şekilde yükleyeceğinizi, erişeceğinizi ve çıkaracağınızı öğrenin. Bu kılavuz kurulumdan gelişmiş özelliklere kadar her şeyi kapsar."
-"title": "Java için Aspose.Cells'i Ustalaştırmak&#58; Excel Çalışma Kitaplarından Metni Verimli Şekilde Yükleme ve Çıkarma"
+"title": "Java için Aspose.Cells'i Ustalaştırmak: Excel Çalışma Kitaplarından Metni Verimli Şekilde Yükleme ve Çıkarma"
 "url": "/tr/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

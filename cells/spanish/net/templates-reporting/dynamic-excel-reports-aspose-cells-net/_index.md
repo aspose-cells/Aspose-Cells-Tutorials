@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar informes dinámicos de Excel utilizando Aspose.Cells para .NET, con marcadores inteligentes y gráficos potentes."
-"title": "Domine los informes dinámicos de Excel&#58; marcadores y gráficos inteligentes con Aspose.Cells para .NET"
+"title": "Domine los informes dinámicos de Excel: marcadores y gráficos inteligentes con Aspose.Cells para .NET"
 "url": "/es/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

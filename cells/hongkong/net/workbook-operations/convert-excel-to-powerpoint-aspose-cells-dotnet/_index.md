@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "使用 Aspose.Cells for .NET 自動將 Excel 檔案轉換為 PowerPoint 簡報，節省時間並確保準確性。"
-"title": "如何使用 Aspose.Cells for .NET 將 Excel 轉換為 PowerPoint&#58;完整指南"
+"title": "如何使用 Aspose.Cells for .NET 將 Excel 轉換為 PowerPoint:完整指南"
 "url": "/zh-hant/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/"
 "weight": 1
 ---

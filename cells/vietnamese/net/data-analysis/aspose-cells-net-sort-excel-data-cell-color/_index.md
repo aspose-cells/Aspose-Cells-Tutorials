@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sắp xếp dữ liệu trong Excel theo màu ô bằng Aspose.Cells for .NET. Hướng dẫn này bao gồm cài đặt, triển khai và ứng dụng thực tế."
-"title": "Cách sắp xếp dữ liệu Excel theo màu ô bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách sắp xếp dữ liệu Excel theo màu ô bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

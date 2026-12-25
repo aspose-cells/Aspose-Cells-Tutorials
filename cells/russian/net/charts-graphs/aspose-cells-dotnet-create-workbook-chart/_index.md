@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать и настраивать рабочие книги с диаграммами с помощью Aspose.Cells .NET, что позволит вам легко расширить возможности визуализации данных."
-"title": "Aspose.Cells .NET&#58; Создание рабочей книги и диаграммы для автоматизации Excel"
+"title": "Aspose.Cells .NET: Создание рабочей книги и диаграммы для автоматизации Excel"
 "url": "/ru/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Освойте перенос текста в ячейках Excel с помощью Aspose.Cells для Java. Узнайте, как настроить, реализовать стили переноса текста и оптимизировать представление ячеек."
-"title": "Как переносить текст в ячейках Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как переносить текст в ячейках Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/master-text-wrapping-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

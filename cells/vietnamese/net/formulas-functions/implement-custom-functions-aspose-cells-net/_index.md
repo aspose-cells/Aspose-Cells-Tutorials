@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và triển khai các hàm tùy chỉnh trong Excel bằng Aspose.Cells cho .NET. Cải thiện bảng tính của bạn bằng các phép tính được thiết kế riêng."
-"title": "Cách triển khai các hàm tùy chỉnh trong Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai các hàm tùy chỉnh trong Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/formulas-functions/implement-custom-functions-aspose-cells-net/"
 "weight": 1
 ---

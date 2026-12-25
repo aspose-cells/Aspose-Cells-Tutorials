@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как использовать Aspose.Cells для Java для управления веб-запросами в книгах Excel. Улучшите обработку данных с помощью этого подробного руководства."
-"title": "Мастер Aspose.Cells Java для веб-запросов в Excel&#58; Полное руководство"
+"title": "Мастер Aspose.Cells Java для веб-запросов в Excel: Полное руководство"
 "url": "/ru/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जानें कि एक्सेल वर्कबुक में XML मैप जोड़ने और उन्हें XLSX फ़ाइलों के रूप में सहेजने के लिए Aspose.Cells Java का उपयोग कैसे करें। यह व्यापक गाइड सेटअप, कार्यान्वयन और सर्वोत्तम प्रथाओं को कवर करती है।"
-"title": "Aspose.Cells Java&#58; XML मैप्स कैसे जोड़ें और XLSX के रूप में सहेजें (2023 गाइड)"
+"title": "Aspose.Cells Java: XML मैप्स कैसे जोड़ें और XLSX के रूप में सहेजें (2023 गाइड)"
 "url": "/hi/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

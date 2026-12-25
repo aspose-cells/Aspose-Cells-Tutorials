@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bảo vệ trang tính Excel của bạn bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước về cách thiết lập cài đặt bảo vệ trang tính, đảm bảo tính toàn vẹn và bảo mật của dữ liệu."
-"title": "Cách bảo mật bảng tính Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách bảo mật bảng tính Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

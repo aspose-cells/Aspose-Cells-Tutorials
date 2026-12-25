@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 보이는 시트만 효율적으로 로드하는 방법을 알아보고, 성능을 향상시키고 .NET 애플리케이션을 최적화하세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 표시된 시트만 로드하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 표시된 시트만 로드하기: 종합 가이드"
 "url": "/ko/net/worksheet-management/load-visible-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

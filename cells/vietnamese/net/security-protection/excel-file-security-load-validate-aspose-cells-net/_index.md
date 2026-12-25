@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Nắm vững bảo mật tệp Excel bằng cách tìm hiểu cách tải sổ làm việc được mã hóa và xác thực mật khẩu bằng Aspose.Cells trong .NET. Tăng cường bảo vệ dữ liệu một cách dễ dàng."
-"title": "Bảo mật tệp Excel&#58; Tải và xác thực mật khẩu với Aspose.Cells cho .NET"
+"title": "Bảo mật tệp Excel: Tải và xác thực mật khẩu với Aspose.Cells cho .NET"
 "url": "/vi/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

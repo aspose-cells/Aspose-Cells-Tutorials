@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Tìm hiểu cách tạo báo cáo Excel động bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm khởi tạo sổ làm việc, nhập dữ liệu, biểu tượng có điều kiện và lưu công việc của bạn một cách hiệu quả."
-"title": "Làm chủ báo cáo Excel động với Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ báo cáo Excel động với Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/templates-reporting/aspose-cells-net-dynamic-excel-reports-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как управлять защитой столбцов Excel с помощью Aspose.Cells для Java. Разблокируйте и заблокируйте столбцы, защитите рабочие листы и обеспечьте безопасность данных."
-"title": "Мастер защиты столбцов Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Мастер защиты столбцов Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

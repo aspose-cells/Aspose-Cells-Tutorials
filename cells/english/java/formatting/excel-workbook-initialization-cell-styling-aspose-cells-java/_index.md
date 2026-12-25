@@ -1,5 +1,5 @@
 ---
-title: "Excel Workbook Initialization & Cell Styling using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide"
 description: "Master initializing and styling Excel workbooks with Aspose.Cells for Java. This guide covers workbook setup, cell modification, and styling techniques."
 date: "2025-04-07"
 weight: 1

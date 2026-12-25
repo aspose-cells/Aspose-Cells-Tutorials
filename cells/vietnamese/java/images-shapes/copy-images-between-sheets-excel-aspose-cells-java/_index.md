@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sao chép hình ảnh giữa các trang tính trong Excel một cách dễ dàng bằng thư viện Aspose.Cells với hướng dẫn Java chi tiết này."
-"title": "Sao chép hình ảnh giữa các trang tính trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Sao chép hình ảnh giữa các trang tính trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

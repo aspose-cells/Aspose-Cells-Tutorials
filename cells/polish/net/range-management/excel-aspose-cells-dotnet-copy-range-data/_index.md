@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie kopiować dane między zakresami w programie Excel przy użyciu Aspose.Cells dla .NET. Manipulacja danymi głównymi bez zmiany formatowania źródłowego."
-"title": "Kopiowanie danych w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Kopiowanie danych w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/range-management/excel-aspose-cells-dotnet-copy-range-data/"
 "weight": 1
 ---

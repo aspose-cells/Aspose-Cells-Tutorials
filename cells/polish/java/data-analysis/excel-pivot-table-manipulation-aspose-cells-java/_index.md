@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak manipulować tabelami przestawnymi w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, ładowanie skoroszytu i zaawansowane konfiguracje, takie jak sumy częściowe i sortowanie."
-"title": "Manipulacja tabelą przestawną programu Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Manipulacja tabelą przestawną programu Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/"
 "weight": 1
 ---

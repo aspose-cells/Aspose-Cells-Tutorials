@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel hücrelerindeki metni nasıl döndüreceğinizi öğrenin. Geliştirilmiş okunabilirlik ve tasarımla elektronik tablolarınızı geliştirin."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Hücrelerindeki Metni Döndürme Tam Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Hücrelerindeki Metni Döndürme Tam Kılavuz"
 "url": "/tr/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

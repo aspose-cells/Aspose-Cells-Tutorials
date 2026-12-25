@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak snadno spravovat soubory Excelu pomocí Aspose.Cells pro Javu, včetně načítání sešitů a počítání buněk. Ideální pro automatizaci úloh analýzy dat."
-"title": "Efektivní operace s Excelem v Javě&#58; Načítání sešitů a počítání buněk pomocí Aspose.Cells"
+"title": "Efektivní operace s Excelem v Javě: Načítání sešitů a počítání buněk pomocí Aspose.Cells"
 "url": "/cs/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

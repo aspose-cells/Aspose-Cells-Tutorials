@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 안전하고 암호로 보호되는 PDF 문서를 만드는 방법을 알아보세요. 손쉽게 문서 보안을 강화하세요."
-"title": "Aspose.Cells for .NET을 사용하여 안전한 PDF 만들기&#58; 암호 보호 및 보안 기능"
+"title": "Aspose.Cells for .NET을 사용하여 안전한 PDF 만들기: 암호 보호 및 보안 기능"
 "url": "/ko/net/security-protection/secure-pdf-creation-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengurutkan kumpulan data besar dalam file Excel secara efisien berdasarkan warna sel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup cara memuat, mengurutkan, dan menyimpan data Anda dengan mudah."
-"title": "Cara Mengurutkan File Excel Berdasarkan Warna Sel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Mengurutkan File Excel Berdasarkan Warna Sel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/data-analysis/excel-file-sorting-aspose-cells-java/"
 "weight": 1
 ---

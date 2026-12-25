@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarındaki büyük veri kümelerini hücre rengine göre nasıl verimli bir şekilde sıralayacağınızı öğrenin. Bu kılavuz verilerinizi kolayca yüklemeyi, sıralamayı ve kaydetmeyi kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Dosyalarını Hücre Rengine Göre Sıralama Nasıl Yapılır? Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Dosyalarını Hücre Rengine Göre Sıralama Nasıl Yapılır? Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-analysis/excel-file-sorting-aspose-cells-java/"
 "weight": 1
 ---

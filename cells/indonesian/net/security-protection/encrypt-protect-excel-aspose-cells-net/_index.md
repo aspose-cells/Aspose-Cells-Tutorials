@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengenkripsi dan melindungi berkas Excel Anda menggunakan Aspose.Cells for .NET. Tingkatkan keamanan data dengan perlindungan kata sandi dan teknik enkripsi."
-"title": "Enkripsi dan Amankan File Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap tentang Perlindungan Data"
+"title": "Enkripsi dan Amankan File Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap tentang Perlindungan Data"
 "url": "/id/net/security-protection/encrypt-protect-excel-aspose-cells-net/"
 "weight": 1
 ---

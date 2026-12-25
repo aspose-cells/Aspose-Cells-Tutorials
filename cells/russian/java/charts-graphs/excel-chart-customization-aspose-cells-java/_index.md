@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как настраивать диаграммы Excel с помощью Aspose.Cells для Java. Отключите перенос текста, улучшите четкость меток данных и улучшите визуализацию данных с легкостью."
-"title": "Настройка диаграмм Excel в Java&#58; Освоение Aspose.Cells для бесшовной визуализации данных"
+"title": "Настройка диаграмм Excel в Java: Освоение Aspose.Cells для бесшовной визуализации данных"
 "url": "/ru/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

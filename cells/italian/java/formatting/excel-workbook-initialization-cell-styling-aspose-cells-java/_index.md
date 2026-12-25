@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Padroneggia l'inizializzazione e la personalizzazione delle cartelle di lavoro di Excel con Aspose.Cells per Java. Questa guida illustra la configurazione delle cartelle di lavoro, la modifica delle celle e le tecniche di personalizzazione."
-"title": "Inizializzazione della cartella di lavoro di Excel e stile delle celle con Aspose.Cells Java&#58; una guida completa"
+"title": "Inizializzazione della cartella di lavoro di Excel e stile delle celle con Aspose.Cells Java: una guida completa"
 "url": "/it/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à appliquer une mise en forme conditionnelle aux lignes alternées avec Aspose.Cells pour .NET. Améliorez vos rapports Excel grâce à ce guide facile à suivre."
-"title": "Maîtriser Aspose.Cells .NET &#58; Appliquer la mise en forme conditionnelle aux lignes alternées dans Excel"
+"title": "Maîtriser Aspose.Cells .NET: Appliquer la mise en forme conditionnelle aux lignes alternées dans Excel"
 "url": "/fr/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für Java programmgesteuert erstellen, bearbeiten und formatieren. Dieses umfassende Tutorial behandelt die Instanziierung von Arbeitsmappen, den Zugriff auf Arbeitsblätter und die Formatierung von Zellen."
-"title": "Meistern Sie die Excel-Manipulation mit Aspose.Cells für Java&#58; Arbeitsmappenoperationen und Zellen-Styling-Tutorial"
+"title": "Meistern Sie die Excel-Manipulation mit Aspose.Cells für Java: Arbeitsmappenoperationen und Zellen-Styling-Tutorial"
 "url": "/de/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/"
 "weight": 1
 ---

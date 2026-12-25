@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-diagramok manipulálását az Aspose.Cells for Java segítségével. Ez az útmutató a diagramok hatékony betöltését, módosítását és mentését ismerteti."
-"title": "Aspose.Cells Java elsajátítása&#58; Egyszerűsítse az Excel diagramok kezelését fejlesztők és elemzők számára"
+"title": "Aspose.Cells Java elsajátítása: Egyszerűsítse az Excel diagramok kezelését fejlesztők és elemzők számára"
 "url": "/hu/java/charts-graphs/master-aspose-cells-java-excel-chart-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje tworzenie skoroszytów i dodawanie dostosowywalnych wykresów liniowych z kompleksowymi przykładami kodu."
-"title": "Opanowanie skoroszytów Aspose.Cells .NET&#58; i wykresów liniowych w języku C#"
+"title": "Opanowanie skoroszytów Aspose.Cells .NET: i wykresów liniowych w języku C#"
 "url": "/pl/net/charts-graphs/mastering-aspose-cells-net-workbooks-charts/"
 "weight": 1
 ---

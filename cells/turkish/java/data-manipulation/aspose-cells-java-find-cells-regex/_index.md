@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Excel'de regex desenlerine sahip hücreleri bulmak için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin. Bu kapsamlı kılavuzla veri işleme becerilerinizi geliştirin."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Excel'de Düzenli İfadeleri Kullanarak Hücreleri Bulma"
+"title": "Aspose.Cells Java:da Ustalaşma Excel'de Düzenli İfadeleri Kullanarak Hücreleri Bulma"
 "url": "/tr/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells Java for Excel Workbook Management&#58; Comprehensive Guide"
+title: "Master Aspose.Cells Java for Excel Workbook Management: Comprehensive Guide"
 description: "Learn to manage Excel workbooks with ease using Aspose.Cells for Java. Create, modify, and save Excel files efficiently."
 date: "2025-04-08"
 weight: 1

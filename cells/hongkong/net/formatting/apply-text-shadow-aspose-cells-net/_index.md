@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 報表中新增文字陰影效果。本逐步指南涵蓋設定、配置和程式碼範例。"
-"title": "如何使用 Aspose.Cells .NET 在 Excel 中套用文字陰影&#58;逐步指南"
+"title": "如何使用 Aspose.Cells .NET 在 Excel 中套用文字陰影:逐步指南"
 "url": "/zh-hant/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

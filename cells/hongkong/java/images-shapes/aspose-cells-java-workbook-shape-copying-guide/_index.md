@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "使用 Aspose.Cells for Java 掌握工作簿操作和工作表之間的形狀複製。了解如何有效地自動執行 Excel 任務。"
-"title": "Aspose.Cells Java&#58;工作簿和形狀複製綜合指南"
+"title": "Aspose.Cells Java:工作簿和形狀複製綜合指南"
 "url": "/zh-hant/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/"
 "weight": 1
 ---

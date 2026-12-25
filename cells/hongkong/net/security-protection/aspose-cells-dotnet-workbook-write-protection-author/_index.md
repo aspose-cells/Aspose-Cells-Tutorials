@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 透過寫入保護和作者歸屬保護您的 Excel 工作簿。在保持責任制的同時增強資料安全性。"
-"title": ".NET 中的安全 Excel 工作簿&#58;使用 Aspose.Cells 實作寫入保護與作者歸屬"
+"title": ".NET 中的安全 Excel 工作簿:使用 Aspose.Cells 實作寫入保護與作者歸屬"
 "url": "/zh-hant/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

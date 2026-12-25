@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sắp xếp hiệu quả các tập dữ liệu lớn trong tệp Excel theo màu ô bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tải, sắp xếp và lưu dữ liệu của bạn một cách dễ dàng."
-"title": "Cách sắp xếp các tệp Excel theo màu ô bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Cách sắp xếp các tệp Excel theo màu ô bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/excel-file-sorting-aspose-cells-java/"
 "weight": 1
 ---

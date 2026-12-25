@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come recuperare in modo efficiente gli ID univoci dei fogli di lavoro utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, l'utilizzo e le applicazioni pratiche."
-"title": "Recupera gli ID univoci dei fogli di lavoro con Aspose.Cells per Java&#58; una guida completa"
+"title": "Recupera gli ID univoci dei fogli di lavoro con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

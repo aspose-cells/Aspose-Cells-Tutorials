@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": ".NET için Aspose.Cells'i kullanarak XLSB dosyalarındaki harici bağlantıları nasıl yöneteceğinizi öğrenin. Bu kılavuz, veritabanı bağlantılarını verimli bir şekilde okumayı, değiştirmeyi ve kaydetmeyi kapsar."
-"title": "Aspose.Cells .NET&#58; ile XLSB Dosyalarındaki Harici Bağlantıları Yönetme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: ile XLSB Dosyalarındaki Harici Bağlantıları Yönetme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

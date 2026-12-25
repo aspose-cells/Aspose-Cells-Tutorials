@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel sayfalarını HTML'ye aktarma konusunda uzmanlaşın. Lisansları nasıl ayarlayacağınızı, performansı nasıl optimize edeceğinizi ve köprü metinlerini sorunsuz bir şekilde nasıl koruyacağınızı öğrenin."
-"title": "Aspose.Cells&#58; ile Excel'i .NET'te HTML'ye Aktarma Adım Adım Kılavuz"
+"title": "Aspose.Cells: ile Excel'i .NET'te HTML'ye Aktarma Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/"
 "weight": 1
 ---

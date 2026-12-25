@@ -1,5 +1,5 @@
 ---
-title: "Set Conditional Cell Borders in .NET Using Aspose.Cells&#58; A Complete Guide"
+title: "Set Conditional Cell Borders in .NET Using Aspose.Cells: A Complete Guide"
 description: "Learn how to set cell borders conditionally with Aspose.Cells for .NET. Enhance your data presentation by applying dashed borders based on specific criteria."
 date: "2025-04-05"
 weight: 1

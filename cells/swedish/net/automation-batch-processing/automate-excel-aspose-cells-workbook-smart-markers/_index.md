@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du automatiserar Excel-uppgifter med Aspose.Cells för .NET. Effektivisera ditt arbetsflöde genom att effektivt konfigurera arbetsböcker och smarta markörer."
-"title": "Automatisera Excel-arbetsböcker med Aspose.Cells .NET &#5; Använd smarta markörer för effektiv databehandling"
+"title": "Automatisera Excel-arbetsböcker med Aspose.Cells .NET: Använd smarta markörer för effektiv databehandling"
 "url": "/sv/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "เรียนรู้วิธีจัดการทรัพยากรภายนอกในเวิร์กบุ๊ก Excel ด้วย Aspose.Cells โดยใช้ตัวให้บริการสตรีมแบบกำหนดเอง คู่มือนี้ครอบคลุมถึงการตั้งค่า การนำไปใช้งาน และแอปพลิเคชันจริง"
-"title": "วิธีการใช้ Custom Stream Provider ใน Aspose.Cells สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "วิธีการใช้ Custom Stream Provider ใน Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/import-export/implement-custom-stream-provider-aspose-cells-dotnet/"
 "weight": 1
 ---

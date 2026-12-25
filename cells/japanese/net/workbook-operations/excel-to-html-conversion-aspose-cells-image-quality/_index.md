@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net のコードチュートリアル"
-"title": "Excel から HTML への変換 &#58; Aspose.Cells で画像品質を最適化"
+"title": "Excel から HTML への変換: Aspose.Cells で画像品質を最適化"
 "url": "/ja/net/workbook-operations/excel-to-html-conversion-aspose-cells-image-quality/"
 "weight": 1
 ---

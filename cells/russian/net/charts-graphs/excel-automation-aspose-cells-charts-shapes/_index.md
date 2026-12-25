@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать рабочие книги Excel с помощью Aspose.Cells для .NET. Добавляйте интерактивные диаграммы и фигуры без усилий."
-"title": "Автоматизация Excel с помощью Aspose.Cells&#58; Создание диаграмм и фигур в .NET"
+"title": "Автоматизация Excel с помощью Aspose.Cells: Создание диаграмм и фигур в .NET"
 "url": "/ru/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Découvrez comment gérer les avertissements de substitution de police lors de la conversion de fichiers Excel avec Aspose.Cells pour Java, garantissant ainsi l'intégrité du document et la cohérence de la mise en page."
-"title": "Gestion des avertissements de substitution de polices dans Aspose.Cells pour Java &#58; un guide complet"
+"title": "Gestion des avertissements de substitution de polices dans Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

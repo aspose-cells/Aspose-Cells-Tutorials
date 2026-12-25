@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "學習使用 Aspose.Cells for Java 在 Excel 中自動設定樣式。了解如何套用樣式、設定顏色和圖案以及以程式設計方式儲存檔案。"
-"title": "使用 Aspose.Cells for Java 掌握 Excel 樣式&#58;完整指南"
+"title": "使用 Aspose.Cells for Java 掌握 Excel 樣式:完整指南"
 "url": "/zh-hant/java/formatting/excel-styling-aspose-cells-java/"
 "weight": 1
 ---

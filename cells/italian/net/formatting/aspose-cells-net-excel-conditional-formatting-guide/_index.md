@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come utilizzare Aspose.Cells per .NET per implementare la formattazione condizionale avanzata in Excel. Questa guida illustra la creazione di cartelle di lavoro, l'applicazione di regole e il miglioramento della presentazione dei dati."
-"title": "Master Aspose.Cells .NET per la formattazione condizionale di Excel&#58; una guida completa"
+"title": "Master Aspose.Cells .NET per la formattazione condizionale di Excel: una guida completa"
 "url": "/it/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

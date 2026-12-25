@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u moeiteloos Excel-sheets kunt converteren naar hoogwaardige afbeeldingen met Aspose.Cells voor Java. Perfect voor presentaties, rapporten en webintegraties."
-"title": "Converteer Excel-sheets naar afbeeldingen met Aspose.Cells in Java&#58; een complete handleiding"
+"title": "Converteer Excel-sheets naar afbeeldingen met Aspose.Cells in Java: een complete handleiding"
 "url": "/nl/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/"
 "weight": 1
 ---

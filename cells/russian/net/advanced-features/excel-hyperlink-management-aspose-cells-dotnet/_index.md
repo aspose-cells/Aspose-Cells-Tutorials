@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь управлять и автоматизировать гиперссылки в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает эффективную настройку, извлечение, изменение и удаление гиперссылок."
-"title": "Мастер управления гиперссылками Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Мастер управления гиперссылками Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/advanced-features/excel-hyperlink-management-aspose-cells-dotnet/"
 "weight": 1
 ---

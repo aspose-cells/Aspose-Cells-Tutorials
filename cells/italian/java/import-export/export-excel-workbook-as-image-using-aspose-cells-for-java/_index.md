@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come convertire le cartelle di lavoro di Excel in immagini utilizzando Aspose.Cells per Java. Questa guida illustra l'installazione, la configurazione e la personalizzazione delle immagini con esempi pratici."
-"title": "Esportare una cartella di lavoro Excel come immagine utilizzando Aspose.Cells per Java&#58; una guida passo passo"
+"title": "Esportare una cartella di lavoro Excel come immagine utilizzando Aspose.Cells per Java: una guida passo passo"
 "url": "/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

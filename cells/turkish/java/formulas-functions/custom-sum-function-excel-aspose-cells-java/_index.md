@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java ile hesaplama motorunu nasıl genişleteceğinizi, sabit bir değer ekleyerek Excel'in SUM işlevini nasıl özelleştireceğinizi öğrenin. Benzersiz iş hesaplamaları için mükemmeldir."
-"title": "Aspose.Cells Java&#58;yı kullanarak Excel'de Özel TOPLA Fonksiyonu Hesaplamalarınızı Geliştirin"
+"title": "Aspose.Cells Java:yı kullanarak Excel'de Özel TOPLA Fonksiyonu Hesaplamalarınızı Geliştirin"
 "url": "/tr/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 통합 문서를 만들고, ListBox를 추가하고, 파일을 저장하여 Excel을 자동화하는 방법을 알아보세요. 데이터 처리 작업을 간소화하는 데 적합합니다."
-"title": "Excel 자동화&#58; Aspose.Cells for .NET을 사용하여 통합 문서 만들기 및 목록 상자 추가"
+"title": "Excel 자동화: Aspose.Cells for .NET을 사용하여 통합 문서 만들기 및 목록 상자 추가"
 "url": "/ko/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

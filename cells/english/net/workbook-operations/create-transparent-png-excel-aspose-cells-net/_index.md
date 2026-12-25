@@ -1,5 +1,5 @@
 ---
-title: "Creating Transparent PNGs from Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Creating Transparent PNGs from Excel Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to convert Excel spreadsheets into transparent PNG images using Aspose.Cells for .NET, enhancing your data presentation capabilities."
 date: "2025-04-05"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Manipulation in Java&#58; Managing Shapes and ActiveX Controls with Aspose.Cells"
+title: "Master Excel Manipulation in Java: Managing Shapes and ActiveX Controls with Aspose.Cells"
 description: "Learn to manage Excel shapes and ActiveX controls using Aspose.Cells for Java. Automate reports, enhance spreadsheets, and handle complex files efficiently."
 date: "2025-04-08"
 weight: 1

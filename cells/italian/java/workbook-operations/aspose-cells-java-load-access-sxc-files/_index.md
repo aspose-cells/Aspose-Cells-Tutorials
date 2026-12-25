@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come caricare e manipolare senza problemi i file SXC legacy utilizzando Aspose.Cells per Java. Questa guida copre tutto, dalla configurazione all'accesso a fogli di lavoro e celle."
-"title": "Come caricare e accedere ai file SXC con Aspose.Cells in Java&#58; una guida completa"
+"title": "Come caricare e accedere ai file SXC con Aspose.Cells in Java: una guida completa"
 "url": "/it/java/workbook-operations/aspose-cells-java-load-access-sxc-files/"
 "weight": 1
 ---

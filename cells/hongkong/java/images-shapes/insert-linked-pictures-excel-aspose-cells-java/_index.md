@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將連結圖片動態插入 Excel 檔案。本指南涵蓋無縫整合的設定、實施和故障排除。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 中插入連結圖片&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 中插入連結圖片:逐步指南"
 "url": "/zh-hant/java/images-shapes/insert-linked-pictures-excel-aspose-cells-java/"
 "weight": 1
 ---

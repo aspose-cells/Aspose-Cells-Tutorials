@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Zautomatyzuj konwersję plików Excela do prezentacji PowerPoint przy użyciu Aspose.Cells dla .NET, oszczędzając czas i gwarantując dokładność."
-"title": "Jak przekonwertować Excela do PowerPointa za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Jak przekonwertować Excela do PowerPointa za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/"
 "weight": 1
 ---

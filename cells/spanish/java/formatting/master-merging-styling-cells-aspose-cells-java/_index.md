@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a combinar y aplicar estilos a celdas en Excel con Aspose.Cells para Java. Esta guía abarca la combinación, el estilo, el ajuste automático de filas y aplicaciones prácticas."
-"title": "Cómo combinar y aplicar estilo a celdas en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo combinar y aplicar estilo a celdas en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

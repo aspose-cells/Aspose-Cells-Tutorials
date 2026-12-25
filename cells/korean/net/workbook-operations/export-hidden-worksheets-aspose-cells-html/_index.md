@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 파일에서 숨겨진 워크시트를 HTML로 내보내는 방법을 알아보세요. 이 자세한 가이드를 통해 완벽한 데이터 가시성을 확보하세요."
-"title": "Aspose.Cells for .NET을 사용하여 숨겨진 워크시트를 HTML로 내보내기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 숨겨진 워크시트를 HTML로 내보내기: 종합 가이드"
 "url": "/ko/net/workbook-operations/export-hidden-worksheets-aspose-cells-html/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Java Workbook AutoRecovery&#58; Managing Excel Files with Aspose.Cells"
+title: "Java Workbook AutoRecovery: Managing Excel Files with Aspose.Cells"
 description: "Learn how to manage Excel workbook auto-recovery in Java using Aspose.Cells. Enhance data security and streamline your workflow."
 date: "2025-04-08"
 weight: 1

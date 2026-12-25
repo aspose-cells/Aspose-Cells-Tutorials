@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách truy cập và thao tác các ô Excel theo tên với Aspose.Cells for Java, nâng cao khả năng đọc và bảo trì mã. Lý tưởng cho các nhà phát triển làm việc với các tập dữ liệu lớn."
-"title": "Truy cập các ô Excel theo tên bằng cách sử dụng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Truy cập các ô Excel theo tên bằng cách sử dụng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables-structured-references/access-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

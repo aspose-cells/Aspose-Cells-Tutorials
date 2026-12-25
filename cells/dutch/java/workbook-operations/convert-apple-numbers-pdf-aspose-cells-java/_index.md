@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Apple Numbers-spreadsheets naar pdf's converteert met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Converteer Apple-nummers naar PDF met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Converteer Apple-nummers naar PDF met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/convert-apple-numbers-pdf-aspose-cells-java/"
 "weight": 1
 ---

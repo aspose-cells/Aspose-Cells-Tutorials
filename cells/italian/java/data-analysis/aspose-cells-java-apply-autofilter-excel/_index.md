@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare il filtro in Excel utilizzando Aspose.Cells per Java. Questa guida illustra l'inizializzazione delle cartelle di lavoro, l'applicazione del filtro automatico e il salvataggio efficiente dei dati filtrati."
-"title": "Automatizzare il filtraggio di Excel con Aspose.Cells in Java&#58; una guida completa all'implementazione del filtro automatico"
+"title": "Automatizzare il filtraggio di Excel con Aspose.Cells in Java: una guida completa all'implementazione del filtro automatico"
 "url": "/it/java/data-analysis/aspose-cells-java-apply-autofilter-excel/"
 "weight": 1
 ---

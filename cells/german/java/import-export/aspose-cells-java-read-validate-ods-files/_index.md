@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie OpenDocument Spreadsheet (ODS)-Dateien mit Aspose.Cells für Java effizient lesen und validieren. Diese umfassende Anleitung behandelt die Einrichtung, das Lesen von Arbeitsblättern, die Zellvalidierung und mehr."
-"title": "Aspose.Cells Java-Tutorial&#58; So lesen und validieren Sie ODS-Dateien effektiv"
+"title": "Aspose.Cells Java-Tutorial: So lesen und validieren Sie ODS-Dateien effektiv"
 "url": "/de/java/import-export/aspose-cells-java-read-validate-ods-files/"
 "weight": 1
 ---

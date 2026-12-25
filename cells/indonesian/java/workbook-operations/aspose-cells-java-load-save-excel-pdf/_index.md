@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memuat dan menyimpan buku kerja Excel secara efisien sebagai PDF satu halaman per lembar menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pemuatan tanpa bagan, opsi penyimpanan, dan kiat kinerja."
-"title": "Memuat dan Menyimpan Excel sebagai PDF Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Memuat dan Menyimpan Excel sebagai PDF Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

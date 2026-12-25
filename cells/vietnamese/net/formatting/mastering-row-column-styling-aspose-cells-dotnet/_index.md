@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tự động hóa kiểu hàng và cột Excel bằng Aspose.Cells cho .NET, nâng cao năng suất bằng mã C#. Khám phá các kỹ thuật căn chỉnh văn bản, tô màu phông chữ, đường viền và nhiều hơn nữa."
-"title": "Làm chủ kiểu hàng và cột trong Excel với Aspose.Cells .NET&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Làm chủ kiểu hàng và cột trong Excel với Aspose.Cells .NET: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/"
 "weight": 1
 ---

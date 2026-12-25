@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a aplicar formato condicional a filas alternas con Aspose.Cells para .NET. Mejore sus informes de Excel con esta guía fácil de seguir."
-"title": "Master Aspose.Cells .NET&#58; Cómo aplicar formato condicional a filas alternas en Excel"
+"title": "Master Aspose.Cells .NET: Cómo aplicar formato condicional a filas alternas en Excel"
 "url": "/es/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarında sayfa düzenlerini nasıl oluşturacağınızı, kaydedeceğinizi ve özelleştireceğinizi öğrenin. Raporları ve veri işlemeyi otomatikleştirmek için mükemmeldir."
-"title": "Master Aspose.Cells Java&#58; Etkili Sayfa Kurulumu için Excel Çalışma Kitaplarını Örnekleme ve Yapılandırma"
+"title": "Master Aspose.Cells Java: Etkili Sayfa Kurulumu için Excel Çalışma Kitaplarını Örnekleme ve Yapılandırma"
 "url": "/tr/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить отчеты Excel, добавив закладки PDF с именованными назначениями с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются установка, настройка и практические примеры кода."
-"title": "Как создать закладки PDF с именованными назначениями с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Как создать закладки PDF с именованными назначениями с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/workbook-operations/create-pdf-bookmarks-named-destinations-aspose-cells-dotnet/"
 "weight": 1
 ---

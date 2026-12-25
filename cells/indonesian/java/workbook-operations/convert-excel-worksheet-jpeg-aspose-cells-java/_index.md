@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengonversi lembar kerja Excel ke gambar JPEG menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pemuatan buku kerja, mengonversi lembar kerja ke gambar, dan mengoptimalkan kinerja."
-"title": "Konversi Lembar Kerja Excel ke JPEG di Java Menggunakan Aspose.Cells&#58; Panduan Langkah demi Langkah"
+"title": "Konversi Lembar Kerja Excel ke JPEG di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah"
 "url": "/id/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

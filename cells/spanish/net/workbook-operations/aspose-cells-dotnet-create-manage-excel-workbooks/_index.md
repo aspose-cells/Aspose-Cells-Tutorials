@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Un tutorial de código para Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Crear y administrar libros de Excel"
+"title": "Aspose.Cells .NET: Crear y administrar libros de Excel"
 "url": "/es/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

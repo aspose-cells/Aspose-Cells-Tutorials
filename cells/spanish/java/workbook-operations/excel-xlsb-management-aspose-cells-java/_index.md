@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a administrar archivos XLSB de Excel con Aspose.Cells para Java. Este tutorial explica cómo cargar, modificar conexiones de bases de datos y guardar cambios de forma eficiente."
-"title": "Domine la gestión de archivos XLSB de Excel en Java con Aspose.Cells&#58; cargue y modifique conexiones de bases de datos"
+"title": "Domine la gestión de archivos XLSB de Excel en Java con Aspose.Cells: cargue y modifique conexiones de bases de datos"
 "url": "/es/java/workbook-operations/excel-xlsb-management-aspose-cells-java/"
 "weight": 1
 ---

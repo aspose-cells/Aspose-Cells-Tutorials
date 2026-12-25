@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel'de Aspose.Cells for Java ile hücreleri birleştirmeyi ve biçimlendirmeyi öğrenin. Bu kılavuz, satırları birleştirmeyi, biçimlendirmeyi, otomatik olarak sığdırmayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Hücreleri Birleştirme ve Stil Verme&#58; Tam Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Hücreleri Birleştirme ve Stil Verme: Tam Kılavuz"
 "url": "/tr/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

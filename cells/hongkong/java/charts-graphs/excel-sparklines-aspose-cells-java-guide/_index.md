@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 建立和管理 Excel 迷你圖。透過本逐步指南增強您的資料洞察。"
-"title": "使用 Aspose.Cells for Java 掌握 Java 中的 Excel 迷你圖&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 掌握 Java 中的 Excel 迷你圖:綜合指南"
 "url": "/zh-hant/java/charts-graphs/excel-sparklines-aspose-cells-java-guide/"
 "weight": 1
 ---

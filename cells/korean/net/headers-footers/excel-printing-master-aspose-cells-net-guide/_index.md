@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서의 특정 페이지를 인쇄하는 방법을 알아보세요. 이 가이드에서는 인쇄 기법, 구성 설정 및 문제 해결 팁을 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 인쇄 마스터하기&#58; 특정 통합 문서 및 워크시트 페이지 인쇄 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 인쇄 마스터하기: 특정 통합 문서 및 워크시트 페이지 인쇄 가이드"
 "url": "/ko/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

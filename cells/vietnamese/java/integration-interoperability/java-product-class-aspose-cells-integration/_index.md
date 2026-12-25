@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách triển khai lớp sản phẩm Java và tích hợp nó với Aspose.Cells để thực hiện các thao tác Excel nâng cao. Nâng cao nền tảng quản lý hàng tồn kho hoặc thương mại điện tử của bạn."
-"title": "Tích hợp Aspose.Cells trong Java&#58; Triển khai lớp sản phẩm cho các hoạt động Excel"
+"title": "Tích hợp Aspose.Cells trong Java: Triển khai lớp sản phẩm cho các hoạt động Excel"
 "url": "/vi/java/integration-interoperability/java-product-class-aspose-cells-integration/"
 "weight": 1
 ---

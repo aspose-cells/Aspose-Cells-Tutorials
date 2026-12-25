@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a crear tablas profesionales y gráficos dinámicos con Aspose.Cells para Java. Esta guía abarca la configuración, la implementación y aplicaciones empresariales prácticas con ejemplos claros."
-"title": "Domine la manipulación de Excel con Java&#58; creación de tablas y gráficos"
+"title": "Domine la manipulación de Excel con Java: creación de tablas y gráficos"
 "url": "/es/java/integration-interoperability/excel-manipulation-java-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment protéger vos données sensibles dans vos fichiers Excel grâce au chiffrement renforcé d'Aspose.Cells pour .NET. Sécurisez efficacement vos documents."
-"title": "Sécuriser les fichiers Excel avec un cryptage renforcé grâce à Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Sécuriser les fichiers Excel avec un cryptage renforcé grâce à Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

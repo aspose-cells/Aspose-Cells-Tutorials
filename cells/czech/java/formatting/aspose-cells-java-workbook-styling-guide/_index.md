@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu k vytváření a stylování sešitů aplikace Excel. Tato příručka se zabývá vytvářením sešitů, technikami stylování a praktickými aplikacemi."
-"title": "Stylování hlavního sešitu v Javě s Aspose.Cells&#58; Kompletní průvodce"
+"title": "Stylování hlavního sešitu v Javě s Aspose.Cells: Kompletní průvodce"
 "url": "/cs/java/formatting/aspose-cells-java-workbook-styling-guide/"
 "weight": 1
 ---

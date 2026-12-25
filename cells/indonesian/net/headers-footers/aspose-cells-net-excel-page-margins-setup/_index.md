@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengatur margin halaman, memusatkan konten, dan menyesuaikan header/footer di Excel dengan Aspose.Cells untuk .NET. Sempurna untuk membuat laporan profesional."
-"title": "Mengatur Margin Halaman di Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Mengatur Margin Halaman di Excel menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

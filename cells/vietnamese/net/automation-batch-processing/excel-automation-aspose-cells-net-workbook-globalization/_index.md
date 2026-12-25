@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tự động hóa các hoạt động trong Excel với Aspose.Cells cho .NET, bao gồm quản lý sổ làm việc, cài đặt toàn cầu hóa và tính toán động."
-"title": "Tự động hóa Excel với Aspose.Cells .NET&#58; Master Workbook Operations & Globalization"
+"title": "Tự động hóa Excel với Aspose.Cells .NET: Master Workbook Operations & Globalization"
 "url": "/vi/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

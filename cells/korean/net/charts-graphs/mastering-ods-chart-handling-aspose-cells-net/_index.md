@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 ODS 차트를 효율적으로 처리하는 방법을 알아보세요. 이 가이드에서는 .NET 애플리케이션에서 차트 자막을 로드하고, 액세스하고, 가져오는 방법을 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 ODS 차트 처리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 ODS 차트 처리 마스터하기: 종합 가이드"
 "url": "/ko/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

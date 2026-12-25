@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak wyodrębnić ścieżki XML z tabel Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania dla bezproblemowej integracji danych."
-"title": "Wyodrębnij ścieżkę XML z programu Excel za pomocą Aspose.Cells Java&#58; Przewodnik krok po kroku"
+"title": "Wyodrębnij ścieżkę XML z programu Excel za pomocą Aspose.Cells Java: Przewodnik krok po kroku"
 "url": "/pl/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tải sổ làm việc Excel và trích xuất thông tin phông chữ. Nắm vững các thao tác sổ làm việc để thiết kế thống nhất và phân tích tài liệu."
-"title": "Cách tải và trích xuất phông chữ từ tệp Excel bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách tải và trích xuất phông chữ từ tệp Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

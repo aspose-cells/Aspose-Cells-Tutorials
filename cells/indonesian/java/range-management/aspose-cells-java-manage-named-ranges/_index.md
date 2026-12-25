@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuat, mengelola, dan memanipulasi rentang bernama menggunakan Aspose.Cells untuk Java. Tutorial ini memandu Anda dalam menyiapkan lingkungan dan menguasai fitur-fitur utama dengan contoh kode."
-"title": "Aspose.Cells Java&#58; Membuat dan Mengelola Rentang Bernama dalam File Excel"
+"title": "Aspose.Cells Java: Membuat dan Mengelola Rentang Bernama dalam File Excel"
 "url": "/id/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Zvládněte práci s excelovým sešitem a iteraci buněk pomocí Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, technikami kódování a praktickými aplikacemi."
-"title": "Sešit aplikace Excel a iterace buněk s Aspose.Cells v Javě&#58; Průvodce vývojáře"
+"title": "Sešit aplikace Excel a iterace buněk s Aspose.Cells v Javě: Průvodce vývojáře"
 "url": "/cs/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "이 상세한 튜토리얼을 통해 Aspose.Cells for Java를 사용하여 Excel 파일에서 인쇄 주문 구성을 자동화하는 방법을 알아보세요. 워크플로를 효율적으로 간소화하세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel 인쇄 주문 자동화&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 인쇄 주문 자동화: 종합 가이드"
 "url": "/ko/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

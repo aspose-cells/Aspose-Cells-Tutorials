@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Освойте управление данными Excel с помощью Aspose.Cells для .NET. Научитесь эффективно загружать, получать доступ и проверять файлы ODS в своих приложениях .NET."
-"title": "Эффективное управление данными Excel с помощью Aspose.Cells .NET&#58; Загрузка, доступ и проверка данных в файлах ODS"
+"title": "Эффективное управление данными Excel с помощью Aspose.Cells .NET: Загрузка, доступ и проверка данных в файлах ODS"
 "url": "/ru/net/data-manipulation/excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

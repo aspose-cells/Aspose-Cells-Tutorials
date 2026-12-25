@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menghapus kolom kosong dari file Excel secara efisien menggunakan Aspose.Cells untuk Java, meningkatkan manajemen data dan otomatisasi alur kerja."
-"title": "Cara Menghapus Kolom Kosong di Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Menghapus Kolom Kosong di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/worksheet-management/delete-blank-columns-aspose-cells-java/"
 "weight": 1
 ---

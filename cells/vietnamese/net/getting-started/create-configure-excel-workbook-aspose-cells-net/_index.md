@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo, cấu hình và quản lý sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cài đặt, tạo sổ làm việc, nhập dữ liệu, tùy chỉnh phông chữ và quản lý thư mục."
-"title": "Cách tạo và cấu hình sổ làm việc Excel với Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và cấu hình sổ làm việc Excel với Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/"
 "weight": 1
 ---

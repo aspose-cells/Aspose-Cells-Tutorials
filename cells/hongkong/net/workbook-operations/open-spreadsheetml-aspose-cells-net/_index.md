@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 輕鬆開啟和操作 SpreadsheetML 檔案。本指南涵蓋設定、實施和故障排除技巧。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 開啟 SpreadsheetML 檔案綜合指南"
+"title": "如何使用 Aspose.Cells for .NET: 開啟 SpreadsheetML 檔案綜合指南"
 "url": "/zh-hant/net/workbook-operations/open-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

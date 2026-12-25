@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Узнайте, как создавать динамические отчеты Excel с помощью Aspose.Cells для .NET. Это руководство охватывает инициализацию рабочей книги, ввод данных, условные значки и эффективное сохранение вашей работы."
-"title": "Мастер динамических отчетов Excel с Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Мастер динамических отчетов Excel с Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/templates-reporting/aspose-cells-net-dynamic-excel-reports-guide/"
 "weight": 1
 ---

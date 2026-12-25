@@ -1,5 +1,5 @@
 ---
-title: "How to Convert Text to Columns in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "How to Convert Text to Columns in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to efficiently split text into columns using Aspose.Cells for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-05"
 weight: 1

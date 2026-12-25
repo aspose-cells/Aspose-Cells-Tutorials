@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 피벗 테이블로 데이터를 효율적으로 만들고, 서식을 지정하고, 분석하는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 기능까지 모든 것을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 피벗 테이블을 만들고 서식을 지정하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 피벗 테이블을 만들고 서식을 지정하는 방법: 포괄적인 가이드"
 "url": "/ko/net/data-analysis/pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

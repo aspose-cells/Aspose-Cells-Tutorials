@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Научитесь управлять файлами Excel и анализировать их без усилий в Java с помощью Aspose.Cells. В этом руководстве рассматривается загрузка рабочих книг, доступ к именованным диапазонам и многое другое."
-"title": "Освойте операции Excel на Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте операции Excel на Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/workbook-operations/excel-file-operations-java-aspose-cells-guide/"
 "weight": 1
 ---

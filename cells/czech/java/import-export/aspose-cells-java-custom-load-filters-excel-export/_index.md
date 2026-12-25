@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak zefektivnit pracovní postup v Excelu pomocí Aspose.Cells pro Javu implementací vlastních filtrů načítání a exportem listů jako vysoce kvalitních obrázků. Ideální pro efektivní práci s velkými datovými sadami."
-"title": "Aspose.Cells Java&#58; Implementace vlastních filtrů načítání a export tabulek aplikace Excel jako obrázků"
+"title": "Aspose.Cells Java: Implementace vlastních filtrů načítání a export tabulek aplikace Excel jako obrázků"
 "url": "/cs/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

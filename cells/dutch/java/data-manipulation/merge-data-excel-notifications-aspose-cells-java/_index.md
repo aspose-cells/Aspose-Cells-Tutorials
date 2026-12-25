@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u het samenvoegen van gegevens in Excel kunt automatiseren met Aspose.Cells voor Java, compleet met realtimemeldingen en Smart Marker-integratie."
-"title": "Gegevens in Excel samenvoegen met meldingen met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Gegevens in Excel samenvoegen met meldingen met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

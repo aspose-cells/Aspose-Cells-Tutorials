@@ -1,5 +1,5 @@
 ---
-title: "How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to download and insert images into Excel workbooks using Aspose.Cells for .NET. This guide provides detailed steps, code examples in Java and C#, and practical applications."
 date: "2025-04-05"
 weight: 1

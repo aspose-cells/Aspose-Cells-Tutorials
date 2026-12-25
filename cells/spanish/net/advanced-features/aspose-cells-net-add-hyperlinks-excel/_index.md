@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a agregar hipervínculos eficientemente en libros de Excel con Aspose.Cells .NET. Esta guía explica los pasos y técnicas esenciales para desarrolladores."
-"title": "Agregar hipervínculos en Excel con Aspose.Cells .NET&#58; una guía paso a paso para desarrolladores"
+"title": "Agregar hipervínculos en Excel con Aspose.Cells .NET: una guía paso a paso para desarrolladores"
 "url": "/es/net/advanced-features/aspose-cells-net-add-hyperlinks-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Bemästra utskriftsinställningar i Excel med Aspose.Cells för .NET. Lär dig anpassa utskriftsområden, hantera rubriker och optimera dina kalkylblad effektivt."
-"title": "Excel Utskriftsalternativ Behärskning med Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Excel Utskriftsalternativ Behärskning med Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

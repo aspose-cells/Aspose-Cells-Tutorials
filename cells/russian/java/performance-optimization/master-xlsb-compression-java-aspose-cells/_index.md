@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как эффективно сжимать файлы XLSB с помощью Java, используя Aspose.Cells. Освойте уровни сжатия и оптимизируйте производительность для больших наборов данных Excel."
-"title": "Оптимизация сжатия XLSB в Java с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Оптимизация сжатия XLSB в Java с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/java/performance-optimization/master-xlsb-compression-java-aspose-cells/"
 "weight": 1
 ---

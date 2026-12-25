@@ -1,5 +1,5 @@
 ---
-title: "How to Add Images to Excel Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "How to Add Images to Excel Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to programmatically insert images into Excel spreadsheets using Aspose.Cells for Java. This guide covers everything from setting up your environment to executing the code."
 date: "2025-04-07"
 weight: 1

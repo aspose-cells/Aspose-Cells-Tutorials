@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come creare e personalizzare cartelle di lavoro di Excel utilizzando Aspose.Cells per Java. Questa guida illustra la creazione di cartelle di lavoro, la personalizzazione delle celle e l'esportazione in PDF."
-"title": "Crea e personalizza cartelle di lavoro Excel con Aspose.Cells Java&#58; una guida completa"
+"title": "Crea e personalizza cartelle di lavoro Excel con Aspose.Cells Java: una guida completa"
 "url": "/it/java/getting-started/aspose-cells-java-create-style-workbooks/"
 "weight": 1
 ---

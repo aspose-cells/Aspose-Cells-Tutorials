@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar las búsquedas de celdas basadas en estilos en Excel con Aspose.Cells para Java. Esta guía abarca la configuración, la búsqueda por estilo y la modificación de celdas mediante programación."
-"title": "Implementar Aspose.Cells para Java&#58; Dominar la búsqueda de celdas basada en estilos en Excel"
+"title": "Implementar Aspose.Cells para Java: Dominar la búsqueda de celdas basada en estilos en Excel"
 "url": "/es/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

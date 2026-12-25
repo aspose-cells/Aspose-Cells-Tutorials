@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách trích xuất hình ảnh hiệu quả từ các tệp Excel bằng Aspose.Cells cho .NET. Tự động hóa quy trình làm việc của bạn với hướng dẫn chi tiết này về trích xuất hình ảnh và tiết kiệm thời gian."
-"title": "Trích xuất hình ảnh từ Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Trích xuất hình ảnh từ Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/extract-images-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как использовать Aspose.Cells для .NET для автоматизации настройки заголовков печати в Excel, гарантируя, что заголовки будут видны на каждой распечатанной странице."
-"title": "Мастер Aspose.Cells .NET&#58; Автоматизация заголовков печати в книгах Excel"
+"title": "Мастер Aspose.Cells .NET: Автоматизация заголовков печати в книгах Excel"
 "url": "/ru/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

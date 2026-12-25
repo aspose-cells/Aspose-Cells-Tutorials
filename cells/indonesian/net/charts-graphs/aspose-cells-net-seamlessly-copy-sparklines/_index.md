@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyalin grafik mini secara efisien di Excel dengan Aspose.Cells .NET menggunakan C#. Kuasai prosesnya dengan panduan terperinci ini, lengkap dengan contoh kode dan praktik terbaik."
-"title": "Cara Menyalin Sparklines di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap untuk Pengembang C#"
+"title": "Cara Menyalin Sparklines di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang C#"
 "url": "/id/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u aangepaste objecten importeert in Excel met Aspose.Cells voor .NET. Stroomlijn gegevensbeheer en verbeter uw applicaties."
-"title": "Stamgegevens importeren in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Stamgegevens importeren in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

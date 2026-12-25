@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come eliminare in modo efficiente più righe da un file Excel utilizzando Aspose.Cells .NET. Questa guida illustra installazione, implementazione e best practice."
-"title": "Elimina più righe in Excel con Aspose.Cells .NET&#58; una guida completa per la manipolazione dei dati"
+"title": "Elimina più righe in Excel con Aspose.Cells .NET: una guida completa per la manipolazione dei dati"
 "url": "/it/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

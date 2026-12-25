@@ -1,5 +1,5 @@
 ---
-title: "Apply Subscripts in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "Apply Subscripts in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to apply subscripts and superscripts in Excel using Aspose.Cells for Java. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-08"
 weight: 1

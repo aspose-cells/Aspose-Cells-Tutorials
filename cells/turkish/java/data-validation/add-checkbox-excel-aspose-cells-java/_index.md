@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Excel'de Aspose.Cells for Java ile onay kutularını eklemeyi otomatikleştirmeyi öğrenin. Verimliliği artırmak ve veri doğrulama görevlerinizi kolaylaştırmak için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Onay Kutusu Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Onay Kutusu Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/java/data-validation/add-checkbox-excel-aspose-cells-java/"
 "weight": 1
 ---

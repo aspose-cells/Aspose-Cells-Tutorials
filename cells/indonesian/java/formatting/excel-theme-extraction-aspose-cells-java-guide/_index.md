@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengekstrak dan mengelola tema dari buku kerja Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Mengekstrak Tema Excel di Java Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Mengekstrak Tema Excel di Java Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

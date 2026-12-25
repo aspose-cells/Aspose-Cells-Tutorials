@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak spravovat sešity aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Tato příručka se zabývá vytvářením instancí sešitů, přístupem k pracovním listům, nastavením stránek, titulky pro tisk a dalšími informacemi."
-"title": "Zvládněte Aspose.Cells&#58; Komplexní průvodce správou sešitů a listů v Javě"
+"title": "Zvládněte Aspose.Cells: Komplexní průvodce správou sešitů a listů v Javě"
 "url": "/cs/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

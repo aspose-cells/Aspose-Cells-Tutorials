@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel'de tam sayı veri doğrulamasını nasıl uygulayacağınızı öğrenin. Bu adım adım kılavuz, kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Excel'de Aspose.Cells for Java ile Tam Sayı Veri Doğrulamasını Uygulayın&#58; Kapsamlı Bir Kılavuz"
+"title": "Excel'de Aspose.Cells for Java ile Tam Sayı Veri Doğrulamasını Uygulayın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

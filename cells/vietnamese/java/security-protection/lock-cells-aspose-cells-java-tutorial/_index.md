@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách khóa ô trong sổ làm việc Excel bằng Aspose.Cells for Java. Bảo mật dữ liệu của bạn bằng hướng dẫn từng bước và các biện pháp thực hành tốt nhất."
-"title": "Khóa ô trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Khóa ô trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

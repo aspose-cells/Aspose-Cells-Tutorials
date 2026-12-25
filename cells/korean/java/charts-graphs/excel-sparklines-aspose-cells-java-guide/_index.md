@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 스파크라인을 만들고 관리하는 방법을 알아보세요. 이 단계별 가이드를 통해 데이터 통찰력을 향상시키세요."
-"title": "Aspose.Cells for Java를 사용하여 Java에서 Excel 스파크라인 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Java에서 Excel 스파크라인 마스터하기: 종합 가이드"
 "url": "/ko/java/charts-graphs/excel-sparklines-aspose-cells-java-guide/"
 "weight": 1
 ---

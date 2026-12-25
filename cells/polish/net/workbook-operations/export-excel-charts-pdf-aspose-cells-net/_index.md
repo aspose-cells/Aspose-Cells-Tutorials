@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak eksportować wykresy Excela do PDF za pomocą Aspose.Cells dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, wskazówki dotyczące optymalizacji wydajności i praktyczne zastosowania."
-"title": "Jak eksportować wykresy Excela do PDF za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak eksportować wykresy Excela do PDF za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/"
 "weight": 1
 ---

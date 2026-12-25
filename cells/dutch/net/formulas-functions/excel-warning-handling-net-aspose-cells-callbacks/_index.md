@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-waarschuwingen beheert met Aspose.Cells voor .NET. Implementeer IWarningCallback en verbeter de foutverwerking van uw applicatie."
-"title": "Excel-waarschuwingsafhandeling in .NET met behulp van Aspose.Cells-callbacks&#58; een uitgebreide handleiding"
+"title": "Excel-waarschuwingsafhandeling in .NET met behulp van Aspose.Cells-callbacks: een uitgebreide handleiding"
 "url": "/nl/net/formulas-functions/excel-warning-handling-net-aspose-cells-callbacks/"
 "weight": 1
 ---

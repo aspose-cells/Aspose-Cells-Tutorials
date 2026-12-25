@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как оптимизировать управление файлами Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается эффективная загрузка, изменение и сохранение рабочих книг."
-"title": "Эффективное управление Excel на Java с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Эффективное управление Excel на Java с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/java/performance-optimization/master-aspose-cells-java-excel-management/"
 "weight": 1
 ---

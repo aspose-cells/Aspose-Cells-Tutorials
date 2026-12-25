@@ -1,5 +1,5 @@
 ---
-title: "Master PivotTable Formatting with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Analysts"
+title: "Master PivotTable Formatting with Aspose.Cells .NET: A Comprehensive Guide for Data Analysts"
 description: "Learn how to effectively format pivot tables in Excel using Aspose.Cells for .NET. Discover key features, practical examples, and optimization tips."
 date: "2025-04-05"
 weight: 1

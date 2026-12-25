@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการสร้าง จัดการ และปรับเปลี่ยนช่วงที่มีชื่อโดยใช้ Aspose.Cells สำหรับ Java บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าสภาพแวดล้อมและการเรียนรู้คุณลักษณะสำคัญด้วยตัวอย่างโค้ด"
-"title": "Aspose.Cells Java&#58; สร้างและจัดการช่วงที่มีชื่อในไฟล์ Excel"
+"title": "Aspose.Cells Java: สร้างและจัดการช่วงที่มีชื่อในไฟล์ Excel"
 "url": "/th/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

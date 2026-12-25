@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a ocultar filas y columnas eficientemente en hojas de cálculo de Excel usando Aspose.Cells con Java. ¡Mejore sus habilidades de gestión de datos hoy mismo!"
-"title": "Ocultar filas y columnas en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Ocultar filas y columnas en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/worksheet-management/hide-rows-columns-aspose-cells-java/"
 "weight": 1
 ---

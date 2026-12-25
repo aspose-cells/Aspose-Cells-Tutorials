@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a actualizar eficazmente las celdas de texto enriquecido y la configuración de fuentes con Aspose.Cells para Java. Mejore la gestión de archivos de Excel con técnicas de formato precisas."
-"title": "Aspose.Cells Java&#58; Actualizar la configuración de texto enriquecido y fuente en celdas de Excel"
+"title": "Aspose.Cells Java: Actualizar la configuración de texto enriquecido y fuente en celdas de Excel"
 "url": "/es/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

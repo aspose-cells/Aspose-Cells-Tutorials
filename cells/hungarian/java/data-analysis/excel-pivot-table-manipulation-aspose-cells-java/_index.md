@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan kezelheti az Excel pivot táblákat az Aspose.Cells for Java segítségével. Ez az útmutató a beállítást, a munkafüzet betöltését és a speciális konfigurációkat, például a részösszegeket és a rendezést ismerteti."
-"title": "Excel Pivot tábla manipuláció Aspose.Cells Java-val&#58; Átfogó útmutató"
+"title": "Excel Pivot tábla manipuláció Aspose.Cells Java-val: Átfogó útmutató"
 "url": "/hu/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/"
 "weight": 1
 ---

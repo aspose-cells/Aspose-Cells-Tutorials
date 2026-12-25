@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u de beveiliging van uw Excel-bestanden kunt verbeteren door VBA-projecten digitaal te ondertekenen met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding voor veilige, geverifieerde Excel-bestanden."
-"title": "Hoe u Excel VBA-projecten digitaal ondertekent met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Hoe u Excel VBA-projecten digitaal ondertekent met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/security-protection/digitally-sign-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à gérer et optimiser les plages d'affichage Excel avec Aspose.Cells pour Java. Améliorez les capacités de visualisation des données de votre application."
-"title": "Maîtriser les plages d'affichage Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtriser les plages d'affichage Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/range-management/excel-display-ranges-aspose-cells-java/"
 "weight": 1
 ---

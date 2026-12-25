@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dodawać i dostosowywać znaki wodne w arkuszach Excela przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i funkcje zabezpieczeń."
-"title": "Jak dodać znaki wodne w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodać znaki wodne w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

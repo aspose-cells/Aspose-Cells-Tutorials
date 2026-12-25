@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как использовать Aspose.Cells для Java для добавления изображений и формул в книги Excel, расширяя свои навыки настройки электронных таблиц."
-"title": "Освоение Aspose.Cells Java&#58; Добавление изображений и формул в книги Excel"
+"title": "Освоение Aspose.Cells Java: Добавление изображений и формул в книги Excel"
 "url": "/ru/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

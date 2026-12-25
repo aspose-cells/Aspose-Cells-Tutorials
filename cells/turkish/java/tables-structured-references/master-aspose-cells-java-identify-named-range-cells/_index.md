@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Excel elektronik tablolarında adlandırılmış aralıklardaki hücreleri etkili bir şekilde tanımlamak ve düzenlemek için Aspose.Cells'i Java ile nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Excel Veri İşleme için Adlandırılmış Aralıktaki Hücreleri Tanımlama"
+"title": "Aspose.Cells Java:da Ustalaşma Excel Veri İşleme için Adlandırılmış Aralıktaki Hücreleri Tanımlama"
 "url": "/tr/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

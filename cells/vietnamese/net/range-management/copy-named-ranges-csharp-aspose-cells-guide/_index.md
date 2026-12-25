@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sao chép phạm vi được đặt tên hiệu quả trong tệp Excel bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này. Làm chủ quản lý phạm vi và nâng cao kỹ năng thao tác dữ liệu của bạn."
-"title": "Sao chép các phạm vi được đặt tên trong C# bằng cách sử dụng Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Sao chép các phạm vi được đặt tên trong C# bằng cách sử dụng Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/net/range-management/copy-named-ranges-csharp-aspose-cells-guide/"
 "weight": 1
 ---

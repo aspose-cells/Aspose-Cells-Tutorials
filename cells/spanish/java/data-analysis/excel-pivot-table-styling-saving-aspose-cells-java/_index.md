@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Domine el arte de automatizar el estilo y el guardado de tablas dinámicas de Excel con Aspose.Cells para Java. Esta guía abarca la creación de libros, la aplicación de estilos y mucho más."
-"title": "Automatice el estilo y el guardado de tablas dinámicas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Automatice el estilo y el guardado de tablas dinámicas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/"
 "weight": 1
 ---

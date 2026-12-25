@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar tarefas do Excel com o Aspose.Cells para Java, incluindo carregamento de pastas de trabalho, configuração de opções de globalização, adição de subtotais, cálculo de fórmulas e ajuste automático de colunas."
-"title": "Domine a automação do Excel em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Domine a automação do Excel em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

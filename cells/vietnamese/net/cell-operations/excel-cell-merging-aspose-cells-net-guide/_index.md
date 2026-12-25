@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách hợp nhất các ô trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất để trình bày dữ liệu hiệu quả."
-"title": "Cách hợp nhất các ô Excel với Aspose.Cells .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách hợp nhất các ô Excel với Aspose.Cells .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/cell-operations/excel-cell-merging-aspose-cells-net-guide/"
 "weight": 1
 ---

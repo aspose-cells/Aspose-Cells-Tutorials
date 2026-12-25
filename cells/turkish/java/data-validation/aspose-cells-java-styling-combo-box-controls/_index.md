@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel görevlerini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, hücre stilini ve birleşik kutu denetimlerini eklemeyi, elektronik tablolarınızı geliştirmeyi kapsar."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Hücreleri Şekillendirme ve Excel Otomasyonu için ComboBox Denetimleri Ekleme"
+"title": "Aspose.Cells Java:da Ustalaşma Hücreleri Şekillendirme ve Excel Otomasyonu için ComboBox Denetimleri Ekleme"
 "url": "/tr/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Làm chủ sổ làm việc Excel và lặp lại ô bằng Aspose.Cells cho Java. Hướng dẫn này bao gồm thiết lập, kỹ thuật mã hóa và ứng dụng thực tế."
-"title": "Excel Workbook và Cell Iteration với Aspose.Cells Java&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Excel Workbook và Cell Iteration với Aspose.Cells Java: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/"
 "weight": 1
 ---

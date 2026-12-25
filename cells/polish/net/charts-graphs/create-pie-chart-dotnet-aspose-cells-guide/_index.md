@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Tworzenie wykresu kołowego w .NET za pomocą Aspose.Cells&#58; Kompletny przewodnik"
+"title": "Tworzenie wykresu kołowego w .NET za pomocą Aspose.Cells: Kompletny przewodnik"
 "url": "/pl/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

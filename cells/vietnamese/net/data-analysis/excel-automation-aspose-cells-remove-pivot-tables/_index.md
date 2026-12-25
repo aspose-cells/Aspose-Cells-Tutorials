@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động xóa bảng trục trong Excel bằng Aspose.Cells cho .NET. Hợp lý hóa phân tích dữ liệu và nâng cao năng suất của bạn."
-"title": "Tự động hóa Excel với Aspose.Cells&#58; Xóa bảng Pivot hiệu quả trong .NET"
+"title": "Tự động hóa Excel với Aspose.Cells: Xóa bảng Pivot hiệu quả trong .NET"
 "url": "/vi/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

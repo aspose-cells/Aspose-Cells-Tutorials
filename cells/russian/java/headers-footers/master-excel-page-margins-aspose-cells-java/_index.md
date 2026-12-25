@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как программно задать поля страницы в Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается создание рабочих книг, доступ к рабочим листам и настройка полей."
-"title": "Как установить поля страницы Excel с помощью Aspose.Cells в Java&#58; Подробное руководство"
+"title": "Как установить поля страницы Excel с помощью Aspose.Cells в Java: Подробное руководство"
 "url": "/ru/java/headers-footers/master-excel-page-margins-aspose-cells-java/"
 "weight": 1
 ---

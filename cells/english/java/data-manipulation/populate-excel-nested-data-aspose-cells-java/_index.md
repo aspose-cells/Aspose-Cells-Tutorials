@@ -1,5 +1,5 @@
 ---
-title: "Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to efficiently populate Excel sheets with nested data using Aspose.Cells for Java. This guide covers setting up workbooks, implementing smart markers, and processing complex datasets."
 date: "2025-04-08"
 weight: 1

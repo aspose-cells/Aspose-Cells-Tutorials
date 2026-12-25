@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Tạo & Quản lý Sổ làm việc Excel"
+"title": "Aspose.Cells .NET: Tạo & Quản lý Sổ làm việc Excel"
 "url": "/vi/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

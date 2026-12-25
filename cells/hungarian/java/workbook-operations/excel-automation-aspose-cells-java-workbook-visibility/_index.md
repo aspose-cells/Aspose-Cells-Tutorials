@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan automatizálhatod az Excel-feladatokat az Aspose.Cells for Java használatával. Hozz létre és módosíts munkafüzeteket, és szabályozd hatékonyan az oszlopok/sorok láthatóságát."
-"title": "Excel automatizálás Aspose.Cells Java&#58; Master munkafüzet létrehozása és oszlop/sor láthatósága"
+"title": "Excel automatizálás Aspose.Cells Java: Master munkafüzet létrehozása és oszlop/sor láthatósága"
 "url": "/hu/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/"
 "weight": 1
 ---

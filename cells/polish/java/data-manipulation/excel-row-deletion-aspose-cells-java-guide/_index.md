@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie usuwać wiele wierszy z arkusza kalkulacyjnego Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Opanowanie usuwania wierszy w programie Excel w Javie przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanowanie usuwania wierszy w programie Excel w Javie przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-manipulation/excel-row-deletion-aspose-cells-java-guide/"
 "weight": 1
 ---

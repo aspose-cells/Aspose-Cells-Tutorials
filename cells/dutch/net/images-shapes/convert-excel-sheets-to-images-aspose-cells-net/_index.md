@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-sheets naar afbeeldingen converteert met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen, het renderen van sheets als JPEG's of PNG's en het efficiënt opslaan ervan."
-"title": "Converteer Excel-bladen naar afbeeldingen met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Converteer Excel-bladen naar afbeeldingen met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-shapes/convert-excel-sheets-to-images-aspose-cells-net/"
 "weight": 1
 ---

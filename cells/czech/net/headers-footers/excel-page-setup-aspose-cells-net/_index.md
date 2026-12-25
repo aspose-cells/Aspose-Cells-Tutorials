@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naučte se ovládat rozměry stránky v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá nastavováním a načítáním velikostí papíru, jako jsou A2, A3, A4 a Letter."
-"title": "Zvládnutí nastavení stránky v Excelu v .NET pomocí Aspose.Cells&#58; Komplexní průvodce"
+"title": "Zvládnutí nastavení stránky v Excelu v .NET pomocí Aspose.Cells: Komplexní průvodce"
 "url": "/cs/net/headers-footers/excel-page-setup-aspose-cells-net/"
 "weight": 1
 ---

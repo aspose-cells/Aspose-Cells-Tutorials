@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come aggiornare i dati di origine delle tabelle pivot in Excel utilizzando Aspose.Cells per Java, mantenendo le configurazioni. Questa guida illustra la configurazione, esempi di codice e best practice."
-"title": "Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/"
 "weight": 1
 ---

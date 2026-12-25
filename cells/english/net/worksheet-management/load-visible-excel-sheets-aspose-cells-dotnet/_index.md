@@ -1,5 +1,5 @@
 ---
-title: "Load Only Visible Sheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Load Only Visible Sheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently load only visible sheets in Excel using Aspose.Cells for .NET, enhancing performance and optimizing your .NET applications."
 date: "2025-04-05"
 weight: 1

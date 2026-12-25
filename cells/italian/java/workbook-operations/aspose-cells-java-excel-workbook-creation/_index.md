@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come gestire e automatizzare in modo efficiente le operazioni delle cartelle di lavoro di Excel in Java utilizzando Aspose.Cells. Questa guida illustra la creazione, la configurazione e il salvataggio delle cartelle di lavoro in modo semplice e intuitivo."
-"title": "Padroneggiare le operazioni della cartella di lavoro di Excel con Aspose.Cells Java&#58; una guida completa per gli sviluppatori"
+"title": "Padroneggiare le operazioni della cartella di lavoro di Excel con Aspose.Cells Java: una guida completa per gli sviluppatori"
 "url": "/it/java/workbook-operations/aspose-cells-java-excel-workbook-creation/"
 "weight": 1
 ---

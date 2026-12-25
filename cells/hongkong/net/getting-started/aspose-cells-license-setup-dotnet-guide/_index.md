@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何設定和驗證 .NET 的 Aspose.Cells 許可證，確保您的應用程式不受限制地運行。遵循本指南並提供實際範例。"
-"title": "如何在 .NET&#58; 中設定和驗證 Aspose.Cells 許可證完整指南"
+"title": "如何在 .NET: 中設定和驗證 Aspose.Cells 許可證完整指南"
 "url": "/zh-hant/net/getting-started/aspose-cells-license-setup-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u uw Excel-bestanden kunt beveiligen met Aspose.Cells in Java. Deze handleiding behandelt het veilig laden, openen, beveiligen en opslaan van werkbladen."
-"title": "Beveilig uw Excel-bestanden in Java&#58; handleiding voor het gebruik van Aspose.Cells voor werkbladbeveiliging"
+"title": "Beveilig uw Excel-bestanden in Java: handleiding voor het gebruik van Aspose.Cells voor werkbladbeveiliging"
 "url": "/nl/java/security-protection/excel-file-protection-aspose-cells-java/"
 "weight": 1
 ---

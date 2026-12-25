@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการอ่าน แก้ไข และบันทึกตารางแบบสอบถาม Excel ด้วย Aspose.Cells สำหรับ .NET ปรับปรุงเวิร์กโฟลว์การจัดการข้อมูลของคุณ"
-"title": "เรียนรู้ตารางคิวรี Excel อย่างเชี่ยวชาญโดยใช้ Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เรียนรู้ตารางคิวรี Excel อย่างเชี่ยวชาญโดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/tables-structured-references/excel-query-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

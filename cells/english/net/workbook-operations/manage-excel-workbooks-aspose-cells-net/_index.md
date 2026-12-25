@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Workbook Management with Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Master Excel Workbook Management with Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to manage Excel workbooks in .NET using Aspose.Cells. This guide covers instantiation, cell modification, setting active sheets, and saving as SVG."
 date: "2025-04-05"
 weight: 1

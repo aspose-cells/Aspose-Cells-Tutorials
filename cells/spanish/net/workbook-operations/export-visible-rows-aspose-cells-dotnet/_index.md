@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a exportar eficientemente filas visibles de un libro de Excel con Aspose.Cells para .NET. Optimice la gestión de datos en C# con esta guía completa."
-"title": "Cómo exportar filas visibles de Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo exportar filas visibles de Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/"
 "weight": 1
 ---

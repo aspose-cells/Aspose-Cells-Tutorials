@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Beheers bestandsindelingsdetectie in Excel, Word en PowerPoint met Aspose.Cells voor .NET. Leer hoe u documentverwerking efficiënt kunt automatiseren."
-"title": "Bestandsindelingen detecteren met Aspose.Cells .NET&#58; een uitgebreide handleiding voor werkmapbewerkingen"
+"title": "Bestandsindelingen detecteren met Aspose.Cells .NET: een uitgebreide handleiding voor werkmapbewerkingen"
 "url": "/nl/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

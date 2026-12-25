@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Optimaliseer Excel-grafieken optimaal met Aspose.Cells .NET, zodat u de grootte van gegevenslabels kunt aanpassen, werkmapbeheer kunt verbeteren en presentaties kunt verfraaien."
-"title": "Excel-grafiekoptimalisatie met Aspose.Cells .NET&#58; een complete gids"
+"title": "Excel-grafiekoptimalisatie met Aspose.Cells .NET: een complete gids"
 "url": "/nl/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

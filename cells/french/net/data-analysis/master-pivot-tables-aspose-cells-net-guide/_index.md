@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à créer et configurer des tableaux croisés dynamiques avec Aspose.Cells pour .NET. Suivez ce guide pratique pour analyser efficacement vos données."
-"title": "Maîtriser les tableaux croisés dynamiques dans .NET avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtriser les tableaux croisés dynamiques dans .NET avec Aspose.Cells: un guide complet"
 "url": "/fr/net/data-analysis/master-pivot-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengamankan berkas Excel Anda dengan tanda tangan digital menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penandatanganan, validasi, dan praktik terbaik."
-"title": "Cara Menandatangani dan Memvalidasi File Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menandatangani dan Memvalidasi File Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-protection/aspose-cells-dotnet-sign-excel-files/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Учебник по коду для Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Фильтр скрытых строк в Excel"
+"title": "Aspose.Cells .NET: Фильтр скрытых строк в Excel"
 "url": "/ru/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 리본을 비활성화하는 방법을 알아보고, 데이터 보안과 UI 단순성을 향상시켜 보세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 리본 비활성화하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 리본 비활성화하기: 종합 가이드"
 "url": "/ko/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

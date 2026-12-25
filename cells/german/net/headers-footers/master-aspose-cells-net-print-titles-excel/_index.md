@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für .NET das Festlegen von Drucktiteln in Excel automatisieren und sicherstellen, dass die Kopfzeilen auf jeder gedruckten Seite sichtbar bleiben."
-"title": "Master Aspose.Cells .NET&#58; Drucktitel in Excel-Arbeitsmappen automatisieren"
+"title": "Master Aspose.Cells .NET: Drucktitel in Excel-Arbeitsmappen automatisieren"
 "url": "/de/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

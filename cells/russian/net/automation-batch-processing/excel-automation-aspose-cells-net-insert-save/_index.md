@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь автоматизировать задачи Excel с помощью Aspose.Cells для .NET. Это руководство охватывает эффективную вставку строк и сохранение рабочих книг, идеально подходит для оптимизации управления данными."
-"title": "Автоматизируйте вставку и сохранение Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Автоматизируйте вставку и сохранение Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Export Excel to HTML Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to export Excel files as HTML with Aspose.Cells for Java, leveraging custom options and robust document conversion features."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć dynamiczne skoroszyty i tabele przy użyciu Aspose.Cells dla .NET. Automatyzuj zadania programu Excel za pomocą zaawansowanych funkcji, takich jak propagacja formuły."
-"title": "Dynamiczne skoroszyty programu Excel z Aspose.Cells .NET&#58; Automatyzacja i przetwarzanie wsadowe"
+"title": "Dynamiczne skoroszyty programu Excel z Aspose.Cells .NET: Automatyzacja i przetwarzanie wsadowe"
 "url": "/pl/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

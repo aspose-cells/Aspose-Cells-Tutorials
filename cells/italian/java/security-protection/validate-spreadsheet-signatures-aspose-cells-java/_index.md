@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come convalidare le firme digitali nei file Excel utilizzando Aspose.Cells per Java, garantendo l'integrità e la sicurezza dei dati con la nostra guida dettagliata."
-"title": "Come convalidare le firme digitali di Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come convalidare le firme digitali di Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

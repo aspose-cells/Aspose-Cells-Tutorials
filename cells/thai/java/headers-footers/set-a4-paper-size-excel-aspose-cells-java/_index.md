@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีการกำหนดค่าไฟล์ Excel ของคุณสำหรับขนาดกระดาษ A4 โดยใช้ Aspose.Cells Java คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "ตั้งค่าขนาดกระดาษ A4 ใน Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "ตั้งค่าขนาดกระดาษ A4 ใน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a personalizar las fuentes de Excel con Aspose.Cells para Java. Esta guía explica cómo acceder, modificar y actualizar la configuración de fuentes en secciones específicas de las celdas."
-"title": "Personalización de fuentes de Excel con Aspose.Cells Java&#58; acceso y actualización de partes de celdas"
+"title": "Personalización de fuentes de Excel con Aspose.Cells Java: acceso y actualización de partes de celdas"
 "url": "/es/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om werkmappen te maken, werkbladen toe te voegen en paginanummers efficiënt aan te passen."
-"title": "Aspose.Cells Java&#58; een werkmap maken en paginanummers instellen in werkbladen"
+"title": "Aspose.Cells Java: een werkmap maken en paginanummers instellen in werkbladen"
 "url": "/nl/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

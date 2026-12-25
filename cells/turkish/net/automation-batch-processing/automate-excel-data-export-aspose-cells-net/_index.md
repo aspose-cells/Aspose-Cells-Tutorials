@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'den veri aktarımını otomatikleştirmeyi öğrenin. Bu kılavuz, çalışma kitaplarını örneklemeyi, adlandırılmış aralıklara erişmeyi ve seçeneklerle veri aktarımını kapsar."
-"title": "Aspose.Cells for .NET Kullanarak Excel Veri Dışa Aktarımını Otomatikleştirin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Excel Veri Dışa Aktarımını Otomatikleştirin: Adım Adım Kılavuz"
 "url": "/tr/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/"
 "weight": 1
 ---

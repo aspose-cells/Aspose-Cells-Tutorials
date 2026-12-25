@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 쓰기 보호 및 작성자 귀속 설정을 통해 Excel 통합 문서를 보호하는 방법을 알아보세요. 책임 소재를 유지하면서 데이터 보안을 강화하세요."
-"title": ".NET에서 Excel 통합 문서 보안&#58; Aspose.Cells를 사용하여 쓰기 보호 및 작성자 귀속 구현"
+"title": ".NET에서 Excel 통합 문서 보안: Aspose.Cells를 사용하여 쓰기 보호 및 작성자 귀속 구현"
 "url": "/ko/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

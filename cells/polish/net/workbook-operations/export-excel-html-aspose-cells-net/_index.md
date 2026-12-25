@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak płynnie konwertować pliki Excela do interaktywnego HTML za pomocą Aspose.Cells dla .NET dzięki temu kompleksowemu przewodnikowi. Idealne do publikowania w sieci i udostępniania danych."
-"title": "Eksportowanie Excela do HTML za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Eksportowanie Excela do HTML za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/workbook-operations/export-excel-html-aspose-cells-net/"
 "weight": 1
 ---

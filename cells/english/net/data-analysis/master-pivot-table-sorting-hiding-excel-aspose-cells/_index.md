@@ -1,5 +1,5 @@
 ---
-title: "Master Pivot Table Sorting & Hiding in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Master Pivot Table Sorting & Hiding in Excel with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to sort and hide pivot table rows using Aspose.Cells for .NET. Enhance your data analysis skills with this step-by-step guide."
 date: "2025-04-05"
 weight: 1

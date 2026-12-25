@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно оптимизировать и управлять ячейками книги Excel с помощью Aspose.Cells для Java. Улучшите свои приложения Java с помощью этого всеобъемлющего руководства."
-"title": "Оптимизация ячеек книги Excel в Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Оптимизация ячеек книги Excel в Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/performance-optimization/optimize-workbook-cells-java-aspose-cells-guide/"
 "weight": 1
 ---

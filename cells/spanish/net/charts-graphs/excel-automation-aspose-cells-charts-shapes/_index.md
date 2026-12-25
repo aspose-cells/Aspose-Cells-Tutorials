@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar libros de Excel con Aspose.Cells para .NET. Agregue gráficos y formas interactivas fácilmente."
-"title": "Automatización de Excel con Aspose.Cells&#58; creación de gráficos y formas en .NET"
+"title": "Automatización de Excel con Aspose.Cells: creación de gráficos y formas en .NET"
 "url": "/es/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

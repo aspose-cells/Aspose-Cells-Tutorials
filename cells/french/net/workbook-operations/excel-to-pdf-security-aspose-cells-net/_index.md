@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir des fichiers Excel en PDF sécurisés avec Aspose.Cells pour .NET. Protégez vos données sensibles grâce à des fonctionnalités de sécurité avancées en quelques étapes seulement."
-"title": "Convertissez Excel en PDF en toute sécurité avec Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Convertissez Excel en PDF en toute sécurité avec Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/workbook-operations/excel-to-pdf-security-aspose-cells-net/"
 "weight": 1
 ---

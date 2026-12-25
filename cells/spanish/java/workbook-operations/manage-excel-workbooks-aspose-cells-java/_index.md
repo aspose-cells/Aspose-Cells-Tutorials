@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la gestión de libros de trabajo en Java con Aspose.Cells. Esta guía explica cómo cargar archivos, acceder a hojas de trabajo, eliminar segmentaciones de datos y guardar cambios."
-"title": "Administre libros de trabajo y segmentaciones de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Administre libros de trabajo y segmentaciones de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

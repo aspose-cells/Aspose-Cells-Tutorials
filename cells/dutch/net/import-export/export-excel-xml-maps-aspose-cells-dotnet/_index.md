@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u XML-kaarten exporteert vanuit Excel-bestanden met Aspose.Cells voor .NET. Deze handleiding behandelt het instellen van uw omgeving, het schrijven van code en het optimaliseren van de prestaties."
-"title": "Exporteer Excel XML-kaarten met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Exporteer Excel XML-kaarten met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/import-export/export-excel-xml-maps-aspose-cells-dotnet/"
 "weight": 1
 ---

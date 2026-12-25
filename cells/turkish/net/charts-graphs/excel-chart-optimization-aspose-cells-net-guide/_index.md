@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Veri etiketlerini yeniden boyutlandırmak, çalışma kitabı yönetimini iyileştirmek ve sunumları geliştirmek için Aspose.Cells .NET kullanarak Excel grafik optimizasyonunda ustalaşın."
-"title": "Aspose.Cells .NET ile Excel Grafik Optimizasyonu&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells .NET ile Excel Grafik Optimizasyonu: Tam Bir Kılavuz"
 "url": "/tr/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

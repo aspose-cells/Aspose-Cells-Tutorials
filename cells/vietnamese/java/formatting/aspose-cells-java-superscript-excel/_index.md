@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách áp dụng định dạng chỉ số trên cho các ô Excel bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để cải thiện tài liệu Excel của bạn bằng ký hiệu khoa học và nhiều hơn nữa."
-"title": "Cách đặt chữ số trên trong ô Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách đặt chữ số trên trong ô Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/aspose-cells-java-superscript-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bảo vệ và quản lý các dự án VBA trong sổ làm việc Excel của bạn bằng Aspose.Cells cho .NET. Đảm bảo tính toàn vẹn và bảo mật dữ liệu hiệu quả."
-"title": "Bảo mật các dự án Excel VBA với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Bảo mật các dự án Excel VBA với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/protect-excel-vba-aspose-cells-net/"
 "weight": 1
 ---

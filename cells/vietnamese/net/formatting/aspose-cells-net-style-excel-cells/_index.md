@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo kiểu cho ô Excel dễ dàng bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm việc tạo và áp dụng kiểu trong C#, hoàn hảo để tự động hóa báo cáo Excel của bạn."
-"title": "Định dạng ô Excel dễ dàng với Aspose.Cells .NET&#58; Hướng dẫn đầy đủ cho nhà phát triển C#"
+"title": "Định dạng ô Excel dễ dàng với Aspose.Cells .NET: Hướng dẫn đầy đủ cho nhà phát triển C#"
 "url": "/vi/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

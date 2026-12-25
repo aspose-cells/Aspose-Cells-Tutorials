@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie eksportować pliki Excela za pomocą Aspose.Cells for .NET, w tym jak je skonfigurować, skonfigurować i zintegrować z aplikacjami internetowymi."
-"title": "Jak eksportować pliki Excela w .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Jak eksportować pliki Excela w .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/export-excel-files-net-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java için Aspose.Cells kullanarak çalışma sayfası benzersiz kimliklerini nasıl etkili bir şekilde alacağınızı öğrenin. Bu kılavuz kurulum, kullanım ve pratik uygulamaları kapsar."
-"title": "Java için Aspose.Cells ile Çalışma Sayfası Benzersiz Kimliklerini Alın&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Cells ile Çalışma Sayfası Benzersiz Kimliklerini Alın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

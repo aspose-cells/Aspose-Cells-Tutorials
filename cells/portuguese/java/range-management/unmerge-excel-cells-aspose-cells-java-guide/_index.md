@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a desfazer a mesclagem de células em arquivos do Excel com eficiência usando o Aspose.Cells para Java. Este guia aborda a configuração, a detecção e a desmembramento de células mescladas com exemplos de código."
-"title": "Desfazer a mesclagem de células do Excel em Java usando Aspose.Cells&#58; um guia passo a passo"
+"title": "Desfazer a mesclagem de células do Excel em Java usando Aspose.Cells: um guia passo a passo"
 "url": "/pt/java/range-management/unmerge-excel-cells-aspose-cells-java-guide/"
 "weight": 1
 ---

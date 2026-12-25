@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm chèn hàng và lưu sổ làm việc hiệu quả, hoàn hảo để hợp lý hóa việc quản lý dữ liệu."
-"title": "Tự động chèn và lưu Excel với Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Tự động chèn và lưu Excel với Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

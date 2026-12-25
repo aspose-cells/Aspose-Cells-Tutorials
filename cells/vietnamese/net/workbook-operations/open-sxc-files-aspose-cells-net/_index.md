@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách mở và quản lý tệp SXC dễ dàng bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cài đặt, đọc dữ liệu và quản lý thư mục."
-"title": "Cách mở tệp SXC bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách mở tệp SXC bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/open-sxc-files-aspose-cells-net/"
 "weight": 1
 ---

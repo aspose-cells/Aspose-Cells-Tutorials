@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come migliorare i tuoi report Excel aggiungendo forme ad arco con riempimenti sfumati utilizzando Aspose.Cells per Java. Segui questa guida completa per creare documenti visivamente accattivanti."
-"title": "Migliora i report di Excel&#58; aggiungi forme ad arco con gradienti utilizzando Aspose.Cells per Java"
+"title": "Migliora i report di Excel: aggiungi forme ad arco con gradienti utilizzando Aspose.Cells per Java"
 "url": "/it/java/images-shapes/aspose-cells-java-arc-shapes-gradients-excel/"
 "weight": 1
 ---

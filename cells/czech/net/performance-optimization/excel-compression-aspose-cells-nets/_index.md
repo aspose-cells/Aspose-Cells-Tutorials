@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naučte se, jak zmenšit velikost souborů aplikace Excel pomocí Aspose.Cells .NET. Tato příručka se zabývá nastavením, úrovněmi komprese a analýzou výkonu pro optimalizovanou správu dat."
-"title": "Zmenšení velikosti souboru Excelu&#58; Optimalizace sešitu pomocí úrovní komprese .NET v Aspose.Cells"
+"title": "Zmenšení velikosti souboru Excelu: Optimalizace sešitu pomocí úrovní komprese .NET v Aspose.Cells"
 "url": "/cs/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

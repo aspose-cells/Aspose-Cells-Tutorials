@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как проверить, является ли лист Excel диалоговым листом, используя Aspose.Cells для .NET. Повысьте свою автоматизацию с помощью этого подробного руководства."
-"title": "Как определить диалоговые листы в Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Как определить диалоговые листы в Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

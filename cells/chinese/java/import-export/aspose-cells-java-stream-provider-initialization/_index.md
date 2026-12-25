@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells for Java 设置和管理自定义流提供程序。增强 Java 应用程序中的文件输出路径管理。"
-"title": "Aspose.Cells Java&#58; 如何初始化自定义流提供程序以实现高效的文件管理"
+"title": "Aspose.Cells Java: 如何初始化自定义流提供程序以实现高效的文件管理"
 "url": "/zh/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作表轉換為映像。本指南涵蓋設定、渲染選項和實際應用。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 工作表轉換為映像完整指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 工作表轉換為映像完整指南"
 "url": "/zh-hant/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java untuk memuat buku kerja Excel, mengakses tabel pivot, dan mengambil informasi pembaruan. Sederhanakan analisis data Anda dengan panduan langkah demi langkah kami."
-"title": "Kuasai Aspose.Cells untuk Java&#58; Muat dan Akses Tabel Pivot secara Efisien di Excel"
+"title": "Kuasai Aspose.Cells untuk Java: Muat dan Akses Tabel Pivot secara Efisien di Excel"
 "url": "/id/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

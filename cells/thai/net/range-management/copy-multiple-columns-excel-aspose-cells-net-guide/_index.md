@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการคัดลอกหลายคอลัมน์ใน Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือโดยละเอียดนี้ ปรับปรุงงานการจัดการข้อมูลของคุณและปรับปรุงประสิทธิภาพการทำงาน"
-"title": "คัดลอกหลายคอลัมน์ใน Excel โดยใช้ Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "คัดลอกหลายคอลัมน์ใน Excel โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

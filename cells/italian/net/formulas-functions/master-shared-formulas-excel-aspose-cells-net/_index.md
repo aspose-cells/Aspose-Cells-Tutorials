@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come implementare formule condivise in Excel utilizzando Aspose.Cells per .NET. Questa guida offre istruzioni dettagliate e illustra i vantaggi dell'automazione delle attività di Excel."
-"title": "Padroneggia le formule condivise in Excel usando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggia le formule condivise in Excel usando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/formulas-functions/master-shared-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

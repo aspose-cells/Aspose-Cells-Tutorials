@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-werkmappen converteert naar PDFA-1a-compatibele PDF's met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding."
-"title": "Converteer Excel naar PDF met Aspose.Cells Java&#58; een nalevingsgids voor PDFA-1a"
+"title": "Converteer Excel naar PDF met Aspose.Cells Java: een nalevingsgids voor PDFA-1a"
 "url": "/nl/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

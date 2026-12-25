@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "学习如何使用 Aspose.Cells for Java 高效查询链接到 Excel 文件的 XML 地图数据。通过我们全面的指南提升您的数据管理技能。"
-"title": "掌握 Aspose.Cells Java&#58; 在 Excel 中查询和操作 XML 地图数据"
+"title": "掌握 Aspose.Cells Java: 在 Excel 中查询和操作 XML 地图数据"
 "url": "/zh/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

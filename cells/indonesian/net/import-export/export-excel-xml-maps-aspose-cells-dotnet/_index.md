@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengekspor peta XML dari file Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan lingkungan, penulisan kode, dan pengoptimalan kinerja."
-"title": "Ekspor Peta XML Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Ekspor Peta XML Excel menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/import-export/export-excel-xml-maps-aspose-cells-dotnet/"
 "weight": 1
 ---

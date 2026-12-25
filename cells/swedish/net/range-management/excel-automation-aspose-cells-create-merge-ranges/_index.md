@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "En kodhandledning för Aspose.Cells Net"
-"title": "Excel-automation med Aspose.Cells&#5; Skapa och sammanfoga områden"
+"title": "Excel-automation med Aspose.Cells: Skapa och sammanfoga områden"
 "url": "/sv/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

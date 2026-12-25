@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak wydajnie pobierać unikalne identyfikatory arkusza kalkulacyjnego za pomocą Aspose.Cells dla Java. Ten przewodnik obejmuje konfigurację, użytkowanie i praktyczne zastosowania."
-"title": "Pobieranie unikalnych identyfikatorów arkusza kalkulacyjnego za pomocą Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Pobieranie unikalnych identyfikatorów arkusza kalkulacyjnego za pomocą Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/worksheet-management/retrieve-unique-ids-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Implement Autofilter in Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to implement autofilters in Aspose.Cells for Java, streamline data analysis, and enhance productivity. Follow this comprehensive guide with practical examples."
 date: "2025-04-07"
 weight: 1

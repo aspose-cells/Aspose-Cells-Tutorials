@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à exporter un graphique à segments Excel au format PDF avec Aspose.Cells pour Java. Ce guide comprend la configuration, des instructions étape par étape et des applications pratiques."
-"title": "Exporter un segment Excel au format PDF à l'aide d'Aspose.Cells pour Java &#58; un guide complet"
+"title": "Exporter un segment Excel au format PDF à l'aide d'Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

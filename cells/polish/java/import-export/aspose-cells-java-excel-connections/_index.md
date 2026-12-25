@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zarządzać i analizować połączenia zewnętrzne w skoroszytach programu Excel przy użyciu Aspose.Cells for Java. Usprawnij swoje przepływy pracy integracji danych dzięki temu kompleksowemu przewodnikowi."
-"title": "Aspose.Cells Java&#58; Opanowanie połączeń skoroszytu programu Excel w celu integracji i analizy danych"
+"title": "Aspose.Cells Java: Opanowanie połączeń skoroszytu programu Excel w celu integracji i analizy danych"
 "url": "/pl/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

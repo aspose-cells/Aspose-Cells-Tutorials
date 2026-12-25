@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать и освоить Excel PivotTables с помощью Aspose.Cells для .NET. Это руководство охватывает загрузку рабочих книг, настройку итогов, параметры сортировки и эффективное сохранение изменений."
-"title": "Мастер сводных таблиц Excel с помощью Aspose.Cells в .NET&#58; загрузка, сортировка и сохранение"
+"title": "Мастер сводных таблиц Excel с помощью Aspose.Cells в .NET: загрузка, сортировка и сохранение"
 "url": "/ru/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-rapporten kunt verbeteren met aangepaste themakleuren met Aspose.Cells voor Java. Volg deze uitgebreide handleiding om op maat gemaakte kleurenschema's effectief toe te passen."
-"title": "Het beheersen van aangepaste themakleuren in Aspose.Cells Java&#58; een complete gids"
+"title": "Het beheersen van aangepaste themakleuren in Aspose.Cells Java: een complete gids"
 "url": "/nl/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

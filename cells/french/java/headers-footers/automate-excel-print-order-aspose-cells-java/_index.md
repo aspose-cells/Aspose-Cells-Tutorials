@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Découvrez comment automatiser la configuration des ordres d'impression dans des fichiers Excel avec Aspose.Cells pour Java grâce à ce tutoriel détaillé. Optimisez votre flux de travail."
-"title": "Automatiser l'ordre d'impression Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Automatiser l'ordre d'impression Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

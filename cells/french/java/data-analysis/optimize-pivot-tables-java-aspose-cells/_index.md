@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Découvrez comment optimiser les tableaux croisés dynamiques dans des fichiers Excel avec Aspose.Cells pour Java. Ce guide couvre toutes les étapes, de la configuration de votre environnement à la modification et à l'actualisation des champs de données."
-"title": "Optimiser les tableaux croisés dynamiques en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Optimiser les tableaux croisés dynamiques en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/data-analysis/optimize-pivot-tables-java-aspose-cells/"
 "weight": 1
 ---

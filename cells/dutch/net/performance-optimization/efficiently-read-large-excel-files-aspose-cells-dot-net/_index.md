@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u grote Excel-bestanden efficiënt kunt lezen met Aspose.Cells voor .NET, waarmee u het geheugengebruik optimaliseert en de prestaties van uw toepassingen verbetert."
-"title": "Lees grote Excel-bestanden efficiënt met Aspose.Cells .NET&#58; een handleiding voor prestatieoptimalisatie"
+"title": "Lees grote Excel-bestanden efficiënt met Aspose.Cells .NET: een handleiding voor prestatieoptimalisatie"
 "url": "/nl/net/performance-optimization/efficiently-read-large-excel-files-aspose-cells-dot-net/"
 "weight": 1
 ---

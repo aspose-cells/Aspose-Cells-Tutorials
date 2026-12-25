@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a abrir archivos Excel cifrados de forma segura con Aspose.Cells para .NET. Esta guía paso a paso incluye consejos de configuración, implementación y rendimiento."
-"title": "Cómo abrir archivos de Excel cifrados con Aspose.Cells para .NET&#58; una guía segura"
+"title": "Cómo abrir archivos de Excel cifrados con Aspose.Cells para .NET: una guía segura"
 "url": "/es/net/security-protection/open-encrypted-excel-files-aspose-cells-net/"
 "weight": 1
 ---

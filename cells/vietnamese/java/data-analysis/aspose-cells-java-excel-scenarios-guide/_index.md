@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Học cách tự động hóa và quản lý các kịch bản dữ liệu trong Excel với Aspose.Cells for Java. Hướng dẫn này cung cấp hướng dẫn từng bước để tạo, quản lý và lưu các kịch bản Excel theo chương trình."
-"title": "Tạo các kịch bản Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo các kịch bản Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

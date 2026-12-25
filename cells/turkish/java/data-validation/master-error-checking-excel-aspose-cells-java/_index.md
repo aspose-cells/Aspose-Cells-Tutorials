@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel'de hata denetimi seçeneklerinin Aspose.Cells for Java ile nasıl yönetileceğini öğrenin. Bu kılavuz çalışma kitabı oluşturmayı, çalışma sayfasına erişimi ve değişiklikleri verimli bir şekilde kaydetmeyi kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'de Ana Hata Denetimi Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'de Ana Hata Denetimi Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

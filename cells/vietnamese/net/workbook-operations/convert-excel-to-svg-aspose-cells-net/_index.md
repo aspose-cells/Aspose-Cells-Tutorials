@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi bảng tính Excel thành đồ họa vector có thể mở rộng (SVG) bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao công cụ tự động hóa tài liệu của bạn."
-"title": "Chuyển đổi Excel sang SVG bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi Excel sang SVG bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Change Excel Chart Data Source Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Change Excel Chart Data Source Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to update your Excel chart data source using Aspose.Cells for .NET with this detailed guide. Perfect for automating dynamic datasets."
 date: "2025-04-05"
 weight: 1

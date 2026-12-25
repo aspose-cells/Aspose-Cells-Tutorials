@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus libros de Excel con formas de arco personalizadas usando Aspose.Cells para .NET. Siga nuestra guía completa para una implementación sencilla."
-"title": "Cómo agregar formas de arco en Excel usando Aspose.Cells para .NET&#58; una guía paso a paso"
+"title": "Cómo agregar formas de arco en Excel usando Aspose.Cells para .NET: una guía paso a paso"
 "url": "/es/net/images-shapes/add-arc-shapes-excel-aspose-cells/"
 "weight": 1
 ---

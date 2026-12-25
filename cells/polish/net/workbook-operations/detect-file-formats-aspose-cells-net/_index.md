@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Wykrywanie formatu głównego pliku w programach Excel, Word i PowerPoint przy użyciu Aspose.Cells dla .NET. Dowiedz się, jak skutecznie automatyzować przetwarzanie dokumentów."
-"title": "Wykrywanie formatów plików za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik po operacjach skoroszytu"
+"title": "Wykrywanie formatów plików za pomocą Aspose.Cells .NET: Kompleksowy przewodnik po operacjach skoroszytu"
 "url": "/pl/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

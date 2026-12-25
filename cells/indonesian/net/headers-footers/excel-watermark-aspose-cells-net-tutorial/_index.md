@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan dan menyesuaikan tanda air di lembar Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup fitur pengaturan, penerapan, dan keamanan."
-"title": "Cara Menambahkan Tanda Air di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Tanda Air di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

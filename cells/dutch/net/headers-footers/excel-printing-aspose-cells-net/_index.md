@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Beheers geavanceerde Excel-afdrukfuncties met Aspose.Cells .NET. Schakel rasterlijnen in, druk koppen af en meer om uw gegevenspresentatie te verbeteren."
-"title": "Afdrukken in Excel met Aspose.Cells .NET&#58; verbeterde kop- en voetteksten voor een verbeterde gegevenspresentatie"
+"title": "Afdrukken in Excel met Aspose.Cells .NET: verbeterde kop- en voetteksten voor een verbeterde gegevenspresentatie"
 "url": "/nl/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

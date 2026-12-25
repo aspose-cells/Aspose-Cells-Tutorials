@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara meningkatkan keamanan berkas Excel Anda dengan menandatangani proyek VBA secara digital menggunakan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk mendapatkan berkas Excel yang aman dan terautentikasi."
-"title": "Cara Menandatangani Proyek Excel VBA Secara Digital Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menandatangani Proyek Excel VBA Secara Digital Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-protection/digitally-sign-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

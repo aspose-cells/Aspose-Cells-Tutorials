@@ -1,5 +1,5 @@
 ---
-"description": "Ontdek Aspose.Cells voor .NET-zelfstudies over gegevensvalidatie en filters in Excel&#58; eenvoudige handleidingen om uw productiviteit te verbeteren."
+"description": "Ontdek Aspose.Cells voor .NET-zelfstudies over gegevensvalidatie en filters in Excel: eenvoudige handleidingen om uw productiviteit te verbeteren."
 "linktitle": "Excel-gegevensvalidatie en -filter"
 "second_title": "Aspose.Cells .NET Excel-verwerkings-API"
 "title": "Excel-gegevensvalidatie en -filter"

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь загружать файлы Excel без данных диаграмм с помощью Aspose.Cells для .NET, повышая производительность и экономя ресурсы."
-"title": "Эффективная обработка файлов Excel&#58; загрузка файлов без диаграмм с помощью Aspose.Cells .NET"
+"title": "Эффективная обработка файлов Excel: загрузка файлов без диаграмм с помощью Aspose.Cells .NET"
 "url": "/ru/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

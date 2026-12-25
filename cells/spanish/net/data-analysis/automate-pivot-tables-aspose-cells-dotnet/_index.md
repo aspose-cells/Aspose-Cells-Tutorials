@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar las modificaciones de tablas dinámicas en libros de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar, configurar y guardar cambios de forma eficiente."
-"title": "Automatizar tablas dinámicas en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Automatizar tablas dinámicas en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/automate-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

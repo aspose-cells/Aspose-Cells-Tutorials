@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 工作表轉換為高品質的 PNG 映像。請按照我們的詳細指南和程式碼範例進行操作。"
-"title": "使用 Aspose.Cells for Java&#58; 將 Excel 轉換為 PNG逐步指南"
+"title": "使用 Aspose.Cells for Java: 將 Excel 轉換為 PNG逐步指南"
 "url": "/zh-hant/java/workbook-operations/convert-excel-to-png-aspose-cells-java/"
 "weight": 1
 ---

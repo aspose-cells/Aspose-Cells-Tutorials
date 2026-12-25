@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a crear, aplicar estilos y administrar archivos de Excel y ODS mediante programación con Aspose.Cells para Java. Ahorre tiempo y reduzca los errores en sus tareas de hojas de cálculo."
-"title": "Cree y aplique estilo a archivos Excel/ODS con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cree y aplique estilo a archivos Excel/ODS con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/create-style-excel-ods-aspose-cells-java/"
 "weight": 1
 ---

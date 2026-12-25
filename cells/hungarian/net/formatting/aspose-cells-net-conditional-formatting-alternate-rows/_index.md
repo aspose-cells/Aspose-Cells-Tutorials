@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerd meg, hogyan alkalmazhatsz feltételes formázást az alternatív sorokra az Aspose.Cells for .NET használatával. Javítsd Excel-jelentéseidet ezzel a könnyen követhető útmutatóval."
-"title": "Master Aspose.Cells .NET&#58; Feltételes formázás alkalmazása alternatív sorokra Excelben"
+"title": "Master Aspose.Cells .NET: Feltételes formázás alkalmazása alternatív sorokra Excelben"
 "url": "/hu/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

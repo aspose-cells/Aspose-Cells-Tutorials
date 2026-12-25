@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tích hợp liền mạch dữ liệu XML vào sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các điểm đánh dấu thông minh, tải XML và các ứng dụng thực tế."
-"title": "Làm chủ tích hợp dữ liệu .NET với Aspose.Cells&#58; Smart Markers và kỹ thuật tải XML"
+"title": "Làm chủ tích hợp dữ liệu .NET với Aspose.Cells: Smart Markers và kỹ thuật tải XML"
 "url": "/vi/net/import-export/mastering-dotnet-data-integration-aspose-cells-smart-markers-xml-loading/"
 "weight": 1
 ---

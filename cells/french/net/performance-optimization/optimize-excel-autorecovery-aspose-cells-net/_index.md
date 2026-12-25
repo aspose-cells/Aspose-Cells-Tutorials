@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment gérer les paramètres de récupération automatique d’Excel à l’aide d’Aspose.Cells pour .NET, garantissant ainsi l’intégrité des données et l’optimisation des performances dans vos applications C#."
-"title": "Optimisez les paramètres de récupération automatique d'Excel avec Aspose.Cells pour .NET &#58; améliorez l'intégrité et les performances des données"
+"title": "Optimisez les paramètres de récupération automatique d'Excel avec Aspose.Cells pour .NET: améliorez l'intégrité et les performances des données"
 "url": "/fr/net/performance-optimization/optimize-excel-autorecovery-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel yorumlarını yönetmeyi ve kaldırmayı öğrenin. Yorum yönetimine ilişkin adım adım kılavuzumuzla veri işlemeyi otomatikleştirin."
-"title": "Master Aspose.Cells Java&#58; Verimli Excel Yorum Yönetimi"
+"title": "Master Aspose.Cells Java: Verimli Excel Yorum Yönetimi"
 "url": "/tr/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

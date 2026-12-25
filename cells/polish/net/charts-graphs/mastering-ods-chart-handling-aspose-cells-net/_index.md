@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie obsługiwać wykresy ODS za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie, uzyskiwanie dostępu i pobieranie podtytułów wykresów w aplikacjach .NET."
-"title": "Opanuj obsługę wykresów ODS za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj obsługę wykresów ODS za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

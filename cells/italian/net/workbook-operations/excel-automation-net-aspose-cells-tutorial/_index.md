@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare le attività di Excel utilizzando .NET e Aspose.Cells. Questa guida illustra come aprire, scrivere e salvare cartelle di lavoro in modo efficiente."
-"title": "Automazione di Excel in .NET&#58; aprire, scrivere e salvare cartelle di lavoro con Aspose.Cells"
+"title": "Automazione di Excel in .NET: aprire, scrivere e salvare cartelle di lavoro con Aspose.Cells"
 "url": "/it/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

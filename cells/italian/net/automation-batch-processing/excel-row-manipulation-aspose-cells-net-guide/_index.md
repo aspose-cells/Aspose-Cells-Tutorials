@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Copia di righe master in Excel con Aspose.Cells per .NET. Impara ad automatizzare le attività, mantenere la formattazione e migliorare i tuoi flussi di lavoro utilizzando C#."
-"title": "Automatizza la copia delle righe di Excel utilizzando Aspose.Cells .NET&#58; una guida completa"
+"title": "Automatizza la copia delle righe di Excel utilizzando Aspose.Cells .NET: una guida completa"
 "url": "/it/net/automation-batch-processing/excel-row-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

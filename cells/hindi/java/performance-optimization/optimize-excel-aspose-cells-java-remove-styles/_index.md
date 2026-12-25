@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जानें कि Aspose.Cells Java का उपयोग करके Excel फ़ाइलों से अप्रयुक्त शैलियों को कुशलतापूर्वक कैसे हटाया जाए, प्रदर्शन को बढ़ाया जाए और फ़ाइल आकार को कम किया जाए।"
-"title": "एक्सेल फाइलों को अनुकूलित करें&#58; बेहतर प्रदर्शन के लिए Aspose.Cells Java का उपयोग करके अप्रयुक्त शैलियों को हटाएँ"
+"title": "एक्सेल फाइलों को अनुकूलित करें: बेहतर प्रदर्शन के लिए Aspose.Cells Java का उपयोग करके अप्रयुक्त शैलियों को हटाएँ"
 "url": "/hi/java/performance-optimization/optimize-excel-aspose-cells-java-remove-styles/"
 "weight": 1
 ---

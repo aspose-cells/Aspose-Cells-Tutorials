@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java ile Aspose.Cells kullanarak Excel dosyalarındaki pivot tablo verilerine nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Bu kılavuz, kurulum, çalışma kitaplarını yükleme, çalışma sayfalarına erişim ve daha fazlasını kapsar."
-"title": "Java için Aspose.Cells'i Ustalaştırma&#58; Excel Dosyalarındaki Pivot Tablo Verilerine Erişim"
+"title": "Java için Aspose.Cells'i Ustalaştırma: Excel Dosyalarındaki Pivot Tablo Verilerine Erişim"
 "url": "/tr/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

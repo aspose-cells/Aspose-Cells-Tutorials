@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zautomatyzować tworzenie i dostosowywanie skoroszytów programu Excel za pomocą Aspose.Cells for Java. Zwiększ produktywność, opanowując operacje skoroszytu."
-"title": "Tworzenie i dostosowywanie skoroszytów programu Excel za pomocą Aspose.Cells Java&#58; Przewodnik krok po kroku"
+"title": "Tworzenie i dostosowywanie skoroszytów programu Excel za pomocą Aspose.Cells Java: Przewodnik krok po kroku"
 "url": "/pl/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować zadania oparte na danych przy użyciu Aspose.Cells dla .NET. Główne tabele danych, inteligentne znaczniki i bezproblemowe generowanie raportów."
-"title": "Kompleksowy przewodnik&#58; Manipulacja danymi za pomocą Aspose.Cells .NET"
+"title": "Kompleksowy przewodnik: Manipulacja danymi za pomocą Aspose.Cells .NET"
 "url": "/pl/net/data-manipulation/master-data-manipulation-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

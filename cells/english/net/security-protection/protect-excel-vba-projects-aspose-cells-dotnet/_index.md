@@ -1,5 +1,5 @@
 ---
-title: "Secure Excel VBA Projects Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Secure Excel VBA Projects Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to protect your Excel VBA projects from unauthorized access using Aspose.Cells for .NET. This guide covers integration, implementation, and best practices."
 date: "2025-04-06"
 weight: 1

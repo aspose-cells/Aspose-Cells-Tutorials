@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động quản lý tệp Excel bằng Aspose.Cells for Java. Quản lý thuộc tính tài liệu, đặt ngôn ngữ và lưu tệp ở nhiều định dạng khác nhau."
-"title": "Tự động hóa Excel với Aspose.Cells Java&#58; Quản lý Thuộc tính Sổ làm việc và Lưu Tệp Hiệu quả"
+"title": "Tự động hóa Excel với Aspose.Cells Java: Quản lý Thuộc tính Sổ làm việc và Lưu Tệp Hiệu quả"
 "url": "/vi/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

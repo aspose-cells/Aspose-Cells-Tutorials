@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Học cách làm chủ kích thước thiết lập trang Excel với Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập và truy xuất kích thước giấy như A2, A3, A4 và Letter."
-"title": "Excel Page Setup Mastery trong .NET sử dụng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Excel Page Setup Mastery trong .NET sử dụng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/headers-footers/excel-page-setup-aspose-cells-net/"
 "weight": 1
 ---

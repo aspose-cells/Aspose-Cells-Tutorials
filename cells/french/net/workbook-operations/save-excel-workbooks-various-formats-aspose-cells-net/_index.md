@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment enregistrer des classeurs Excel aux formats XLS, XLSX, PDF et plus encore avec Aspose.Cells pour .NET. Optimisez efficacement vos flux de données."
-"title": "Enregistrez des classeurs Excel dans plusieurs formats avec Aspose.Cells .NET&#58; Un guide complet"
+"title": "Enregistrez des classeurs Excel dans plusieurs formats avec Aspose.Cells .NET: Un guide complet"
 "url": "/fr/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

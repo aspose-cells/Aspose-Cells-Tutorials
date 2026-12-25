@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как эффективно управлять и манипулировать данными Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается загрузка рабочих книг, доступ к ячейкам и итерация по наборам данных."
-"title": "Освойте управление данными Excel на Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте управление данными Excel на Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/data-manipulation/excel-data-management-java-aspose-cells/"
 "weight": 1
 ---

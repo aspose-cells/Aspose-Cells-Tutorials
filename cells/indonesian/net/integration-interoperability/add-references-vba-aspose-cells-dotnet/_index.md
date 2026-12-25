@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan referensi terdaftar ke proyek Excel VBA Anda dengan mudah menggunakan Aspose.Cells for .NET. Sederhanakan tugas otomatisasi Anda dengan panduan terperinci ini."
-"title": "Menambahkan Referensi dalam Proyek VBA Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menambahkan Referensi dalam Proyek VBA Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

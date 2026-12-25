@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to HTML with Tooltips Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to convert Excel spreadsheets to interactive HTML pages with tooltips using Aspose.Cells for Java. Enhance data accessibility and presentation on the web."
 date: "2025-04-07"
 weight: 1

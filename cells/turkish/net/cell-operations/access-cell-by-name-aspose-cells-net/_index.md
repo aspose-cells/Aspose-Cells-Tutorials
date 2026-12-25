@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'deki hücrelere adlarına göre nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Bu kılavuz, kod örnekleriyle adım adım bir yaklaşım sağlar."
-"title": "Aspose.Cells for .NET Kullanarak Bir Excel Hücresine Adına Göre Nasıl Erişilir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Bir Excel Hücresine Adına Göre Nasıl Erişilir: Adım Adım Kılavuz"
 "url": "/tr/net/cell-operations/access-cell-by-name-aspose-cells-net/"
 "weight": 1
 ---

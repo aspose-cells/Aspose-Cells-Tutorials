@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Manipulation with Aspose.Cells for Java&#58; Workbook Operations and Cell Styling Tutorial"
+title: "Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial"
 description: "Learn how to programmatically create, manipulate, and style Excel workbooks using Aspose.Cells for Java. This comprehensive tutorial covers workbook instantiation, worksheet access, and cell styling."
 date: "2025-04-07"
 weight: 1

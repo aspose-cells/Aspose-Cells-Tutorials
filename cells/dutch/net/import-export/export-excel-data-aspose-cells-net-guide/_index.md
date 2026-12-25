@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevens uit Excel-bestanden kunt exporteren met Aspose.Cells .NET met deze uitgebreide handleiding. Leer hoe u werkmapinitialisatie, werkbladtoegang en aanpasbare gegevensextractie kunt uitvoeren."
-"title": "Excel-gegevens exporteren met Aspose.Cells .NET&#58; een complete handleiding voor naadloze gegevensexport"
+"title": "Excel-gegevens exporteren met Aspose.Cells .NET: een complete handleiding voor naadloze gegevensexport"
 "url": "/nl/net/import-export/export-excel-data-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare grafici a torta dinamici con linee guida utilizzando Aspose.Cells per .NET. Segui questa guida per migliorare le tue competenze di visualizzazione dei dati."
-"title": "Creazione di grafici a torta con linee guida in Aspose.Cells .NET&#58; una guida completa"
+"title": "Creazione di grafici a torta con linee guida in Aspose.Cells .NET: una guida completa"
 "url": "/it/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Implement Date Validation in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to implement date validation in Excel using .NET and Aspose.Cells for data integrity. Follow this step-by-step guide."
 date: "2025-04-05"
 weight: 1

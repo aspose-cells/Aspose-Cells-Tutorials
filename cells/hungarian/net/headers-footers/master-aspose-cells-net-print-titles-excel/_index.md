@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan használható az Aspose.Cells for .NET a nyomtatási címek automatizálására Excelben, biztosítva, hogy a fejlécek minden nyomtatott oldalon láthatóak maradjanak."
-"title": "Aspose.Cells .NET mesterprogram&#58; Címek nyomtatásának automatizálása Excel-munkafüzetekben"
+"title": "Aspose.Cells .NET mesterprogram: Címek nyomtatásának automatizálása Excel-munkafüzetekben"
 "url": "/hu/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

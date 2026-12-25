@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen kunt opslaan als XLS, XLSX, PDF en meer met Aspose.Cells voor .NET. Optimaliseer uw gegevensworkflows efficiënt."
-"title": "Excel-werkmappen opslaan in meerdere formaten met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Excel-werkmappen opslaan in meerdere formaten met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

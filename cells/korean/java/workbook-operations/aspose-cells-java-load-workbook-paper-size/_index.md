@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 파일 로드, 워크시트 액세스, 용지 크기 설정 확인을 통해 Excel 통합 문서를 관리하는 방법을 알아보세요."
-"title": "Java에서 마스터 통합 문서 관리하기&#58; Aspose.Cells를 사용하여 Excel 용지 크기 로드 및 확인"
+"title": "Java에서 마스터 통합 문서 관리하기: Aspose.Cells를 사용하여 Excel 용지 크기 로드 및 확인"
 "url": "/ko/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

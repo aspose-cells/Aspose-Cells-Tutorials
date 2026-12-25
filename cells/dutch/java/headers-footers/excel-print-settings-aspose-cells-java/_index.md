@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u de afdrukinstellingen van Excel kunt aanpassen met Aspose.Cells voor Java, inclusief het instellen van afdrukgebieden en het beheren van kopteksten. Ideaal voor ontwikkelaars die op zoek zijn naar efficiënt Excel-documentbeheer."
-"title": "Excel-afdrukinstellingen onder de knie krijgen met Aspose.Cells Java&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Excel-afdrukinstellingen onder de knie krijgen met Aspose.Cells Java: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

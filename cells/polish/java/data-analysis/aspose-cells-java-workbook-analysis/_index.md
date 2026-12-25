@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie analizować skoroszyty programu Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie skoroszytów, iterowanie arkuszy i sprawdzanie kształtów i zainicjowanych komórek."
-"title": "Analiza skoroszytów i arkuszy roboczych w języku Java przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Analiza skoroszytów i arkuszy roboczych w języku Java przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

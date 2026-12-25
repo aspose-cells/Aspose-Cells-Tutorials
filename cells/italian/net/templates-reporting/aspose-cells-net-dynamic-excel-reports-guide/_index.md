@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Scopri come creare report Excel dinamici utilizzando Aspose.Cells per .NET. Questa guida illustra l'inizializzazione delle cartelle di lavoro, l'inserimento dei dati, le icone condizionali e il salvataggio efficace del lavoro."
-"title": "Padroneggia i report dinamici di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggia i report dinamici di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/templates-reporting/aspose-cells-net-dynamic-excel-reports-guide/"
 "weight": 1
 ---

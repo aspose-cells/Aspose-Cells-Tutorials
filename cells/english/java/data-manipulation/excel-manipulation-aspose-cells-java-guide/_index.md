@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Manipulation with Aspose.Cells in Java&#58; Load, Save, and Manage Shapes"
+title: "Mastering Excel Manipulation with Aspose.Cells in Java: Load, Save, and Manage Shapes"
 description: "Learn how to efficiently load, save, and manipulate shapes in Excel files using Aspose.Cells for Java. This tutorial covers everything from setting up your environment to advanced shape management."
 date: "2025-04-07"
 weight: 1

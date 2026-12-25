@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Cells για Java για τη διαχείριση ερωτημάτων ιστού σε βιβλία εργασίας του Excel. Βελτιώστε την επεξεργασία δεδομένων με αυτό το λεπτομερές σεμινάριο."
-"title": "Master Aspose.Cells Java για ερωτήματα ιστού στο Excel&#58; Ένας πλήρης οδηγός"
+"title": "Master Aspose.Cells Java για ερωτήματα ιστού στο Excel: Ένας πλήρης οδηγός"
 "url": "/el/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

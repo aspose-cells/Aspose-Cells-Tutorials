@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как динамически добавлять срезы в таблицы Excel с помощью Aspose.Cells для .NET, преобразуя статические отчеты в интерактивные панели мониторинга."
-"title": "Как добавлять срезы в таблицы Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Как добавлять срезы в таблицы Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/advanced-features/add-slicers-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 스타일 및 저장을 자동화하는 기술을 익혀 보세요. 이 가이드에서는 통합 문서 생성, 스타일 적용 등에 대해 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 스타일 지정 및 저장 자동화&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 스타일 지정 및 저장 자동화: 종합 가이드"
 "url": "/ko/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/"
 "weight": 1
 ---

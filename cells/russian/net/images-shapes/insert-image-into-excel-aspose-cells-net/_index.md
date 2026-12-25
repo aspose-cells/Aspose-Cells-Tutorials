@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как загружать и вставлять изображения в книги Excel с помощью Aspose.Cells for .NET. Это руководство содержит подробные шаги, примеры кода на Java и C#, а также практические приложения."
-"title": "Как вставлять изображения в Excel с помощью Aspose.Cells for .NET&#58; Пошаговое руководство"
+"title": "Как вставлять изображения в Excel с помощью Aspose.Cells for .NET: Пошаговое руководство"
 "url": "/ru/net/images-shapes/insert-image-into-excel-aspose-cells-net/"
 "weight": 1
 ---

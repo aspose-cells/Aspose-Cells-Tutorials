@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarından veri yönetmeyi ve çıkarmayı öğrenin. Bu kılavuz, çalışma kitabı bağlantılarının yükleme, inceleme ve yazdırma ayrıntılarını kapsar."
-"title": ".NET için Aspose.Cells ile Ana Çalışma Kitabı Bağlantıları&#58; Excel'de Gelişmiş Veri İşleme"
+"title": ".NET için Aspose.Cells ile Ana Çalışma Kitabı Bağlantıları: Excel'de Gelişmiş Veri İşleme"
 "url": "/tr/net/advanced-features/master-workbook-connections-aspose-cells-net/"
 "weight": 1
 ---

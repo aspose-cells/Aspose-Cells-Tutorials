@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar y mejorar sus hojas de cálculo de Excel con Aspose.Cells para .NET. Esta guía paso a paso cubre el formato, el estilo condicional y consejos de rendimiento."
-"title": "Dominar la presentación de datos con Aspose.Cells .NET&#58; una guía paso a paso para dar formato a las celdas de Excel en C#"
+"title": "Dominar la presentación de datos con Aspose.Cells .NET: una guía paso a paso para dar formato a las celdas de Excel en C#"
 "url": "/es/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

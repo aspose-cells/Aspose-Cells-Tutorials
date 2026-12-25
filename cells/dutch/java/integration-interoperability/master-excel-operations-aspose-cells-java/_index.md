@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor Java, waaronder het laden van werkmappen, het instellen van globalisatieopties, het toevoegen van subtotalen, het berekenen van formules en het automatisch aanpassen van kolommen."
-"title": "Excel-automatisering in Java onder de knie krijgen met Aspose.Cells&#58; een complete gids"
+"title": "Excel-automatisering in Java onder de knie krijgen met Aspose.Cells: een complete gids"
 "url": "/nl/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

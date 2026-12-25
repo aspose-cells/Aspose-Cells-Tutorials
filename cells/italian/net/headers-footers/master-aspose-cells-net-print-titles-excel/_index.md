@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come utilizzare Aspose.Cells per .NET per automatizzare l'impostazione dei titoli di stampa in Excel, assicurandoti che le intestazioni restino visibili su ogni pagina stampata."
-"title": "Master Aspose.Cells .NET&#58; Automatizza i titoli di stampa nelle cartelle di lavoro di Excel"
+"title": "Master Aspose.Cells .NET: Automatizza i titoli di stampa nelle cartelle di lavoro di Excel"
 "url": "/it/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

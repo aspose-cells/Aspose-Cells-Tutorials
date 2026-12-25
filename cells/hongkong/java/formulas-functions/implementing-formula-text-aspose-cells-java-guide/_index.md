@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells 和 Java 從 Excel 儲存格中提取公式文字。本指南涵蓋設定、實施和實際應用。"
-"title": "如何在 Aspose.Cells for Java 中實作 FormulaText&#58;逐步指南"
+"title": "如何在 Aspose.Cells for Java 中實作 FormulaText:逐步指南"
 "url": "/zh-hant/java/formulas-functions/implementing-formula-text-aspose-cells-java-guide/"
 "weight": 1
 ---

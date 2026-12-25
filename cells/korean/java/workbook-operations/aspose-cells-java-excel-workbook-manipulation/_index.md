@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서를 손쉽게 관리하는 방법을 알아보세요. Excel 파일을 효율적으로 생성, 수정 및 저장할 수 있습니다."
-"title": "Excel 통합 문서 관리를 위한 Aspose.Cells Java 마스터하기&#58; 종합 가이드"
+"title": "Excel 통합 문서 관리를 위한 Aspose.Cells Java 마스터하기: 종합 가이드"
 "url": "/ko/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/"
 "weight": 1
 ---

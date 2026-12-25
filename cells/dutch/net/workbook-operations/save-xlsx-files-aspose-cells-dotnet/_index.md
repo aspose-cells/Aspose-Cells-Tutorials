@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-bestanden programmatisch kunt opslaan met Aspose.Cells voor .NET. Deze uitgebreide handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "Hoe u XLSX-bestanden kunt opslaan met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u XLSX-bestanden kunt opslaan met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/"
 "weight": 1
 ---

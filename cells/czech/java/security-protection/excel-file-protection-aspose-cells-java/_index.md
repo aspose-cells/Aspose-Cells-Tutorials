@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak chránit soubory aplikace Excel pomocí Aspose.Cells v Javě. Tato příručka popisuje bezpečné načítání, přístup k pracovním listům, jejich ochranu a ukládání."
-"title": "Zabezpečení souborů aplikace Excel v Javě&#58; Průvodce používáním Aspose.Cells pro ochranu pracovního listu"
+"title": "Zabezpečení souborů aplikace Excel v Javě: Průvodce používáním Aspose.Cells pro ochranu pracovního listu"
 "url": "/cs/java/security-protection/excel-file-protection-aspose-cells-java/"
 "weight": 1
 ---

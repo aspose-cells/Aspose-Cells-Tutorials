@@ -1,5 +1,5 @@
 ---
-title: "How to Apply Shadow Effects in Java Using Aspose.Cells&#58; A Complete Guide"
+title: "How to Apply Shadow Effects in Java Using Aspose.Cells: A Complete Guide"
 description: "Learn how to apply shadow effects to Excel shapes using Aspose.Cells for Java. Enhance your spreadsheets with professional visual styling."
 date: "2025-04-09"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как преобразовать файлы Excel в HTML с помощью Aspose.Cells для Java. Улучшите представление данных и доступность в ваших веб-проектах."
-"title": "Конвертируйте Excel в HTML с помощью Aspose.Cells Java&#58; Пошаговое руководство"
+"title": "Конвертируйте Excel в HTML с помощью Aspose.Cells Java: Пошаговое руководство"
 "url": "/ru/java/workbook-operations/excel-to-html-aspose-cells-java/"
 "weight": 1
 ---

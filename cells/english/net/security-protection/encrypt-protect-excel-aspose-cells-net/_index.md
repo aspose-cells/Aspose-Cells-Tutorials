@@ -1,5 +1,5 @@
 ---
-title: "Encrypt and Secure Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide to Data Protection"
+title: "Encrypt and Secure Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide to Data Protection"
 description: "Learn how to encrypt and protect your Excel files using Aspose.Cells for .NET. Enhance data security with password protection and encryption techniques."
 date: "2025-04-05"
 weight: 1

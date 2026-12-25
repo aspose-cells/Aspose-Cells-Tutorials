@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u automatisch opmerkingen aan Excel-bestanden kunt toevoegen met Aspose.Cells voor Java. Stroomlijn uw workflow en verbeter uw gegevensbeheertaken efficiënt."
-"title": "Automatiseer Excel-opmerkingen met Aspose.Cells Java&#58; een complete handleiding voor ontwikkelaars"
+"title": "Automatiseer Excel-opmerkingen met Aspose.Cells Java: een complete handleiding voor ontwikkelaars"
 "url": "/nl/java/comments-annotations/automate-excel-comments-aspose-cells-java/"
 "weight": 1
 ---

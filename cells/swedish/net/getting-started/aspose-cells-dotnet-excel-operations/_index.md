@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du använder Aspose.Cells för .NET för att hitta och beräkna celler i Excel-filer. Den här guiden behandlar hur man laddar arbetsböcker, söker cellvärden och beräkningar av formeln."
-"title": "Bemästra Aspose.Cells för .NET &#5; Excel-operationer på ett enkelt sätt"
+"title": "Bemästra Aspose.Cells för .NET: Excel-operationer på ett enkelt sätt"
 "url": "/sv/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

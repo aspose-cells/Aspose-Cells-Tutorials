@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à définir des formules matricielles, à appliquer des styles numériques, à personnaliser les calculs et à enregistrer efficacement des classeurs à l'aide d'Aspose.Cells pour Java."
-"title": "Maîtrisez les formules de tableau Excel avec Aspose.Cells Java &#58; rationalisez les calculs et le formatage"
+"title": "Maîtrisez les formules de tableau Excel avec Aspose.Cells Java: rationalisez les calculs et le formatage"
 "url": "/fr/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

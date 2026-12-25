@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bezpiecznie otwierać zaszyfrowane pliki Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik krok po kroku obejmuje wskazówki dotyczące konfiguracji, implementacji i wydajności."
-"title": "Jak otwierać zaszyfrowane pliki Excela za pomocą Aspose.Cells dla .NET&#58; Bezpieczny przewodnik"
+"title": "Jak otwierać zaszyfrowane pliki Excela za pomocą Aspose.Cells dla .NET: Bezpieczny przewodnik"
 "url": "/pl/net/security-protection/open-encrypted-excel-files-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java için Aspose.Cells kullanarak Excel yorumlarına resim eklemeyi öğrenin. Bu kılavuz, kurulumdan uygulamaya kadar her şeyi kapsar ve elektronik tablolarınızı etkili bir şekilde geliştirir."
-"title": "Aspose.Cells for Java ile Excel Yorumuna Resim Ekleme&#58; Tam Kılavuz"
+"title": "Aspose.Cells for Java ile Excel Yorumuna Resim Ekleme: Tam Kılavuz"
 "url": "/tr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

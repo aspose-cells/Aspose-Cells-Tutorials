@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come utilizzare Aspose.Cells per Java per gestire facilmente le estensioni web di Excel. Segui questa guida per migliorare le tue competenze di gestione e automazione dei dati."
-"title": "Master Aspose.Cells Java&#58; Gestisci le estensioni Web di Excel in modo efficiente"
+"title": "Master Aspose.Cells Java: Gestisci le estensioni Web di Excel in modo efficiente"
 "url": "/it/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

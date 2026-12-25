@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à gérer la validation des données Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, la manipulation des classeurs et l'enregistrement efficace des modifications."
-"title": "Validation des données Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Validation des données Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/data-validation/excel-validations-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 合併儲存格，透過漸層填入增強 Excel 報表並簡化資料呈現。逐步指南。"
-"title": "Excel 自訂&#58;如何使用 Aspose.Cells for .NET 套用漸層填滿和合併儲存格"
+"title": "Excel 自訂:如何使用 Aspose.Cells for .NET 套用漸層填滿和合併儲存格"
 "url": "/zh-hant/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Μάθετε πώς να εξάγετε ένα γράφημα αναλυτή Excel σε PDF χρησιμοποιώντας το Aspose.Cells για Java. Αυτός ο οδηγός περιλαμβάνει εγκατάσταση, οδηγίες βήμα προς βήμα και πρακτικές εφαρμογές."
-"title": "Εξαγωγή του Excel Slicer σε PDF χρησιμοποιώντας το Aspose.Cells για Java&#58; Ένας πλήρης οδηγός"
+"title": "Εξαγωγή του Excel Slicer σε PDF χρησιμοποιώντας το Aspose.Cells για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

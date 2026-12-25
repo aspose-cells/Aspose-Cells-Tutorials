@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak manipulować polami tekstowymi w plikach Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów, dostęp do arkuszy i skuteczną modyfikację zawartości pól tekstowych."
-"title": "Manipulacja polem tekstowym w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Manipulacja polem tekstowym w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

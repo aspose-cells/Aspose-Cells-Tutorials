@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 내장 스타일을 적용하는 방법을 안내하는 이 가이드를 통해 Excel 보고서의 시각적인 매력을 높여 보세요. 스프레드시트 프레젠테이션을 개선하려는 개발자에게 안성맞춤입니다."
-"title": "Aspose.Cells for Java의 내장 스타일 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java의 내장 스타일 마스터하기: 종합 가이드"
 "url": "/ko/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

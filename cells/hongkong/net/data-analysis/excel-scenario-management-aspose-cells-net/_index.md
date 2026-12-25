@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 以程式設計方式管理 Excel 場景，從而增強您的資料分析和自動化技能。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 場景管理綜合指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 場景管理綜合指南"
 "url": "/zh-hant/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

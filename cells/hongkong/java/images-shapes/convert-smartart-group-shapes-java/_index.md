@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 SmartArt 圖形轉換為 Excel 檔案中的群組形狀。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "使用 Aspose.Cells&#58; 將 SmartArt 轉換為 Java 中的群組形狀綜合指南"
+"title": "使用 Aspose.Cells: 將 SmartArt 轉換為 Java 中的群組形狀綜合指南"
 "url": "/zh-hant/java/images-shapes/convert-smartart-group-shapes-java/"
 "weight": 1
 ---

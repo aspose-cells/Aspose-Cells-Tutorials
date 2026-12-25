@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить и настроить линейные диаграммы Excel с помощью Aspose.Cells для .NET. Это руководство охватывает добавление серий, настройку элементов и практические приложения."
-"title": "Улучшение линейных диаграмм Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Улучшение линейных диаграмм Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/charts-graphs/enhance-excel-line-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

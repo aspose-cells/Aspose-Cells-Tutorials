@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u uw Excel-rapporten kunt verbeteren door boogvormen met verloopvullingen toe te voegen met Aspose.Cells voor Java. Volg deze uitgebreide handleiding om visueel aantrekkelijke documenten te maken."
-"title": "Verbeter Excel-rapporten&#58; voeg boogvormen met verlopen toe met Aspose.Cells voor Java"
+"title": "Verbeter Excel-rapporten: voeg boogvormen met verlopen toe met Aspose.Cells voor Java"
 "url": "/nl/java/images-shapes/aspose-cells-java-arc-shapes-gradients-excel/"
 "weight": 1
 ---

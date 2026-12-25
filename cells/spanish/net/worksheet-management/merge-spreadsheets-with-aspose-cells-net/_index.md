@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a fusionar varias hojas de cálculo en una usando Aspose.Cells para .NET, agilizando la gestión de datos y automatizando las tareas de Excel de manera eficiente."
-"title": "Cómo combinar hojas de cálculo en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo combinar hojas de cálculo en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/"
 "weight": 1
 ---

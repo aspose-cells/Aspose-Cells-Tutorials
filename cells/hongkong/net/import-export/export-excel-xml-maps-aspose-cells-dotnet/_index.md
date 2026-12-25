@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 從 Excel 檔案匯出 XML 對應。本指南涵蓋設定您的環境、編寫程式碼和最佳化效能。"
-"title": "使用 Aspose.Cells for .NET&#58; 匯出 Excel XML 地圖綜合指南"
+"title": "使用 Aspose.Cells for .NET: 匯出 Excel XML 地圖綜合指南"
 "url": "/zh-hant/net/import-export/export-excel-xml-maps-aspose-cells-dotnet/"
 "weight": 1
 ---

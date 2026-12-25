@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear y configurar tablas dinámicas con Aspose.Cells para .NET. Siga esta guía práctica para analizar datos eficientemente."
-"title": "Domine las tablas dinámicas en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Domine las tablas dinámicas en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/data-analysis/master-pivot-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

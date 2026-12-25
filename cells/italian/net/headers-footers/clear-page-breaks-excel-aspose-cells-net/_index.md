@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come eliminare le interruzioni di pagina nei fogli di lavoro Excel utilizzando Aspose.Cells per .NET con questa guida passo passo. Perfetto per garantire layout di documenti impeccabili."
-"title": "Cancellare le interruzioni di pagina in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Cancellare le interruzioni di pagina in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

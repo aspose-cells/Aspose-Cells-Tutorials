@@ -1,5 +1,5 @@
 ---
-title: "Implement and Validate Digital Signatures in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Implement and Validate Digital Signatures in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to securely implement and validate digital signatures in .NET with Aspose.Cells. This guide covers setup, signing, validation, and best practices."
 date: "2025-04-05"
 weight: 1

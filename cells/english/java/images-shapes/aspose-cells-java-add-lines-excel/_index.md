@@ -1,5 +1,5 @@
 ---
-title: "Add Lines in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Add Lines in Excel Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to add and customize lines in Excel sheets using Aspose.Cells for Java. Enhance your reports with professional line styles and save modified files efficiently."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u beperkte pagina's uit een Excel-bestand kunt renderen met Aspose.Cells voor Java, inclusief tips voor installatie en optimalisatie."
-"title": "Specifieke pagina's in Excel renderen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Specifieke pagina's in Excel renderen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

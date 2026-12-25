@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi các tệp Excel phức tạp thành các định dạng HTML thân thiện với web bằng Aspose.Cells cho .NET. Hướng dẫn này đề cập đến việc ẩn nội dung được phủ lên bằng HtmlSaveOptions, đảm bảo đầu ra hấp dẫn về mặt thị giác và chức năng."
-"title": "Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET&#58; Ẩn nội dung phủ lên"
+"title": "Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET: Ẩn nội dung phủ lên"
 "url": "/vi/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

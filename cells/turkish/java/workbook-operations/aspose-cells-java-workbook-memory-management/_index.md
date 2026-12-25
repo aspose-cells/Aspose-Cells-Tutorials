@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarını doğrudan bellekten nasıl oluşturacağınızı, kaydedeceğinizi ve yükleyeceğinizi öğrenin. Özel kağıt boyutları ve PDF dönüştürmeleriyle iş akışlarınızı kolaylaştırın."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Bellekte Verimli Çalışma Kitabı Yönetimi"
+"title": "Aspose.Cells Java:da Ustalaşma Bellekte Verimli Çalışma Kitabı Yönetimi"
 "url": "/tr/java/workbook-operations/aspose-cells-java-workbook-memory-management/"
 "weight": 1
 ---

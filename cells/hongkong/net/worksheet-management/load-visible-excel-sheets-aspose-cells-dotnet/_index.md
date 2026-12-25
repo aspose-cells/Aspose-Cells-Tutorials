@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 高效地僅載入 Excel 中的可見工作表，從而提高效能並優化您的 .NET 應用程式。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中僅載入可見工作表&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中僅載入可見工作表:綜合指南"
 "url": "/zh-hant/net/worksheet-management/load-visible-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

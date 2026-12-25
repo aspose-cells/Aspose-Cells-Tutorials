@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как отключить ленту сводной таблицы в Excel с помощью Aspose.Cells для .NET, повысив безопасность данных и упростив пользовательский интерфейс."
-"title": "Отключение ленты сводной таблицы в Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Отключение ленты сводной таблицы в Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

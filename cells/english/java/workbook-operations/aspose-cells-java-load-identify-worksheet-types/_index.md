@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Load and Identify Excel Worksheet Types for Effective Workbook Management"
+title: "Aspose.Cells Java: Load and Identify Excel Worksheet Types for Effective Workbook Management"
 description: "Learn how to use Aspose.Cells for Java to load Excel workbooks and identify worksheet types. Master workbook operations with this comprehensive guide."
 date: "2025-04-09"
 weight: 1

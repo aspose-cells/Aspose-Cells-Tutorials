@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Words Java"
-"title": "Aspose.Cells Java&#58; แสดงเวอร์ชันและสร้างสมุดงานที่แชร์ได้"
+"title": "Aspose.Cells Java: แสดงเวอร์ชันและสร้างสมุดงานที่แชร์ได้"
 "url": "/th/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

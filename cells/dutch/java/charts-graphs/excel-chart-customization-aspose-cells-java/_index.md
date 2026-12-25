@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-grafieken kunt aanpassen met Aspose.Cells voor Java. Schakel tekstomloop uit, verbeter de duidelijkheid van gegevenslabels en verbeter uw datavisualisaties met gemak."
-"title": "Aanpassing van Excel-grafieken in Java&#58; Aspose.Cells onder de knie krijgen voor naadloze datavisualisatie"
+"title": "Aanpassing van Excel-grafieken in Java: Aspose.Cells onder de knie krijgen voor naadloze datavisualisatie"
 "url": "/nl/java/charts-graphs/excel-chart-customization-aspose-cells-java/"
 "weight": 1
 ---

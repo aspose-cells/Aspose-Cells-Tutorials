@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Sheets to Images with Aspose.Cells in Java&#58; A Complete Guide"
+title: "Convert Excel Sheets to Images with Aspose.Cells in Java: A Complete Guide"
 description: "Learn how to effortlessly convert Excel sheets into high-quality images using Aspose.Cells for Java. Perfect for presentations, reports, and web integrations."
 date: "2025-04-08"
 weight: 1

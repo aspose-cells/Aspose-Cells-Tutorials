@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come ottimizzare le cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET rimuovendo gli stili inutilizzati, riducendo le dimensioni dei file e migliorando le prestazioni dell'applicazione. Perfetto per analisi dei dati, reporting finanziario e flussi di lavoro automatizzati."
-"title": "Ottimizza le prestazioni di Excel con Aspose.Cells&#58; rimuovi gli stili inutilizzati e migliora l'efficienza"
+"title": "Ottimizza le prestazioni di Excel con Aspose.Cells: rimuovi gli stili inutilizzati e migliora l'efficienza"
 "url": "/it/net/formatting/optimize-excel-aspose-cells-remove-unused-styles/"
 "weight": 1
 ---

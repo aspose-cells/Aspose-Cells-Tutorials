@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java を使って、印刷範囲の設定やヘッダーの管理など、Excel の印刷設定をカスタマイズする方法を学びましょう。効率的な Excel ドキュメント管理を求める開発者に最適です。"
-"title": "Aspose.Cells Java を使用した Excel の印刷設定のマスター&#58; 開発者向け総合ガイド"
+"title": "Aspose.Cells Java を使用した Excel の印刷設定のマスター: 開発者向け総合ガイド"
 "url": "/ja/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

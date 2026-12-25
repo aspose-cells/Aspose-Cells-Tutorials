@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tạo, quản lý và thao tác các phạm vi được đặt tên bằng Aspose.Cells for Java. Hướng dẫn này hướng dẫn bạn thiết lập môi trường và nắm vững các tính năng chính với các ví dụ mã."
-"title": "Aspose.Cells Java&#58; Tạo và quản lý các phạm vi được đặt tên trong các tệp Excel"
+"title": "Aspose.Cells Java: Tạo và quản lý các phạm vi được đặt tên trong các tệp Excel"
 "url": "/vi/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

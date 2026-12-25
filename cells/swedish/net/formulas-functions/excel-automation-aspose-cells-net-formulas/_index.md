@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "En kodhandledning för Aspose.Cells Net"
-"title": "Excel Automation&#58; Aspose.Cells .NET för formler"
+"title": "Excel Automation: Aspose.Cells .NET för formler"
 "url": "/sv/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

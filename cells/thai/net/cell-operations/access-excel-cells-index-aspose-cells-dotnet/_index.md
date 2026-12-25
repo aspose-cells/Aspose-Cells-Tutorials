@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการเข้าถึงและจัดการเซลล์ Excel อย่างมีประสิทธิภาพโดยใช้ดัชนีโดยใช้ Aspose.Cells สำหรับ .NET พร้อมด้วยตัวอย่างโค้ดทีละขั้นตอน"
-"title": "การเข้าถึงเซลล์ Excel โดยใช้ดัชนีโดยใช้ Aspose.Cells สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "การเข้าถึงเซลล์ Excel โดยใช้ดัชนีโดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

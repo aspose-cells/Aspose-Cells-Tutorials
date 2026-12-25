@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come utilizzare Aspose.Cells per Java per regolare automaticamente l'altezza delle righe nelle cartelle di lavoro di Excel, garantendo una presentazione dei dati ordinata e leggibile."
-"title": "Adattamento automatico delle righe in Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Adattamento automatico delle righe in Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/aspose-cells-java-auto-fit-rows-excel/"
 "weight": 1
 ---

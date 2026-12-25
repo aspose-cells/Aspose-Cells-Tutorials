@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xóa hàng trong tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Cách xóa một hàng Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa một hàng Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/"
 "weight": 1
 ---

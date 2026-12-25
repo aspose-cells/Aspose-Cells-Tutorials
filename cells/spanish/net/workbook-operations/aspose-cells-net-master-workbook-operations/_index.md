@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a cargar libros de trabajo, acceder a celdas y rastrear precedentes de celdas de forma eficiente con Aspose.Cells para .NET. Mejore sus habilidades de manipulación de datos con nuestra guía completa."
-"title": "Domine las operaciones de libros de trabajo en Aspose.Cells .NET&#58; cargue archivos de Excel y rastree precedentes de celdas de manera eficaz"
+"title": "Domine las operaciones de libros de trabajo en Aspose.Cells .NET: cargue archivos de Excel y rastree precedentes de celdas de manera eficaz"
 "url": "/es/net/workbook-operations/aspose-cells-net-master-workbook-operations/"
 "weight": 1
 ---

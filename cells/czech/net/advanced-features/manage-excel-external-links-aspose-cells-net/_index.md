@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Naučte se, jak spravovat externí odkazy v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá efektivním načítáním, úpravou a aktualizací zdrojů dat."
-"title": "Zvládnutí externích odkazů v Excelu s Aspose.Cells .NET&#58; Komplexní průvodce pro vývojáře"
+"title": "Zvládnutí externích odkazů v Excelu s Aspose.Cells .NET: Komplexní průvodce pro vývojáře"
 "url": "/cs/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

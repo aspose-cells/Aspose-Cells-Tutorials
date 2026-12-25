@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare la sostituzione dei tag di Excel ed esportare le cartelle di lavoro in PDF di alta qualità utilizzando Aspose.Cells per .NET. Semplifica i flussi di lavoro dei tuoi documenti in modo efficiente."
-"title": "Sostituzione dei tag Excel ed esportazione PDF con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Sostituzione dei tag Excel ed esportazione PDF con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

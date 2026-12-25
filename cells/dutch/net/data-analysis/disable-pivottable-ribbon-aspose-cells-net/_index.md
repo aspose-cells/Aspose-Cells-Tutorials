@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u het lint van de draaitabel in Excel kunt uitschakelen met Aspose.Cells voor .NET, waarmee u de gegevensbeveiliging verbetert en de gebruikersinterface vereenvoudigt."
-"title": "Het draaitabellint in Excel uitschakelen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Het draaitabellint in Excel uitschakelen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

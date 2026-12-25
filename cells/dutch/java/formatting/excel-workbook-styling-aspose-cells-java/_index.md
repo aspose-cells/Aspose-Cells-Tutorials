@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u de opmaak en gegevensmanipulatie van uw Excel-werkmap kunt stroomlijnen met Aspose.Cells Java. Deze handleiding behandelt initialisatie, opmaaktechnieken en efficiënte gegevensverwerking."
-"title": "Werkmap-styling in Excel onder de knie krijgen met Aspose.Cells Java&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Werkmap-styling in Excel onder de knie krijgen met Aspose.Cells Java: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/java/formatting/excel-workbook-styling-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 輕鬆開啟和管理 SXC 檔案。本指南涵蓋安裝、讀取資料和目錄管理。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 開啟 SXC 檔案逐步指南"
+"title": "如何使用 Aspose.Cells for .NET: 開啟 SXC 檔案逐步指南"
 "url": "/zh-hant/net/workbook-operations/open-sxc-files-aspose-cells-net/"
 "weight": 1
 ---

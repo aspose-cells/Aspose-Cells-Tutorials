@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java einen benutzerdefinierten Stream-Provider einrichten und verwalten. Verbessern Sie die Verwaltung Ihrer Dateiausgabepfade in Java-Anwendungen."
-"title": "Aspose.Cells Java&#58; So initialisieren Sie einen benutzerdefinierten Stream-Provider für eine effiziente Dateiverwaltung"
+"title": "Aspose.Cells Java: So initialisieren Sie einen benutzerdefinierten Stream-Provider für eine effiziente Dateiverwaltung"
 "url": "/de/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

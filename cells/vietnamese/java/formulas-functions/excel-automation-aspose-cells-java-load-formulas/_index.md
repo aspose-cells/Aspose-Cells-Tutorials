@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tải sổ làm việc và áp dụng các công thức được chia sẻ một cách hiệu quả."
-"title": "Tự động hóa Excel trong Java&#58; Tải sổ làm việc & Áp dụng công thức được chia sẻ với Aspose.Cells"
+"title": "Tự động hóa Excel trong Java: Tải sổ làm việc & Áp dụng công thức được chia sẻ với Aspose.Cells"
 "url": "/vi/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

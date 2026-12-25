@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách áp dụng hiệu ứng đổ bóng cho hình dạng Excel bằng Aspose.Cells for Java. Nâng cao bảng tính của bạn với kiểu dáng trực quan chuyên nghiệp."
-"title": "Cách áp dụng hiệu ứng đổ bóng trong Java bằng Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Cách áp dụng hiệu ứng đổ bóng trong Java bằng Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/mastering-shadow-effects-java-aspose-cells/"
 "weight": 1
 ---

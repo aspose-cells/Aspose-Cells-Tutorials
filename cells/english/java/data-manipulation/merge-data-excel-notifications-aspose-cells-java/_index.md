@@ -1,5 +1,5 @@
 ---
-title: "Merge Data in Excel with Notifications Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Merge Data in Excel with Notifications Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to automate data merging in Excel using Aspose.Cells for Java, complete with real-time notifications and Smart Marker integration."
 date: "2025-04-08"
 weight: 1

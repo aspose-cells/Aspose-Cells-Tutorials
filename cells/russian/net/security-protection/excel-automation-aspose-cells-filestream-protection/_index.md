@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как автоматизировать задачи Excel с помощью Aspose.Cells в .NET, создавая потоки файлов и применяя защиту листов. Идеально подходит для разработчиков, ищущих эффективные решения для управления данными."
-"title": "Автоматизация Excel в .NET&#58; Использование Aspose.Cells для создания FileStream и защиты рабочих листов"
+"title": "Автоматизация Excel в .NET: Использование Aspose.Cells для создания FileStream и защиты рабочих листов"
 "url": "/ru/net/security-protection/excel-automation-aspose-cells-filestream-protection/"
 "weight": 1
 ---

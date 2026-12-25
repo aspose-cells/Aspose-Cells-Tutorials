@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come utilizzare Aspose.Cells per Java per visualizzare le formule nei fogli di lavoro di Excel con questo tutorial passo passo. Perfetto per gli sviluppatori che automatizzano le attività di Excel."
-"title": "Come visualizzare le formule del foglio di lavoro utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come visualizzare le formule del foglio di lavoro utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formulas-functions/display-formula-aspose-cells-java-tutorial/"
 "weight": 1
 ---

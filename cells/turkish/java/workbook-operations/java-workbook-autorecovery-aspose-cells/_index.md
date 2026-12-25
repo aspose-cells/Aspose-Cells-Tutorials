@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells kullanarak Java'da Excel çalışma kitabı otomatik kurtarmayı nasıl yöneteceğinizi öğrenin. Veri güvenliğini artırın ve iş akışınızı kolaylaştırın."
-"title": "Java Çalışma Kitabı Otomatik Kurtarma&#58; Aspose.Cells ile Excel Dosyalarını Yönetme"
+"title": "Java Çalışma Kitabı Otomatik Kurtarma: Aspose.Cells ile Excel Dosyalarını Yönetme"
 "url": "/tr/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

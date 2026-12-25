@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u gegevensvalidatie met gehele getallen in Excel implementeert met Aspose.Cells voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Implementeer validatie van gehele getallen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Implementeer validatie van gehele getallen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

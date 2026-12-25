@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar la actualización de gráficos SmartArt en Excel con Aspose.Cells para Java. Optimice su flujo de trabajo y mejore su productividad con este tutorial paso a paso."
-"title": "Automatizar la actualización de gráficos SmartArt en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Automatizar la actualización de gráficos SmartArt en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/images-shapes/automate-updating-smartart-excel-aspose-cells-java/"
 "weight": 1
 ---

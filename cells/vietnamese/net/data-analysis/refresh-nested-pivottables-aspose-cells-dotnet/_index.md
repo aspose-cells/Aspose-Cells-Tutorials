@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách làm mới hiệu quả các bảng trục lồng nhau bằng Aspose.Cells cho .NET. Hợp lý hóa quy trình phân tích dữ liệu của bạn và nâng cao năng suất với hướng dẫn từng bước của chúng tôi."
-"title": "Cách làm mới PivotTable lồng nhau bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách làm mới PivotTable lồng nhau bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du hanterar och analyserar externa kopplingar i Excel-arbetsböcker med Aspose.Cells för Java. Effektivisera dina arbetsflöden för dataintegration med den här omfattande guiden."
-"title": "Aspose.Cells Java&#50; Bemästra Excel-arbetsbokskopplingar för dataintegration och analys"
+"title": "Aspose.Cells Java: Bemästra Excel-arbetsbokskopplingar för dataintegration och analys"
 "url": "/sv/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

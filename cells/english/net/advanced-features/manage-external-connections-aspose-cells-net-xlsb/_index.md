@@ -1,5 +1,5 @@
 ---
-title: "Managing External Connections in XLSB Files with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Managing External Connections in XLSB Files with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to manage external connections in XLSB files using Aspose.Cells for .NET. This guide covers reading, modifying, and saving database connections efficiently."
 date: "2025-04-06"
 weight: 1

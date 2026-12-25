@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells .NET for Chart Creation&#58; A Comprehensive Guide to Creating Excel Charts in C#"
+title: "Master Aspose.Cells .NET for Chart Creation: A Comprehensive Guide to Creating Excel Charts in C#"
 description: "Learn how to create stunning charts using Aspose.Cells for .NET. This guide covers workbook creation, data population, and chart customization with step-by-step instructions."
 date: "2025-04-05"
 weight: 1

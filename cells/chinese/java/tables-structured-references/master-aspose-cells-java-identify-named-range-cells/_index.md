@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells 和 Java 来有效地识别和操作 Excel 电子表格中指定范围内的单元格。"
-"title": "掌握 Aspose.Cells Java&#58; 识别指定范围内的单元格以进行 Excel 数据操作"
+"title": "掌握 Aspose.Cells Java: 识别指定范围内的单元格以进行 Excel 数据操作"
 "url": "/zh/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

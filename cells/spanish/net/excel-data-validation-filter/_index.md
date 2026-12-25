@@ -1,5 +1,5 @@
 ---
-"description": "Descubra los tutoriales de Aspose.Cells para .NET sobre validación de datos y filtros de Excel&#58; guías sencillas para mejorar su productividad."
+"description": "Descubra los tutoriales de Aspose.Cells para .NET sobre validación de datos y filtros de Excel: guías sencillas para mejorar su productividad."
 "linktitle": "Validación y filtrado de datos de Excel"
 "second_title": "API de procesamiento de Excel Aspose.Cells .NET"
 "title": "Validación y filtrado de datos de Excel"

@@ -1,5 +1,5 @@
 ---
-title: "Add Page Breaks in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Add Page Breaks in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to add page breaks in Excel using Aspose.Cells for Java, enhancing your data presentation with efficient formatting."
 date: "2025-04-09"
 weight: 1

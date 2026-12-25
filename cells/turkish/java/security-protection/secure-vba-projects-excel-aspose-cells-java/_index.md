@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel'de VBA projelerini nasıl yükleyeceğinizi, erişeceğinizi ve güvence altına alacağınızı öğrenin. Bu kılavuz, kurulumdan çalışma kitaplarınızı güvence altına almaya kadar her şeyi kapsar."
-"title": "Java'da Aspose.Cells Kullanarak Güvenli Excel VBA Projeleri&#58; Kapsamlı Bir Kılavuz"
+"title": "Java'da Aspose.Cells Kullanarak Güvenli Excel VBA Projeleri: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/security-protection/secure-vba-projects-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 차트를 자동으로 생성하는 방법을 알아보세요. 이 가이드에서는 통합 문서 인스턴스화, 데이터 추가, 차트 구성 및 파일 저장 방법을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 차트를 만드는 방법&#58; 개발자 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 차트를 만드는 방법: 개발자 가이드"
 "url": "/ko/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

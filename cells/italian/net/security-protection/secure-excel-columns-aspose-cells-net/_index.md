@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come proteggere colonne specifiche in un foglio di lavoro Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione dell'ambiente, il blocco delle colonne e la protezione dei fogli di lavoro."
-"title": "Proteggere le colonne di Excel in .NET utilizzando Aspose.Cells&#58; una guida passo passo"
+"title": "Proteggere le colonne di Excel in .NET utilizzando Aspose.Cells: una guida passo passo"
 "url": "/it/net/security-protection/secure-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

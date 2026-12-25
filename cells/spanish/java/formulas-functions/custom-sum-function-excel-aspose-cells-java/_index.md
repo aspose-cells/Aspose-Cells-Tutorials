@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a ampliar el motor de cálculo con Aspose.Cells para Java, personalizando la función SUMA de Excel añadiendo un valor constante. Ideal para cálculos empresariales únicos."
-"title": "Función SUMA personalizada en Excel con Aspose.Cells Java&#58; mejore sus cálculos"
+"title": "Función SUMA personalizada en Excel con Aspose.Cells Java: mejore sus cálculos"
 "url": "/es/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net 代碼教程"
-"title": "Aspose.Cells .NET&#58;在 Excel 中管理查詢表數據"
+"title": "Aspose.Cells .NET:在 Excel 中管理查詢表數據"
 "url": "/zh-hant/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

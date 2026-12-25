@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 和自定义加载选项高效地加载 Excel 工作簿。提升性能并有效管理大型数据集。"
-"title": "Aspose.Cells Java 中的高效工作簿加载&#58;掌握自定义加载选项"
+"title": "Aspose.Cells Java 中的高效工作簿加载:掌握自定义加载选项"
 "url": "/zh/java/workbook-operations/aspose-cells-java-load-options-efficiency/"
 "weight": 1
 ---

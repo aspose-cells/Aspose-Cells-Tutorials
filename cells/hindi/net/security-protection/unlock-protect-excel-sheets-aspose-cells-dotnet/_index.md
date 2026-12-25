@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "C# में Aspose.Cells के साथ Excel शीट को अनलॉक और सुरक्षित करना सीखें। यह गाइड सभी कॉलम को अनलॉक करने, विशिष्ट कॉलम को लॉक करने और आपकी वर्कशीट को सुरक्षित करने के बारे में बताती है।"
-"title": "C# में Aspose.Cells का उपयोग करके Excel शीट को अनलॉक और सुरक्षित करें&#58; एक संपूर्ण गाइड"
+"title": "C# में Aspose.Cells का उपयोग करके Excel शीट को अनलॉक और सुरक्षित करें: एक संपूर्ण गाइड"
 "url": "/hi/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

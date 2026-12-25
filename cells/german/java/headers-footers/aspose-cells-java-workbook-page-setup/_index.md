@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java Arbeitsmappen erstellen, Arbeitsblätter hinzufügen und Seitenzahlen effizient anpassen."
-"title": "Aspose.Cells Java&#58; Erstellen einer Arbeitsmappe und Festlegen von Seitenzahlen in Arbeitsblättern"
+"title": "Aspose.Cells Java: Erstellen einer Arbeitsmappe und Festlegen von Seitenzahlen in Arbeitsblättern"
 "url": "/de/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

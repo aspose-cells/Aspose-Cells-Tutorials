@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 自動將 Excel 工作簿轉換為 PDF，包括工作簿建立和中斷管理。"
-"title": "使用 Aspose.Cells .NET&#58; 將 Excel 轉換為 PDF逐步指南"
+"title": "使用 Aspose.Cells .NET: 將 Excel 轉換為 PDF逐步指南"
 "url": "/zh-hant/net/workbook-operations/excel-to-pdf-aspose-cells-net-guide/"
 "weight": 1
 ---

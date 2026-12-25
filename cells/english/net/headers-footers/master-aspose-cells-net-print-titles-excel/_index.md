@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells .NET&#58; Automate Print Titles in Excel Workbooks"
+title: "Master Aspose.Cells .NET: Automate Print Titles in Excel Workbooks"
 description: "Learn how to use Aspose.Cells for .NET to automate setting print titles in Excel, ensuring headers stay visible on every printed page."
 date: "2025-04-06"
 weight: 1

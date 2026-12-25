@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du utökar klasser i Java med hjälp av objektorienterad programmering (OOP) samtidigt som du integrerar kraftfulla kalkylbladsfunktioner med Aspose.Cells för Java."
-"title": "Master Java Class Extension med Aspose.Cells&#56; En guide till OOP och kalkylbladsintegration"
+"title": "Master Java Class Extension med Aspose.Cells: En guide till OOP och kalkylbladsintegration"
 "url": "/sv/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

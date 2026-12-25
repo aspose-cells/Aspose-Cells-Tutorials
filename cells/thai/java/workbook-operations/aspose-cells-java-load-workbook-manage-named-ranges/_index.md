@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการทำงานอัตโนมัติใน Excel ใน Java โดยใช้ Aspose.Cells คู่มือนี้ครอบคลุมการโหลดเวิร์กบุ๊กและการจัดการช่วงที่มีชื่ออย่างมีประสิทธิภาพ"
-"title": "เรียนรู้การดำเนินการเวิร์กบุ๊กใน Java&#58; โหลดไฟล์ Excel และจัดการช่วงที่ตั้งชื่อด้วย Aspose.Cells"
+"title": "เรียนรู้การดำเนินการเวิร์กบุ๊กใน Java: โหลดไฟล์ Excel และจัดการช่วงที่ตั้งชื่อด้วย Aspose.Cells"
 "url": "/th/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

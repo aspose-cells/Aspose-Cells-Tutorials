@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dostosowywać etykiety danych wykresu kołowego w programie Excel za pomocą Aspose.Cells dla platformy .NET. Udoskonal swoje umiejętności wizualizacji danych i popraw przejrzystość raportów."
-"title": "Jak modyfikować etykiety danych wykresu kołowego w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Jak modyfikować etykiety danych wykresu kołowego w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/modify-pie-chart-data-labels-aspose-cells-net/"
 "weight": 1
 ---

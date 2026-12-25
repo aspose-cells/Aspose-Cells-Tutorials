@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Java için Aspose.Cells kullanarak adlandırılmış aralıkları nasıl oluşturacağınızı, yöneteceğinizi ve düzenleyeceğinizi öğrenin. Bu eğitim, ortamınızı kurmanız ve kod örnekleriyle temel özellikleri öğrenmeniz konusunda size rehberlik eder."
-"title": "Aspose.Cells Java&#58; Excel Dosyalarında Adlandırılmış Aralıkları Oluşturun ve Yönetin"
+"title": "Aspose.Cells Java: Excel Dosyalarında Adlandırılmış Aralıkları Oluşturun ve Yönetin"
 "url": "/tr/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

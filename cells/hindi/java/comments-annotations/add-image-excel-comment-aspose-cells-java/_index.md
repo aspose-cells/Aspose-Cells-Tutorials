@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel टिप्पणियों में छवियाँ जोड़ना सीखें। यह मार्गदर्शिका सेटअप से लेकर कार्यान्वयन तक सब कुछ कवर करती है, जो आपकी स्प्रेडशीट को प्रभावी ढंग से बढ़ाती है।"
-"title": "एक्सेल टिप्पणी में छवि जोड़ें Aspose.Cells के साथ Java&#58; के लिए एक पूर्ण गाइड"
+"title": "एक्सेल टिप्पणी में छवि जोड़ें Aspose.Cells के साथ Java: के लिए एक पूर्ण गाइड"
 "url": "/hi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

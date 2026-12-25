@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dynamisch slicers toevoegt aan Excel-tabellen met Aspose.Cells voor .NET, waarmee u statische rapporten omzet in interactieve dashboards."
-"title": "Slicers toevoegen aan Excel-tabellen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Slicers toevoegen aan Excel-tabellen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/add-slicers-excel-aspose-cells-net/"
 "weight": 1
 ---

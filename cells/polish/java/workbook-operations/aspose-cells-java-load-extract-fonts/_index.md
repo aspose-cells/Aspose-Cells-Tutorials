@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do ładowania skoroszytów programu Excel i wyodrębniania informacji o czcionkach. Opanuj operacje skoroszytu w celu zapewnienia spójności projektu i analizy dokumentów."
-"title": "Jak ładować i wyodrębniać czcionki z plików Excela za pomocą Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Jak ładować i wyodrębniać czcionki z plików Excela za pomocą Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

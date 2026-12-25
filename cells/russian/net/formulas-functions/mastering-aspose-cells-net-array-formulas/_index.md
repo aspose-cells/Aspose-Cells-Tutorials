@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как освоить формулы массива с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и реальные приложения."
-"title": "Освоение формул массивов в .NET с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Освоение формул массивов в .NET с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

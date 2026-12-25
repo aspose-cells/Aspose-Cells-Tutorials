@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a usar los colores del tema Aspose.Cells en sus aplicaciones .NET para mejorar el estilo de Excel y crear hojas de cálculo visualmente atractivas. Siga esta guía paso a paso."
-"title": "Domine los colores del tema Aspose.Cells .NET&#58; una guía completa para aplicar estilos a Excel"
+"title": "Domine los colores del tema Aspose.Cells .NET: una guía completa para aplicar estilos a Excel"
 "url": "/es/net/formatting/aspose-cells-dotnet-theme-colors-guide/"
 "weight": 1
 ---

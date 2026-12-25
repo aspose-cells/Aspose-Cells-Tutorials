@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать задачи Excel, добавив модуль VBA с помощью Aspose.Cells для .NET. Повысьте производительность и оптимизируйте рабочие процессы с помощью этого всеобъемлющего руководства."
-"title": "Автоматизация Excel&#58; добавление модуля VBA в книги Excel с помощью Aspose.Cells для .NET"
+"title": "Автоматизация Excel: добавление модуля VBA в книги Excel с помощью Aspose.Cells для .NET"
 "url": "/ru/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

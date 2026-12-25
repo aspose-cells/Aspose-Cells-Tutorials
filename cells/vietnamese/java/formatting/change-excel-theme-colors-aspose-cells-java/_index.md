@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách thay đổi màu chủ đề trong tệp Excel theo chương trình bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để cải thiện giao diện bảng tính của bạn và duy trì tính nhất quán của thương hiệu."
-"title": "Cách thay đổi màu chủ đề Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thay đổi màu chủ đề Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/change-excel-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "تعرّف على كيفية أتمتة نسخ الصفوف في جداول بيانات Excel باستخدام Aspose.Cells لـ .NET مع هذا الدليل الشامل لـ C#. حسّن إدارة بياناتك وإنتاجيتك."
-"title": "كيفية نسخ الصفوف في Excel باستخدام Aspose.Cells لـ .NET&#58; دليل AC#"
+"title": "كيفية نسخ الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل AC#"
 "url": "/ar/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

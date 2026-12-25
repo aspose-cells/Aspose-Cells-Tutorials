@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengekstrak jalur XML dari tabel Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, contoh kode, dan aplikasi praktis untuk integrasi data yang lancar."
-"title": "Ekstrak Jalur XML dari Excel Menggunakan Aspose.Cells Java&#58; Panduan Langkah demi Langkah"
+"title": "Ekstrak Jalur XML dari Excel Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah"
 "url": "/id/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

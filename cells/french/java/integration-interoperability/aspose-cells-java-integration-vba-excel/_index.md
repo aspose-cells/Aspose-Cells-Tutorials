@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à intégrer VBA dans Excel avec Aspose.Cells pour Java. Ce guide étape par étape couvre la configuration, l'implémentation du code et le dépannage."
-"title": "Intégration de VBA dans Excel avec Aspose.Cells pour Java &#58; un guide étape par étape"
+"title": "Intégration de VBA dans Excel avec Aspose.Cells pour Java: un guide étape par étape"
 "url": "/fr/java/integration-interoperability/aspose-cells-java-integration-vba-excel/"
 "weight": 1
 ---

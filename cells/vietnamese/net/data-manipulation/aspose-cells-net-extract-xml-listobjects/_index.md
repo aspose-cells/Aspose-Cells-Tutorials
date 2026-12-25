@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách trích xuất đường dẫn XML từ Excel ListObjects bằng Aspose.Cells cho .NET. Nắm vững thao tác dữ liệu và tích hợp với hướng dẫn từng bước này."
-"title": "Trích xuất đường dẫn XML từ Excel ListObjects bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất đường dẫn XML từ Excel ListObjects bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-manipulation/aspose-cells-net-extract-xml-listobjects/"
 "weight": 1
 ---

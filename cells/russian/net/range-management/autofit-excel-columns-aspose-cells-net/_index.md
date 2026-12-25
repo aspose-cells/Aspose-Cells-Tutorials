@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматически подгонять столбцы Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию кода на C# и практические приложения."
-"title": "Автоподбор столбцов Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Автоподбор столбцов Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/range-management/autofit-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

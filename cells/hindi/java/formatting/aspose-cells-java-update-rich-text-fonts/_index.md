@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java के लिए Aspose.Cells का उपयोग करके रिच टेक्स्ट सेल और फ़ॉन्ट सेटिंग को प्रभावी ढंग से अपडेट करना सीखें। सटीक फ़ॉर्मेटिंग तकनीकों के साथ अपने Excel फ़ाइल प्रबंधन को बेहतर बनाएँ।"
-"title": "Aspose.Cells Java&#58; Excel कक्षों में रिच टेक्स्ट और फ़ॉन्ट सेटिंग्स अपडेट करें"
+"title": "Aspose.Cells Java: Excel कक्षों में रिच टेक्स्ट और फ़ॉन्ट सेटिंग्स अपडेट करें"
 "url": "/hi/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

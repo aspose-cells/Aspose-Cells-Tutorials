@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come impostare le preferenze delle immagini nella conversione HTML utilizzando Aspose.Cells per Java. Questa guida garantisce immagini di alta qualità durante la conversione di file Excel complessi."
-"title": "Aspose.Cells Java&#58; come impostare le preferenze delle immagini per la conversione HTML dei file Excel"
+"title": "Aspose.Cells Java: come impostare le preferenze delle immagini per la conversione HTML dei file Excel"
 "url": "/it/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

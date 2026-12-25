@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Column Widths&#58; Auto-Fit Columns using Aspose.Cells for .NET"
+title: "Automate Excel Column Widths: Auto-Fit Columns using Aspose.Cells for .NET"
 description: "Learn how to automate column width adjustments in Excel with Aspose.Cells for .NET. This guide covers setup, code implementation, and practical applications."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "掌握使用 Aspose.Cells for Java 初始化和設計 Excel 工作簿。本指南涵蓋工作簿設定、儲存格修改和樣式技術。"
-"title": "使用 Aspose.Cells Java&#58; 進行 Excel 工作簿初始化和儲存格樣式綜合指南"
+"title": "使用 Aspose.Cells Java: 進行 Excel 工作簿初始化和儲存格樣式綜合指南"
 "url": "/zh-hant/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come gestire la protezione delle colonne di Excel con Aspose.Cells per Java. Sblocca e blocca le colonne, proteggi i fogli di lavoro e garantisci la sicurezza dei dati."
-"title": "Padroneggia la protezione delle colonne di Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Padroneggia la protezione delle colonne di Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

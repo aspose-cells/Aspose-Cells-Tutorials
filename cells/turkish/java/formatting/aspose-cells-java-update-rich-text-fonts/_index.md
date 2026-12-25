@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak zengin metin hücrelerini ve yazı tipi ayarlarını etkili bir şekilde nasıl güncelleyeceğinizi öğrenin. Excel dosya yönetiminizi hassas biçimlendirme teknikleriyle geliştirin."
-"title": "Aspose.Cells Java&#58; Excel Hücrelerinde Zengin Metin ve Yazı Tipi Ayarlarını Güncelle"
+"title": "Aspose.Cells Java: Excel Hücrelerinde Zengin Metin ve Yazı Tipi Ayarlarını Güncelle"
 "url": "/tr/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

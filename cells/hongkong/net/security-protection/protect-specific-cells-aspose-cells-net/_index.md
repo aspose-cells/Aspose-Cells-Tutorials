@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 來保護 Excel 中的特定儲存格。本指南涵蓋設定、鎖定儲存格以及使用密碼保護工作表。"
-"title": "如何使用 Aspose.Cells for .NET 保護 Excel 中的特定儲存格&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 保護 Excel 中的特定儲存格:逐步指南"
 "url": "/zh-hant/net/security-protection/protect-specific-cells-aspose-cells-net/"
 "weight": 1
 ---

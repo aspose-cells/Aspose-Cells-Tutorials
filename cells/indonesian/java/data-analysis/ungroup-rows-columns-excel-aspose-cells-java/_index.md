@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memisahkan baris dan kolom dalam file Excel secara efisien dengan Aspose.Cells untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Memisahkan Baris & Kolom di Excel menggunakan Aspose.Cells Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memisahkan Baris & Kolom di Excel menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah"
 "url": "/id/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

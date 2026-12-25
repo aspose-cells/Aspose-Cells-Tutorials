@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать и настраивать текстовые поля в Excel с помощью Aspose.Cells для .NET, повышая интерактивность и функциональность."
-"title": "Мастер текстовых полей в Excel с Aspose.Cells .NET&#58; Полное руководство"
+"title": "Мастер текстовых полей в Excel с Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/images-shapes/excel-text-boxes-aspose-cells-net/"
 "weight": 1
 ---

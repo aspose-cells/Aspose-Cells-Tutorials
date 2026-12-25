@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak dodawać podpisy cyfrowe do plików Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, ładowanie skoroszytów i tworzenie bezpiecznych podpisów cyfrowych."
-"title": "Dodawanie podpisów cyfrowych do plików Excela przy użyciu Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Dodawanie podpisów cyfrowych do plików Excela przy użyciu Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/security-protection/add-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

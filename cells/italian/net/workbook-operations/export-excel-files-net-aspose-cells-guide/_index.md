@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come esportare in modo efficiente i file Excel con Aspose.Cells per .NET, inclusi installazione, configurazione e integrazione nelle applicazioni web."
-"title": "Come esportare file Excel in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Come esportare file Excel in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/workbook-operations/export-excel-files-net-aspose-cells-guide/"
 "weight": 1
 ---

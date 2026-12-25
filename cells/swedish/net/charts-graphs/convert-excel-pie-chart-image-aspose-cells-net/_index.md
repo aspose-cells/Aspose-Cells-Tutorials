@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du konverterar Excel-cirkeldiagram till bildfiler med Aspose.Cells för .NET. Den här guiden innehåller steg-för-steg-instruktioner, kodexempel och bästa praxis."
-"title": "Konvertera Excel-cirkeldiagram till bild med hjälp av Aspose.Cells .NET &#58; En steg-för-steg-guide"
+"title": "Konvertera Excel-cirkeldiagram till bild med hjälp av Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u ingebouwde getalnotaties toepast met Aspose.Cells voor .NET. Deze handleiding behandelt de opmaak van datums, percentages en valuta in Excel-bestanden met C#, wat zorgt voor een nauwkeurige gegevenspresentatie."
-"title": "Ingebouwde getalnotaties in Aspose.Cells voor .NET onder de knie krijgen&#58; een uitgebreide handleiding voor Excel-opmaak met C#"
+"title": "Ingebouwde getalnotaties in Aspose.Cells voor .NET onder de knie krijgen: een uitgebreide handleiding voor Excel-opmaak met C#"
 "url": "/nl/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

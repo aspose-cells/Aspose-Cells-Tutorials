@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak Excel ListObjects'ten XML yollarının nasıl çıkarılacağını öğrenin. Bu adım adım eğitimle veri işleme ve entegrasyonunda ustalaşın."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel ListObjects'ten XML Yollarını Çıkarma Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel ListObjects'ten XML Yollarını Çıkarma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/data-manipulation/aspose-cells-net-extract-xml-listobjects/"
 "weight": 1
 ---

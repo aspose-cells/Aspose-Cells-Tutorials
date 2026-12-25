@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 주석에 이미지를 추가하는 방법을 알아보세요. 이 가이드에서는 설정부터 구현까지 모든 것을 다루어 스프레드시트를 효과적으로 개선합니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel 주석에 이미지 추가하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 주석에 이미지 추가하기: 완벽한 가이드"
 "url": "/ko/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

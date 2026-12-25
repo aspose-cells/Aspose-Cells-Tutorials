@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells와 Java를 사용하여 Excel 파일의 피벗 테이블 데이터에 액세스하고 조작하는 방법을 알아보세요. 이 가이드에서는 설정, 통합 문서 로드, 워크시트 액세스 등을 다룹니다."
-"title": "Java용 Aspose.Cells 마스터하기&#58; Excel 파일에서 피벗 테이블 데이터 액세스"
+"title": "Java용 Aspose.Cells 마스터하기: Excel 파일에서 피벗 테이블 데이터 액세스"
 "url": "/ko/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

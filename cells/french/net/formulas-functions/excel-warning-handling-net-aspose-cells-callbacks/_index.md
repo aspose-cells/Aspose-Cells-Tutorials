@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer les avertissements Excel avec Aspose.Cells pour .NET. Implémentez IWarningCallback et améliorez la gestion des erreurs de votre application."
-"title": "Gestion des avertissements Excel dans .NET à l'aide des rappels Aspose.Cells &#58; un guide complet"
+"title": "Gestion des avertissements Excel dans .NET à l'aide des rappels Aspose.Cells: un guide complet"
 "url": "/fr/net/formulas-functions/excel-warning-handling-net-aspose-cells-callbacks/"
 "weight": 1
 ---

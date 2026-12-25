@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้เวิร์กบุ๊ก Excel และการวนซ้ำเซลล์โดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่า เทคนิคการเขียนโค้ด และการใช้งานจริง"
-"title": "สมุดงาน Excel และการวนซ้ำของเซลล์ด้วย Aspose.Cells Java&#58; คู่มือสำหรับนักพัฒนา"
+"title": "สมุดงาน Excel และการวนซ้ำของเซลล์ด้วย Aspose.Cells Java: คู่มือสำหรับนักพัฒนา"
 "url": "/th/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/"
 "weight": 1
 ---

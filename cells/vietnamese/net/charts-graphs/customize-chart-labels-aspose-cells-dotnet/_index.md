@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tùy chỉnh nhãn biểu đồ trong Excel bằng Aspose.Cells cho .NET. Nâng cao khả năng trình bày dữ liệu của bạn bằng cách điều chỉnh biểu đồ theo các bối cảnh văn hóa khác nhau."
-"title": "Tùy chỉnh nhãn biểu đồ Excel với Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tùy chỉnh nhãn biểu đồ Excel với Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/charts-graphs/customize-chart-labels-aspose-cells-dotnet/"
 "weight": 1
 ---

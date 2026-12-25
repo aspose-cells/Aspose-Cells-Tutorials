@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 보고서에 화살표를 추가하는 방법을 알아보세요. 데이터 시각화 및 다이어그램 표현에 적합합니다."
-"title": "Excel 보고서 마스터하기&#58; Java용 Aspose.Cells에 화살표 추가하기"
+"title": "Excel 보고서 마스터하기: Java용 Aspose.Cells에 화살표 추가하기"
 "url": "/ko/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

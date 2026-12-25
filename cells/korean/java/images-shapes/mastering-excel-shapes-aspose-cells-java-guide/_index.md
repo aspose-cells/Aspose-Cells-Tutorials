@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 복잡한 Excel 도형을 조작하는 방법을 배우고, 보고서 자동화 및 시각화 향상 기술을 더욱 발전시켜 보세요."
-"title": "Aspose.Cells를 사용하여 Java에서 Excel 도형 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells를 사용하여 Java에서 Excel 도형 마스터하기: 완벽한 가이드"
 "url": "/ko/java/images-shapes/mastering-excel-shapes-aspose-cells-java-guide/"
 "weight": 1
 ---

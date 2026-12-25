@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u draaitabellen in Excel beheert met Aspose.Cells voor .NET. Verbeter uw vaardigheden in data-analyse door rapporten te automatiseren en eigenschappen van draaitabellen te configureren."
-"title": "Draaitabellen in .NET onder de knie krijgen met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Draaitabellen in .NET onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

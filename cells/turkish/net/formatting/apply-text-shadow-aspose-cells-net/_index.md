@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel raporlarına metin gölge efektlerinin nasıl ekleneceğini öğrenin. Bu adım adım kılavuz kurulum, yapılandırma ve kod örneklerini kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de Metin Gölgesi Nasıl Uygulanır Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de Metin Gölgesi Nasıl Uygulanır Adım Adım Kılavuz"
 "url": "/tr/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java ile Excel'de tek bir satırı nasıl verimli bir şekilde kopyalayacağınızı öğrenin. Bu kılavuz kurulum, uygulama ve optimizasyon ipuçlarını kapsar."
-"title": "Aspose.Cells for Java'yı kullanarak Excel'de Tek Satır Kopyalama&#58; Tam Kılavuz"
+"title": "Aspose.Cells for Java'yı kullanarak Excel'de Tek Satır Kopyalama: Tam Kılavuz"
 "url": "/tr/java/worksheet-management/copy-single-row-excel-aspose-cells-java/"
 "weight": 1
 ---

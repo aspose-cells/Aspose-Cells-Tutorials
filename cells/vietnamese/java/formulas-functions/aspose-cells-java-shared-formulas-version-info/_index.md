@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách quản lý hiệu quả các công thức dùng chung trong sổ làm việc Excel bằng Aspose.Cells for Java, bao gồm hiển thị thông tin phiên bản và đặt giới hạn hàng."
-"title": "Master Aspose.Cells for Java&#58; Quản lý công thức chia sẻ và thông tin phiên bản"
+"title": "Master Aspose.Cells for Java: Quản lý công thức chia sẻ và thông tin phiên bản"
 "url": "/vi/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách cấu hình tùy chọn PivotTable với Aspose.Cells trong Java, bao gồm hiển thị giá trị null và lưu thay đổi. Nâng cao kỹ năng phân tích dữ liệu của bạn ngay hôm nay."
-"title": "Cấu hình tùy chọn PivotTable trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cấu hình tùy chọn PivotTable trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

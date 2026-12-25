@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells .NET&#58; Apply Conditional Formatting to Alternate Rows in Excel"
+title: "Master Aspose.Cells .NET: Apply Conditional Formatting to Alternate Rows in Excel"
 description: "Learn how to apply conditional formatting for alternate rows using Aspose.Cells for .NET. Enhance your Excel reports with this easy-to-follow guide."
 date: "2025-04-05"
 weight: 1

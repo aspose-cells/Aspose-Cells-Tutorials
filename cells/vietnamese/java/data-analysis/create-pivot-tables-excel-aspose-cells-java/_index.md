@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo bảng trục trong Excel bằng Aspose.Cells for Java. Hướng dẫn từng bước này bao gồm thiết lập, chuẩn bị dữ liệu và tùy chỉnh bảng trục."
-"title": "Cách tạo bảng Pivot trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo bảng Pivot trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как защитить ваши рабочие листы Excel с помощью Aspose.Cells for .NET. Это руководство охватывает настройку, реализацию и лучшие практики для защиты паролем."
-"title": "Защита рабочих листов Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Защита рабочих листов Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/security-protection/secure-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

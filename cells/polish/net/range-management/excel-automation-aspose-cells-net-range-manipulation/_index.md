@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Opanuj manipulację zakresami w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje efektywne tworzenie, uzyskiwanie dostępu i zarządzanie zakresami."
-"title": "Automatyzacja programu Excel&#58; Aspose.Cells .NET do wydajnej manipulacji zakresami w skoroszytach programu Excel"
+"title": "Automatyzacja programu Excel: Aspose.Cells .NET do wydajnej manipulacji zakresami w skoroszytach programu Excel"
 "url": "/pl/net/range-management/excel-automation-aspose-cells-net-range-manipulation/"
 "weight": 1
 ---

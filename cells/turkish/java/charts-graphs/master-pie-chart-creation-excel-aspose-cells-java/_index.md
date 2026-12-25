@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile Excel'de pasta grafikleri oluşturmayı ve özelleştirmeyi öğrenin. Veri görselleştirme becerilerinizi geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Pasta Grafikleri Oluşturun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Pasta Grafikleri Oluşturun: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

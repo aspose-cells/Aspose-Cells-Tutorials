@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách truy cập và quản lý thông tin tiện ích mở rộng web trong Excel bằng Aspose.Cells cho .NET. Nâng cao ứng dụng Excel của bạn bằng các tính năng tự động hóa mạnh mẽ."
-"title": "Master Aspose.Cells .NET cho Excel Web Extensions&#58; Hướng dẫn toàn diện"
+"title": "Master Aspose.Cells .NET cho Excel Web Extensions: Hướng dẫn toàn diện"
 "url": "/vi/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

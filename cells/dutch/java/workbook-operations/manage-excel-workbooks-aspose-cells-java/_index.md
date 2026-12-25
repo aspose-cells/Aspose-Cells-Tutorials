@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je werkboekbeheer in Java kunt automatiseren met Aspose.Cells. Deze handleiding behandelt het laden van bestanden, het openen van werkbladen, het verwijderen van slicers en het opslaan van wijzigingen."
-"title": "Beheer Excel-werkmappen en slicers met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer Excel-werkmappen en slicers met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

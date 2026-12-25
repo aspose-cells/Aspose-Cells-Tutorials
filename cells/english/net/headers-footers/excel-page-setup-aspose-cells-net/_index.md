@@ -1,5 +1,5 @@
 ---
-title: "Excel Page Setup Mastery in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Excel Page Setup Mastery in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn to master Excel page setup dimensions with Aspose.Cells for .NET. This guide covers setting and retrieving paper sizes like A2, A3, A4, and Letter."
 date: "2025-04-06"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master Data Import in Excel using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Master Data Import in Excel using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to import custom objects into Excel with Aspose.Cells for .NET. Streamline data management and enhance your applications."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Học cách mở và sửa đổi tệp Excel hiệu quả bằng Aspose.Cells với FileStream trong .NET. Tự động hóa các tác vụ xử lý dữ liệu của bạn một cách liền mạch."
-"title": "Làm chủ thao tác tệp Excel dựa trên luồng Aspose.Cells .NET&#58;"
+"title": "Làm chủ thao tác tệp Excel dựa trên luồng Aspose.Cells .NET:"
 "url": "/vi/net/workbook-operations/aspose-cells-dotnet-open-modify-excel-files-stream/"
 "weight": 1
 ---

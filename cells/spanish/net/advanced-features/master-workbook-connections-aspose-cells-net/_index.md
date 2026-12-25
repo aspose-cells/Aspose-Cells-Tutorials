@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar y extraer datos de libros de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar, inspeccionar e imprimir detalles de las conexiones de libros."
-"title": "Conexiones de libros de trabajo principales con Aspose.Cells para .NET&#58; Manejo avanzado de datos en Excel"
+"title": "Conexiones de libros de trabajo principales con Aspose.Cells para .NET: Manejo avanzado de datos en Excel"
 "url": "/es/net/advanced-features/master-workbook-connections-aspose-cells-net/"
 "weight": 1
 ---

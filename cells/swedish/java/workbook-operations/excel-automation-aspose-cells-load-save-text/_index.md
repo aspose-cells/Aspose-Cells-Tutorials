@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "En kodhandledning för Aspose.Words Java"
-"title": "Excel-automation med Aspose.Cells&#50; Läs in, spara och ersätt text"
+"title": "Excel-automation med Aspose.Cells: Läs in, spara och ersätt text"
 "url": "/sv/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

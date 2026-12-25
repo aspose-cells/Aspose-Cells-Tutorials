@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के साथ Aspose.Cells का उपयोग करके Excel सेल से फ़ॉर्मूला टेक्स्ट निकालने का तरीका जानें। यह गाइड सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Cells for Java में FormulaText को कैसे लागू करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Cells for Java में FormulaText को कैसे लागू करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/formulas-functions/implementing-formula-text-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно загружать только видимые листы в Excel с помощью Aspose.Cells для .NET, повышая производительность и оптимизируя ваши приложения .NET."
-"title": "Загрузка только видимых листов в Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Загрузка только видимых листов в Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/worksheet-management/load-visible-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно загружать, получать доступ и анализировать диаграммы Excel с помощью Aspose.Cells для .NET. Расширьте свои возможности визуализации данных с помощью этого подробного руководства."
-"title": "Загрузка и анализ диаграмм Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Загрузка и анализ диаграмм Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/charts-graphs/load-analyze-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "透過本綜合指南了解如何使用 Aspose.Cells for Java 有效率地取消合併 Excel 中的儲存格。非常適合數據準備和報告生成。"
-"title": "如何使用 Aspose.Cells for Java 取消合併 Excel 中的儲存格&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for Java 取消合併 Excel 中的儲存格:逐步指南"
 "url": "/zh-hant/java/range-management/aspose-cells-java-unmerging-excel-cells-guide/"
 "weight": 1
 ---

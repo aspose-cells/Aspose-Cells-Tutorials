@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u bellendiagrammen in Excel kunt maken en aanpassen met Aspose.Cells voor .NET. Deze handleiding behandelt installatie, coderen met C# en optimalisatietips."
-"title": "Een bellendiagram maken in Excel met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Een bellendiagram maken in Excel met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

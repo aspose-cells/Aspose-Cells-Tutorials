@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak používat Aspose.Cells pro .NET k implementaci inteligentních značek a přizpůsobení popisků v sestavách aplikace Excel. Zjednodušte generování sestav pomocí dynamické vazby dat."
-"title": "Zvládnutí Aspose.Cells .NET&#58; Implementace inteligentních značek a vlastních popisků pro dynamické sestavy Excelu"
+"title": "Zvládnutí Aspose.Cells .NET: Implementace inteligentních značek a vlastních popisků pro dynamické sestavy Excelu"
 "url": "/cs/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

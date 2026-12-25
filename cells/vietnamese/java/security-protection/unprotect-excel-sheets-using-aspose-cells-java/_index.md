@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách bỏ bảo vệ các trang tính Excel bằng Aspose.Cells trong Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách bỏ bảo vệ trang tính Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách bỏ bảo vệ trang tính Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/security-protection/unprotect-excel-sheets-using-aspose-cells-java/"
 "weight": 1
 ---

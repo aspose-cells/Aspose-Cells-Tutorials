@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u automatisch herstel van Excel-werkmappen in Java kunt beheren met Aspose.Cells. Verbeter de gegevensbeveiliging en stroomlijn uw workflow."
-"title": "Java-werkmap automatisch herstellen&#58; Excel-bestanden beheren met Aspose.Cells"
+"title": "Java-werkmap automatisch herstellen: Excel-bestanden beheren met Aspose.Cells"
 "url": "/nl/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

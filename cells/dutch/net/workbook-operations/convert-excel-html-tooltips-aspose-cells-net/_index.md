@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-bestanden kunt converteren naar interactieve HTML met tooltips met Aspose.Cells voor .NET. Verbeter uw online gegevensuitwisselingservaring."
-"title": "Converteer Excel naar HTML met tooltips met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer Excel naar HTML met tooltips met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/"
 "weight": 1
 ---

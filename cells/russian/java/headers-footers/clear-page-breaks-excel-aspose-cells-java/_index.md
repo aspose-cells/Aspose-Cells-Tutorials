@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как удалить горизонтальные и вертикальные разрывы страниц в Excel с помощью Aspose.Cells для Java. Оптимизируйте подготовку документов с помощью этого подробного руководства."
-"title": "Очистка разрывов страниц в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Очистка разрывов страниц в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Comprehensive Guide to Convert Excel Workbooks to PDF"
+title: "Aspose.Cells Java: Comprehensive Guide to Convert Excel Workbooks to PDF"
 description: "Learn how to efficiently convert Excel workbooks to PDF using Aspose.Cells for Java. This guide covers setup, formula calculations, and conversion steps."
 date: "2025-04-08"
 weight: 1

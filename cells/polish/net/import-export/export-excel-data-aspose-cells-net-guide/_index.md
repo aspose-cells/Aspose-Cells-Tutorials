@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak eksportować dane z plików Excela za pomocą Aspose.Cells .NET dzięki temu kompleksowemu przewodnikowi. Poznaj inicjalizację skoroszytu, dostęp do arkusza kalkulacyjnego i dostosowywalną ekstrakcję danych."
-"title": "Eksportuj dane z programu Excel za pomocą Aspose.Cells .NET&#58; Kompletny przewodnik po bezproblemowym eksporcie danych"
+"title": "Eksportuj dane z programu Excel za pomocą Aspose.Cells .NET: Kompletny przewodnik po bezproblemowym eksporcie danych"
 "url": "/pl/net/import-export/export-excel-data-aspose-cells-net-guide/"
 "weight": 1
 ---

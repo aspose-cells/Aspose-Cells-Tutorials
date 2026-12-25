@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u op efficiënte wijze alleen zichtbare bladen in Excel kunt laden met Aspose.Cells voor .NET, waarmee u de prestaties verbetert en uw .NET-toepassingen optimaliseert."
-"title": "Alleen zichtbare bladen laden in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Alleen zichtbare bladen laden in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/load-visible-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

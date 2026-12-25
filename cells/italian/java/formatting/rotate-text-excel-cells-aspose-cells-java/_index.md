@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come ruotare il testo nelle celle di Excel utilizzando Aspose.Cells per Java. Migliora i tuoi fogli di calcolo con una migliore leggibilità e un design più accattivante."
-"title": "Ruotare il testo nelle celle di Excel usando Aspose.Cells Java&#58; una guida completa"
+"title": "Ruotare il testo nelle celle di Excel usando Aspose.Cells Java: una guida completa"
 "url": "/it/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

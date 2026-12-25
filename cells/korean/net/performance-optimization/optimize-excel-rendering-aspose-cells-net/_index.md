@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 렌더링을 최적화하는 방법을 알아보세요. TextCrossType을 사용하여 PDF와 이미지의 텍스트 정렬 및 정확도를 향상하세요."
-"title": "Aspose.Cells .NET을 사용하여 Excel 렌더링 최적화&#58; 마스터 텍스트 정렬 및 정밀도"
+"title": "Aspose.Cells .NET을 사용하여 Excel 렌더링 최적화: 마스터 텍스트 정렬 및 정밀도"
 "url": "/ko/net/performance-optimization/optimize-excel-rendering-aspose-cells-net/"
 "weight": 1
 ---

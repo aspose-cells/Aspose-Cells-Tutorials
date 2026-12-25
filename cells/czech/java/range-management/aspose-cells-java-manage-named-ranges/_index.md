@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak vytvářet, spravovat a manipulovat s pojmenovanými oblastmi pomocí Aspose.Cells pro Javu. Tento tutoriál vás provede nastavením prostředí a zvládnutím klíčových funkcí s příklady kódu."
-"title": "Aspose.Cells Java&#58; Vytváření a správa pojmenovaných oblastí v souborech Excelu"
+"title": "Aspose.Cells Java: Vytváření a správa pojmenovaných oblastí v souborech Excelu"
 "url": "/cs/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengonversi lembar kerja Excel menjadi gambar menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, opsi rendering, dan aplikasi praktis."
-"title": "Mengubah Lembar Kerja Excel menjadi Gambar Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Mengubah Lembar Kerja Excel menjadi Gambar Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

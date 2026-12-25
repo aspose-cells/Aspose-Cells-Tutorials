@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à extraire et gérer les thèmes de classeurs Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, des exemples de code et les bonnes pratiques."
-"title": "Extraction de thèmes Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Extraction de thèmes Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

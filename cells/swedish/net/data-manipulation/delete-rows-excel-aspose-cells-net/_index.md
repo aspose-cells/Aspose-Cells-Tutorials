@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt tar bort flera rader från en Excel-fil med Aspose.Cells .NET. Den här guiden behandlar installation, implementering och bästa praxis."
-"title": "Ta bort flera rader i Excel med Aspose.Cells .NET&#58; En omfattande guide för datamanipulation"
+"title": "Ta bort flera rader i Excel med Aspose.Cells .NET: En omfattande guide för datamanipulation"
 "url": "/sv/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

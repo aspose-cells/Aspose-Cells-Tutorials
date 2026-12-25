@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как добавлять эффекты тени текста в отчеты Excel с помощью Aspose.Cells для .NET. Это пошаговое руководство охватывает настройку, конфигурацию и примеры кода."
-"title": "Как применить тень текста в Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Как применить тень текста в Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

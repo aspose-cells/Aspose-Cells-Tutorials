@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Tworzenie i zarządzanie skoroszytami programu Excel"
+"title": "Aspose.Cells .NET: Tworzenie i zarządzanie skoroszytami programu Excel"
 "url": "/pl/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

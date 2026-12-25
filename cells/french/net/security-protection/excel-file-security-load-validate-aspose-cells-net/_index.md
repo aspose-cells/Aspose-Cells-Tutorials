@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Maîtrisez la sécurité des fichiers Excel en apprenant à charger des classeurs chiffrés et à valider les mots de passe avec Aspose.Cells dans .NET. Améliorez la protection de vos données sans effort."
-"title": "Sécurité des fichiers Excel &#58; chargement et validation des mots de passe avec Aspose.Cells pour .NET"
+"title": "Sécurité des fichiers Excel: chargement et validation des mots de passe avec Aspose.Cells pour .NET"
 "url": "/fr/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

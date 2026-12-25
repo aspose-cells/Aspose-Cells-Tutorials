@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 동적 피라미드 차트를 만드는 방법을 알아보세요. 이 단계별 가이드를 따라 데이터 시각화 기술을 향상시키고 차트 생성을 자동화하세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 피라미드 차트 만들기&#58; 단계별 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 피라미드 차트 만들기: 단계별 가이드"
 "url": "/ko/net/charts-graphs/create-pyramid-chart-aspose-cells-net/"
 "weight": 1
 ---

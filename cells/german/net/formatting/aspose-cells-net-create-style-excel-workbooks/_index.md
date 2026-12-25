@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET erstellen und gestalten. Meistern Sie die automatisierte Arbeitsmappenerstellung mit dieser Schritt-für-Schritt-Anleitung."
-"title": "Aspose.Cells .NET&#58; So erstellen und formatieren Sie Excel-Arbeitsmappen programmgesteuert"
+"title": "Aspose.Cells .NET: So erstellen und formatieren Sie Excel-Arbeitsmappen programmgesteuert"
 "url": "/de/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

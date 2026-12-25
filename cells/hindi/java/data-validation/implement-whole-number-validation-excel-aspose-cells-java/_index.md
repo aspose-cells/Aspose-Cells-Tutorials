@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पूर्ण संख्या डेटा सत्यापन को लागू करने का तरीका जानें। यह चरण-दर-चरण मार्गदर्शिका सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.Cells के साथ Excel में संपूर्ण संख्या डेटा सत्यापन लागू करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells के साथ Excel में संपूर्ण संख्या डेटा सत्यापन लागू करें: एक व्यापक गाइड"
 "url": "/hi/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

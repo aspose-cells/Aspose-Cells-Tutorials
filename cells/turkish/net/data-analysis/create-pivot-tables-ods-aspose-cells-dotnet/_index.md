@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak OpenDocument Spreadsheet (ODS) dosyalarında pivot tablolarının nasıl oluşturulacağını ve yönetileceğini öğrenin. Bu kılavuz, kod örnekleriyle adım adım bir eğitim sağlar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak ODS Dosyalarında Pivot Tablolar Oluşturma Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak ODS Dosyalarında Pivot Tablolar Oluşturma Adım Adım Kılavuz"
 "url": "/tr/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

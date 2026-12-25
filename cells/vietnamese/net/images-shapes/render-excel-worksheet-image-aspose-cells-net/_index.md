@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, tùy chọn kết xuất và ứng dụng thực tế."
-"title": "Chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

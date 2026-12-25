@@ -1,8 +1,8 @@
 ---
 "description": "Descubre cómo formatear comentarios de Excel fácilmente con Aspose.Cells para .NET. Personaliza la fuente, el tamaño y la alineación para mejorar tus hojas de cálculo."
-"linktitle": "Comentarios de formato&#58; fuente, color, alineación"
+"linktitle": "Comentarios de formato: fuente, color, alineación"
 "second_title": "API de procesamiento de Excel Aspose.Cells .NET"
-"title": "Comentarios de formato&#58; fuente, color, alineación"
+"title": "Comentarios de formato: fuente, color, alineación"
 "url": "/es/net/excel-comment-annotation/format-comments-font-color-alignment/"
 "weight": 12
 ---

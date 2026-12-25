@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak renderować ograniczoną liczbę stron z pliku Excel za pomocą Aspose.Cells for Java, w tym poznaj wskazówki dotyczące konfiguracji i optymalizacji."
-"title": "Renderowanie określonych stron w programie Excel za pomocą Aspose.Cells dla języka Java&#58; Kompleksowy przewodnik"
+"title": "Renderowanie określonych stron w programie Excel za pomocą Aspose.Cells dla języka Java: Kompleksowy przewodnik"
 "url": "/pl/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

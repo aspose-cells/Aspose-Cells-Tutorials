@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a copiar y mover hojas de cálculo eficientemente dentro y entre libros con Aspose.Cells para .NET. Optimice sus tareas de gestión de datos con esta guía completa."
-"title": "Domine la manipulación de hojas de Excel&#58; copie y mueva hojas con Aspose.Cells .NET"
+"title": "Domine la manipulación de hojas de Excel: copie y mueva hojas con Aspose.Cells .NET"
 "url": "/es/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

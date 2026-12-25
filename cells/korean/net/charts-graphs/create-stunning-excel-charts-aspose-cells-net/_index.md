@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 멋진 Excel 차트를 만들고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 차트 생성, 눈금선 사용자 지정, 통합 문서 저장에 대해 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 차트 제작 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 차트 제작 마스터하기: 종합 가이드"
 "url": "/ko/net/charts-graphs/create-stunning-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

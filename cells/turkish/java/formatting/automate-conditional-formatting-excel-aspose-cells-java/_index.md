@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile Excel'de koşullu biçimlendirmeyi nasıl otomatikleştireceğinizi öğrenin. Dinamik kuralları etkili bir şekilde uygulayarak iş akışınızı kolaylaştırın ve üretkenliğinizi artırın."
-"title": "Aspose.Cells for Java'yı Kullanarak Excel Koşullu Biçimlendirmeyi Otomatikleştirin&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells for Java'yı Kullanarak Excel Koşullu Biçimlendirmeyi Otomatikleştirin: Tam Bir Kılavuz"
 "url": "/tr/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/"
 "weight": 1
 ---

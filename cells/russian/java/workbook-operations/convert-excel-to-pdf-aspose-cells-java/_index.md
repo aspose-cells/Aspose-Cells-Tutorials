@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как легко преобразовать файлы Excel в высококачественные PDF-файлы с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, конфигурация и передовые методы."
-"title": "Как преобразовать Excel в PDF в Java с помощью Aspose.Cells&#58; Пошаговое руководство"
+"title": "Как преобразовать Excel в PDF в Java с помощью Aspose.Cells: Пошаговое руководство"
 "url": "/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

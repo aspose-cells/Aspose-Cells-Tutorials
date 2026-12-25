@@ -1,5 +1,5 @@
 ---
-title: "How to Load and Access SXC Files with Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "How to Load and Access SXC Files with Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to seamlessly load and manipulate legacy SXC files using Aspose.Cells for Java. This guide covers everything from setup to accessing worksheets and cells."
 date: "2025-04-07"
 weight: 1

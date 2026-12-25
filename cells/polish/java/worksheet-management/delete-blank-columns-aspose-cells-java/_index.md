@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak skutecznie usuwać puste kolumny z plików Excela za pomocą Aspose.Cells for Java, usprawniając zarządzanie danymi i automatyzując przepływ pracy."
-"title": "Jak usunąć puste kolumny w programie Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Jak usunąć puste kolumny w programie Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/worksheet-management/delete-blank-columns-aspose-cells-java/"
 "weight": 1
 ---

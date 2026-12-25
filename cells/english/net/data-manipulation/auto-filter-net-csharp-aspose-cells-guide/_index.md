@@ -1,5 +1,5 @@
 ---
-title: "Implementing AutoFilter in .NET C# with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Implementing AutoFilter in .NET C# with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to automate data filtering in Excel files using Aspose.Cells for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-05"
 weight: 1

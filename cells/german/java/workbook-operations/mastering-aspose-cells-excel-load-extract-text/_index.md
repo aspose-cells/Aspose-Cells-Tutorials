@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java effizient Text aus Excel-Arbeitsmappen laden, abrufen und extrahieren. Diese Anleitung deckt alles ab, von der Einrichtung bis zu erweiterten Funktionen."
-"title": "Aspose.Cells für Java beherrschen&#58; Text effizient aus Excel-Arbeitsmappen laden und extrahieren"
+"title": "Aspose.Cells für Java beherrschen: Text effizient aus Excel-Arbeitsmappen laden und extrahieren"
 "url": "/de/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

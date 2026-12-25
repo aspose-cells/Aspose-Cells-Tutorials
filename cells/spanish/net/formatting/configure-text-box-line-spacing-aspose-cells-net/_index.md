@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a configurar el interlineado de los cuadros de texto en Excel con Aspose.Cells .NET. Esta guía explica cómo configurar, dar formato al texto y guardar los cambios."
-"title": "Configurar el interlineado del cuadro de texto en Excel con Aspose.Cells .NET&#58; una guía paso a paso"
+"title": "Configurar el interlineado del cuadro de texto en Excel con Aspose.Cells .NET: una guía paso a paso"
 "url": "/es/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

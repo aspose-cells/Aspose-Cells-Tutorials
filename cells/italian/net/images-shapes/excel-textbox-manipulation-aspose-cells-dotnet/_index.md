@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come manipolare le caselle di testo nei file Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare cartelle di lavoro, accedere ai fogli di lavoro e modificare in modo efficiente il contenuto delle caselle di testo."
-"title": "Manipolazione di caselle di testo in Excel con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Manipolazione di caselle di testo in Excel con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

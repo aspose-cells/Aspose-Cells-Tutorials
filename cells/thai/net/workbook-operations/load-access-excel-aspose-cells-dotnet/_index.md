@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "เรียนรู้วิธีการโหลดและเข้าถึงเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ประกอบด้วยคำแนะนำทีละขั้นตอน ตัวอย่างโค้ด และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "วิธีโหลดและเข้าถึงเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีโหลดและเข้าถึงเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/workbook-operations/load-access-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

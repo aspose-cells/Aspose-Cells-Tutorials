@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u de Aspose.Cells voor Java-versie kunt controleren en Excel-bestanden met ingesloten XML-kaarten kunt laden. Deze handleiding biedt stapsgewijze instructies voor naadloos gegevensbeheer."
-"title": "Aspose.Cells Java&#58; hoe u de versie controleert en XML-kaarten laadt in Excel-bestanden"
+"title": "Aspose.Cells Java: hoe u de versie controleert en XML-kaarten laadt in Excel-bestanden"
 "url": "/nl/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

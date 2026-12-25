@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a personalizar los colores de las pestañas de las hojas de cálculo en Excel con Aspose.Cells para Java. Esta guía abarca la configuración, la programación y las aplicaciones prácticas."
-"title": "Establecer el color de las pestañas de una hoja de cálculo de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Establecer el color de las pestañas de una hoja de cálculo de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

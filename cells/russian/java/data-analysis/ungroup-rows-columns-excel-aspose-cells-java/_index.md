@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно разгруппировать строки и столбцы в файлах Excel с помощью Aspose.Cells для Java. Это пошаговое руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как разгруппировать строки и столбцы в Excel с помощью Aspose.Cells Java&#58; Пошаговое руководство"
+"title": "Как разгруппировать строки и столбцы в Excel с помощью Aspose.Cells Java: Пошаговое руководство"
 "url": "/ru/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

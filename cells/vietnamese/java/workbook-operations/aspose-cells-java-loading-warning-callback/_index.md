@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tải các tệp Excel có cảnh báo, đảm bảo xử lý trơn tru các bảng tính phức tạp."
-"title": "Aspose.Cells Java&#58; Triển khai cảnh báo gọi lại để tải sổ làm việc Excel"
+"title": "Aspose.Cells Java: Triển khai cảnh báo gọi lại để tải sổ làm việc Excel"
 "url": "/vi/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

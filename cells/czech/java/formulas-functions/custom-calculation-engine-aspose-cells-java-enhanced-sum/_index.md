@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Výukový program pro Aspose.Words v Javě"
-"title": "Vlastní výpočet v Aspose.Cells Java&#58; Vylepšení funkcionality SUM"
+"title": "Vlastní výpočet v Aspose.Cells Java: Vylepšení funkcionality SUM"
 "url": "/cs/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

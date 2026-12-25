@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Μάθετε να ορίζετε τύπους πινάκων, να εφαρμόζετε στυλ αριθμών, να προσαρμόζετε υπολογισμούς και να αποθηκεύετε βιβλία εργασίας αποτελεσματικά χρησιμοποιώντας το Aspose.Cells για Java."
-"title": "Κύριοι τύποι πινάκων Excel με Aspose.Cells Java&#58; Βελτιστοποίηση υπολογισμών και μορφοποίησης"
+"title": "Κύριοι τύποι πινάκων Excel με Aspose.Cells Java: Βελτιστοποίηση υπολογισμών και μορφοποίησης"
 "url": "/el/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

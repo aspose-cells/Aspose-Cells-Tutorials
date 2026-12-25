@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan kontrol pemutar di Excel menggunakan Aspose.Cells untuk .NET. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Tambahkan Kontrol Spinner ke Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Tambahkan Kontrol Spinner ke Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/add-spinner-control-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

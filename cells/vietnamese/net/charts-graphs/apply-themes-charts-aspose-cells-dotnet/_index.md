@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách áp dụng chủ đề vào biểu đồ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, ứng dụng chủ đề và lưu thay đổi."
-"title": "Cách áp dụng chủ đề vào biểu đồ Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Cách áp dụng chủ đề vào biểu đồ Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

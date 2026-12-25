@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om verbindingsbereiken in Excel te maken, waardoor de presentatie en leesbaarheid van gegevens worden verbeterd."
-"title": "Maak een Uniebereik in Excel met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Maak een Uniebereik in Excel met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/range-management/create-union-range-excel-aspose-cells-java/"
 "weight": 1
 ---

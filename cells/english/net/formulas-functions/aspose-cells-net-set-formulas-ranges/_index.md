@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Tasks Using Aspose.Cells .NET&#58; Set Formulas in Ranges"
+title: "Automate Excel Tasks Using Aspose.Cells .NET: Set Formulas in Ranges"
 description: "Learn how to automate setting formulas in ranges with Aspose.Cells for .NET. Streamline your Excel workflows efficiently using C#."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować kopiowanie wierszy w arkuszach kalkulacyjnych programu Excel przy użyciu Aspose.Cells dla .NET dzięki temu kompleksowemu przewodnikowi C#. Ulepsz zarządzanie danymi i produktywność."
-"title": "Jak kopiować wiersze w programie Excel za pomocą Aspose.Cells dla .NET&#58; AC# Guide"
+"title": "Jak kopiować wiersze w programie Excel za pomocą Aspose.Cells dla .NET: AC# Guide"
 "url": "/pl/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

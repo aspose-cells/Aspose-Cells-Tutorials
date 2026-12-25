@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt kopierar miniatyrdiagram i Excel med Aspose.Cells .NET i C#. Bemästra processen med den här detaljerade guiden, komplett med kodexempel och bästa praxis."
-"title": "Hur man kopierar miniatyrdiagram i Excel med Aspose.Cells .NET&#5; En omfattande guide för C#-utvecklare"
+"title": "Hur man kopierar miniatyrdiagram i Excel med Aspose.Cells .NET: En omfattande guide för C#-utvecklare"
 "url": "/sv/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

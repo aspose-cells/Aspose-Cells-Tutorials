@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-datavisualisatie en -manipulatie kunt automatiseren met Aspose.Cells voor .NET. Leer voorwaardelijke opmaak, pictogrammensets en meer."
-"title": "Excel-manipulatie in .NET met Aspose.Cells&#58; een uitgebreide handleiding voor voorwaardelijke opmaak"
+"title": "Excel-manipulatie in .NET met Aspose.Cells: een uitgebreide handleiding voor voorwaardelijke opmaak"
 "url": "/nl/net/data-manipulation/mastering-excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

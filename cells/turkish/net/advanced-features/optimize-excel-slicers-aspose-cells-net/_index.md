@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel dilimleyicilerini nasıl optimize edeceğinizi öğrenin. Bu kılavuz çalışma kitaplarını yüklemeyi, dilimleyici özelliklerini yapılandırmayı ve dosyaları kaydetmeyi kapsar."
-"title": "Aspose.Cells for .NET Kullanarak Excel Dilimleyicilerini Optimize Etme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Excel Dilimleyicilerini Optimize Etme: Adım Adım Kılavuz"
 "url": "/tr/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

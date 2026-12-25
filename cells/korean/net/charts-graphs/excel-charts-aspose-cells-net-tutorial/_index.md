@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 차트를 만들고 사용자 지정하는 방법을 알아보세요. 이 단계별 튜토리얼을 통해 데이터 시각화 기술을 향상시켜 보세요."
-"title": "Aspose.Cells for .NET을 활용한 Excel 차트 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 차트 마스터하기: 종합 가이드"
 "url": "/ko/net/charts-graphs/excel-charts-aspose-cells-net-tutorial/"
 "weight": 1
 ---

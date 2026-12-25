@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีจัดการคำเตือนใน Excel ด้วย Aspose.Cells สำหรับ .NET นำ IWarningCallback มาใช้และปรับปรุงการจัดการข้อผิดพลาดของแอปพลิเคชันของคุณ"
-"title": "การจัดการคำเตือนของ Excel ใน .NET โดยใช้การเรียกกลับ Aspose.Cells&#58; คำแนะนำที่ครอบคลุม"
+"title": "การจัดการคำเตือนของ Excel ใน .NET โดยใช้การเรียกกลับ Aspose.Cells: คำแนะนำที่ครอบคลุม"
 "url": "/th/net/formulas-functions/excel-warning-handling-net-aspose-cells-callbacks/"
 "weight": 1
 ---

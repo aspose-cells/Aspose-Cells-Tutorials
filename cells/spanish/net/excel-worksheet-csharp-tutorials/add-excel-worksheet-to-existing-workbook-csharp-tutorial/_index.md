@@ -2,7 +2,7 @@
 "description": "Aprenda a agregar una hoja de cálculo de Excel a un libro existente usando Aspose.Cells para .NET en este tutorial detallado paso a paso."
 "linktitle": "Agregar una hoja de cálculo de Excel a un libro existente"
 "second_title": "Referencia de la API de Aspose.Cells para .NET"
-"title": "Tutorial de C#&#58; Cómo agregar una hoja de cálculo de Excel a un libro existente"
+"title": "Tutorial de C#: Cómo agregar una hoja de cálculo de Excel a un libro existente"
 "url": "/es/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/"
 "weight": 10
 ---

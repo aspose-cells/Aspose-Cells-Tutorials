@@ -1,5 +1,5 @@
 ---
-title: "Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to export HTML strings from Excel cells into a DataTable using Aspose.Cells for .NET. This comprehensive guide covers installation, setup, and implementation."
 date: "2025-04-05"
 weight: 1

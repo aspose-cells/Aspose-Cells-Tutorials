@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a convertir archivos de Excel a PDF con gestión de recursos personalizada usando Aspose.Cells para Java. Optimice sus flujos de trabajo de documentos."
-"title": "Guía completa&#58; Conversión de Excel a PDF con Aspose.Cells en Java"
+"title": "Guía completa: Conversión de Excel a PDF con Aspose.Cells en Java"
 "url": "/es/java/workbook-operations/excel-to-pdf-conversion-aspose-cells-java/"
 "weight": 1
 ---

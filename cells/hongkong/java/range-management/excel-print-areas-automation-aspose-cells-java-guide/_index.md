@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 實現 Excel 列印區域的自動化。掌握工作簿操作並有效簡化您的報告任務。"
-"title": "使用 Aspose.Cells for Java 自動化 Excel 列印區域&#58;逐步指南"
+"title": "使用 Aspose.Cells for Java 自動化 Excel 列印區域:逐步指南"
 "url": "/zh-hant/java/range-management/excel-print-areas-automation-aspose-cells-java-guide/"
 "weight": 1
 ---

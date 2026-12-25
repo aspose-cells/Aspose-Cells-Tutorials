@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να φορτώνετε, να αποκτάτε πρόσβαση και να ασφαλίζετε έργα VBA στο Excel χρησιμοποιώντας το Aspose.Cells για Java. Αυτός ο οδηγός καλύπτει τα πάντα, από την εγκατάσταση έως την ασφάλιση των βιβλίων εργασίας σας."
-"title": "Ασφαλή έργα Excel VBA χρησιμοποιώντας Aspose.Cells σε Java&#58; Ένας πλήρης οδηγός"
+"title": "Ασφαλή έργα Excel VBA χρησιμοποιώντας Aspose.Cells σε Java: Ένας πλήρης οδηγός"
 "url": "/el/java/security-protection/secure-vba-projects-excel-aspose-cells-java/"
 "weight": 1
 ---

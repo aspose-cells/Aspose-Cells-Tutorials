@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u de Java-versie van Aspose.Cells kunt controleren en het maximale aantal rijen/kolommen in XLS/XLSX-formaat kunt bepalen. Beheer werkmapbewerkingen met Maven/Gradle-installatie."
-"title": "Aspose.Cells voor Java&#58; versie en Excel-limieten controleren (XLS/XLSX)"
+"title": "Aspose.Cells voor Java: versie en Excel-limieten controleren (XLS/XLSX)"
 "url": "/nl/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

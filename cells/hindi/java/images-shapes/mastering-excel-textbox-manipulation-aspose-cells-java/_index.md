@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्ट बॉक्स को स्वचालित और हेरफेर करना सीखें। गतिशील रिपोर्ट निर्माण और स्वचालित डेटा प्रविष्टि में अपने कौशल को बढ़ाएँ।"
-"title": "जावा के लिए Aspose.Cells के साथ Excel में टेक्स्टबॉक्स संपादन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells के साथ Excel में टेक्स्टबॉक्स संपादन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

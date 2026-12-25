@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "बहुभाषी अनुप्रयोगों के लिए वैश्वीकरण सेटिंग्स पर ध्यान केंद्रित करते हुए, Aspose.Cells .NET के साथ सेल फ़ार्मुलों को अनुकूलित करना सीखें। डेवलपर्स के लिए एक व्यापक गाइड।"
-"title": "Aspose.Cells .NET&#58; ग्लोबलाइजेशन सेटिंग गाइड में सेल सूत्रों को अनुकूलित करना"
+"title": "Aspose.Cells .NET: ग्लोबलाइजेशन सेटिंग गाइड में सेल सूत्रों को अनुकूलित करना"
 "url": "/hi/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

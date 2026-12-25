@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; กรองแถวที่ซ่อนอยู่ใน Excel"
+"title": "Aspose.Cells .NET: กรองแถวที่ซ่อนอยู่ใน Excel"
 "url": "/th/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

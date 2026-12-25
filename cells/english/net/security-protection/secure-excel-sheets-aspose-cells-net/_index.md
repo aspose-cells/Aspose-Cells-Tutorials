@@ -1,5 +1,5 @@
 ---
-title: "Protect Excel Worksheets with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Protect Excel Worksheets with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to secure your Excel worksheets using Aspose.Cells for .NET. This guide covers setup, implementation, and best practices for password protection."
 date: "2025-04-06"
 weight: 1

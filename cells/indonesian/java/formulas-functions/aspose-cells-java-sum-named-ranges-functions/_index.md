@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengotomatiskan penghitungan jumlah di beberapa lembar Excel menggunakan rentang bernama dan Aspose.Cells untuk Java. Kuasai alur kerja pemrosesan data yang efisien."
-"title": "Menjumlahkan Nilai dengan Rentang Bernama di Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Menjumlahkan Nilai dengan Rentang Bernama di Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

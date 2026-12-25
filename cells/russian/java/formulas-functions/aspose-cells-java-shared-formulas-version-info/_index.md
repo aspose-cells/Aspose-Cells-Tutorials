@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно управлять общими формулами в книгах Excel с помощью Aspose.Cells для Java, включая отображение информации о версии и установку ограничений строк."
-"title": "Мастер Aspose.Cells для Java&#58; Управление общими формулами и информацией о версии"
+"title": "Мастер Aspose.Cells для Java: Управление общими формулами и информацией о версии"
 "url": "/ru/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

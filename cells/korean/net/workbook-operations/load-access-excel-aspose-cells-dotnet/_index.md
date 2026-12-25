@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 효율적으로 로드하고 액세스하는 방법을 알아보세요. 이 가이드에서는 단계별 지침, 코드 예제 및 모범 사례를 제공합니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 로드하고 액세스하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 로드하고 액세스하는 방법: 완벽한 가이드"
 "url": "/ko/net/workbook-operations/load-access-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

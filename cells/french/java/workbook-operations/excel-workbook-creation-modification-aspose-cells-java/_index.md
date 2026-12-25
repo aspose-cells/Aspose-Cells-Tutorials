@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à créer et modifier efficacement des classeurs Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, la création de classeurs, la modification de cellules, l'affectation de formules, et bien plus encore."
-"title": "Maîtriser les opérations du classeur Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Maîtriser les opérations du classeur Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/workbook-operations/excel-workbook-creation-modification-aspose-cells-java/"
 "weight": 1
 ---

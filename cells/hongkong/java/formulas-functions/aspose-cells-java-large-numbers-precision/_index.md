@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 來保持 Excel 檔案中大數字的精確度。本指南涵蓋設定、配置和實際應用。"
-"title": "使用 Java 中的 Aspose.Cells 保持大數的精確度&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 保持大數的精確度:綜合指南"
 "url": "/zh-hant/java/formulas-functions/aspose-cells-java-large-numbers-precision/"
 "weight": 1
 ---

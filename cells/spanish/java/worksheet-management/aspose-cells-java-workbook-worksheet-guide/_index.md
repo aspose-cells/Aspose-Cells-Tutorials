@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a administrar libros de Excel con Aspose.Cells para Java. Esta guía abarca la creación de instancias de libros, el acceso a hojas de cálculo, la configuración de páginas, la impresión de títulos y mucho más."
-"title": "Domine Aspose.Cells Java&#58; Guía completa para la gestión de libros y hojas de trabajo"
+"title": "Domine Aspose.Cells Java: Guía completa para la gestión de libros y hojas de trabajo"
 "url": "/es/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

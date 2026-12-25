@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come proteggere le tue cartelle di lavoro Excel con protezione da scrittura e attribuzione dell'autore utilizzando Aspose.Cells per .NET. Migliora la sicurezza dei dati mantenendo la responsabilità."
-"title": "Proteggere le cartelle di lavoro di Excel in .NET&#58; implementare la protezione da scrittura e l'attribuzione dell'autore utilizzando Aspose.Cells"
+"title": "Proteggere le cartelle di lavoro di Excel in .NET: implementare la protezione da scrittura e l'attribuzione dell'autore utilizzando Aspose.Cells"
 "url": "/it/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

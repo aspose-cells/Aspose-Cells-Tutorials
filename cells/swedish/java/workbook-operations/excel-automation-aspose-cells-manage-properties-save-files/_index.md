@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du automatiserar Excel-filhantering med Aspose.Cells för Java. Hantera dokumentegenskaper, ange språk och spara filer i olika format."
-"title": "Excel-automation med Aspose.Cells Java&#5; Hantera arbetsboksegenskaper och spara filer effektivt"
+"title": "Excel-automation med Aspose.Cells Java: Hantera arbetsboksegenskaper och spara filer effektivt"
 "url": "/sv/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

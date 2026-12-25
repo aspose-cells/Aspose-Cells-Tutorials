@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel वेब एक्सटेंशन को आसानी से प्रबंधित करने के लिए Aspose.Cells for Java का उपयोग करना सीखें। अपने डेटा प्रबंधन और स्वचालन कौशल को बढ़ाने के लिए इस गाइड का पालन करें।"
-"title": "मास्टर Aspose.Cells Java&#58; एक्सेल वेब एक्सटेंशन को कुशलतापूर्वक प्रबंधित करें"
+"title": "मास्टर Aspose.Cells Java: एक्सेल वेब एक्सटेंशन को कुशलतापूर्वक प्रबंधित करें"
 "url": "/hi/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

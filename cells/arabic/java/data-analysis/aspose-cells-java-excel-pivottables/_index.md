@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "تعلّم كيفية إنشاء مصنفات Excel وجداول البيانات المحورية ومعالجتها باستخدام Aspose.Cells لجافا. بسّط مهام تحليل البيانات لديك بكل سهولة."
-"title": "إتقان استخدام Aspose.Cells في Java&#58; إنشاء مصنفات Excel وجداول البيانات المحورية بكفاءة"
+"title": "إتقان استخدام Aspose.Cells في Java: إنشاء مصنفات Excel وجداول البيانات المحورية بكفاءة"
 "url": "/ar/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

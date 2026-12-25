@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować konwersję wykresów programu Excel do wysokiej jakości dokumentów PDF za pomocą Aspose.Cells dla .NET. Odkryj wskazówki krok po kroku i praktyczne zastosowania."
-"title": "Konwertuj wykresy Excela do plików PDF za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj wykresy Excela do plików PDF za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/render-excel-charts-as-pdfs-with-aspose-cells-dotnet/"
 "weight": 1
 ---

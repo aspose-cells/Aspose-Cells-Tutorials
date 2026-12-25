@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как оптимизировать срезы Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается загрузка рабочих книг, настройка свойств среза и сохранение файлов."
-"title": "Оптимизация срезов Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Оптимизация срезов Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

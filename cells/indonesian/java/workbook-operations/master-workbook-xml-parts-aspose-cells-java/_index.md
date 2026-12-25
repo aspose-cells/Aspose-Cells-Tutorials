@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Kuasai bagian-bagian XML buku kerja menggunakan Aspose.Cells untuk Java. Pelajari cara menambahkan, mengelola, dan mencari data XML kustom di buku kerja Excel."
-"title": "Cara Mengelola Bagian XML Buku Kerja dengan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengelola Bagian XML Buku Kerja dengan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Web uygulamaları ve sunumlar için mükemmel olan Java için Aspose.Cells'i kullanma hakkında adım adım kılavuzla Excel çalışma kitaplarını sorunsuz bir şekilde ölçeklenebilir SVG dosyalarına nasıl dönüştüreceğinizi öğrenin."
-"title": "Aspose.Cells Java&#58;yı kullanarak Excel Sayfalarını SVG'ye Dönüştürün Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı kullanarak Excel Sayfalarını SVG'ye Dönüştürün Kapsamlı Bir Kılavuz"
 "url": "/tr/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarına gömülü OLE nesnelerini nasıl verimli bir şekilde yöneteceğinizi ve çıkaracağınızı öğrenin. Sorunsuz entegrasyon için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'den OLE Nesnelerini Çıkarın ve Kaydedin Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'den OLE Nesnelerini Çıkarın ve Kaydedin Tam Bir Kılavuz"
 "url": "/tr/java/ole-objects-embedded-content/aspose-cells-java-extract-save-ole-objects/"
 "weight": 1
 ---

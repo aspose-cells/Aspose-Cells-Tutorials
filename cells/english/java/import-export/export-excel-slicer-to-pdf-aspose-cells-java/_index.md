@@ -1,5 +1,5 @@
 ---
-title: "Export Excel Slicer to PDF Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Export Excel Slicer to PDF Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to export an Excel slicer chart to a PDF using Aspose.Cells for Java. This guide includes setup, step-by-step instructions, and practical applications."
 date: "2025-04-08"
 weight: 1

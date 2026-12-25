@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak warunkowo ustawić obramowania komórek za pomocą Aspose.Cells dla .NET. Ulepsz prezentację danych, stosując przerywane obramowania na podstawie określonych kryteriów."
-"title": "Ustawianie warunkowych obramowań komórek w .NET przy użyciu Aspose.Cells&#58; Kompletny przewodnik"
+"title": "Ustawianie warunkowych obramowań komórek w .NET przy użyciu Aspose.Cells: Kompletny przewodnik"
 "url": "/pl/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

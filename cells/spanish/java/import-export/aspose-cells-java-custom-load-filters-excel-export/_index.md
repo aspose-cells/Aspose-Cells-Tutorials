@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a optimizar su flujo de trabajo en Excel con Aspose.Cells para Java implementando filtros de carga personalizados y exportando hojas como imágenes de alta calidad. Ideal para gestionar grandes conjuntos de datos de forma eficiente."
-"title": "Aspose.Cells Java&#58; Implementación de filtros de carga personalizados y exportación de hojas de Excel como imágenes"
+"title": "Aspose.Cells Java: Implementación de filtros de carga personalizados y exportación de hojas de Excel como imágenes"
 "url": "/es/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как создавать сводные таблицы в Excel с помощью Aspose.Cells для Java. Это пошаговое руководство охватывает настройку, подготовку данных и настройку сводных таблиц."
-"title": "Как создать сводные таблицы в Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Как создать сводные таблицы в Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/"
 "weight": 1
 ---

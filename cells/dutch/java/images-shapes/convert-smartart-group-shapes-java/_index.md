@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u SmartArt-afbeeldingen kunt converteren naar groepsvormen in Excel-bestanden met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "SmartArt converteren naar groepsvormen in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "SmartArt converteren naar groepsvormen in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/convert-smartart-group-shapes-java/"
 "weight": 1
 ---

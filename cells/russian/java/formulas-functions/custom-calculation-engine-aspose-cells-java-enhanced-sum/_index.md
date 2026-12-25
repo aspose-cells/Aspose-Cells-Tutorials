@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Учебник по коду для Aspose.Words Java"
-"title": "Пользовательские вычисления в Aspose.Cells Java&#58; Расширение функциональности SUM"
+"title": "Пользовательские вычисления в Aspose.Cells Java: Расширение функциональности SUM"
 "url": "/ru/java/formulas-functions/custom-calculation-engine-aspose-cells-java-enhanced-sum/"
 "weight": 1
 ---

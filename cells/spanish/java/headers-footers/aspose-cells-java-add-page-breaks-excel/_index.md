@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a agregar saltos de página en Excel usando Aspose.Cells para Java, mejorando la presentación de sus datos con un formato eficiente."
-"title": "Agregar saltos de página en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Agregar saltos de página en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

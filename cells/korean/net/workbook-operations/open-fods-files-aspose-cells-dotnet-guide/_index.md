@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 플랫 OPC 문서 구조(FODS) 파일을 효율적으로 열고 관리하는 방법을 알아보세요. 단계별 지침, 성능 팁, 그리고 실용적인 활용법을 살펴보세요."
-"title": "Aspose.Cells를 사용한 .NET에서의 FODS 파일 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells를 사용한 .NET에서의 FODS 파일 관리 마스터하기: 종합 가이드"
 "url": "/ko/net/workbook-operations/open-fods-files-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

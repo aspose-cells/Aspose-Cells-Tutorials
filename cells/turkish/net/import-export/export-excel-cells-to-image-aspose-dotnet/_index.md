@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET için Aspose.Cells'i kullanarak Excel çalışma sayfanızdaki belirli hücreleri resimlere nasıl aktaracağınızı öğrenin. Bu, sunumlar ve web uygulamaları için mükemmeldir."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel Hücrelerini Görüntüye Aktarma Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel Hücrelerini Görüntüye Aktarma Adım Adım Kılavuz"
 "url": "/tr/net/import-export/export-excel-cells-to-image-aspose-dotnet/"
 "weight": 1
 ---

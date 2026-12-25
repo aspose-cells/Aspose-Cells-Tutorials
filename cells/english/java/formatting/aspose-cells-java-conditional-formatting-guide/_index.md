@@ -1,5 +1,5 @@
 ---
-title: "Mastering Conditional Formatting in Aspose.Cells Java&#58; A Complete Guide"
+title: "Mastering Conditional Formatting in Aspose.Cells Java: A Complete Guide"
 description: "Learn how to use Aspose.Cells for Java to apply dynamic conditional formatting in Excel. Enhance your spreadsheets with easy-to-follow tutorials and code examples."
 date: "2025-04-07"
 weight: 1

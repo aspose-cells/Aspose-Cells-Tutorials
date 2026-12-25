@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-munkafüzetek létrehozását, kezelését és formázását az Aspose.Cells for Java segítségével. Ez az útmutató mindent lefed a környezet beállításától a munkafüzetek hatékony mentéséig."
-"title": "Aspose.Cells mesterprogram Java-hoz&#58; Excel-munkafüzet-műveletek automatizálása Java-alkalmazásokban"
+"title": "Aspose.Cells mesterprogram Java-hoz: Excel-munkafüzet-műveletek automatizálása Java-alkalmazásokban"
 "url": "/hu/java/workbook-operations/aspose-cells-java-excel-workbooks/"
 "weight": 1
 ---

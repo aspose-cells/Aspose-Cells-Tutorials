@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно управлять таблицами запросов Excel с помощью Aspose.Cells для Java, включая чтение, изменение и сохранение данных. Оптимизируйте свои рабочие процессы с данными."
-"title": "Мастер управления таблицами запросов Excel с помощью Aspose.Cells в Java&#58; Полное руководство"
+"title": "Мастер управления таблицами запросов Excel с помощью Aspose.Cells в Java: Полное руководство"
 "url": "/ru/java/tables-structured-references/excel-query-table-management-aspose-cells-java/"
 "weight": 1
 ---

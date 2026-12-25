@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je het bijwerken van SmartArt-afbeeldingen in Excel kunt automatiseren met Aspose.Cells voor Java. Stroomlijn je workflow en verbeter je productiviteit met deze stapsgewijze tutorial."
-"title": "Automatiseer SmartArt-afbeeldingen bijwerken in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Automatiseer SmartArt-afbeeldingen bijwerken in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/automate-updating-smartart-excel-aspose-cells-java/"
 "weight": 1
 ---

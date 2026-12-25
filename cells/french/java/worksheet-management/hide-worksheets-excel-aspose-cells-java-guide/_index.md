@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à masquer des feuilles de calcul dans des fichiers Excel avec Aspose.Cells Java grâce à ce guide complet. Suivez les instructions étape par étape et intégrez ces techniques à vos projets."
-"title": "Masquer des feuilles de calcul Excel avec Aspose.Cells Java &#58; guide étape par étape"
+"title": "Masquer des feuilles de calcul Excel avec Aspose.Cells Java: guide étape par étape"
 "url": "/fr/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

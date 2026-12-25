@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u draaitabelgegevens in Excel-bestanden kunt openen en bewerken met Aspose.Cells met Java. Deze handleiding behandelt de installatie, het laden van werkmappen, het openen van werkbladen en meer."
-"title": "Aspose.Cells voor Java onder de knie krijgen&#58; toegang tot draaitabelgegevens in Excel-bestanden"
+"title": "Aspose.Cells voor Java onder de knie krijgen: toegang tot draaitabelgegevens in Excel-bestanden"
 "url": "/nl/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

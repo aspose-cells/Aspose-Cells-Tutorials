@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zabezpieczyć skoroszyty programu Excel za pomocą Aspose.Cells for Java. Wdróż ochronę hasłem i silne szyfrowanie, aby chronić poufne dane."
-"title": "Zabezpieczanie skoroszytów programu Excel za pomocą Aspose.Cells for Java&#58; Ochrona hasłem i szyfrowanie"
+"title": "Zabezpieczanie skoroszytów programu Excel za pomocą Aspose.Cells for Java: Ochrona hasłem i szyfrowanie"
 "url": "/pl/java/security-protection/aspose-cells-java-secure-excel-workbooks/"
 "weight": 1
 ---

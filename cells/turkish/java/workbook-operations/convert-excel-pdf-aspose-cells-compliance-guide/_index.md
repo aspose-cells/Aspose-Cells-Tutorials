@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarını PDFA-1a uyumlu PDF'lere nasıl dönüştüreceğinizi öğrenin. Bu adım adım uyumluluk kılavuzunu izleyin."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'i PDF'ye Dönüştürme PDFA-1a için Uyumluluk Kılavuzu"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'i PDF'ye Dönüştürme PDFA-1a için Uyumluluk Kılavuzu"
 "url": "/tr/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

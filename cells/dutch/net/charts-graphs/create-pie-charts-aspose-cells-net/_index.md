@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dynamische cirkeldiagrammen met hulplijnen maakt met Aspose.Cells voor .NET. Volg deze handleiding om uw vaardigheden in datavisualisatie te verbeteren."
-"title": "Cirkeldiagrammen maken met leiderlijnen in Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Cirkeldiagrammen maken met leiderlijnen in Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

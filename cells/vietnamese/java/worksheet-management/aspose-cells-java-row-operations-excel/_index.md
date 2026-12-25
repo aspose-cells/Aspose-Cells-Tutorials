@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Làm chủ các thao tác hàng trong Excel với Aspose.Cells for Java. Học cách chèn và xóa hàng hiệu quả, tối ưu hóa các tác vụ quản lý dữ liệu của bạn."
-"title": "Quản lý hàng hiệu quả trong Excel bằng Aspose.Cells for Java&#58; Chèn và xóa hàng"
+"title": "Quản lý hàng hiệu quả trong Excel bằng Aspose.Cells for Java: Chèn và xóa hàng"
 "url": "/vi/java/worksheet-management/aspose-cells-java-row-operations-excel/"
 "weight": 1
 ---

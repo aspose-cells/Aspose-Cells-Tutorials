@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Aspose.Cells in .NET zur Bearbeitung von Excel-Dateien verwenden, einschließlich der Erstellung von Streams und des effizienten Einfügens formatierter Zeilen."
-"title": "Excel-Manipulation mit Aspose.Cells&#58; Stream- und Zeileneinfügung für .NET-Entwickler"
+"title": "Excel-Manipulation mit Aspose.Cells: Stream- und Zeileneinfügung für .NET-Entwickler"
 "url": "/de/net/data-manipulation/excel-manipulation-aspose-cells-net-stream-row-insertion/"
 "weight": 1
 ---

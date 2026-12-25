@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Освойте манипуляции с книгами и копирование фигур между листами с помощью Aspose.Cells для Java. Узнайте, как эффективно автоматизировать задачи Excel."
-"title": "Aspose.Cells Java&#58; Полное руководство по копированию рабочих книг и фигур"
+"title": "Aspose.Cells Java: Полное руководство по копированию рабочих книг и фигур"
 "url": "/ru/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/"
 "weight": 1
 ---

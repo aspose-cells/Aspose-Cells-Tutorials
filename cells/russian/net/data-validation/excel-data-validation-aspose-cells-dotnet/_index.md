@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Мастер проверки данных в Excel с Aspose.Cells для .NET. Узнайте, как автоматизировать проверки, настраивать правила и эффективно обеспечивать целостность данных."
-"title": "Проверка данных в Excel с использованием Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Проверка данных в Excel с использованием Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

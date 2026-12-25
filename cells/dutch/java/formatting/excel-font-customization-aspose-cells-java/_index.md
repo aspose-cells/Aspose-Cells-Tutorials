@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-lettertypen kunt aanpassen met Aspose.Cells voor Java. Deze handleiding behandelt het openen, wijzigen en bijwerken van lettertype-instellingen binnen specifieke celgedeelten."
-"title": "Aanpassing van Excel-lettertype met Aspose.Cells Java&#58; toegang tot en bijwerken van celgedeelten"
+"title": "Aanpassing van Excel-lettertype met Aspose.Cells Java: toegang tot en bijwerken van celgedeelten"
 "url": "/nl/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

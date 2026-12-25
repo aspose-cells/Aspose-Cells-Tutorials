@@ -1,5 +1,5 @@
 ---
-title: "How to Extract OData Details Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Extract OData Details Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to extract OData details with Aspose.Cells for .NET using C#. This guide covers setup, implementation, and practical applications."
 date: "2025-04-06"
 weight: 1

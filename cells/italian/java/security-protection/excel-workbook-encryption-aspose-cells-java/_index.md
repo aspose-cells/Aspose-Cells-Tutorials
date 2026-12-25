@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come proteggere i file Excel con password e crittografia utilizzando Aspose.Cells per Java. Proteggi i dati sensibili senza sforzo."
-"title": "Crittografia e protezione delle cartelle di lavoro di Excel tramite Aspose.Cells Java&#58; una guida completa"
+"title": "Crittografia e protezione delle cartelle di lavoro di Excel tramite Aspose.Cells Java: una guida completa"
 "url": "/it/java/security-protection/excel-workbook-encryption-aspose-cells-java/"
 "weight": 1
 ---

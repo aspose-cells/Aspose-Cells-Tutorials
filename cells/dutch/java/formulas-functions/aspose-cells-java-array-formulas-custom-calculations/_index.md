@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u matrixformules instelt, getalstijlen toepast, berekeningen aanpast en werkmappen efficiënt opslaat met Aspose.Cells voor Java."
-"title": "Beheers Excel-arrayformules met Aspose.Cells Java&#58; stroomlijn berekeningen en opmaak"
+"title": "Beheers Excel-arrayformules met Aspose.Cells Java: stroomlijn berekeningen en opmaak"
 "url": "/nl/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

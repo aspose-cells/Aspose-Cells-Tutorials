@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Научитесь легко управлять книгами Excel с помощью Aspose.Cells для Java. Эффективно создавайте, изменяйте и сохраняйте файлы Excel."
-"title": "Master Aspose.Cells Java для Excel Workbook Management&#58; Полное руководство"
+"title": "Master Aspose.Cells Java для Excel Workbook Management: Полное руководство"
 "url": "/ru/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/"
 "weight": 1
 ---

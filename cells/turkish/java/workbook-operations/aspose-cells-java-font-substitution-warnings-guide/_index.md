@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel dosyalarını Aspose.Cells for Java ile dönüştürürken yazı tipi değiştirme uyarılarını nasıl yöneteceğinizi, belge bütünlüğünü ve düzen tutarlılığını nasıl sağlayacağınızı öğrenin."
-"title": "Java için Aspose.Cells'de Yazı Tipi Değiştirme Uyarılarını Yönetme&#58; Tam Bir Kılavuz"
+"title": "Java için Aspose.Cells'de Yazı Tipi Değiştirme Uyarılarını Yönetme: Tam Bir Kılavuz"
 "url": "/tr/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

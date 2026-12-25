@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi chuỗi HTML thành sổ làm việc Excel có cấu trúc bằng Aspose.Cells Java. Hợp lý hóa phân tích dữ liệu của bạn với các bước dễ làm theo."
-"title": "Chuyển đổi HTML sang Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi HTML sang Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

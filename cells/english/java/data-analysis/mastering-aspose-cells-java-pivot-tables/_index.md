@@ -1,5 +1,5 @@
 ---
-title: "Mastering Pivot Table Optimization in Java with Aspose.Cells&#58; Refresh and Sort Techniques"
+title: "Mastering Pivot Table Optimization in Java with Aspose.Cells: Refresh and Sort Techniques"
 description: "Learn how to efficiently load, refresh, sort, and hide rows in pivot tables using Aspose.Cells for Java. Enhance your data analysis skills today."
 date: "2025-04-08"
 weight: 1

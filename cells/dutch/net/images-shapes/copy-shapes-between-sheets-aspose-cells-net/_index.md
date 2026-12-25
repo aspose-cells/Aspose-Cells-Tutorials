@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u het proces van het kopiëren van afbeeldingen, grafieken en vormen tussen Excel-werkbladen kunt automatiseren met Aspose.Cells voor .NET met behulp van deze uitgebreide handleiding."
-"title": "Vormen kopiëren tussen Excel-werkbladen met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Vormen kopiëren tussen Excel-werkbladen met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-shapes/copy-shapes-between-sheets-aspose-cells-net/"
 "weight": 1
 ---

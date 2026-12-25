@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan tugas Excel dengan Aspose.Cells untuk Java, termasuk memuat buku kerja, mengatur opsi globalisasi, menambahkan subtotal, menghitung rumus, dan menyesuaikan kolom secara otomatis."
-"title": "Menguasai Otomatisasi Excel di Java Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Otomatisasi Excel di Java Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

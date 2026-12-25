@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu k nalezení buněk se vzory regulárních výrazů v Excelu. Vylepšete si své dovednosti v manipulaci s daty s tímto komplexním průvodcem."
-"title": "Zvládnutí Aspose.Cells v Javě&#58; Vyhledávání buněk pomocí regulárních výrazů v Excelu"
+"title": "Zvládnutí Aspose.Cells v Javě: Vyhledávání buněk pomocí regulárních výrazů v Excelu"
 "url": "/cs/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara memanipulasi kotak teks dalam file Excel menggunakan Aspose.Cells for .NET. Panduan ini mencakup cara memuat buku kerja, mengakses lembar kerja, dan memodifikasi konten kotak teks secara efisien."
-"title": "Manipulasi Kotak Teks Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Manipulasi Kotak Teks Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

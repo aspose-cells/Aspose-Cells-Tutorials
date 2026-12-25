@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie identyfikować i zarządzać komórkami w nazwanych zakresach przy użyciu Aspose.Cells dla platformy .NET, co usprawni automatyzację zadań w programie Excel."
-"title": "Jak identyfikować komórki w nazwanym zakresie za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak identyfikować komórki w nazwanym zakresie za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/range-management/identify-cells-named-range-aspose-cells-net/"
 "weight": 1
 ---

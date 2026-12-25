@@ -1,5 +1,5 @@
 ---
-title: "How to Add Arrowheads in Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Add Arrowheads in Excel with Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your Excel documents by adding arrowheads using Aspose.Cells for .NET. This guide covers setup, code implementation, and practical applications."
 date: "2025-04-05"
 weight: 1

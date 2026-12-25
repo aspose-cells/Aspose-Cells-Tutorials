@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách thêm chú thích vào bảng Excel bằng Aspose.Cells .NET với hướng dẫn toàn diện này. Cải thiện bảng tính của bạn để quản lý dữ liệu và cộng tác tốt hơn."
-"title": "Thêm chú thích vào bảng Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm chú thích vào bảng Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/comments-annotations/aspose-cells-net-add-comments-excel-tables/"
 "weight": 1
 ---

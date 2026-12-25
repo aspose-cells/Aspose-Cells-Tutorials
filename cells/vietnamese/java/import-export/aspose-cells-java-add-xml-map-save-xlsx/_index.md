@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells Java để thêm bản đồ XML vào sổ làm việc Excel và lưu chúng dưới dạng tệp XLSX. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Aspose.Cells Java&#58; Cách thêm bản đồ XML và lưu dưới dạng XLSX (Hướng dẫn năm 2023)"
+"title": "Aspose.Cells Java: Cách thêm bản đồ XML và lưu dưới dạng XLSX (Hướng dẫn năm 2023)"
 "url": "/vi/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

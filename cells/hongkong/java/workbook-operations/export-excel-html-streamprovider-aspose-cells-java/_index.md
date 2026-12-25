@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells 的 IStreamProvider 介面在 Java 中有效地將 Excel 檔案匯出為 HTML。本指南涵蓋設定、配置和實際應用。"
-"title": "使用 IStreamProvider 和 Aspose.Cells for Java 將 Excel 匯出為 HTML&#58;綜合指南"
+"title": "使用 IStreamProvider 和 Aspose.Cells for Java 將 Excel 匯出為 HTML:綜合指南"
 "url": "/zh-hant/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/"
 "weight": 1
 ---

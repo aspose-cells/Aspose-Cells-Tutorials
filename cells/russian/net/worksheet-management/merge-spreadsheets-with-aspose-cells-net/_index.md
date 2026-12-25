@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как объединить несколько рабочих листов в один с помощью Aspose.Cells для .NET, оптимизируя управление данными и эффективно автоматизируя задачи Excel."
-"title": "Как объединить рабочие листы в Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Как объединить рабочие листы в Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/"
 "weight": 1
 ---

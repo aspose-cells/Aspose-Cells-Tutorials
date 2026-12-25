@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Excel-Arbeitsblätter mit Java und Aspose.Cells in hochwertige Bilder konvertieren. Diese umfassende Anleitung behandelt Einrichtung, Konfiguration und praktische Anwendungen."
-"title": "Konvertierung von Excel in Bilder in Java&#58; Eine Schritt-für-Schritt-Anleitung mit Aspose.Cells"
+"title": "Konvertierung von Excel in Bilder in Java: Eine Schritt-für-Schritt-Anleitung mit Aspose.Cells"
 "url": "/de/java/workbook-operations/excel-image-conversion-aspose-cells-java/"
 "weight": 1
 ---

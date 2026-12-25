@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u papierformaten zoals A4, A3, A2 en Letter kunt instellen en ophalen met Aspose.Cells voor Java. Deze handleiding behandelt alles van installatie tot geavanceerde configuraties."
-"title": "Hoofdpapierformaat instellen in Aspose.Cells Java&#58; kop- en voetteksten eenvoudig configureren"
+"title": "Hoofdpapierformaat instellen in Aspose.Cells Java: kop- en voetteksten eenvoudig configureren"
 "url": "/nl/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,8 +1,8 @@
 ---
 "description": "Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells für .NET ein Arbeitsblatt von einer Excel-Arbeitsmappe in eine andere kopieren."
-"linktitle": "Excel&#58; Arbeitsblatt aus anderer Arbeitsmappe kopieren"
+"linktitle": "Excel: Arbeitsblatt aus anderer Arbeitsmappe kopieren"
 "second_title": "Aspose.Cells für .NET API-Referenz"
-"title": "Excel&#58; Arbeitsblatt aus anderer Arbeitsmappe kopieren"
+"title": "Excel: Arbeitsblatt aus anderer Arbeitsmappe kopieren"
 "url": "/de/net/excel-copy-worksheet/excel-copy-worksheet-from-other-workbook/"
 "weight": 10
 ---

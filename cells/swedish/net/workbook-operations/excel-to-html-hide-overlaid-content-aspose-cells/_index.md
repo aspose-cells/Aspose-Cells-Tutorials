@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du konverterar komplexa Excel-filer till webbvänliga HTML-format med Aspose.Cells för .NET. Den här guiden beskriver hur du döljer överlagrat innehåll med HtmlSaveOptions, vilket säkerställer visuellt tilltalande och funktionella resultat."
-"title": "Hur man konverterar Excel-filer till HTML med hjälp av Aspose.Cells för .NET &#5; Döljer överlagrat innehåll"
+"title": "Hur man konverterar Excel-filer till HTML med hjälp av Aspose.Cells för .NET: Döljer överlagrat innehåll"
 "url": "/sv/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

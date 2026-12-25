@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak usprawnić przepływ pracy w programie Excel za pomocą Aspose.Cells for Java, implementując niestandardowe filtry ładowania i eksportując arkusze jako obrazy wysokiej jakości. Idealne do wydajnego obsługiwania dużych zestawów danych."
-"title": "Aspose.Cells Java&#58; Implementacja niestandardowych filtrów ładowania i eksportowanie arkuszy Excela jako obrazów"
+"title": "Aspose.Cells Java: Implementacja niestandardowych filtrów ładowania i eksportowanie arkuszy Excela jako obrazów"
 "url": "/pl/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

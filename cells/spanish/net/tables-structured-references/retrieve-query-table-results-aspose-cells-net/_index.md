@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a recuperar de manera eficiente los resultados de las tablas de consulta de archivos de Excel usando Aspose.Cells para .NET con esta guía completa."
-"title": "Cómo recuperar resultados de una tabla de consulta con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo recuperar resultados de una tabla de consulta con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/tables-structured-references/retrieve-query-table-results-aspose-cells-net/"
 "weight": 1
 ---

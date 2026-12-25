@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일을 CSV 형식으로 효율적으로 변환하는 방법을 알아보세요. 이 가이드에서는 통합 문서 로드, 구성 및 저장 방법을 자세한 단계로 설명합니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드하고 저장하는 방법&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드하고 저장하는 방법: 종합 가이드"
 "url": "/ko/java/workbook-operations/aspose-cells-java-load-save-excel-csv/"
 "weight": 1
 ---

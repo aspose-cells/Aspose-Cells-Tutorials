@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u kolombeveiliging in Excel beheert met Aspose.Cells voor Java. Ontgrendel en vergrendel kolommen, beveilig werkbladen en waarborg de gegevensbeveiliging."
-"title": "Excel-kolombeveiliging onder de knie krijgen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-kolombeveiliging onder de knie krijgen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

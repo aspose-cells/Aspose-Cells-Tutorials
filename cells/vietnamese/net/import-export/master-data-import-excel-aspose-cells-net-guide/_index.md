@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách nhập các đối tượng tùy chỉnh vào Excel bằng Aspose.Cells cho .NET. Tối ưu hóa việc quản lý dữ liệu và cải thiện ứng dụng của bạn."
-"title": "Nhập dữ liệu chính trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Nhập dữ liệu chính trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

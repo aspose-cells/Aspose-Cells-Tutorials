@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách truy cập và thao tác các ô Excel theo chương trình bằng Aspose.Cells for Java. Hoàn hảo để tự động hóa báo cáo và tích hợp dữ liệu liền mạch."
-"title": "Truy cập các ô Excel theo chỉ mục trong Aspose.Cells for Java&#58; Hướng dẫn toàn diện"
+"title": "Truy cập các ô Excel theo chỉ mục trong Aspose.Cells for Java: Hướng dẫn toàn diện"
 "url": "/vi/java/cell-operations/aspose-cells-java-access-cells-by-index/"
 "weight": 1
 ---

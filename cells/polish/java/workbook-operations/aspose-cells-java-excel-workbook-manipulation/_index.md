@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naucz się z łatwością zarządzać skoroszytami programu Excel, korzystając z Aspose.Cells for Java. Twórz, modyfikuj i zapisuj pliki programu Excel w wydajny sposób."
-"title": "Przewodnik Master Aspose.Cells Java dla programu Excel Workbook Management&#58;"
+"title": "Przewodnik Master Aspose.Cells Java dla programu Excel Workbook Management:"
 "url": "/pl/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/"
 "weight": 1
 ---

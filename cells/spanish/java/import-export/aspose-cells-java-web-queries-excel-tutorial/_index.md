@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a usar Aspose.Cells para Java para gestionar consultas web en libros de Excel. Mejore su procesamiento de datos con este tutorial detallado."
-"title": "Domine Aspose.Cells Java para consultas web en Excel&#58; una guía completa"
+"title": "Domine Aspose.Cells Java para consultas web en Excel: una guía completa"
 "url": "/es/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

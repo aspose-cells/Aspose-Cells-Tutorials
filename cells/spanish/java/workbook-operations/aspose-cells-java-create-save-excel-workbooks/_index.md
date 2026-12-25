@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a automatizar la creación y gestión de libros de Excel con Aspose.Cells para Java. Esta guía explica cómo instanciar, guardar y configurar las propiedades de configuración de página."
-"title": "Aspose.Cells Java&#58; Crear y guardar libros de Excel&#58; una guía paso a paso"
+"title": "Aspose.Cells Java: Crear y guardar libros de Excel: una guía paso a paso"
 "url": "/es/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

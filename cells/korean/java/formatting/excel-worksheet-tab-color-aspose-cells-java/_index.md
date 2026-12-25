@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 워크시트 탭 색상을 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 코딩 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel 워크시트 탭 색상 설정하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 워크시트 탭 색상 설정하기: 완벽한 가이드"
 "url": "/ko/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

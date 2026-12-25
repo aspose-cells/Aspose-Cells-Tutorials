@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare le attività di Excel utilizzando Aspose.Cells per .NET. Crea cartelle di lavoro, applica formule come IF.NON.DISP. e CERCA.VERT e semplifica i tuoi processi di elaborazione dati in modo efficiente."
-"title": "Automazione di Excel con Aspose.Cells .NET&#58; padronanza dei calcoli di cartelle di lavoro e formule"
+"title": "Automazione di Excel con Aspose.Cells .NET: padronanza dei calcoli di cartelle di lavoro e formule"
 "url": "/it/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

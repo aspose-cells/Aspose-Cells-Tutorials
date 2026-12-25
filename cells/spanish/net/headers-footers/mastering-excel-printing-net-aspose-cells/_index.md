@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a administrar e imprimir libros de Excel de forma eficiente con Aspose.Cells para .NET. Esta guía explica cómo cargar, renderizar e imprimir hojas de cálculo con configuraciones personalizadas."
-"title": "Domine la impresión en Excel en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Domine la impresión en Excel en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

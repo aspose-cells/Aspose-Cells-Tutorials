@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à déplacer, accéder et gérer facilement des feuilles Excel grâce à Aspose.Cells pour Java. Maîtrisez la manipulation de classeurs grâce à notre guide étape par étape."
-"title": "Déplacez facilement des feuilles Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Déplacez facilement des feuilles Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

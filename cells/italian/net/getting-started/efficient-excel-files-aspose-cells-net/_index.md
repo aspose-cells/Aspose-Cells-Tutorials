@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare più file Excel in modo efficiente con Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e l'ottimizzazione per prestazioni elevate."
-"title": "Creare in modo efficiente file Excel utilizzando Aspose.Cells .NET&#58; una guida completa per gli sviluppatori"
+"title": "Creare in modo efficiente file Excel utilizzando Aspose.Cells .NET: una guida completa per gli sviluppatori"
 "url": "/it/net/getting-started/efficient-excel-files-aspose-cells-net/"
 "weight": 1
 ---

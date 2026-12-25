@@ -1,5 +1,5 @@
 ---
-title: "Excel Print Options Mastery with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Excel Print Options Mastery with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Master Excel print settings using Aspose.Cells for .NET. Learn to customize print areas, manage headers, and optimize your spreadsheets efficiently."
 date: "2025-04-05"
 weight: 1

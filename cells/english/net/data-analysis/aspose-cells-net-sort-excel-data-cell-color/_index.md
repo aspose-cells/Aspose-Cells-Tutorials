@@ -1,5 +1,5 @@
 ---
-title: "How to Sort Excel Data by Cell Color Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Sort Excel Data by Cell Color Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to sort data in Excel by cell color using Aspose.Cells for .NET. This guide covers installation, implementation, and practical applications."
 date: "2025-04-05"
 weight: 1

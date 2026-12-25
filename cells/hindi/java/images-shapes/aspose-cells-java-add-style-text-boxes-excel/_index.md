@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्ट बॉक्स जोड़ने और स्टाइल करने का तरीका जानें। कस्टम एनोटेशन, हाइपरलिंक और बहुत कुछ के साथ अपनी रिपोर्ट को बेहतर बनाएँ।"
-"title": "Aspose.Cells जावा ट्यूटोरियल&#58; Excel में टेक्स्ट बॉक्स जोड़ें और स्टाइल करें"
+"title": "Aspose.Cells जावा ट्यूटोरियल: Excel में टेक्स्ट बॉक्स जोड़ें और स्टाइल करें"
 "url": "/hi/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak bir Excel çalışma sayfasını JPEG görüntüsüne nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi, sayfaları görüntülere dönüştürmeyi ve performansı optimize etmeyi kapsar."
-"title": "Aspose.Cells&#58;i Kullanarak Java'da Excel Çalışma Sayfasını JPEG'e Dönüştürme Adım Adım Kılavuz"
+"title": "Aspose.Cells:i Kullanarak Java'da Excel Çalışma Sayfasını JPEG'e Dönüştürme Adım Adım Kılavuz"
 "url": "/tr/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

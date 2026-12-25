@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a cargar archivos de texto de forma eficiente con separadores y codificación personalizados en .NET usando Aspose.Cells. Perfecto para gestionar archivos CSV y otros formatos delimitados."
-"title": "Cargar archivos de texto con separadores personalizados mediante Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cargar archivos de texto con separadores personalizados mediante Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/workbook-operations/master-aspose-cells-load-text-files-custom-separators-encoding/"
 "weight": 1
 ---

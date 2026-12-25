@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak skutecznie zarządzać danymi w programie Excel i analizować je za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów, uzyskiwanie dostępu do arkuszy i liczenie komórek."
-"title": "Opanowanie zarządzania danymi w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik dla programistów i analityków"
+"title": "Opanowanie zarządzania danymi w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik dla programistów i analityków"
 "url": "/pl/net/data-manipulation/mastering-excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

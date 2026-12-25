@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak zkontrolovat verzi Aspose.Cells pro Javu a načíst soubory Excelu s vloženými mapami XML. Tato příručka poskytuje podrobné pokyny pro bezproblémovou správu dat."
-"title": "Aspose.Cells Java&#58; Jak zkontrolovat verzi a načíst mapy XML v souborech Excelu"
+"title": "Aspose.Cells Java: Jak zkontrolovat verzi a načíst mapy XML v souborech Excelu"
 "url": "/cs/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

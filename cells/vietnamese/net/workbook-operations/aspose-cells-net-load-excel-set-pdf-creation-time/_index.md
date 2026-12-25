@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tải tệp Excel và thiết lập thời gian tạo tùy chỉnh cho tệp PDF bằng Aspose.Cells trong .NET. Nâng cao quy trình quản lý tài liệu của bạn một cách hiệu quả."
-"title": "Làm chủ Aspose.Cells&#58; Tải tệp Excel và đặt thời gian tạo PDF trong .NET"
+"title": "Làm chủ Aspose.Cells: Tải tệp Excel và đặt thời gian tạo PDF trong .NET"
 "url": "/vi/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells cho .NET để tạo tài liệu PDF an toàn, được bảo vệ bằng mật khẩu. Tăng cường bảo mật tài liệu một cách dễ dàng."
-"title": "Tạo PDF an toàn với Aspose.Cells cho .NET&#58; Tính năng bảo mật & bảo vệ bằng mật khẩu"
+"title": "Tạo PDF an toàn với Aspose.Cells cho .NET: Tính năng bảo mật & bảo vệ bằng mật khẩu"
 "url": "/vi/net/security-protection/secure-pdf-creation-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Data Presentation with Aspose.Cells .NET&#58; A Step-by-Step Guide to Formatting Excel Cells in C#"
+title: "Mastering Data Presentation with Aspose.Cells .NET: A Step-by-Step Guide to Formatting Excel Cells in C#"
 description: "Learn how to automate and enhance your Excel spreadsheets using Aspose.Cells for .NET. This step-by-step guide covers formatting, conditional styling, and performance tips."
 date: "2025-04-05"
 weight: 1

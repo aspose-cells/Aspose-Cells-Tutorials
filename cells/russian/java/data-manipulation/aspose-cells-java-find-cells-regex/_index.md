@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как использовать Aspose.Cells для Java для поиска ячеек с шаблонами регулярных выражений в Excel. Улучшите свои навыки манипулирования данными с помощью этого всеобъемлющего руководства."
-"title": "Освоение Aspose.Cells Java&#58; Поиск ячеек с использованием регулярных выражений в Excel"
+"title": "Освоение Aspose.Cells Java: Поиск ячеек с использованием регулярных выражений в Excel"
 "url": "/ru/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

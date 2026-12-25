@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-sheets efficiënt kunt vullen met geneste gegevens met Aspose.Cells voor Java. Deze handleiding behandelt het opzetten van werkmappen, het implementeren van slimme markeringen en het verwerken van complexe datasets."
-"title": "Vul Excel met geneste gegevens met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Vul Excel met geneste gegevens met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/"
 "weight": 1
 ---

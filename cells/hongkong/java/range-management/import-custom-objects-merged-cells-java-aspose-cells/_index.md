@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將自訂物件有效地匯入 Excel 中的合併儲存格。透過本綜合指南掌握資料處理。"
-"title": "使用 Aspose.Cells for Java 將自訂物件匯入合併的 Excel 儲存格&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 將自訂物件匯入合併的 Excel 儲存格:綜合指南"
 "url": "/zh-hant/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

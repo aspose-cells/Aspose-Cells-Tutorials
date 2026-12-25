@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak przekonwertować arkusz kalkulacyjny programu Excel na obraz JPEG za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie skoroszytów, konwertowanie arkuszy na obrazy i optymalizację wydajności."
-"title": "Konwertuj arkusz kalkulacyjny programu Excel na format JPEG w języku Java za pomocą Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Konwertuj arkusz kalkulacyjny programu Excel na format JPEG w języku Java za pomocą Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

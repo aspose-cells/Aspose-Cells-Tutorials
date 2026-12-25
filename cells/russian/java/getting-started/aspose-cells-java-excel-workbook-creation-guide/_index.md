@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Мастер создания и управления книгами Excel в Java с помощью Aspose.Cells. Это руководство охватывает настройку, создание книг, именованные диапазоны и реальные приложения."
-"title": "Создание и управление рабочими книгами Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Создание и управление рабочими книгами Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/getting-started/aspose-cells-java-excel-workbook-creation-guide/"
 "weight": 1
 ---

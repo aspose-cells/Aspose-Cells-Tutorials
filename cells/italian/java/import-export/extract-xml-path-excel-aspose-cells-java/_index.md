@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come estrarre percorsi XML dalle tabelle di Excel utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche per un'integrazione dati ottimale."
-"title": "Estrarre il percorso XML da Excel utilizzando Aspose.Cells Java&#58; una guida passo passo"
+"title": "Estrarre il percorso XML da Excel utilizzando Aspose.Cells Java: una guida passo passo"
 "url": "/it/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

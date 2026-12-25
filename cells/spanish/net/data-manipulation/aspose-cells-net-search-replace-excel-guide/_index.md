@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar tareas de búsqueda y reemplazo en Excel con Aspose.Cells para .NET, mejorando la eficiencia de la gestión de datos."
-"title": "Busque y reemplace eficientemente en Excel con Aspose.Cells para .NET&#58; Guía para desarrolladores"
+"title": "Busque y reemplace eficientemente en Excel con Aspose.Cells para .NET: Guía para desarrolladores"
 "url": "/es/net/data-manipulation/aspose-cells-net-search-replace-excel-guide/"
 "weight": 1
 ---

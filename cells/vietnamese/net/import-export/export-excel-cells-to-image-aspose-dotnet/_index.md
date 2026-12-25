@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất các ô cụ thể từ bảng tính Excel sang hình ảnh bằng Aspose.Cells cho .NET, hoàn hảo cho các bài thuyết trình và ứng dụng web."
-"title": "Xuất các ô Excel sang hình ảnh bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Xuất các ô Excel sang hình ảnh bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/import-export/export-excel-cells-to-image-aspose-dotnet/"
 "weight": 1
 ---

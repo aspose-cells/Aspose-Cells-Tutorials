@@ -1,5 +1,5 @@
 ---
-title: "Excel Cell Reference Conversion Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to convert cell indices into Excel references using Aspose.Cells for .NET with this detailed tutorial. Enhance your spreadsheet applications today!"
 date: "2025-04-05"
 weight: 1

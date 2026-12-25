@@ -1,5 +1,5 @@
 ---
-title: "Master Pivot Tables in Java with Aspose.Cells&#58; Comprehensive Guide"
+title: "Master Pivot Tables in Java with Aspose.Cells: Comprehensive Guide"
 description: "Learn how to create and modify pivot tables using Aspose.Cells for Java. Boost your Excel data analysis skills today."
 date: "2025-04-07"
 weight: 1

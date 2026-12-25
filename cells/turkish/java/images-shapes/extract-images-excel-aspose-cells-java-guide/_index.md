@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Bu ayrıntılı geliştirici kılavuzuyla Java'da Aspose.Cells kullanarak Excel dosyalarından görüntüleri nasıl çıkaracağınızı öğrenin. Kurulum, kod örnekleri ve optimizasyon ipuçları içerir."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel'den Görüntüler Nasıl Çıkarılır? Geliştiriciler İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel'den Görüntüler Nasıl Çıkarılır? Geliştiriciler İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-shapes/extract-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

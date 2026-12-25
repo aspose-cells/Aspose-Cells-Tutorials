@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-werkbladen op naam kunt beheren en openen met Aspose.Cells voor .NET. Stroomlijn uw .NET-toepassingen met deze gedetailleerde handleiding voor efficiënt werkbladbeheer."
-"title": "Toegang tot Excel-sheets op naam in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Toegang tot Excel-sheets op naam in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/access-excel-sheets-by-name-aspose-cells-net/"
 "weight": 1
 ---

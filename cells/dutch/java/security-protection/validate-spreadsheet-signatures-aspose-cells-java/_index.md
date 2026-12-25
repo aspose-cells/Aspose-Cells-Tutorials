@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u digitale handtekeningen in Excel-bestanden kunt valideren met Aspose.Cells voor Java en hoe u de integriteit en veiligheid van gegevens kunt garanderen met onze stapsgewijze handleiding."
-"title": "Hoe u digitale handtekeningen in Excel kunt valideren met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Hoe u digitale handtekeningen in Excel kunt valideren met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

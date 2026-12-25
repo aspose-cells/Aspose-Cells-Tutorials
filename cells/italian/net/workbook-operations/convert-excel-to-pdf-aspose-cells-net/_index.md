@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire le cartelle di lavoro di Excel in PDF formattati utilizzando Aspose.Cells per .NET. Mantieni font e stili perfettamente nelle tue presentazioni di dati."
-"title": "Convertire cartelle di lavoro Excel in PDF con Aspose.Cells .NET&#58; una guida completa"
+"title": "Convertire cartelle di lavoro Excel in PDF con Aspose.Cells .NET: una guida completa"
 "url": "/it/net/workbook-operations/convert-excel-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

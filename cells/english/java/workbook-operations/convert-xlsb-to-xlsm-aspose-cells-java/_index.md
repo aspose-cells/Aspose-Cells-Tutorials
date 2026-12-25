@@ -1,5 +1,5 @@
 ---
-title: "Convert XLSB to XLSM Using Aspose.Cells for Java&#58; A Step-by-Step Guide"
+title: "Convert XLSB to XLSM Using Aspose.Cells for Java: A Step-by-Step Guide"
 description: "Learn how to convert XLSB files to macro-enabled XLSM workbooks using Aspose.Cells for Java. Follow this comprehensive guide with code examples and best practices."
 date: "2025-04-08"
 weight: 1

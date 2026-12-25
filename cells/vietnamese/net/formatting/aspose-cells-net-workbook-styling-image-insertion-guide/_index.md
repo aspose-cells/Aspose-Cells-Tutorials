@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa kiểu dáng sổ làm việc Excel và chèn hình ảnh bằng Aspose.Cells cho .NET. Cải thiện bài thuyết trình dữ liệu của bạn một cách dễ dàng."
-"title": "Tự động hóa Excel với Aspose.Cells&#58; Tạo kiểu cho Workbook và Chèn hình ảnh trong .NET"
+"title": "Tự động hóa Excel với Aspose.Cells: Tạo kiểu cho Workbook và Chèn hình ảnh trong .NET"
 "url": "/vi/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

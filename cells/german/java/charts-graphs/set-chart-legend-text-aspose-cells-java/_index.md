@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Diagrammlegenden mit Aspose.Cells für Java anpassen. Diese Anleitung behandelt das Festlegen von Legendentexten, die Integration der Bibliothek und die Optimierung Ihrer Datenvisualisierungen."
-"title": "So legen Sie den Legendentext für Diagramme in Aspose.Cells Java fest&#58; Eine umfassende Anleitung"
+"title": "So legen Sie den Legendentext für Diagramme in Aspose.Cells Java fest: Eine umfassende Anleitung"
 "url": "/de/java/charts-graphs/set-chart-legend-text-aspose-cells-java/"
 "weight": 1
 ---

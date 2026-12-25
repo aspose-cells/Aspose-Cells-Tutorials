@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Format PivotTables Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Create and Format PivotTables Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to create, format, and analyze data efficiently with PivotTables using Aspose.Cells for .NET. This guide covers everything from setup to advanced features."
 date: "2025-04-05"
 weight: 1

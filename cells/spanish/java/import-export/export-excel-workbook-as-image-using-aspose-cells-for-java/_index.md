@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a convertir libros de Excel en imágenes con Aspose.Cells para Java. Esta guía abarca la instalación, configuración y personalización de imágenes con ejemplos prácticos."
-"title": "Exportar un libro de Excel como imagen con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Exportar un libro de Excel como imagen con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

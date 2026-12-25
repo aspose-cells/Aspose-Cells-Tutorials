@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć raporty programu Excel, dodając zakładki PDF z nazwanymi miejscami docelowymi przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje instalację, konfigurację i praktyczne przykłady kodu."
-"title": "Jak tworzyć zakładki PDF z nazwanymi miejscami docelowymi za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć zakładki PDF z nazwanymi miejscami docelowymi za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/create-pdf-bookmarks-named-destinations-aspose-cells-dotnet/"
 "weight": 1
 ---

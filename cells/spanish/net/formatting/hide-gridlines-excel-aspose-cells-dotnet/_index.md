@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a ocultar líneas de cuadrícula en hojas de cálculo de Excel con Aspose.Cells para .NET. Siga esta guía paso a paso para mejorar la presentación de sus datos."
-"title": "Ocultar líneas de cuadrícula en Excel con Aspose.Cells .NET&#58; Guía paso a paso"
+"title": "Ocultar líneas de cuadrícula en Excel con Aspose.Cells .NET: Guía paso a paso"
 "url": "/es/net/formatting/hide-gridlines-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

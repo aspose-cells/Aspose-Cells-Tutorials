@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tanulja meg, hogyan tölthet be Excel-fájlokat és állíthat be egyéni létrehozási időket PDF-ekhez az Aspose.Cells használatával .NET-ben. Fejlessze hatékonyan dokumentumkezelési munkafolyamatait."
-"title": "Az Aspose.Cells elsajátítása&#58; Excel fájlok betöltése és PDF létrehozási idejének beállítása .NET-ben"
+"title": "Az Aspose.Cells elsajátítása: Excel fájlok betöltése és PDF létrehozási idejének beállítása .NET-ben"
 "url": "/hu/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

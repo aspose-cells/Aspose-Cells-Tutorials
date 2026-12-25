@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tự động tạo và quản lý sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm việc khởi tạo, lưu và thiết lập các thuộc tính thiết lập trang."
-"title": "Aspose.Cells Java&#58; Tạo và Lưu Sổ làm việc Excel - Hướng dẫn từng bước"
+"title": "Aspose.Cells Java: Tạo và Lưu Sổ làm việc Excel - Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

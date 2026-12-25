@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как преобразовать лист Excel в изображение JPEG с помощью Aspose.Cells для Java. В этом руководстве рассматривается загрузка книг, преобразование листов в изображения и оптимизация производительности."
-"title": "Преобразование листа Excel в JPEG в Java с помощью Aspose.Cells&#58; Пошаговое руководство"
+"title": "Преобразование листа Excel в JPEG в Java с помощью Aspose.Cells: Пошаговое руководство"
 "url": "/ru/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

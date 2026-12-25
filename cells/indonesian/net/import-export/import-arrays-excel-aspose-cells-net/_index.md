@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan impor data dari array ke Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan penyimpanan buku kerja Anda secara efisien."
-"title": "Cara Mengimpor Array ke Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengimpor Array ke Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/import-export/import-arrays-excel-aspose-cells-net/"
 "weight": 1
 ---

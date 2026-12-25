@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara memperluas kelas di Java menggunakan prinsip Pemrograman Berorientasi Objek (OOP) sambil mengintegrasikan fungsionalitas spreadsheet yang canggih dengan Aspose.Cells untuk Java."
-"title": "Ekstensi Kelas Master Java dengan Aspose.Cells&#58; Panduan untuk Integrasi OOP dan Spreadsheet"
+"title": "Ekstensi Kelas Master Java dengan Aspose.Cells: Panduan untuk Integrasi OOP dan Spreadsheet"
 "url": "/id/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

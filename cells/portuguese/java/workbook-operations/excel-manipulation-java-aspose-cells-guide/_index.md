@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar e otimizar suas tarefas do Excel usando o Aspose.Cells para Java. Este guia aborda a criação de pastas de trabalho, a estilização de células e como salvar pastas de trabalho com eficiência."
-"title": "Domine a manipulação do Excel em Java usando Aspose.Cells&#58; um guia completo para operações em pastas de trabalho"
+"title": "Domine a manipulação do Excel em Java usando Aspose.Cells: um guia completo para operações em pastas de trabalho"
 "url": "/pt/java/workbook-operations/excel-manipulation-java-aspose-cells-guide/"
 "weight": 1
 ---

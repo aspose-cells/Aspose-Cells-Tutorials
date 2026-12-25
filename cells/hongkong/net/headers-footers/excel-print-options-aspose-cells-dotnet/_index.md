@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "使用 Aspose.Cells for .NET 掌握 Excel 列印設定。學習自訂列印區域、管理標題以及有效地最佳化電子表格。"
-"title": "使用 Aspose.Cells .NET 掌握 Excel 列印選項&#58;綜合指南"
+"title": "使用 Aspose.Cells .NET 掌握 Excel 列印選項:綜合指南"
 "url": "/zh-hant/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

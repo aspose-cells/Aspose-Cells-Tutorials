@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat bagan yang memukau menggunakan Aspose.Cells for .NET. Panduan ini mencakup pembuatan buku kerja, pengisian data, dan penyesuaian bagan dengan petunjuk langkah demi langkah."
-"title": "Kuasai Aspose.Cells .NET untuk Pembuatan Bagan&#58; Panduan Lengkap untuk Membuat Bagan Excel dalam C#"
+"title": "Kuasai Aspose.Cells .NET untuk Pembuatan Bagan: Panduan Lengkap untuk Membuat Bagan Excel dalam C#"
 "url": "/id/net/charts-graphs/create-charts-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

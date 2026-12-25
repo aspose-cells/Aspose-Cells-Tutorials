@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells&#58; Create Charts & Shapes in .NET"
+title: "Excel Automation with Aspose.Cells: Create Charts & Shapes in .NET"
 description: "Learn how to automate Excel workbooks using Aspose.Cells for .NET. Add interactive charts and shapes effortlessly."
 date: "2025-04-05"
 weight: 1

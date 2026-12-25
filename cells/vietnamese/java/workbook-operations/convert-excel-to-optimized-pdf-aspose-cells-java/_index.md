@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi tệp Excel thành PDF được tối ưu hóa bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tải sổ làm việc, thiết lập tùy chọn tối ưu hóa và lưu dưới dạng PDF."
-"title": "Chuyển đổi Excel sang PDF được tối ưu hóa bằng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi Excel sang PDF được tối ưu hóa bằng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a utilizar Aspose.Cells para Java para crear rangos de unión en Excel, mejorando la presentación y la legibilidad de los datos."
-"title": "Crear un rango de unión en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Crear un rango de unión en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/range-management/create-union-range-excel-aspose-cells-java/"
 "weight": 1
 ---

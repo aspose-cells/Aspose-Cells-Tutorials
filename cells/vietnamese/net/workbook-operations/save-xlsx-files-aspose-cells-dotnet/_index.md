@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách lưu tệp Excel theo chương trình bằng Aspose.Cells cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách lưu tệp XLSX bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách lưu tệp XLSX bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 텍스트 상자를 만들고 사용자 지정하는 방법을 알아보고 상호 작용성과 기능을 향상하세요."
-"title": "Aspose.Cells .NET을 사용하여 Excel에서 텍스트 상자 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells .NET을 사용하여 Excel에서 텍스트 상자 마스터하기: 종합 가이드"
 "url": "/ko/net/images-shapes/excel-text-boxes-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Java'da Aspose.Cells kullanarak Excel çalışma kitaplarını ve hücre stilini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz çalışma kitabı oluşturma, çalışma sayfası yönetimi ve hücre stilini kapsar."
-"title": "Aspose.Cells for Java ile Excel Otomasyonu&#58; Çalışma Kitabı ve Hücre Stil Kılavuzu"
+"title": "Aspose.Cells for Java ile Excel Otomasyonu: Çalışma Kitabı ve Hücre Stil Kılavuzu"
 "url": "/tr/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

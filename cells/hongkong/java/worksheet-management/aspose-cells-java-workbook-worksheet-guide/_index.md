@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 管理 Excel 工作簿。本指南涵蓋工作簿實例、工作表存取、頁面設定、列印標題等。"
-"title": "掌握 Aspose.Cells Java&#58;工作簿和工作表管理綜合指南"
+"title": "掌握 Aspose.Cells Java:工作簿和工作表管理綜合指南"
 "url": "/zh-hant/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как создавать и оформлять рабочие книги Excel с помощью Aspose.Cells for Java. В этом руководстве рассматривается создание рабочих книг, оформление ячеек и экспорт в PDF."
-"title": "Создание и оформление рабочих книг Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Создание и оформление рабочих книг Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/getting-started/aspose-cells-java-create-style-workbooks/"
 "weight": 1
 ---

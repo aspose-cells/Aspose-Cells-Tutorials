@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuka berkas Microsoft Excel lama dengan mudah menggunakan pustaka Aspose.Cells yang canggih di Java. Jelajahi pengaturan, penggunaan, dan aplikasi di dunia nyata."
-"title": "Membuka File Excel 97/2003 di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Membuka File Excel 97/2003 di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/workbook-operations/open-excel-97-2003-files-java-aspose-cells/"
 "weight": 1
 ---

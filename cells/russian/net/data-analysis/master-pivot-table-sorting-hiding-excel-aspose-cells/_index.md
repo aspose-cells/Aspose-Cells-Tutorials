@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как сортировать и скрывать строки сводной таблицы с помощью Aspose.Cells для .NET. Улучшите свои навыки анализа данных с помощью этого пошагового руководства."
-"title": "Сортировка и скрытие сводных таблиц в Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Сортировка и скрытие сводных таблиц в Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

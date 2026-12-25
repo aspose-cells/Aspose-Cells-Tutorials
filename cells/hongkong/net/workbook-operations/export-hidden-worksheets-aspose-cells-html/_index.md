@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將隱藏工作表從 Excel 檔案匯出為 HTML。透過這份詳細的指南確保完整的資料可見性。"
-"title": "使用 Aspose.Cells for .NET&#58; 將隱藏工作表匯出為 HTML綜合指南"
+"title": "使用 Aspose.Cells for .NET: 將隱藏工作表匯出為 HTML綜合指南"
 "url": "/zh-hant/net/workbook-operations/export-hidden-worksheets-aspose-cells-html/"
 "weight": 1
 ---

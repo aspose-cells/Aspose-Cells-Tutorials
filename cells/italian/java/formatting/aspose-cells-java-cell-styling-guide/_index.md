@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come formattare le celle di Excel utilizzando Aspose.Cells per Java. Questa guida illustra la manipolazione delle cartelle di lavoro, le tecniche di formattazione delle celle e suggerimenti sulle prestazioni."
-"title": "Padroneggia lo stile delle celle di Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Padroneggia lo stile delle celle di Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/aspose-cells-java-cell-styling-guide/"
 "weight": 1
 ---

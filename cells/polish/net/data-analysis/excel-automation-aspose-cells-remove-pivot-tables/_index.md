@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować usuwanie tabel przestawnych w programie Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij analizę danych i zwiększ swoją produktywność."
-"title": "Automatyzacja programu Excel z Aspose.Cells&quot; Efektywne usuwanie tabel przestawnych w .NET"
+"title": "Automatyzacja programu Excel z Aspose.Cells: Efektywne usuwanie tabel przestawnych w .NET"
 "url": "/pl/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

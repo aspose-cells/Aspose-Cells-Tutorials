@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 從 Excel ListObjects 中擷取 XML 路徑。透過本逐步教程掌握資料操作和整合。"
-"title": "使用 Aspose.Cells .NET 從 Excel ListObjects 擷取 XML 路徑&#58;綜合指南"
+"title": "使用 Aspose.Cells .NET 從 Excel ListObjects 擷取 XML 路徑:綜合指南"
 "url": "/zh-hant/net/data-manipulation/aspose-cells-net-extract-xml-listobjects/"
 "weight": 1
 ---

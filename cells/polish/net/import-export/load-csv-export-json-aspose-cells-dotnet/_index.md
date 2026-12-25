@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bez wysiłku konwertować pliki CSV do formatu JSON za pomocą Aspose.Cells dla .NET. Usprawnij przetwarzanie danych dzięki temu szczegółowemu przewodnikowi dotyczącemu ładowania, identyfikowania i eksportowania danych."
-"title": "Załaduj CSV i eksportuj do JSON za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Załaduj CSV i eksportuj do JSON za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/import-export/load-csv-export-json-aspose-cells-dotnet/"
 "weight": 1
 ---

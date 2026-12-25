@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, mẹo về tối ưu hóa hiệu suất và các ứng dụng thực tế."
-"title": "Cách xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/"
 "weight": 1
 ---

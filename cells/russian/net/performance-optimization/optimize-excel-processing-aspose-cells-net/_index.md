@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как повысить производительность при обработке больших файлов Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается эффективная загрузка книги и оптимизация расчета формул."
-"title": "Оптимизируйте обработку Excel в .NET с помощью Aspose.Cells&#58; Руководство по производительности"
+"title": "Оптимизируйте обработку Excel в .NET с помощью Aspose.Cells: Руководство по производительности"
 "url": "/ru/net/performance-optimization/optimize-excel-processing-aspose-cells-net/"
 "weight": 1
 ---

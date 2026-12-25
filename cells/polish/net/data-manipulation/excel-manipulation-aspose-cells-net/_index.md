@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Opanuj manipulację plikami Excela za pomocą Aspose.Cells dla .NET. Naucz się bez wysiłku ładować, zapisywać i modyfikować kształty w plikach Excela."
-"title": "Manipulacja plikiem Excela za pomocą Aspose.Cells .NET&#58; Ładowanie, zapisywanie i modyfikowanie kształtów"
+"title": "Manipulacja plikiem Excela za pomocą Aspose.Cells .NET: Ładowanie, zapisywanie i modyfikowanie kształtów"
 "url": "/pl/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

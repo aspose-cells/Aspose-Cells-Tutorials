@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel uyarılarını nasıl yöneteceğinizi öğrenin. IWarningCallback'i uygulayın ve uygulamanızın hata işleme özelliğini geliştirin."
-"title": ".NET'te Aspose.Cells Geri Aramalarını Kullanarak Excel Uyarı İşleme&#58; Kapsamlı Bir Kılavuz"
+"title": ".NET'te Aspose.Cells Geri Aramalarını Kullanarak Excel Uyarı İşleme: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/formulas-functions/excel-warning-handling-net-aspose-cells-callbacks/"
 "weight": 1
 ---

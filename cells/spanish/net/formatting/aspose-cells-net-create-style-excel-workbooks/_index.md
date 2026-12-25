@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear y aplicar estilos a libros de Excel con Aspose.Cells para .NET. Domine la generación automatizada de libros con esta guía paso a paso."
-"title": "Aspose.Cells .NET&#58; Cómo crear y aplicar estilo a libros de Excel mediante programación"
+"title": "Aspose.Cells .NET: Cómo crear y aplicar estilo a libros de Excel mediante programación"
 "url": "/es/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

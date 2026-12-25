@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells를 사용하여 Java에서 Excel 작업을 자동화하는 방법을 알아보세요. 이 가이드에서는 통합 문서를 로드하고 명명된 범위를 효율적으로 관리하는 방법을 다룹니다."
-"title": "Java에서 통합 문서 작업 마스터하기&#58; Aspose.Cells를 사용하여 Excel 파일 로드 및 명명된 범위 관리"
+"title": "Java에서 통합 문서 작업 마스터하기: Aspose.Cells를 사용하여 Excel 파일 로드 및 명명된 범위 관리"
 "url": "/ko/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

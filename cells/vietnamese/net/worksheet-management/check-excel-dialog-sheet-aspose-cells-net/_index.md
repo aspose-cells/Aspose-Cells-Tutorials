@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách kiểm tra xem bảng tính Excel có phải là bảng tính hộp thoại hay không bằng Aspose.Cells cho .NET. Tăng cường tự động hóa của bạn với hướng dẫn chi tiết này."
-"title": "Cách xác định Dialog Sheets trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xác định Dialog Sheets trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

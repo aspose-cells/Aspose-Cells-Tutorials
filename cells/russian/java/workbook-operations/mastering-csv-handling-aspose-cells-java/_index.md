@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно управлять и очищать CSV-файлы с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, параметры загрузки и замена недопустимых символов."
-"title": "Освоение обработки CSV в Java с использованием Aspose.Cells&#58; Подробное руководство"
+"title": "Освоение обработки CSV в Java с использованием Aspose.Cells: Подробное руководство"
 "url": "/ru/java/workbook-operations/mastering-csv-handling-aspose-cells-java/"
 "weight": 1
 ---

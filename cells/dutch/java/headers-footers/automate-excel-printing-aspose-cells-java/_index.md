@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-afdrukken kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, toegang tot werkbladen en het automatiseren van afdrukken om uw documentworkflows te stroomlijnen."
-"title": "Automatiseer Excel-afdrukken in Java&#58; uitgebreide handleiding met Aspose.Cells voor kop- en voetteksten"
+"title": "Automatiseer Excel-afdrukken in Java: uitgebreide handleiding met Aspose.Cells voor kop- en voetteksten"
 "url": "/nl/java/headers-footers/automate-excel-printing-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola sumber daya secara efisien di .NET menggunakan Aspose.Cells, yang mencakup teknik pembuangan manual dan otomatis untuk kinerja aplikasi yang optimal."
-"title": "Mengoptimalkan Manajemen Sumber Daya .NET dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Mengoptimalkan Manajemen Sumber Daya .NET dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/performance-optimization/mastering-resource-management-aspose-cells-dotnet/"
 "weight": 1
 ---

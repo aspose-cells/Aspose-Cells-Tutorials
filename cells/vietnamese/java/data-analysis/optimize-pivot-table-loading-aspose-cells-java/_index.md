@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tối ưu hóa việc tải bảng trục với Aspose.Cells cho Java. Hướng dẫn này bao gồm xử lý dữ liệu hiệu quả, làm mới bảng động và nâng cao hiệu suất."
-"title": "Tối ưu hóa việc tải bảng Pivot trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa việc tải bảng Pivot trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/"
 "weight": 1
 ---

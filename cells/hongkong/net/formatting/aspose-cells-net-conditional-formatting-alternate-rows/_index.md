@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 對交替行套用條件格式。使用此簡單易懂的指南增強您的 Excel 報表。"
-"title": "掌握 Aspose.Cells .NET&#58;在 Excel 中將條件格式套用到交替行"
+"title": "掌握 Aspose.Cells .NET:在 Excel 中將條件格式套用到交替行"
 "url": "/zh-hant/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

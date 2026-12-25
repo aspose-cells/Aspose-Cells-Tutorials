@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come esportare fogli di lavoro nascosti da file Excel in HTML utilizzando Aspose.Cells per .NET. Garantisci la completa visibilità dei dati con questa guida dettagliata."
-"title": "Esportare fogli di lavoro nascosti in HTML utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Esportare fogli di lavoro nascosti in HTML utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/workbook-operations/export-hidden-worksheets-aspose-cells-html/"
 "weight": 1
 ---

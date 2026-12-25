@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Excel çalışma kitaplarının oluşturulmasını otomatikleştirmeyi, etkileşimli ActiveX denetimleri eklemeyi ve bunları Aspose.Cells for .NET kullanarak kaydetmeyi öğrenin. Veri odaklı ortamlarda üretkenliği artırmak için mükemmeldir."
-"title": "Aspose.Cells for .NET ile Excel Çalışma Kitaplarını Otomatikleştirin&#58; ActiveX Denetimlerini Oluşturma ve Yönetme"
+"title": "Aspose.Cells for .NET ile Excel Çalışma Kitaplarını Otomatikleştirin: ActiveX Denetimlerini Oluşturma ve Yönetme"
 "url": "/tr/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

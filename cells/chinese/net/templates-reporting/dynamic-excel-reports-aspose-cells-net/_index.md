@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自动生成动态 Excel 报告，其中包括智能标记和强大的图表。"
-"title": "使用 Aspose.Cells for .NET 掌握动态 Excel 报告&#58;智能标记和图表"
+"title": "使用 Aspose.Cells for .NET 掌握动态 Excel 报告:智能标记和图表"
 "url": "/zh/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

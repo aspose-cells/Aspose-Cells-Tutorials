@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de dinamik çizgi grafikleri oluşturmayı öğrenin. Bu adım adım kılavuz, kurulumu, veri doldurmayı, grafik özelleştirmeyi ve çalışmanızı kaydetmeyi kapsar."
-"title": "Aspose.Cells for .NET Kullanarak Excel'de Dinamik Çizgi Grafikleri Oluşturma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Excel'de Dinamik Çizgi Grafikleri Oluşturma: Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

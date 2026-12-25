@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation in Java&#58; Load Workbooks & Apply Shared Formulas with Aspose.Cells"
+title: "Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells"
 description: "Learn how to automate Excel tasks using Aspose.Cells for Java. This guide covers loading workbooks and applying shared formulas efficiently."
 date: "2025-04-08"
 weight: 1

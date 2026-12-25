@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie konwertować arkusze kalkulacyjne programu Excel do formatu Markdown przy użyciu pakietu Aspose.Cells for .NET, zapewniając integralność danych i optymalizując wydajność."
-"title": "Konwersja Excela do Markdown za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Konwersja Excela do Markdown za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/excel-to-markdown-aspose-cells-net/"
 "weight": 1
 ---

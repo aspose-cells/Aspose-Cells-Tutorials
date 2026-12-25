@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a carregar arquivos do Excel e definir tempos de criação personalizados para PDFs usando o Aspose.Cells no .NET. Aprimore seus fluxos de trabalho de gerenciamento de documentos com eficiência."
-"title": "Dominando o Aspose.Cells&#58; Carregar arquivos do Excel e definir o tempo de criação do PDF no .NET"
+"title": "Dominando o Aspose.Cells: Carregar arquivos do Excel e definir o tempo de criação do PDF no .NET"
 "url": "/pt/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

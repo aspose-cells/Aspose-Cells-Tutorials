@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je complexe Excel-vormen kunt bewerken met Aspose.Cells voor Java. Perfectioneer je vaardigheden in het automatiseren van rapporten en het verbeteren van visualisaties."
-"title": "Excel-vormen in Java onder de knie krijgen met Aspose.Cells&#58; een complete gids"
+"title": "Excel-vormen in Java onder de knie krijgen met Aspose.Cells: een complete gids"
 "url": "/nl/java/images-shapes/mastering-excel-shapes-aspose-cells-java-guide/"
 "weight": 1
 ---

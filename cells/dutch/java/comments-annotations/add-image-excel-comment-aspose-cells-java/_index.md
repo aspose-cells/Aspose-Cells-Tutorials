@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je afbeeldingen toevoegt aan Excel-opmerkingen met Aspose.Cells voor Java. Deze handleiding behandelt alles van installatie tot implementatie, en verbetert je spreadsheets effectief."
-"title": "Afbeelding toevoegen aan Excel-opmerking met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Afbeelding toevoegen aan Excel-opmerking met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно управлять ресурсами в .NET с помощью Aspose.Cells, охватывая ручные и автоматические методы утилизации для оптимальной производительности приложений."
-"title": "Оптимизируйте управление ресурсами .NET с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Оптимизируйте управление ресурсами .NET с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/net/performance-optimization/mastering-resource-management-aspose-cells-dotnet/"
 "weight": 1
 ---

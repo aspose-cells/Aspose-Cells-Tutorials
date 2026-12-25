@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java के साथ शीट के बीच वर्कबुक में हेरफेर और शेप कॉपी करना सीखें। Excel कार्यों को कुशलतापूर्वक स्वचालित करने का तरीका जानें।"
-"title": "Aspose.Cells Java&#58; कार्यपुस्तिका और आकृति प्रतिलिपिकरण के लिए व्यापक गाइड"
+"title": "Aspose.Cells Java: कार्यपुस्तिका और आकृति प्रतिलिपिकरण के लिए व्यापक गाइड"
 "url": "/hi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/"
 "weight": 1
 ---

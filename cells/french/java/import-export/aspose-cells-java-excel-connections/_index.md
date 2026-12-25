@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à gérer et analyser les connexions externes dans les classeurs Excel avec Aspose.Cells pour Java. Optimisez vos flux d'intégration de données grâce à ce guide complet."
-"title": "Aspose.Cells Java &#58; Maîtriser les connexions des classeurs Excel pour l'intégration et l'analyse des données"
+"title": "Aspose.Cells Java: Maîtriser les connexions des classeurs Excel pour l'intégration et l'analyse des données"
 "url": "/fr/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

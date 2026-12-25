@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 차트를 제외하면서 Excel 파일을 효율적으로 로드하고 처리하는 방법을 알아보세요. 성능을 최적화하고 메모리를 효과적으로 관리하세요."
-"title": "Aspose.Cells for Java를 사용하여 차트 없이 Excel 파일을 로드하는 방법&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 차트 없이 Excel 파일을 로드하는 방법: 종합 가이드"
 "url": "/ko/java/workbook-operations/efficient-excel-loading-aspose-cells-java/"
 "weight": 1
 ---

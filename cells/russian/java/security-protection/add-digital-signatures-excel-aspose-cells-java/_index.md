@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как добавлять цифровые подписи в файлы Excel с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, загрузка рабочих книг и создание защищенных цифровых подписей."
-"title": "Добавление цифровых подписей в файлы Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Добавление цифровых подписей в файлы Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/security-protection/add-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

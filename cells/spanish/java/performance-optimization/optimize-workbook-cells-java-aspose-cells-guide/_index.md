@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a optimizar y administrar eficientemente las celdas de un libro de Excel con Aspose.Cells para Java. Mejore sus aplicaciones Java con esta guía completa."
-"title": "Optimización de celdas de libros de Excel en Java con Aspose.Cells&#58; una guía completa"
+"title": "Optimización de celdas de libros de Excel en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/performance-optimization/optimize-workbook-cells-java-aspose-cells-guide/"
 "weight": 1
 ---

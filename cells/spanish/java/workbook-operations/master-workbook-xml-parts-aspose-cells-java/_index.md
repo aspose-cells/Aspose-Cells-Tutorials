@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Domine las partes XML de los libros de trabajo con Aspose.Cells para Java. Aprenda a agregar, administrar y buscar datos XML personalizados en libros de Excel."
-"title": "Cómo administrar partes XML de un libro de trabajo con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo administrar partes XML de un libro de trabajo con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

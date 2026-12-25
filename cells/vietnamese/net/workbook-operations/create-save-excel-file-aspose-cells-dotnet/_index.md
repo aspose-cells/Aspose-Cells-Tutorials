@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo, tùy chỉnh và lưu tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, mã hóa và ứng dụng thực tế."
-"title": "Cách tạo và lưu tệp Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách tạo và lưu tệp Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/"
 "weight": 1
 ---

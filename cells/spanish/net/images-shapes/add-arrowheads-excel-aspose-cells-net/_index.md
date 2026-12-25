@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus documentos de Excel añadiendo puntas de flecha con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación de código y sus aplicaciones prácticas."
-"title": "Cómo agregar puntas de flecha en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo agregar puntas de flecha en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/images-shapes/add-arrowheads-excel-aspose-cells-net/"
 "weight": 1
 ---

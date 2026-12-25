@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengakses dan memanipulasi sel di Excel berdasarkan nama menggunakan Aspose.Cells untuk .NET. Panduan ini menyediakan pendekatan langkah demi langkah dengan contoh kode."
-"title": "Cara Mengakses Sel Excel Berdasarkan Nama Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengakses Sel Excel Berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/cell-operations/access-cell-by-name-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 Aspose.Cells for .NET 載入不包含圖表資料的 Excel 文件，從而提高效能並節省資源。"
-"title": "高效的 Excel 文件處理&#58;使用 Aspose.Cells .NET 載入不帶圖表的文件"
+"title": "高效的 Excel 文件處理:使用 Aspose.Cells .NET 載入不帶圖表的文件"
 "url": "/zh-hant/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

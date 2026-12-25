@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć dynamiczne wykresy kołowe z liniami odniesienia za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem, aby udoskonalić swoje umiejętności wizualizacji danych."
-"title": "Tworzenie wykresów kołowych z liniami odniesienia w Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie wykresów kołowych z liniami odniesienia w Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

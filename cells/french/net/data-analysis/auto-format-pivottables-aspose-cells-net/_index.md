@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment améliorer vos rapports Excel en auto-formatant les tableaux croisés dynamiques avec Aspose.Cells pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Formatage automatique des tableaux croisés dynamiques dans Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Formatage automatique des tableaux croisés dynamiques dans Excel à l'aide d'Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

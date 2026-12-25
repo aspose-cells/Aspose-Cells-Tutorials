@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java'da Aspose.Cells ile Excel hücre doğrulamasını nasıl uygulayacağınızı öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi, veri kurallarını uygulamayı ve doğruluğu sağlamayı kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Hücre Doğrulaması Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Hücre Doğrulaması Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

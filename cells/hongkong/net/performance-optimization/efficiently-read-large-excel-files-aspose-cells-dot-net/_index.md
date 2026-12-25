@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 高效讀取大型 Excel 文件，優化記憶體使用情況並提高應用程式的效能。"
-"title": "使用 Aspose.Cells .NET&#58; 有效率地讀取大型 Excel 檔案效能最佳化指南"
+"title": "使用 Aspose.Cells .NET: 有效率地讀取大型 Excel 檔案效能最佳化指南"
 "url": "/zh-hant/net/performance-optimization/efficiently-read-large-excel-files-aspose-cells-dot-net/"
 "weight": 1
 ---

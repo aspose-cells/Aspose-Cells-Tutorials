@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan file Excel Anda dengan tema khusus menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, kustomisasi tema, dan aplikasi praktis."
-"title": "Menyesuaikan Tema Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap untuk Programmer"
+"title": "Menyesuaikan Tema Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Programmer"
 "url": "/id/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

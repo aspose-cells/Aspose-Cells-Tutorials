@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как оптимизировать рендеринг Excel с помощью Aspose.Cells для .NET. Улучшите выравнивание и точность текста в PDF-файлах и изображениях с помощью TextCrossType."
-"title": "Оптимизируйте рендеринг Excel с помощью Aspose.Cells .NET&#58; Master Text Alignment and Precision"
+"title": "Оптимизируйте рендеринг Excel с помощью Aspose.Cells .NET: Master Text Alignment and Precision"
 "url": "/ru/net/performance-optimization/optimize-excel-rendering-aspose-cells-net/"
 "weight": 1
 ---

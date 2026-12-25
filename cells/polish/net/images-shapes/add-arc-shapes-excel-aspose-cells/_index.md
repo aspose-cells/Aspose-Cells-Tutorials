@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć skoroszyty programu Excel za pomocą niestandardowych kształtów łuku przy użyciu Aspose.Cells dla .NET. Skorzystaj z naszego kompleksowego przewodnika, aby uzyskać łatwą implementację."
-"title": "Jak dodać kształty łuków w programie Excel za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać kształty łuków w programie Excel za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-shapes/add-arc-shapes-excel-aspose-cells/"
 "weight": 1
 ---

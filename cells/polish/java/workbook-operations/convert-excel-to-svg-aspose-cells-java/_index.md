@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak płynnie konwertować skoroszyty programu Excel na skalowalne pliki SVG dzięki temu przewodnikowi krok po kroku dotyczącemu korzystania z pakietu Aspose.Cells for Java, idealnego do aplikacji internetowych i prezentacji."
-"title": "Konwertuj arkusze Excela do formatu SVG za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Konwertuj arkusze Excela do formatu SVG za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

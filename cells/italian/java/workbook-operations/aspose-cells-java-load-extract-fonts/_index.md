@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come utilizzare Aspose.Cells per Java per caricare cartelle di lavoro Excel ed estrarre informazioni sui font. Gestisci le operazioni delle cartelle di lavoro per garantire la coerenza del design e l'analisi dei documenti."
-"title": "Come caricare ed estrarre i font dai file Excel utilizzando Aspose.Cells Java&#58; una guida completa"
+"title": "Come caricare ed estrarre i font dai file Excel utilizzando Aspose.Cells Java: una guida completa"
 "url": "/it/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

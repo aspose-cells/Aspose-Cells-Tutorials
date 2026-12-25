@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak zvládnout maticové vzorce pomocí Aspose.Cells pro .NET. Tato příručka se zabývá nastavením, implementací a aplikacemi v reálném světě."
-"title": "Zvládnutí maticových vzorců v .NET s Aspose.Cells&#58; Komplexní průvodce"
+"title": "Zvládnutí maticových vzorců v .NET s Aspose.Cells: Komplexní průvodce"
 "url": "/cs/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

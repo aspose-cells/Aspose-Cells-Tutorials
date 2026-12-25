@@ -1,5 +1,5 @@
 ---
-"description": "Lär dig hur du får det unika ID&#58;t för ett kalkylblad med Aspose.Cells för .NET med den här steg-för-steg-guiden. Hantera dina kalkylblad mer effektivt."
+"description": "Lär dig hur du får det unika ID:t för ett kalkylblad med Aspose.Cells för .NET med den här steg-för-steg-guiden. Hantera dina kalkylblad mer effektivt."
 "linktitle": "Hämta unikt ID för arbetsblad"
 "second_title": "Aspose.Cells .NET Excel-bearbetnings-API"
 "title": "Hämta unikt ID för arbetsblad"

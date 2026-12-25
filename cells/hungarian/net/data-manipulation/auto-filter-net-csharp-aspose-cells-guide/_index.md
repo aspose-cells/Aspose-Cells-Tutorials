@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan automatizálhatja az adatszűrést Excel-fájlokban az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a bevált gyakorlatokat ismerteti."
-"title": "AutoFilter implementálása .NET C#-ban Aspose.Cells segítségével&#58; Átfogó útmutató"
+"title": "AutoFilter implementálása .NET C#-ban Aspose.Cells segítségével: Átfogó útmutató"
 "url": "/hu/net/data-manipulation/auto-filter-net-csharp-aspose-cells-guide/"
 "weight": 1
 ---

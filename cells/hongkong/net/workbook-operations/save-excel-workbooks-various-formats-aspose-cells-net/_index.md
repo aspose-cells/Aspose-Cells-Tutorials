@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作簿儲存為 XLS、XLSX、PDF 等格式。有效優化您的資料工作流程。"
-"title": "使用 Aspose.Cells .NET&#58; 將 Excel 工作簿儲存為多種格式綜合指南"
+"title": "使用 Aspose.Cells .NET: 將 Excel 工作簿儲存為多種格式綜合指南"
 "url": "/zh-hant/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

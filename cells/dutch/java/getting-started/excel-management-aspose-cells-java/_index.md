@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u moeiteloos Excel-bestanden kunt beheren met Aspose.Cells voor Java. Deze uitgebreide handleiding behandelt het eenvoudig instantiëren, bewerken en opslaan van werkmappen."
-"title": "Excel-beheer onder de knie krijgen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-beheer onder de knie krijgen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/excel-management-aspose-cells-java/"
 "weight": 1
 ---

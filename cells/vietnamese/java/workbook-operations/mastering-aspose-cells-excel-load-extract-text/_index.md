@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tải, truy cập và trích xuất văn bản hiệu quả từ sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến các tính năng nâng cao."
-"title": "Làm chủ Aspose.Cells for Java&#58; Tải và trích xuất văn bản hiệu quả từ sổ làm việc Excel"
+"title": "Làm chủ Aspose.Cells for Java: Tải và trích xuất văn bản hiệu quả từ sổ làm việc Excel"
 "url": "/vi/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động tạo tệp Excel bằng Aspose.Cells for Java với các dấu hiệu thông minh. Hợp lý hóa việc quản lý dữ liệu và tối ưu hóa quy trình làm việc của bạn ngay hôm nay."
-"title": "Làm chủ Aspose.Cells Java&#58; Sử dụng Smart Markers cho Dữ liệu Động trong Bảng tính"
+"title": "Làm chủ Aspose.Cells Java: Sử dụng Smart Markers cho Dữ liệu Động trong Bảng tính"
 "url": "/vi/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Bu kapsamlı kılavuzla Aspose.Cells for .NET kullanarak web verilerinizi Excel elektronik tablolarınıza nasıl entegre edeceğinizi öğrenin. Veri aktarımını otomatikleştirerek iş akışınızı kolaylaştırın."
-"title": "Aspose.Cells for .NET Kullanarak Excel'de Web Verilerini Alma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Excel'de Web Verilerini Alma: Adım Adım Kılavuz"
 "url": "/tr/net/import-export/retrieve-web-data-excel-aspose-cells-net/"
 "weight": 1
 ---

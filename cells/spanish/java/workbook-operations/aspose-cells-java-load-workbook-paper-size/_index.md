@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a utilizar Aspose.Cells para Java para administrar libros de Excel cargando archivos, accediendo a hojas de trabajo y verificando la configuración del tamaño del papel."
-"title": "Domine la gestión de libros de trabajo en Java&#58; Cargue y compruebe el tamaño del papel de Excel con Aspose.Cells"
+"title": "Domine la gestión de libros de trabajo en Java: Cargue y compruebe el tamaño del papel de Excel con Aspose.Cells"
 "url": "/es/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

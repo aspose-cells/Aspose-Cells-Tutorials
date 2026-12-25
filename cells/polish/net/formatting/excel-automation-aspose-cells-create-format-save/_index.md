@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się automatyzować zadania programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje tworzenie skoroszytów, formatowanie danych i zapisywanie, zwiększając Twoją produktywność."
-"title": "Automatyzacja programu Excel z Aspose.Cells .NET&#58; Twórz, formatuj i zapisuj skoroszyty w sposób wydajny"
+"title": "Automatyzacja programu Excel z Aspose.Cells .NET: Twórz, formatuj i zapisuj skoroszyty w sposób wydajny"
 "url": "/pl/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

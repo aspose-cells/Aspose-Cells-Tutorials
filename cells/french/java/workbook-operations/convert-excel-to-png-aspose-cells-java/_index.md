@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à convertir des feuilles Excel en images PNG de haute qualité avec Aspose.Cells pour Java. Suivez notre guide détaillé avec des exemples de code."
-"title": "Convertir Excel en PNG avec Aspose.Cells pour Java &#58; guide étape par étape"
+"title": "Convertir Excel en PNG avec Aspose.Cells pour Java: guide étape par étape"
 "url": "/fr/java/workbook-operations/convert-excel-to-png-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách áp dụng định dạng có điều kiện động trong Excel với Aspose.Cells cho .NET. Nâng cao khả năng trình bày và phân tích dữ liệu bằng thang màu, bộ biểu tượng và mười quy tắc hàng đầu."
-"title": "Làm chủ Định dạng có điều kiện trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Định dạng có điều kiện trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

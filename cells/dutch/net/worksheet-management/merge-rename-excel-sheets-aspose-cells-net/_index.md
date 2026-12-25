@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u meerdere Excel-bestanden samenvoegt tot één bestand en werkbladen opeenvolgend hernoemt met Aspose.Cells voor .NET. Verbeter uw productiviteit en stroomlijn uw workflows met deze uitgebreide handleiding."
-"title": "Excel-bladen samenvoegen en hernoemen met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Excel-bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

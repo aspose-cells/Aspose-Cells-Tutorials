@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как программно извлекать версии файлов Excel с помощью Aspose.Cells для Java. Это руководство охватывает все шаги от настройки до внедрения, обеспечивая совместимость с различными форматами Excel."
-"title": "Как получить версии файлов Excel с помощью Aspose.Cells для Java&#58; Руководство разработчика"
+"title": "Как получить версии файлов Excel с помощью Aspose.Cells для Java: Руководство разработчика"
 "url": "/ru/java/workbook-operations/retrieve-excel-file-versions-aspose-cells-java/"
 "weight": 1
 ---

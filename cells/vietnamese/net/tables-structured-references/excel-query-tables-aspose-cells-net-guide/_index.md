@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách đọc, sửa đổi và lưu Bảng truy vấn Excel bằng Aspose.Cells cho .NET. Hợp lý hóa quy trình quản lý dữ liệu của bạn."
-"title": "Làm chủ bảng truy vấn Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ bảng truy vấn Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-structured-references/excel-query-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

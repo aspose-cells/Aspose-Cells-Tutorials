@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการใช้ Aspose.Cells ใน .NET เพื่อจัดการไฟล์ Excel รวมถึงการสร้างสตรีมและการแทรกแถวที่จัดรูปแบบอย่างมีประสิทธิภาพ"
-"title": "การจัดการ Excel ด้วย Aspose.Cells&#58; Stream และการแทรกแถวสำหรับนักพัฒนา .NET"
+"title": "การจัดการ Excel ด้วย Aspose.Cells: Stream และการแทรกแถวสำหรับนักพัฒนา .NET"
 "url": "/th/net/data-manipulation/excel-manipulation-aspose-cells-net-stream-row-insertion/"
 "weight": 1
 ---

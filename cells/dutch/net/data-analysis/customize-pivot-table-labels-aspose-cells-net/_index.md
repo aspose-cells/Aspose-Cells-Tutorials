@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u draaitabellabels kunt aanpassen met Aspose.Cells voor .NET. Deze handleiding behandelt het overschrijven van standaardinstellingen, het implementeren van globalisatiefuncties en het opslaan als pdf."
-"title": "Pas draaitabellabels aan in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Pas draaitabellabels aan in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/customize-pivot-table-labels-aspose-cells-net/"
 "weight": 1
 ---

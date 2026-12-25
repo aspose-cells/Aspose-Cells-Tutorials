@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Maîtrisez la création et le style de classeurs Excel avec Aspose.Cells pour Java. Apprenez à automatiser les tâches Excel, à appliquer des styles WordArt et à optimiser efficacement de grands ensembles de données."
-"title": "Création et style de classeurs Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Création et style de classeurs Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/getting-started/excel-workbook-creation-aspose-cells-java/"
 "weight": 1
 ---

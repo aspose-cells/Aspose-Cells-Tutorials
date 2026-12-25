@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara ad automatizzare le attività di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come inserire righe e salvare cartelle di lavoro in modo efficiente, perfetto per semplificare la gestione dei dati."
-"title": "Automatizza l'inserimento e il salvataggio in Excel con Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Automatizza l'inserimento e il salvataggio in Excel con Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "How to Delete Blank Columns in Excel Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to efficiently delete blank columns from Excel files using Aspose.Cells for Java, enhancing data management and workflow automation."
 date: "2025-04-08"
 weight: 1

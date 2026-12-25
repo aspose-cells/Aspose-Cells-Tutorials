@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak przekonwertować arkusz kalkulacyjny programu Excel na obraz za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, opcje renderowania i praktyczne zastosowania."
-"title": "Konwersja arkusza kalkulacyjnego Excela na obraz za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Konwersja arkusza kalkulacyjnego Excela na obraz za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

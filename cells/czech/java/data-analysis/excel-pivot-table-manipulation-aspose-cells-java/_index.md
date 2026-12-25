@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak manipulovat s kontingenčními tabulkami v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, načítáním sešitů a pokročilými konfiguracemi, jako jsou mezisoučty a řazení."
-"title": "Manipulace s kontingenčními tabulkami v Excelu pomocí Aspose.Cells v Javě&#58; Komplexní průvodce"
+"title": "Manipulace s kontingenčními tabulkami v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce"
 "url": "/cs/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/"
 "weight": 1
 ---

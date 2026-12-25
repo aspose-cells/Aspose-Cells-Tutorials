@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come gestire le cartelle di lavoro di Excel in .NET utilizzando Aspose.Cells. Questa guida illustra come creare istanze, modificare le celle, impostare fogli attivi e salvare in formato SVG."
-"title": "Padroneggia la gestione delle cartelle di lavoro di Excel con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Padroneggia la gestione delle cartelle di lavoro di Excel con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

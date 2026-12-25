@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel sayfalarını yüksek kaliteli TIFF görüntülerine nasıl dönüştüreceğinizi öğrenin. Bu kılavuz LZW sıkıştırmasıyla kurulumu, yapılandırmayı ve işlemeyi kapsar."
-"title": "Excel Sayfalarını Aspose.Cells for .NET Kullanarak TIFF Görüntülerine Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "Excel Sayfalarını Aspose.Cells for .NET Kullanarak TIFF Görüntülerine Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/render-excel-sheets-tiff-images-aspose-cells-net/"
 "weight": 1
 ---

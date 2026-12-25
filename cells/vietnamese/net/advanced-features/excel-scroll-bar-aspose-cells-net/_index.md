@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách quản lý khả năng hiển thị thanh cuộn trong tệp Excel bằng Aspose.Cells cho .NET. Nâng cao trải nghiệm người dùng và tối ưu hóa hiệu suất với hướng dẫn từng bước của chúng tôi."
-"title": "Kiểm soát thanh cuộn Excel với Aspose.Cells .NET&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Kiểm soát thanh cuộn Excel với Aspose.Cells .NET: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/advanced-features/excel-scroll-bar-aspose-cells-net/"
 "weight": 1
 ---

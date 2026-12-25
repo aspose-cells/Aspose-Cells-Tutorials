@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cải thiện sổ làm việc Excel bằng cách đăng ký và gọi UDF bằng Aspose.Cells cho .NET. Làm chủ các hàm tùy chỉnh và tăng hiệu quả xử lý dữ liệu của bạn."
-"title": "Mở rộng Excel với Aspose.Cells&#58; Đăng ký và gọi các hàm do người dùng xác định (UDF) trong .NET"
+"title": "Mở rộng Excel với Aspose.Cells: Đăng ký và gọi các hàm do người dùng xác định (UDF) trong .NET"
 "url": "/vi/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

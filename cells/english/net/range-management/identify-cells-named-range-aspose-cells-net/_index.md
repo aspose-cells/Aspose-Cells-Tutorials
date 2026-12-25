@@ -1,5 +1,5 @@
 ---
-title: "How to Identify Cells in a Named Range Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Identify Cells in a Named Range Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently identify and manage cells within named ranges using Aspose.Cells for .NET, enhancing your Excel automation tasks."
 date: "2025-04-05"
 weight: 1

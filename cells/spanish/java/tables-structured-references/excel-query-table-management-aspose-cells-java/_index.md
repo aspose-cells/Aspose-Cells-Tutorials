@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a gestionar eficazmente las tablas de consulta de Excel con Aspose.Cells para Java, incluyendo la lectura, modificación y guardado de datos. Optimice sus flujos de trabajo de datos."
-"title": "Domine la gestión de tablas de consultas de Excel con Aspose.Cells en Java&#58; una guía completa"
+"title": "Domine la gestión de tablas de consultas de Excel con Aspose.Cells en Java: una guía completa"
 "url": "/es/java/tables-structured-references/excel-query-table-management-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się wykrywać formaty plików i sprawdzać szyfrowanie w plikach Excela przy użyciu Aspose.Cells dla .NET. Usprawnij zarządzanie danymi i zapewnij zgodność z wymogami bezpieczeństwa."
-"title": "Wykrywanie formatów plików i szyfrowanie za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wykrywanie formatów plików i szyfrowanie za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/security-protection/aspose-cells-net-detect-file-formats-encryption/"
 "weight": 1
 ---

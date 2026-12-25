@@ -1,5 +1,5 @@
 ---
-title: "Detecting File Formats with Aspose.Cells .NET&#58; A Comprehensive Guide for Workbook Operations"
+title: "Detecting File Formats with Aspose.Cells .NET: A Comprehensive Guide for Workbook Operations"
 description: "Master file format detection across Excel, Word, and PowerPoint using Aspose.Cells for .NET. Learn how to automate document processing efficiently."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tùy chỉnh công thức ô bằng Aspose.Cells .NET, tập trung vào cài đặt toàn cầu hóa cho các ứng dụng đa ngôn ngữ. Hướng dẫn toàn diện dành cho nhà phát triển."
-"title": "Hướng dẫn cài đặt toàn cầu hóa tùy chỉnh công thức ô trong Aspose.Cells .NET&#58;"
+"title": "Hướng dẫn cài đặt toàn cầu hóa tùy chỉnh công thức ô trong Aspose.Cells .NET:"
 "url": "/vi/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

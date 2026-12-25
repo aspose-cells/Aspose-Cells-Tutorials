@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 有效率地建立工作簿、新增工作表和自訂頁碼。"
-"title": "Aspose.Cells Java&#58;建立工作簿並在工作表中設定頁碼"
+"title": "Aspose.Cells Java:建立工作簿並在工作表中設定頁碼"
 "url": "/zh-hant/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

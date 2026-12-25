@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come utilizzare Aspose.Cells per Java per aggiungere immagini e formule alle cartelle di lavoro di Excel, migliorando così le tue capacità di personalizzazione dei fogli di calcolo."
-"title": "Padroneggiare Aspose.Cells Java&#58; aggiungere immagini e formule nelle cartelle di lavoro di Excel"
+"title": "Padroneggiare Aspose.Cells Java: aggiungere immagini e formule nelle cartelle di lavoro di Excel"
 "url": "/it/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

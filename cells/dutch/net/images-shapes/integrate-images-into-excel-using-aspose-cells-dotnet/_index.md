@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u afbeeldingen naadloos in Excel kunt integreren met Aspose.Cells voor .NET. Deze uitgebreide handleiding behandelt het laden van afbeeldingen, het maken van gegevenstabellen en het gebruiken van slimme markeringen."
-"title": "Afbeeldingen integreren in Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen integreren in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-shapes/integrate-images-into-excel-using-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitabı stilini ve resim eklemeyi nasıl otomatikleştireceğinizi öğrenin. Veri sunumlarınızı zahmetsizce geliştirin."
-"title": "Aspose.Cells&#58; ile Excel'i Otomatikleştirin Çalışma Kitaplarını Şekillendirin ve .NET'te Resim Ekleyin"
+"title": "Aspose.Cells: ile Excel'i Otomatikleştirin Çalışma Kitaplarını Şekillendirin ve .NET'te Resim Ekleyin"
 "url": "/tr/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

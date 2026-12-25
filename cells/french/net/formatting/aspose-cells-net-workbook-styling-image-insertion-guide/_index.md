@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser le style et l'insertion d'images dans vos classeurs Excel avec Aspose.Cells pour .NET. Améliorez vos présentations de données sans effort."
-"title": "Automatisez Excel avec Aspose.Cells &#58; style des classeurs et insertion d'images dans .NET"
+"title": "Automatisez Excel avec Aspose.Cells: style des classeurs et insertion d'images dans .NET"
 "url": "/fr/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

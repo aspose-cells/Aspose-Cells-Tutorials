@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a extraer eficientemente archivos de moléculas incrustadas (.mol) de Excel con Aspose.Cells para Java. Optimice su análisis de datos químicos con esta guía detallada paso a paso."
-"title": "Extraer archivos .mol de Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Extraer archivos .mol de Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/import-export/extract-mol-files-excel-aspose-cells-java/"
 "weight": 1
 ---

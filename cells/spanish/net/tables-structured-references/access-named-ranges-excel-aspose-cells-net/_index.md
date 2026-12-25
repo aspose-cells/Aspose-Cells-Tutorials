@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a acceder a rangos con nombre en archivos de Excel con Aspose.Cells para .NET. Esta guía proporciona instrucciones paso a paso y ejemplos de código."
-"title": "Cómo acceder a rangos con nombre en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo acceder a rangos con nombre en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/tables-structured-references/access-named-ranges-excel-aspose-cells-net/"
 "weight": 1
 ---

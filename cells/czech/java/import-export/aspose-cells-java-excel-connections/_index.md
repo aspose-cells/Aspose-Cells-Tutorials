@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak spravovat a analyzovat externí připojení v sešitech aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Zjednodušte si pracovní postupy integrace dat s tímto komplexním průvodcem."
-"title": "Aspose.Cells Java&#58; Zvládnutí připojení sešitů Excelu pro integraci a analýzu dat"
+"title": "Aspose.Cells Java: Zvládnutí připojení sešitů Excelu pro integraci a analýzu dat"
 "url": "/cs/java/import-export/aspose-cells-java-excel-connections/"
 "weight": 1
 ---

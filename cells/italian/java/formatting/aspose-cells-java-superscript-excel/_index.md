@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come applicare la formattazione in apice alle celle di Excel utilizzando Aspose.Cells per Java. Segui questa guida passo passo per migliorare i tuoi documenti Excel con notazioni scientifiche e altro ancora."
-"title": "Come impostare l'apice nelle celle di Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come impostare l'apice nelle celle di Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/aspose-cells-java-superscript-excel/"
 "weight": 1
 ---

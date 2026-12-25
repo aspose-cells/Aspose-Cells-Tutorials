@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi bảng tính Excel thành hình ảnh TIFF chất lượng cao bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tải sổ làm việc, cấu hình tùy chọn hình ảnh và hiển thị bảng tính hiệu quả."
-"title": "Chuyển đổi bảng tính Excel sang hình ảnh TIFF bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi bảng tính Excel sang hình ảnh TIFF bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/convert-excel-sheets-tiff-aspose-cells-java/"
 "weight": 1
 ---

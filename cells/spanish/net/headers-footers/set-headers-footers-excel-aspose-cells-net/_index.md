@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a configurar encabezados y pies de página en Excel mediante programación con Aspose.Cells para .NET. Esta guía abarca la instalación, configuración y aplicaciones prácticas."
-"title": "Establecer encabezados y pies de página en Excel con Aspose.Cells .NET&#58; guía paso a paso"
+"title": "Establecer encabezados y pies de página en Excel con Aspose.Cells .NET: guía paso a paso"
 "url": "/es/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

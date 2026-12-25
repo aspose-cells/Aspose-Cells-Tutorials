@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan proses penyalinan gambar, bagan, dan bentuk antar lembar kerja Excel menggunakan Aspose.Cells untuk .NET dengan panduan komprehensif ini."
-"title": "Cara Menyalin Bentuk Antar Lembar Kerja Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyalin Bentuk Antar Lembar Kerja Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/copy-shapes-between-sheets-aspose-cells-net/"
 "weight": 1
 ---

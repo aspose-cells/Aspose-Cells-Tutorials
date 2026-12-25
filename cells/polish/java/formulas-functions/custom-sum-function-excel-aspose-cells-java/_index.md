@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak rozszerzyć silnik obliczeniowy za pomocą Aspose.Cells for Java, dostosowując funkcję SUM programu Excel poprzez dodanie stałej wartości. Idealne do unikalnych obliczeń biznesowych."
-"title": "Niestandardowa funkcja SUMA w programie Excel przy użyciu Aspose.Cells Java&#58; Ulepsz swoje obliczenia"
+"title": "Niestandardowa funkcja SUMA w programie Excel przy użyciu Aspose.Cells Java: Ulepsz swoje obliczenia"
 "url": "/pl/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

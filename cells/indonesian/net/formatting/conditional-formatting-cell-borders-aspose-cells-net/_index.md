@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengatur batas sel secara kondisional dengan Aspose.Cells untuk .NET. Sempurnakan presentasi data Anda dengan menerapkan batas putus-putus berdasarkan kriteria tertentu."
-"title": "Mengatur Batas Sel Bersyarat di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Mengatur Batas Sel Bersyarat di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/formatting/conditional-formatting-cell-borders-aspose-cells-net/"
 "weight": 1
 ---

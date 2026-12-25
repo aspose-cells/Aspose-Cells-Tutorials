@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara a rilevare i formati di file e a controllare la crittografia nei file Excel utilizzando Aspose.Cells per .NET. Semplifica la gestione dei dati e garantisci la conformità alla sicurezza."
-"title": "Rileva formati di file e crittografia con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Rileva formati di file e crittografia con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/security-protection/aspose-cells-net-detect-file-formats-encryption/"
 "weight": 1
 ---

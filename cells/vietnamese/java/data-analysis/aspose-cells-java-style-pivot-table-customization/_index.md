@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách cải thiện báo cáo Excel bằng Aspose.Cells for Java bằng cách tùy chỉnh kiểu và bảng trục. Nâng cao trình bày dữ liệu của bạn với hướng dẫn toàn diện này."
-"title": "Hướng dẫn tùy chỉnh bảng Pivot & phong cách Aspose.Cells for Java&#58;"
+"title": "Hướng dẫn tùy chỉnh bảng Pivot & phong cách Aspose.Cells for Java:"
 "url": "/vi/java/data-analysis/aspose-cells-java-style-pivot-table-customization/"
 "weight": 1
 ---

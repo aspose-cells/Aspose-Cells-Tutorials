@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Làm chủ Aspose.Cells .NET&#58; Xóa Sheets & Xử lý Streams"
+"title": "Làm chủ Aspose.Cells .NET: Xóa Sheets & Xử lý Streams"
 "url": "/vi/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

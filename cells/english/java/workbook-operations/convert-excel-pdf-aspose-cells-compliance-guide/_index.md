@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to PDF Using Aspose.Cells Java&#58; A Compliance Guide for PDFA-1a"
+title: "Convert Excel to PDF Using Aspose.Cells Java: A Compliance Guide for PDFA-1a"
 description: "Learn how to convert Excel workbooks into PDFA-1a compliant PDFs using Aspose.Cells for Java. Follow this step-by-step compliance guide."
 date: "2025-04-07"
 weight: 1

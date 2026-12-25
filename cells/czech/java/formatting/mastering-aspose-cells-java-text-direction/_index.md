@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak nastavit směr textu v buňkách aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Tato příručka se zabývá vytvářením sešitů, nastavováním hodnot buněk a ukládáním souborů."
-"title": "Zvládnutí směru textu v buňkách Excelu s Aspose.Cells pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí směru textu v buňkách Excelu s Aspose.Cells pro Javu: Komplexní průvodce"
 "url": "/cs/java/formatting/mastering-aspose-cells-java-text-direction/"
 "weight": 1
 ---

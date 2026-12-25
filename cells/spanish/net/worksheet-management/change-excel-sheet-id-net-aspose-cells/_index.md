@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a cambiar los ID de las hojas de cálculo de Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, ejemplos de código y las prácticas recomendadas para una gestión eficiente de las hojas de cálculo."
-"title": "Cómo cambiar los ID de hojas de Excel en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Cómo cambiar los ID de hojas de Excel en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/"
 "weight": 1
 ---

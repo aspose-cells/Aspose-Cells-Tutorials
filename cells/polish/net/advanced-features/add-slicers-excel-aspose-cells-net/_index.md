@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dynamicznie dodawać fragmentatory do tabel programu Excel za pomocą Aspose.Cells for .NET, przekształcając statyczne raporty w interaktywne pulpity nawigacyjne."
-"title": "Jak dodać fragmentatory do tabel programu Excel za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodać fragmentatory do tabel programu Excel za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/advanced-features/add-slicers-excel-aspose-cells-net/"
 "weight": 1
 ---

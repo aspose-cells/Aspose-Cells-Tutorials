@@ -1,5 +1,5 @@
 ---
-title: "Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to automate Excel filtering with the 'Ends With' function using Aspose.Cells for Java. Enhance your data analysis workflows efficiently."
 date: "2025-04-07"
 weight: 1

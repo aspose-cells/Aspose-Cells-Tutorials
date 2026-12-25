@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à supprimer efficacement plusieurs lignes d'une feuille de calcul Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, la mise en œuvre et les bonnes pratiques."
-"title": "Maîtriser la suppression de lignes Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtriser la suppression de lignes Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/data-manipulation/excel-row-deletion-aspose-cells-java-guide/"
 "weight": 1
 ---

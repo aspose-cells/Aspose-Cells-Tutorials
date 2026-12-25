@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear gráficos circulares dinámicos con líneas guía usando Aspose.Cells para .NET. Siga esta guía para mejorar sus habilidades de visualización de datos."
-"title": "Creación de gráficos circulares con líneas guía en Aspose.Cells .NET&#58; una guía completa"
+"title": "Creación de gráficos circulares con líneas guía en Aspose.Cells .NET: una guía completa"
 "url": "/es/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

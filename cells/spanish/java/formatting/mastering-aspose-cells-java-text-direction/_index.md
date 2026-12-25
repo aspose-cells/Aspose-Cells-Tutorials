@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a configurar la dirección del texto en celdas de Excel con Aspose.Cells para Java. Esta guía explica cómo crear libros, configurar valores de celda y guardar archivos."
-"title": "Dominar la dirección del texto en celdas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Dominar la dirección del texto en celdas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/mastering-aspose-cells-java-text-direction/"
 "weight": 1
 ---

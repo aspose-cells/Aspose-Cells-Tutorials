@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 管理 Excel 檔案中的樣式和字體。本指南涵蓋工作簿設定、樣式建立和字體自訂。"
-"title": "掌握 Aspose.Cells for Java&#58;進階 Excel 樣式和字體管理指南"
+"title": "掌握 Aspose.Cells for Java:進階 Excel 樣式和字體管理指南"
 "url": "/zh-hant/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

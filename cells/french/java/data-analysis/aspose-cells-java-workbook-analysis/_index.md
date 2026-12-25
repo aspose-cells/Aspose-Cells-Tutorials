@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à analyser efficacement les classeurs Excel avec Aspose.Cells pour Java. Ce guide couvre le chargement des classeurs, l'itération des feuilles de calcul et la vérification des formes et des cellules initialisées."
-"title": "Maîtrisez l'analyse des classeurs et des feuilles de calcul en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtrisez l'analyse des classeurs et des feuilles de calcul en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

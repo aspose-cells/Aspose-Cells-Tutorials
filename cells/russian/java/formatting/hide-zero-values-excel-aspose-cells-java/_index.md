@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как скрыть нулевые значения в Excel с помощью Aspose.Cells для Java, повысив ясность и наглядность данных в ваших электронных таблицах."
-"title": "Скройте нулевые значения в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Скройте нулевые значения в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/hide-zero-values-excel-aspose-cells-java/"
 "weight": 1
 ---

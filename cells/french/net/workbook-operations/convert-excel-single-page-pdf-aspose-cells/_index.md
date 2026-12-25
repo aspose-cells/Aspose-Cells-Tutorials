@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir des fichiers Excel en PDF monopage avec Aspose.Cells pour .NET. Simplifiez la présentation de vos données grâce à ce guide facile à suivre."
-"title": "Convertir un fichier Excel en PDF monopage à l'aide d'Aspose.Cells pour .NET &#58; guide étape par étape"
+"title": "Convertir un fichier Excel en PDF monopage à l'aide d'Aspose.Cells pour .NET: guide étape par étape"
 "url": "/fr/net/workbook-operations/convert-excel-single-page-pdf-aspose-cells/"
 "weight": 1
 ---

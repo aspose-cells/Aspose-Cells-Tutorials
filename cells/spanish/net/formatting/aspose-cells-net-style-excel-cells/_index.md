@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a aplicar estilos a celdas de Excel fácilmente con Aspose.Cells para .NET. Esta guía explica la creación y aplicación de estilos en C#, ideal para automatizar sus informes de Excel."
-"title": "Diseñe celdas de Excel fácilmente con Aspose.Cells .NET&#58; una guía completa para desarrolladores de C#"
+"title": "Diseñe celdas de Excel fácilmente con Aspose.Cells .NET: una guía completa para desarrolladores de C#"
 "url": "/es/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

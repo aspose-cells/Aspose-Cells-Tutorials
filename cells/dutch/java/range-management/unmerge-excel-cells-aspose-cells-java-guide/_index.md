@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je cellen in Excel-bestanden efficiënt kunt ontkoppelen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, detectie en het ontkoppelen van samengevoegde cellen met codevoorbeelden."
-"title": "Excel-cellen samenvoegen in Java met Aspose.Cells&#58; een stapsgewijze handleiding"
+"title": "Excel-cellen samenvoegen in Java met Aspose.Cells: een stapsgewijze handleiding"
 "url": "/nl/java/range-management/unmerge-excel-cells-aspose-cells-java-guide/"
 "weight": 1
 ---

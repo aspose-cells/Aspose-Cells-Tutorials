@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengelola tautan eksternal di Excel dengan C# menggunakan Aspose.Cells. Panduan ini mencakup penyiapan, pengambilan rentang yang ditautkan, dan pengoptimalan kinerja."
-"title": "Menguasai Tautan Eksternal Excel Menggunakan C# dan Aspose.Cells&#58; Panduan Lengkap untuk Pengembang .NET"
+"title": "Menguasai Tautan Eksternal Excel Menggunakan C# dan Aspose.Cells: Panduan Lengkap untuk Pengembang .NET"
 "url": "/id/net/advanced-features/excel-external-links-csharp-aspose-cells-guide/"
 "weight": 1
 ---

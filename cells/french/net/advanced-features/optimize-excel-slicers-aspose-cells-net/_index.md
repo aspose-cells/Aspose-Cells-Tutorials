@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment optimiser les segments Excel avec Aspose.Cells pour .NET. Ce guide couvre le chargement des classeurs, la configuration des propriétés des segments et l'enregistrement des fichiers."
-"title": "Optimiser les segments Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Optimiser les segments Excel à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

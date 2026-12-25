@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak skutecznie manipulować danymi w programie Excel za pomocą Aspose.Cells dla Java. Ten przewodnik obejmuje dodawanie ciągów, liczb, dat i innych."
-"title": "Opanowanie manipulacji danymi w programie Excel z Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Opanowanie manipulacji danymi w programie Excel z Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/data-manipulation/mastering-data-manipulation-excel-aspose-cells-java/"
 "weight": 1
 ---

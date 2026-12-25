@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come regolare in modo efficiente l'altezza di tutte le righe in Excel con Aspose.Cells .NET in C#. Perfetto per standardizzare i report e migliorare la presentazione dei dati."
-"title": "Automatizza la regolazione dell'altezza delle righe di Excel utilizzando Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Automatizza la regolazione dell'altezza delle righe di Excel utilizzando Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/formatting/excel-row-heights-aspose-cells-net-guide/"
 "weight": 1
 ---

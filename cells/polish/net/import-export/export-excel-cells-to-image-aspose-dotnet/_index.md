@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak eksportować określone komórki z arkusza kalkulacyjnego programu Excel do obrazów przy użyciu narzędzia Aspose.Cells dla platformy .NET, idealnego do prezentacji i aplikacji internetowych."
-"title": "Eksportowanie komórek Excela do obrazu za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Eksportowanie komórek Excela do obrazu za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/import-export/export-excel-cells-to-image-aspose-dotnet/"
 "weight": 1
 ---

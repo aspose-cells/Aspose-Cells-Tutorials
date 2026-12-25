@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come personalizzare le etichette delle tabelle pivot con Aspose.Cells per .NET. Questa guida illustra come ignorare le impostazioni predefinite, implementare le funzionalità di globalizzazione e salvare in formato PDF."
-"title": "Personalizzazione delle etichette delle tabelle pivot in .NET tramite Aspose.Cells&#58; una guida completa"
+"title": "Personalizzazione delle etichette delle tabelle pivot in .NET tramite Aspose.Cells: una guida completa"
 "url": "/it/net/data-analysis/customize-pivot-table-labels-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как защитить ваши книги Excel с помощью Aspose.Cells в Java, применив защиту от записи и указав автора. Следуйте этому пошаговому руководству для повышения безопасности данных."
-"title": "Защитите рабочие книги Excel с помощью Aspose.Cells в Java&#58; Примените защиту от записи и авторство"
+"title": "Защитите рабочие книги Excel с помощью Aspose.Cells в Java: Примените защиту от записи и авторство"
 "url": "/ru/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

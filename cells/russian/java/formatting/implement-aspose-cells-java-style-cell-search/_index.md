@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как автоматизировать поиск ячеек на основе стилей в Excel с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, поиск по стилю и изменение ячеек программным способом."
-"title": "Реализуйте Aspose.Cells для Java&#58; Освоение поиска ячеек на основе стилей в Excel"
+"title": "Реализуйте Aspose.Cells для Java: Освоение поиска ячеек на основе стилей в Excel"
 "url": "/ru/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

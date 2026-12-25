@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come aprire file Excel crittografati utilizzando Aspose.Cells per Java. Questa guida fornisce istruzioni dettagliate, suggerimenti e applicazioni pratiche per la gestione di cartelle di lavoro protette."
-"title": "Sblocca i file Excel crittografati con Aspose.Cells in Java&#58; una guida completa"
+"title": "Sblocca i file Excel crittografati con Aspose.Cells in Java: una guida completa"
 "url": "/it/java/security-protection/open-encrypted-excel-files-aspose-cells-java/"
 "weight": 1
 ---

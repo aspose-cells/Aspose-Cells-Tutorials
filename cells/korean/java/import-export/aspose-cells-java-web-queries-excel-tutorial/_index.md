@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서에서 웹 쿼리를 관리하는 방법을 알아보세요. 이 자세한 튜토리얼을 통해 데이터 처리 능력을 향상시켜 보세요."
-"title": "Excel에서 웹 쿼리를 위한 Aspose.Cells Java 마스터하기&#58; 포괄적인 가이드"
+"title": "Excel에서 웹 쿼리를 위한 Aspose.Cells Java 마스터하기: 포괄적인 가이드"
 "url": "/ko/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

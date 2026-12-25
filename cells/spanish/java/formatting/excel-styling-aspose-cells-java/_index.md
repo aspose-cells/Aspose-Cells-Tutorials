@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar la aplicación de estilos en Excel con Aspose.Cells para Java. Descubra cómo aplicar estilos, definir colores y patrones, y guardar archivos mediante programación."
-"title": "Domine el estilo de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Domine el estilo de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/excel-styling-aspose-cells-java/"
 "weight": 1
 ---

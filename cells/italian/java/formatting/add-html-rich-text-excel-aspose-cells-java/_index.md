@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come migliorare i tuoi fogli di calcolo Excel con testo HTML avanzato utilizzando Aspose.Cells per Java. Questa guida fornisce istruzioni dettagliate, applicazioni pratiche e suggerimenti per le prestazioni."
-"title": "Come aggiungere testo HTML in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come aggiungere testo HTML in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/add-html-rich-text-excel-aspose-cells-java/"
 "weight": 1
 ---

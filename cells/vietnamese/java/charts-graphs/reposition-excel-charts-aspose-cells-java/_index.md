@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách định vị chính xác biểu đồ trong tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, thao tác biểu đồ và lưu thay đổi hiệu quả."
-"title": "Định vị lại biểu đồ Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Định vị lại biểu đồ Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

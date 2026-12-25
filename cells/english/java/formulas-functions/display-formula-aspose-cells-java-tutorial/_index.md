@@ -1,5 +1,5 @@
 ---
-title: "How to Display Worksheet Formulas Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Display Worksheet Formulas Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to use Aspose.Cells for Java to display formulas in Excel worksheets with this step-by-step tutorial. Perfect for developers automating Excel tasks."
 date: "2025-04-08"
 weight: 1

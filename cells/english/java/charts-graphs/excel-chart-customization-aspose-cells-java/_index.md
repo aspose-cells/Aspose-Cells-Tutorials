@@ -1,5 +1,5 @@
 ---
-title: "Excel Chart Customization in Java&#58; Mastering Aspose.Cells for Seamless Data Visualization"
+title: "Excel Chart Customization in Java: Mastering Aspose.Cells for Seamless Data Visualization"
 description: "Learn how to customize Excel charts using Aspose.Cells for Java. Disable text wrapping, enhance data label clarity, and improve your data visualizations with ease."
 date: "2025-04-08"
 weight: 1

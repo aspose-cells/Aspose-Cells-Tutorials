@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara membuat, menyimpan, dan menyesuaikan pengaturan halaman di buku kerja Excel menggunakan Aspose.Cells untuk Java. Sempurna untuk mengotomatiskan laporan dan pemrosesan data."
-"title": "Menguasai Aspose.Cells Java&#58; Membuat Instansiasi dan Mengonfigurasi Buku Kerja Excel untuk Pengaturan Halaman yang Efektif"
+"title": "Menguasai Aspose.Cells Java: Membuat Instansiasi dan Mengonfigurasi Buku Kerja Excel untuk Pengaturan Halaman yang Efektif"
 "url": "/id/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

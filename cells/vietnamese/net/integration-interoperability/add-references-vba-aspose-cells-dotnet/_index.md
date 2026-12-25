@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm tham chiếu đã đăng ký vào các dự án Excel VBA của bạn một cách liền mạch bằng Aspose.Cells for .NET. Đơn giản hóa các tác vụ tự động hóa của bạn với hướng dẫn chi tiết này."
-"title": "Thêm tham chiếu vào dự án VBA bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm tham chiếu vào dự án VBA bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à créer, enregistrer et personnaliser des mises en page dans des classeurs Excel avec Aspose.Cells pour Java. Idéal pour automatiser les rapports et le traitement des données."
-"title": "Maîtriser Aspose.Cells Java &#58; Instanciation et configuration de classeurs Excel pour une mise en page efficace"
+"title": "Maîtriser Aspose.Cells Java: Instanciation et configuration de classeurs Excel pour une mise en page efficace"
 "url": "/fr/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

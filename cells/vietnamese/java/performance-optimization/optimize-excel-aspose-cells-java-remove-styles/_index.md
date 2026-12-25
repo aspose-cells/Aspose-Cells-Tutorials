@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách xóa hiệu quả các kiểu không sử dụng khỏi tệp Excel bằng Aspose.Cells Java, nâng cao hiệu suất và giảm kích thước tệp."
-"title": "Tối ưu hóa các tệp Excel&#58; Xóa các kiểu không sử dụng bằng Aspose.Cells Java để có hiệu suất tốt hơn"
+"title": "Tối ưu hóa các tệp Excel: Xóa các kiểu không sử dụng bằng Aspose.Cells Java để có hiệu suất tốt hơn"
 "url": "/vi/java/performance-optimization/optimize-excel-aspose-cells-java-remove-styles/"
 "weight": 1
 ---

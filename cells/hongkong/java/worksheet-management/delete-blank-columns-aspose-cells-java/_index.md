@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 有效地從 Excel 檔案中刪除空白列，增強資料管理和工作流程自動化。"
-"title": "如何使用 Aspose.Cells Java&#58; 刪除 Excel 中的空白列綜合指南"
+"title": "如何使用 Aspose.Cells Java: 刪除 Excel 中的空白列綜合指南"
 "url": "/zh-hant/java/worksheet-management/delete-blank-columns-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java için Aspose.Cells'i kullanarak A4, A3, A2 ve Letter gibi kağıt boyutlarını nasıl ayarlayacağınızı ve alacağınızı öğrenin. Bu kılavuz kurulumdan gelişmiş yapılandırmalara kadar her şeyi kapsar."
-"title": "Aspose.Cells Java&#58;da Ana Kağıt Boyutu Ayarı&#58; Başlıkları ve Altbilgileri Kolayca Yapılandırın"
+"title": "Aspose.Cells Java:da Ana Kağıt Boyutu Ayarı: Başlıkları ve Altbilgileri Kolayca Yapılandırın"
 "url": "/tr/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

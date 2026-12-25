@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Excel çalışma kitaplarını düzenlemeye yönelik bu adım adım eğitimle Java için Aspose.Cells'te ustalaşın. Lisansları nasıl uygulayacağınızı, çalışma kitaplarını nasıl oluşturacağınızı ve nasıl değiştireceğinizi öğrenin."
-"title": "Java için Aspose.Cells&#58; Excel Çalışma Kitabı Düzenlemesine Yönelik Kapsamlı Kılavuz"
+"title": "Java için Aspose.Cells: Excel Çalışma Kitabı Düzenlemesine Yönelik Kapsamlı Kılavuz"
 "url": "/tr/java/workbook-operations/mastering-aspose-cells-java-excel-manipulation/"
 "weight": 1
 ---

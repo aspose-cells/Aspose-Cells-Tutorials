@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Words Java için bir kod eğitimi"
-"title": "Guide&#58; Aspose.Cells Java Lisansı ve Excel Görevleri"
+"title": "Guide: Aspose.Cells Java Lisansı ve Excel Görevleri"
 "url": "/tr/java/getting-started/aspose-cells-java-license-excel-operations-guide/"
 "weight": 1
 ---

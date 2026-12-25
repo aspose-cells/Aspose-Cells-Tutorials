@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 設定列寬（以像素為單位）。本指南涵蓋安裝、程式碼範例和實際應用。"
-"title": "使用 Aspose.Cells for Java&#58; 設定列寬（以像素為單位）完整指南"
+"title": "使用 Aspose.Cells for Java: 設定列寬（以像素為單位）完整指南"
 "url": "/zh-hant/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

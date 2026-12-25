@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan buku kerja Excel menggunakan Aspose.Cells for .NET. Tambahkan bagan dan bentuk interaktif dengan mudah."
-"title": "Otomatisasi Excel dengan Aspose.Cells&#58; Membuat Bagan & Bentuk dalam .NET"
+"title": "Otomatisasi Excel dengan Aspose.Cells: Membuat Bagan & Bentuk dalam .NET"
 "url": "/id/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie wyszukiwać i wyodrębniać dane w plikach Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i zaawansowane techniki."
-"title": "Opanowanie wyszukiwania komórek w programie Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie wyszukiwania komórek w programie Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

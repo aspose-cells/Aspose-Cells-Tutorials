@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中自動新增複選框。請依照本逐步指南可以提高工作效率並簡化資料驗證任務。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 中新增複選框&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 中新增複選框:逐步指南"
 "url": "/zh-hant/java/data-validation/add-checkbox-excel-aspose-cells-java/"
 "weight": 1
 ---

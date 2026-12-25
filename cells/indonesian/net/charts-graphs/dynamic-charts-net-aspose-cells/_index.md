@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat bagan yang dinamis dan menarik secara visual di Excel menggunakan Aspose.Cells dengan panduan langkah demi langkah ini. Sempurna untuk pengembang dan analis data."
-"title": "Membuat Bagan Dinamis di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Membuat Bagan Dinamis di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/charts-graphs/dynamic-charts-net-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tích hợp hình ảnh liền mạch vào Excel với Aspose.Cells cho .NET. Hướng dẫn toàn diện này bao gồm tải hình ảnh, tạo bảng dữ liệu và sử dụng Smart Markers."
-"title": "Cách tích hợp hình ảnh vào Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tích hợp hình ảnh vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/integrate-images-into-excel-using-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak eksportować wykresy Excela jako wysokiej jakości pliki PDF z niestandardowymi rozmiarami stron przy użyciu Aspose.Cells for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć prezentacje dokumentów."
-"title": "Eksportuj wykresy Excela do PDF za pomocą Aspose.Cells for Java&#58; Przewodnik po niestandardowych rozmiarach stron"
+"title": "Eksportuj wykresy Excela do PDF za pomocą Aspose.Cells for Java: Przewodnik po niestandardowych rozmiarach stron"
 "url": "/pl/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/"
 "weight": 1
 ---

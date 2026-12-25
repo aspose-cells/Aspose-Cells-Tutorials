@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Découvrez comment créer des objets de données encapsulés sécurisés et efficaces en Java à l'aide d'Aspose.Cells pour une manipulation avancée des fichiers Excel."
-"title": "Implémentation d'objets de données encapsulés en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Implémentation d'objets de données encapsulés en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/integration-interoperability/java-encapsulation-aspose-cells-guide/"
 "weight": 1
 ---

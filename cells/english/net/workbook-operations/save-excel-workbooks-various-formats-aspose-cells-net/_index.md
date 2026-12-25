@@ -1,5 +1,5 @@
 ---
-title: "Save Excel Workbooks in Multiple Formats with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Save Excel Workbooks in Multiple Formats with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to save Excel workbooks as XLS, XLSX, PDF, and more using Aspose.Cells for .NET. Optimize your data workflows efficiently."
 date: "2025-04-05"
 weight: 1

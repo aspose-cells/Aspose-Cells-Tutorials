@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中載入、存取和保護 VBA 專案。本指南涵蓋了從設定到保護工作簿的所有內容。"
-"title": "使用 Java 中的 Aspose.Cells 保護 Excel VBA 專案&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 保護 Excel VBA 專案:綜合指南"
 "url": "/zh-hant/java/security-protection/secure-vba-projects-excel-aspose-cells-java/"
 "weight": 1
 ---

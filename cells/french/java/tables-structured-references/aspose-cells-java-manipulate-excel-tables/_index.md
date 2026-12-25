@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à manipuler des tableaux Excel avec Aspose.Cells pour Java. Ce guide explique comment configurer, consulter, modifier et enregistrer efficacement les données des tableaux."
-"title": "Aspose.Cells Java &#58; Maîtriser la manipulation des tableaux Excel via les cellules"
+"title": "Aspose.Cells Java: Maîtriser la manipulation des tableaux Excel via les cellules"
 "url": "/fr/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt formaterar pivottabeller i Excel med Aspose.Cells för .NET. Upptäck viktiga funktioner, praktiska exempel och optimeringstips."
-"title": "Bemästra pivottabellformatering med Aspose.Cells .NET&#58; En omfattande guide för dataanalytiker"
+"title": "Bemästra pivottabellformatering med Aspose.Cells .NET: En omfattande guide för dataanalytiker"
 "url": "/sv/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

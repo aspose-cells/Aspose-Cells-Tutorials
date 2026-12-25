@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la agrupación y el esquema en Excel con Aspose.Cells para Java. Siga esta guía para mejorar la presentación de sus datos de forma eficiente."
-"title": "Agrupar y esquematizar filas y columnas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Agrupar y esquematizar filas y columnas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/range-management/excel-group-rows-columns-aspose-cells-java/"
 "weight": 1
 ---

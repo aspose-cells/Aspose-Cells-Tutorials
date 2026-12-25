@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować indeksy komórek na odwołania do programu Excel za pomocą Aspose.Cells dla .NET dzięki temu szczegółowemu samouczkowi. Ulepsz swoje aplikacje arkuszy kalkulacyjnych już dziś!"
-"title": "Konwersja odniesień do komórek programu Excel przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Konwersja odniesień do komórek programu Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/"
 "weight": 1
 ---

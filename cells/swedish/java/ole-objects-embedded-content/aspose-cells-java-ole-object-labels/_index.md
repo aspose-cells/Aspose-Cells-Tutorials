@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du ändrar och verifierar OLE-objektetiketter i Excel med Aspose.Cells för Java. Den här guiden behandlar installation, kodningsexempel och praktiska tillämpningar."
-"title": "Ändra och verifiera OLE-objektetiketter i Excel med Aspose.Cells Java &#5; En omfattande guide"
+"title": "Ändra och verifiera OLE-objektetiketter i Excel med Aspose.Cells Java: En omfattande guide"
 "url": "/sv/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u draaitabellen in Excel effectief opmaakt met Aspose.Cells voor .NET. Ontdek de belangrijkste functies, praktische voorbeelden en optimalisatietips."
-"title": "Master draaitabelopmaak met Aspose.Cells .NET&#58; een uitgebreide handleiding voor data-analisten"
+"title": "Master draaitabelopmaak met Aspose.Cells .NET: een uitgebreide handleiding voor data-analisten"
 "url": "/nl/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách quản lý các kết nối bên ngoài trong các tệp XLSB bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách đọc, sửa đổi và lưu các kết nối cơ sở dữ liệu một cách hiệu quả."
-"title": "Quản lý kết nối bên ngoài trong tệp XLSB với Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý kết nối bên ngoài trong tệp XLSB với Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Poznaj sposoby efektywnego zarządzania zasobami w środowisku .NET przy użyciu Aspose.Cells. Poznaj techniki ręcznego i automatycznego usuwania zasobów w celu uzyskania optymalnej wydajności aplikacji."
-"title": "Optymalizacja zarządzania zasobami .NET za pomocą Aspose.Cells&#58; Kompletny przewodnik"
+"title": "Optymalizacja zarządzania zasobami .NET za pomocą Aspose.Cells: Kompletny przewodnik"
 "url": "/pl/net/performance-optimization/mastering-resource-management-aspose-cells-dotnet/"
 "weight": 1
 ---

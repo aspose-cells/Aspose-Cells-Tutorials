@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć dynamiczne i atrakcyjne wizualnie wykresy w programie Excel przy użyciu Aspose.Cells, korzystając z tego przewodnika krok po kroku. Idealne dla programistów i analityków danych."
-"title": "Tworzenie dynamicznych wykresów w .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Tworzenie dynamicznych wykresów w .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/dynamic-charts-net-aspose-cells/"
 "weight": 1
 ---

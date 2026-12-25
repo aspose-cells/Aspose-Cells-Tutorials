@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 電子表格轉換為帶有工具提示的互動式 HTML 頁面。增強網路上的資料可存取性和呈現效果。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 轉換為帶有工具提示的 HTML綜合指南"
+"title": "使用 Aspose.Cells Java: 將 Excel 轉換為帶有工具提示的 HTML綜合指南"
 "url": "/zh-hant/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a criar e gerenciar marcadores em PDF usando o Aspose.Cells para Java. Este guia aborda o carregamento de pastas de trabalho, a configuração de marcadores e a exportação para PDF."
-"title": "Como criar marcadores de PDF em Java com Aspose.Cells&#58; um guia completo"
+"title": "Como criar marcadores de PDF em Java com Aspose.Cells: um guia completo"
 "url": "/pt/java/workbook-operations/guide-create-pdf-bookmarks-java-aspose-cells/"
 "weight": 1
 ---

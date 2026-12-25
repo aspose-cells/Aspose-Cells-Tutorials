@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a abrir fácilmente archivos antiguos de Microsoft Excel con la potente biblioteca Aspose.Cells en Java. Explore la configuración, el uso y sus aplicaciones prácticas."
-"title": "Abrir archivos de Excel 97/2003 en Java con Aspose.Cells&#58; una guía completa"
+"title": "Abrir archivos de Excel 97/2003 en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/workbook-operations/open-excel-97-2003-files-java-aspose-cells/"
 "weight": 1
 ---

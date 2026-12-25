@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a aplicar efectos de sombra a las formas de Excel con Aspose.Cells para Java. Mejore sus hojas de cálculo con un estilo visual profesional."
-"title": "Cómo aplicar efectos de sombra en Java usando Aspose.Cells&#58; una guía completa"
+"title": "Cómo aplicar efectos de sombra en Java usando Aspose.Cells: una guía completa"
 "url": "/es/java/formatting/mastering-shadow-effects-java-aspose-cells/"
 "weight": 1
 ---

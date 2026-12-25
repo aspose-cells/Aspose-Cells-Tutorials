@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak używać Aspose.Cells .NET do wydajnego wyświetlania formuł w skoroszytach programu Excel. Ten przewodnik obejmuje konfigurację, manipulację skoroszytem i praktyczne zastosowania."
-"title": "Wyświetlanie formuł w programie Excel przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik po efektywnym zarządzaniu skoroszytami"
+"title": "Wyświetlanie formuł w programie Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik po efektywnym zarządzaniu skoroszytami"
 "url": "/pl/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

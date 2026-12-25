@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Tìm hiểu cách tự động tạo sổ làm việc Excel, thêm các điều khiển ActiveX tương tác và lưu chúng bằng Aspose.Cells cho .NET. Hoàn hảo để nâng cao năng suất trong môi trường dựa trên dữ liệu."
-"title": "Tự động hóa sổ làm việc Excel với Aspose.Cells cho .NET&#58; Tạo và quản lý các điều khiển ActiveX"
+"title": "Tự động hóa sổ làm việc Excel với Aspose.Cells cho .NET: Tạo và quản lý các điều khiển ActiveX"
 "url": "/vi/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

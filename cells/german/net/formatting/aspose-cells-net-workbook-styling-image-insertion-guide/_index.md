@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie die Formatierung von Excel-Arbeitsmappen und das Einfügen von Bildern mit Aspose.Cells für .NET automatisieren. Optimieren Sie Ihre Datenpräsentationen mühelos."
-"title": "Automatisieren Sie Excel mit Aspose.Cells&#58; Gestalten Sie Arbeitsmappen und fügen Sie Bilder in .NET ein"
+"title": "Automatisieren Sie Excel mit Aspose.Cells: Gestalten Sie Arbeitsmappen und fügen Sie Bilder in .NET ein"
 "url": "/de/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

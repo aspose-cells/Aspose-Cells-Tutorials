@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách lập trình để thiết lập lề trang trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tạo sổ làm việc, truy cập bảng tính và cấu hình lề."
-"title": "Cách thiết lập lề trang Excel bằng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập lề trang Excel bằng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/headers-footers/master-excel-page-margins-aspose-cells-java/"
 "weight": 1
 ---

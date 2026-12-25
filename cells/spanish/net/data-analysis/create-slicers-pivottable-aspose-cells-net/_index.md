@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear segmentaciones de datos interactivas en tablas dinámicas con Aspose.Cells para .NET, mejorando el análisis de datos y la toma de decisiones."
-"title": "Crear segmentaciones de datos en tablas dinámicas con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Crear segmentaciones de datos en tablas dinámicas con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/create-slicers-pivottable-aspose-cells-net/"
 "weight": 1
 ---

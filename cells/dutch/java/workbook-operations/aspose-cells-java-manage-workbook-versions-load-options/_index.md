@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-werkmapversies beheert en opties laadt met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw gegevensverwerkingsmogelijkheden te verbeteren met praktische voorbeelden."
-"title": "Werkmapversies beheren en opties laden in Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Werkmapversies beheren en opties laden in Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

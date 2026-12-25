@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-taken in Java kunt automatiseren met Aspose.Cells. Deze handleiding behandelt het maken van werkmappen, het opmaken van cellen en het efficiënt opslaan van documenten."
-"title": "Beheers dynamische Excel-sheets in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Beheers dynamische Excel-sheets in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

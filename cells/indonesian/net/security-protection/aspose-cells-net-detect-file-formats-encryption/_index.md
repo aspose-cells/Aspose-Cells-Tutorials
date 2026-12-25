@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mendeteksi format file dan memeriksa enkripsi dalam file Excel menggunakan Aspose.Cells untuk .NET. Sederhanakan manajemen data dan pastikan kepatuhan keamanan."
-"title": "Deteksi Format File & Enkripsi dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Deteksi Format File & Enkripsi dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-protection/aspose-cells-net-detect-file-formats-encryption/"
 "weight": 1
 ---

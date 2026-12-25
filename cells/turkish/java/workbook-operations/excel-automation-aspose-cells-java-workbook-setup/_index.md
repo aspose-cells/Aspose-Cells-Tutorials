@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak çalışma kitabı ve çalışma sayfası sayfalarını yapılandırarak Excel görevlerini nasıl otomatikleştireceğinizi öğrenin. Veri işleme iş akışlarınızı verimli bir şekilde kolaylaştırın."
-"title": "Excel Automation&#58; Aspose.Cells Java ile Çalışma Kitabı ve Çalışma Sayfası Sayfalarını Yapılandırın"
+"title": "Excel Automation: Aspose.Cells Java ile Çalışma Kitabı ve Çalışma Sayfası Sayfalarını Yapılandırın"
 "url": "/tr/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

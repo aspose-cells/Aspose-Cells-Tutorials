@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel dosyalarını programlı olarak nasıl kaydedeceğinizi öğrenin. Bu kapsamlı kılavuz, kurulumu, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": ".NET için Aspose.Cells Kullanarak XLSX Dosyaları Nasıl Kaydedilir&#58; Adım Adım Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak XLSX Dosyaları Nasıl Kaydedilir: Adım Adım Kılavuz"
 "url": "/tr/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/"
 "weight": 1
 ---

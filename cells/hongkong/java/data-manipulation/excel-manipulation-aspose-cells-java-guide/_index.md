@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 有效地載入、儲存和操作 Excel 檔案中的形狀。本教程涵蓋了從設定環境到進階形狀管理的所有內容。"
-"title": "掌握使用 Java 中的 Aspose.Cells 進行 Excel 操作&#58;載入、儲存和管理形狀"
+"title": "掌握使用 Java 中的 Aspose.Cells 進行 Excel 操作:載入、儲存和管理形狀"
 "url": "/zh-hant/java/data-manipulation/excel-manipulation-aspose-cells-java-guide/"
 "weight": 1
 ---

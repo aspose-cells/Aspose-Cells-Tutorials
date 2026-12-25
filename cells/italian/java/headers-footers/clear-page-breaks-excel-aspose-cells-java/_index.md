@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come rimuovere le interruzioni di pagina orizzontali e verticali in Excel con Aspose.Cells per Java. Semplifica la preparazione dei tuoi documenti con questa guida dettagliata."
-"title": "Come cancellare le interruzioni di pagina in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come cancellare le interruzioni di pagina in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

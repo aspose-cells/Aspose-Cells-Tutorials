@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u XLSX-bestanden in Java kunt maken en beheren met Aspose.Cells. Deze uitgebreide handleiding behandelt de installatie, implementatie en probleemoplossing."
-"title": "XLSX-bestanden maken met Aspose.Cells Java&#58; een complete handleiding voor ontwikkelaars"
+"title": "XLSX-bestanden maken met Aspose.Cells Java: een complete handleiding voor ontwikkelaars"
 "url": "/nl/java/getting-started/create-xlsx-files-aspose-cells-java-guide/"
 "weight": 1
 ---

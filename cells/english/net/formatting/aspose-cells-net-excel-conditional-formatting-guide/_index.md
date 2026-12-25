@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells .NET for Excel Conditional Formatting&#58; A Comprehensive Guide"
+title: "Master Aspose.Cells .NET for Excel Conditional Formatting: A Comprehensive Guide"
 description: "Learn how to use Aspose.Cells for .NET to implement advanced conditional formatting in Excel. This guide covers creating workbooks, applying rules, and enhancing data presentation."
 date: "2025-04-05"
 weight: 1

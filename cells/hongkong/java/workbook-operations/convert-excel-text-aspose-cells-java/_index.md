@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 表格無縫轉換為文字。本指南涵蓋安裝、設定和實際應用。"
-"title": "使用 Aspose.Cells for Java&#58; 將 Excel 轉換為文字綜合指南"
+"title": "使用 Aspose.Cells for Java: 將 Excel 轉換為文字綜合指南"
 "url": "/zh-hant/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

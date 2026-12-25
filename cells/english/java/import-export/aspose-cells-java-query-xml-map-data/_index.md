@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Query and Manipulate XML Map Data in Excel"
+title: "Mastering Aspose.Cells Java: Query and Manipulate XML Map Data in Excel"
 description: "Learn how to efficiently query XML map data linked to Excel files using Aspose.Cells for Java. Boost your data management skills with our comprehensive guide."
 date: "2025-04-09"
 weight: 1

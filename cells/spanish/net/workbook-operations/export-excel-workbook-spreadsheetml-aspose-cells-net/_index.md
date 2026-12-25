@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a exportar libros de Excel al formato SpreadsheetML basado en XML con Aspose.Cells para .NET. Optimice su flujo de trabajo de gestión de datos con esta guía detallada."
-"title": "Exportar libros de Excel a SpreadsheetML con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Exportar libros de Excel a SpreadsheetML con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/workbook-operations/export-excel-workbook-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

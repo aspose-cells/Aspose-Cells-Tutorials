@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan alakíthatsz át HTML karakterláncokat strukturált Excel munkafüzetekké az Aspose.Cells Java használatával. Egyszerűsítsd az adatelemzést könnyen követhető lépésekkel."
-"title": "HTML konvertálása Excelbe az Aspose.Cells Java segítségével&#58; Átfogó útmutató"
+"title": "HTML konvertálása Excelbe az Aspose.Cells Java segítségével: Átfogó útmutató"
 "url": "/hu/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

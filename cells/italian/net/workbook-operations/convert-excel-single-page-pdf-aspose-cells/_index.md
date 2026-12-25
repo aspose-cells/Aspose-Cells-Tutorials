@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire file Excel in PDF a pagina singola utilizzando Aspose.Cells per .NET. Semplifica la presentazione dei tuoi dati con questa guida facile da seguire."
-"title": "Convertire Excel in PDF a pagina singola utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Convertire Excel in PDF a pagina singola utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/workbook-operations/convert-excel-single-page-pdf-aspose-cells/"
 "weight": 1
 ---

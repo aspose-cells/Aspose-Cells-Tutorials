@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Làm chủ các tính năng in nâng cao của Excel bằng Aspose.Cells .NET. Bật đường lưới, tiêu đề in và nhiều tính năng khác để cải thiện cách trình bày dữ liệu của bạn."
-"title": "In Excel với Aspose.Cells .NET&#58; Cải thiện Tiêu đề & Chân trang để Trình bày Dữ liệu Tốt hơn"
+"title": "In Excel với Aspose.Cells .NET: Cải thiện Tiêu đề & Chân trang để Trình bày Dữ liệu Tốt hơn"
 "url": "/vi/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

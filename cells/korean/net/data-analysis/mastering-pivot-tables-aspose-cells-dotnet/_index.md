@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 피벗 테이블을 관리하는 방법을 알아보세요. 보고서를 자동화하고 피벗 테이블 속성을 구성하여 데이터 분석 역량을 향상시켜 보세요."
-"title": "Aspose.Cells를 사용한 .NET에서 피벗 테이블 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells를 사용한 .NET에서 피벗 테이블 마스터하기: 종합 가이드"
 "url": "/ko/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

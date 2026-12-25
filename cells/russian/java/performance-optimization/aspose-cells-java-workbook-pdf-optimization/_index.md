@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как оптимизировать создание рабочих книг и настроить параметры PDF с помощью Aspose.Cells для Java. Оптимизируйте управление файлами Excel сегодня."
-"title": "Оптимизируйте рабочие книги Excel и PDF-файлы с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Оптимизируйте рабочие книги Excel и PDF-файлы с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

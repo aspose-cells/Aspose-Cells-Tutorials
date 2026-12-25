@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a acceder y administrar la información de extensiones web en Excel con Aspose.Cells para .NET. Mejore sus aplicaciones de Excel con potentes funciones de automatización."
-"title": "Domine Aspose.Cells .NET para extensiones web de Excel&#58; una guía completa"
+"title": "Domine Aspose.Cells .NET para extensiones web de Excel: una guía completa"
 "url": "/es/net/integration-interoperability/master-aspose-cells-net-web-extensions-excel/"
 "weight": 1
 ---

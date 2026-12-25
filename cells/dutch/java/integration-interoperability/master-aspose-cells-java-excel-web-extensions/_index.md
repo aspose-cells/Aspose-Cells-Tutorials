@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om Excel-webextensies eenvoudig te beheren. Volg deze handleiding om uw vaardigheden in gegevensbeheer en -automatisering te verbeteren."
-"title": "Master Aspose.Cells Java&#58; Excel-webextensies efficiënt beheren"
+"title": "Master Aspose.Cells Java: Excel-webextensies efficiënt beheren"
 "url": "/nl/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

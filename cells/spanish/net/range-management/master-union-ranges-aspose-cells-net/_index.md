@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a unir y aplicar estilos a rangos de forma eficiente en Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Unión de rangos en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Unión de rangos en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel sayfalarını resimlere nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi, sayfaları JPEG veya PNG olarak işlemeyi ve bunları verimli bir şekilde kaydetmeyi kapsar."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel Sayfalarını Görüntülere Dönüştürme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel Sayfalarını Görüntülere Dönüştürme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/images-shapes/convert-excel-sheets-to-images-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara a creare slicer interattivi nelle tabelle pivot con Aspose.Cells per .NET, migliorando l'analisi dei dati e il processo decisionale."
-"title": "Creare slicer nelle tabelle pivot utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Creare slicer nelle tabelle pivot utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-analysis/create-slicers-pivottable-aspose-cells-net/"
 "weight": 1
 ---

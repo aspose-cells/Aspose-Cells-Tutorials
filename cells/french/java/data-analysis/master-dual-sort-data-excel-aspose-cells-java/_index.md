@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à trier efficacement des données dans Excel grâce à la méthode double critère avec Aspose.Cells pour Java. Ce guide complet couvre tous les aspects, de la configuration à l'enregistrement des fichiers triés."
-"title": "Tri double efficace des données dans Excel avec Aspose.Cells pour Java &#58; guide étape par étape"
+"title": "Tri double efficace des données dans Excel avec Aspose.Cells pour Java: guide étape par étape"
 "url": "/fr/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/"
 "weight": 1
 ---

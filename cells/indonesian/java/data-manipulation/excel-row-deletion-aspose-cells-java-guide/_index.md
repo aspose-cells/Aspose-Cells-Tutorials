@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menghapus beberapa baris dari lembar kerja Excel secara efisien menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Menguasai Penghapusan Baris Excel di Java Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Penghapusan Baris Excel di Java Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/data-manipulation/excel-row-deletion-aspose-cells-java-guide/"
 "weight": 1
 ---

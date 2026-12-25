@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Освойте создание и стилизацию рабочих книг Excel с помощью Aspose.Cells для Java. Научитесь автоматизировать задачи Excel, применять стили WordArt и эффективно оптимизировать большие наборы данных."
-"title": "Создание и стилизация книги Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Создание и стилизация книги Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/getting-started/excel-workbook-creation-aspose-cells-java/"
 "weight": 1
 ---

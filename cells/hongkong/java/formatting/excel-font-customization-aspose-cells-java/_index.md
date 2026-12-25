@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自訂 Excel 字型。本指南涵蓋存取、修改和更新特定單元格部分內的字體設定。"
-"title": "使用 Aspose.Cells Java&#58; 自訂 Excel 字體存取和更新儲存格部分"
+"title": "使用 Aspose.Cells Java: 自訂 Excel 字體存取和更新儲存格部分"
 "url": "/zh-hant/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

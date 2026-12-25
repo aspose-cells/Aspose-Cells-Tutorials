@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как реализовать общие формулы в Excel с помощью Aspose.Cells для .NET. Это руководство предлагает пошаговые инструкции и подчеркивает преимущества автоматизации задач Excel."
-"title": "Освойте общие формулы в Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Освойте общие формулы в Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/formulas-functions/master-shared-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

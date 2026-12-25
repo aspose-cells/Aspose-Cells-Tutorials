@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 효율적으로 관리하는 방법을 알아보세요. 이 튜토리얼에서는 파일 열기, 행/열 그룹 해제, 환경 최적화 방법을 다룹니다."
-"title": ".NET에서 Excel 통합 문서 마스터하기&#58; Aspose.Cells를 사용하여 행과 열 열기 및 그룹 해제"
+"title": ".NET에서 Excel 통합 문서 마스터하기: Aspose.Cells를 사용하여 행과 열 열기 및 그룹 해제"
 "url": "/ko/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

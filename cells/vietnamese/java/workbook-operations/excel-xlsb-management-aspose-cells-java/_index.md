@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách quản lý các tệp Excel XLSB bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tải, sửa đổi kết nối cơ sở dữ liệu và lưu các thay đổi một cách hiệu quả."
-"title": "Làm chủ quản lý tệp Excel XLSB trong Java với Aspose.Cells&#58; Tải và sửa đổi kết nối DB"
+"title": "Làm chủ quản lý tệp Excel XLSB trong Java với Aspose.Cells: Tải và sửa đổi kết nối DB"
 "url": "/vi/java/workbook-operations/excel-xlsb-management-aspose-cells-java/"
 "weight": 1
 ---

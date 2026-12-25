@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i dostosowywać oszałamiające wykresy Excela przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje tworzenie wykresów, dostosowywanie linii siatki i zapisywanie skoroszytu."
-"title": "Opanuj tworzenie wykresów w programie Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj tworzenie wykresów w programie Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/create-stunning-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 인쇄 설정을 완벽하게 익혀 보세요. 인쇄 영역을 사용자 지정하고, 머리글을 관리하고, 스프레드시트를 효율적으로 최적화하는 방법을 알아보세요."
-"title": "Aspose.Cells .NET을 활용한 Excel 인쇄 옵션 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells .NET을 활용한 Excel 인쇄 옵션 마스터하기: 종합 가이드"
 "url": "/ko/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

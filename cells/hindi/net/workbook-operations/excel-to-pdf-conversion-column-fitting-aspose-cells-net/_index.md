@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET का उपयोग करके Excel फ़ाइलों को पूरी तरह से फिट किए गए कॉलम के साथ सुव्यवस्थित PDF में परिवर्तित करना सीखें। आज ही अपनी डेटा रूपांतरण प्रक्रिया को सरल बनाएँ!"
-"title": "एक्सेल से पीडीएफ रूपांतरण में महारत हासिल करना&#58; Aspose.Cells .NET के लिए सही कॉलम फिटिंग"
+"title": "एक्सेल से पीडीएफ रूपांतरण में महारत हासिल करना: Aspose.Cells .NET के लिए सही कॉलम फिटिंग"
 "url": "/hi/net/workbook-operations/excel-to-pdf-conversion-column-fitting-aspose-cells-net/"
 "weight": 1
 ---

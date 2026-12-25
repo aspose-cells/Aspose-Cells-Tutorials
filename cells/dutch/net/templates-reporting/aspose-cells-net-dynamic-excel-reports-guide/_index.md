@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Leer hoe u dynamische Excel-rapporten maakt met Aspose.Cells voor .NET. Deze handleiding behandelt het initialiseren van werkmappen, gegevensinvoer, voorwaardelijke pictogrammen en het effectief opslaan van uw werk."
-"title": "Beheers dynamische Excel-rapporten met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Beheers dynamische Excel-rapporten met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/templates-reporting/aspose-cells-net-dynamic-excel-reports-guide/"
 "weight": 1
 ---

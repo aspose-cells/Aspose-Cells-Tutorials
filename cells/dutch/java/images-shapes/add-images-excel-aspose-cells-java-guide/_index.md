@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je programmatisch afbeeldingen in Excel-spreadsheets kunt invoegen met Aspose.Cells voor Java. Deze handleiding behandelt alles, van het instellen van je omgeving tot het uitvoeren van de code."
-"title": "Afbeeldingen toevoegen aan Excel met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen toevoegen aan Excel met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/images-shapes/add-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

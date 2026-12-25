@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come configurare le opzioni di una tabella pivot con Aspose.Cells in Java, inclusa la visualizzazione di valori nulli e il salvataggio delle modifiche. Migliora le tue competenze di analisi dei dati oggi stesso."
-"title": "Configurare le opzioni della tabella pivot in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Configurare le opzioni della tabella pivot in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

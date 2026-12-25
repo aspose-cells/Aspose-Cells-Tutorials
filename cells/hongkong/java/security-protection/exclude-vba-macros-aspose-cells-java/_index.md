@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 工作簿中排除 VBA 巨集來增強安全性和效能。請按照本綜合指南中的逐步說明進行操作。"
-"title": "如何使用 Aspose.Cells for Java 從 Excel 工作簿中排除 VBA 巨集&#58;安全指南"
+"title": "如何使用 Aspose.Cells for Java 從 Excel 工作簿中排除 VBA 巨集:安全指南"
 "url": "/zh-hant/java/security-protection/exclude-vba-macros-aspose-cells-java/"
 "weight": 1
 ---

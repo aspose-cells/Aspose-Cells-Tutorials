@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć dynamiczne wykresy piramidowe w programie Excel za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby udoskonalić swoje umiejętności wizualizacji danych i zautomatyzować tworzenie wykresów."
-"title": "Tworzenie wykresu piramidalnego w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie wykresu piramidalnego w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/create-pyramid-chart-aspose-cells-net/"
 "weight": 1
 ---

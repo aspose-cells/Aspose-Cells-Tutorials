@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 管理 Excel 工作簿版本和載入選項。按照本逐步指南，透過實際範例增強您的資料處理能力。"
-"title": "在 Aspose.Cells for Java 中管理工作簿版本和載入選項&#58;綜合指南"
+"title": "在 Aspose.Cells for Java 中管理工作簿版本和載入選項:綜合指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

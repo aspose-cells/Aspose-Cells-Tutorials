@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Document Properties with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Mastering Excel Document Properties with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to manage and customize document properties in Excel files using Aspose.Cells for .NET. This guide covers everything from setup to advanced usage."
 date: "2025-04-05"
 weight: 1

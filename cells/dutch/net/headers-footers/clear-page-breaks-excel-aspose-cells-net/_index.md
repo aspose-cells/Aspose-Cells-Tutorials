@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u pagina-einden in Excel-werkbladen verwijdert met Aspose.Cells voor .NET met deze stapsgewijze handleiding. Perfect voor een naadloze documentindeling."
-"title": "Pagina-einden wissen in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Pagina-einden wissen in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

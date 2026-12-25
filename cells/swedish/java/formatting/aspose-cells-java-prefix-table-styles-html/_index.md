@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-07"
-"description": "Lär dig hur du förbättrar presentationen av Excel-data genom att prefixa tabellstilar med anpassade CSS-ID&#58;n med Aspose.Cells för Java."
+"description": "Lär dig hur du förbättrar presentationen av Excel-data genom att prefixa tabellstilar med anpassade CSS-ID:n med Aspose.Cells för Java."
 "title": "Hur man lägger till prefix för tabellformat i HTML med hjälp av Aspose.Cells för Java"
 "url": "/sv/java/formatting/aspose-cells-java-prefix-table-styles-html/"
 "weight": 1

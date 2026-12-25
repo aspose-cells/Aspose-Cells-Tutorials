@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการเน้นช่วงที่ตัดกันใน Excel ได้อย่างง่ายดายด้วย Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการติดตั้ง การนำโค้ดไปใช้งาน และแอปพลิเคชันจริง"
-"title": "เน้นช่วงที่ตัดกันใน Excel โดยใช้ Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เน้นช่วงที่ตัดกันใน Excel โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

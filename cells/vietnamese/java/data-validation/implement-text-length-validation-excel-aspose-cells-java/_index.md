@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để triển khai xác thực độ dài văn bản trong Excel, đảm bảo tính toàn vẹn của dữ liệu và giảm lỗi. Làm theo hướng dẫn từng bước này để tích hợp liền mạch."
-"title": "Cách triển khai xác thực độ dài văn bản trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai xác thực độ dài văn bản trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/data-validation/implement-text-length-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Integrate Images into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Integrate Images into Excel Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to seamlessly integrate images into Excel with Aspose.Cells for .NET. This comprehensive guide covers loading images, creating data tables, and using Smart Markers."
 date: "2025-04-06"
 weight: 1

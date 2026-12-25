@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan férhet hozzá és kezelheti a kimutatástáblázat adatait Excel-fájlokban az Aspose.Cells és Java használatával. Ez az útmutató a beállítást, a munkafüzetek betöltését, a munkalapok elérését és egyebeket ismerteti."
-"title": "Aspose.Cells elsajátítása Java-ban&#58; Pivot táblaadatok elérése Excel fájlokban"
+"title": "Aspose.Cells elsajátítása Java-ban: Pivot táblaadatok elérése Excel fájlokban"
 "url": "/hu/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

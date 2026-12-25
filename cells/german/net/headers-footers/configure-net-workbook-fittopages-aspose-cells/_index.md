@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Erfahren Sie, wie Sie .NET-Arbeitsmappen mit Aspose.Cells für ein optimales Seitenlayout konfigurieren und so sicherstellen, dass Ihre Tabellen druckbereit sind. Perfekt für die Berichterstellung und das Datenmanagement."
-"title": "So konfigurieren und speichern Sie eine .NET-Arbeitsmappe für den Druck mit dem Aspose.Cells&#58; FitToPages-Handbuch"
+"title": "So konfigurieren und speichern Sie eine .NET-Arbeitsmappe für den Druck mit dem Aspose.Cells: FitToPages-Handbuch"
 "url": "/de/net/headers-footers/configure-net-workbook-fittopages-aspose-cells/"
 "weight": 1
 ---

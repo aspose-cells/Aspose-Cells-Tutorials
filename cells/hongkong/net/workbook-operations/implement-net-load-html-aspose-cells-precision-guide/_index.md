@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 HTML 檔案載入到 Excel 工作簿中，確保轉換過程中資料的精確度和準確性。"
-"title": "如何使用 Aspose.Cells for .NET 將 HTML 載入到 Excel 中&#58;精確指南"
+"title": "如何使用 Aspose.Cells for .NET 將 HTML 載入到 Excel 中:精確指南"
 "url": "/zh-hant/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/"
 "weight": 1
 ---

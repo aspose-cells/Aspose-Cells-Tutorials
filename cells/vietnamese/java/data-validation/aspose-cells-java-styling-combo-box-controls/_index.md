@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách định dạng ô và thêm các điều khiển hộp kết hợp, cải thiện bảng tính của bạn."
-"title": "Làm chủ Aspose.Cells Java&#58; Định dạng ô & Thêm điều khiển ComboBox để tự động hóa Excel"
+"title": "Làm chủ Aspose.Cells Java: Định dạng ô & Thêm điều khiển ComboBox để tự động hóa Excel"
 "url": "/vi/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells .NET Theme Colors&#58; A Comprehensive Guide for Excel Styling"
+title: "Master Aspose.Cells .NET Theme Colors: A Comprehensive Guide for Excel Styling"
 description: "Learn how to utilize Aspose.Cells theme colors in your .NET applications to enhance Excel styling and create visually appealing spreadsheets. Follow this step-by-step guide."
 date: "2025-04-05"
 weight: 1

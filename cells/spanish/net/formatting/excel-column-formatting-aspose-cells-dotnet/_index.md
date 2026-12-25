@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar y mejorar el formato de columnas de Excel utilizando Aspose.Cells para .NET, garantizando la coherencia y la eficiencia en sus hojas de cálculo."
-"title": "Automatizar el formato de columnas de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Automatizar el formato de columnas de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/formatting/excel-column-formatting-aspose-cells-dotnet/"
 "weight": 1
 ---

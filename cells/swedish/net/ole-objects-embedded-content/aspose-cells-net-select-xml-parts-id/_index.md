@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-06"
-"description": "Lär dig hur du effektivt hanterar och frågar efter anpassade XML-delar i Excel-filer med Aspose.Cells för .NET. Upptäck tekniker för att lägga till, välja och manipulera XML-data med hjälp av unika ID&#58;n."
+"description": "Lär dig hur du effektivt hanterar och frågar efter anpassade XML-delar i Excel-filer med Aspose.Cells för .NET. Upptäck tekniker för att lägga till, välja och manipulera XML-data med hjälp av unika ID:n."
 "title": "Hur man väljer anpassade XML-delar efter ID i Excel med hjälp av Aspose.Cells .NET"
 "url": "/sv/net/ole-objects-embedded-content/aspose-cells-net-select-xml-parts-id/"
 "weight": 1

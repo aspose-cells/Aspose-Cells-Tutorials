@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Excel çalışma kitaplarında formülleri etkili bir şekilde görüntülemek için Aspose.Cells .NET'i nasıl kullanacağınızı öğrenin. Bu kılavuz kurulum, çalışma kitabı düzenleme ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel'de Formülleri Görüntüleme Verimli Çalışma Kitabı Yönetimi İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel'de Formülleri Görüntüleme Verimli Çalışma Kitabı Yönetimi İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

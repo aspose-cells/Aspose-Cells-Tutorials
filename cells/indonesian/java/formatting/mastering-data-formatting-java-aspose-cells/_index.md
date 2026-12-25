@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menguasai pemformatan data di Java dengan Aspose.Cells. Panduan ini mencakup pengaturan, gaya kustom, pemformatan bersyarat, dan banyak lagi."
-"title": "Pemformatan Data Master di Java menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Pemformatan Data Master di Java menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/formatting/mastering-data-formatting-java-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách thiết lập nền đồ họa trong tệp ODS bằng Aspose.Cells for Java. Nâng cao bảng tính của bạn bằng hình ảnh chuyên nghiệp và cải thiện sức hấp dẫn của chúng."
-"title": "Thiết lập nền đồ họa trong tệp ODS bằng cách sử dụng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Thiết lập nền đồ họa trong tệp ODS bằng cách sử dụng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/images-shapes/aspose-cells-java-set-ods-graphic-background/"
 "weight": 1
 ---

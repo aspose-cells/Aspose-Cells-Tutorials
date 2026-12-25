@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách nhập dữ liệu JSON vào Excel hiệu quả bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, phân tích cú pháp và xuất dữ liệu liền mạch."
-"title": "Nhập JSON vào Excel hiệu quả bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Nhập JSON vào Excel hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/import-export/import-json-to-excel-aspose-cells-java/"
 "weight": 1
 ---

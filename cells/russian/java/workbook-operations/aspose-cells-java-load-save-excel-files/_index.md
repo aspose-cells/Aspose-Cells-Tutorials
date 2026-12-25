@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно загружать, обрабатывать и сохранять файлы Excel с помощью Aspose.Cells для Java с помощью этого подробного руководства."
-"title": "Освоение Aspose.Cells для Java&#58; эффективная загрузка и сохранение файлов Excel"
+"title": "Освоение Aspose.Cells для Java: эффективная загрузка и сохранение файлов Excel"
 "url": "/ru/java/workbook-operations/aspose-cells-java-load-save-excel-files/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chuyển đổi các trang tính Excel thành văn bản một cách liền mạch bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cài đặt, cấu hình và ứng dụng thực tế."
-"title": "Chuyển đổi Excel sang Văn bản Sử dụng Aspose.Cells cho Java&#58; Hướng dẫn Toàn diện"
+"title": "Chuyển đổi Excel sang Văn bản Sử dụng Aspose.Cells cho Java: Hướng dẫn Toàn diện"
 "url": "/vi/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

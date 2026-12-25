@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a usar Aspose.Cells para Java para cargar libros de Excel e identificar tipos de hojas de cálculo. Domine las operaciones con libros de trabajo con esta guía completa."
-"title": "Aspose.Cells Java&#58; Carga e identifica tipos de hojas de cálculo de Excel para una gestión eficaz de libros"
+"title": "Aspose.Cells Java: Carga e identifica tipos de hojas de cálculo de Excel para una gestión eficaz de libros"
 "url": "/es/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

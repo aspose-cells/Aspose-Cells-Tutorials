@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiungere collegamenti ipertestuali in modo efficiente nelle cartelle di lavoro di Excel utilizzando Aspose.Cells .NET. Questa guida illustra i passaggi e le tecniche essenziali per gli sviluppatori."
-"title": "Aggiungere collegamenti ipertestuali in Excel utilizzando Aspose.Cells .NET&#58; una guida passo passo per gli sviluppatori"
+"title": "Aggiungere collegamenti ipertestuali in Excel utilizzando Aspose.Cells .NET: una guida passo passo per gli sviluppatori"
 "url": "/it/net/advanced-features/aspose-cells-net-add-hyperlinks-excel/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Workbook Management in Aspose.Cells for Java&#58; Manage Excel Versions and Formats Efficiently"
+title: "Master Workbook Management in Aspose.Cells for Java: Manage Excel Versions and Formats Efficiently"
 description: "Learn to manage Excel workbook versions and formats using Aspose.Cells for Java. Retrieve version info, configure Open XML compliance, and more."
 date: "2025-04-07"
 weight: 1

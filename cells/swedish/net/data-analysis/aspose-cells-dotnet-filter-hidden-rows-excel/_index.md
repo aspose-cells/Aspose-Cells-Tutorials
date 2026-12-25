@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "En kodhandledning för Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#50; Filtrera dolda rader i Excel"
+"title": "Aspose.Cells .NET: Filtrera dolda rader i Excel"
 "url": "/sv/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

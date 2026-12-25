@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "掌握使用 Aspose.Cells for .NET 操作 Excel 文件的方法。学习如何轻松加载、保存和修改 Excel 文件中的形状。"
-"title": "使用 Aspose.Cells .NET 进行 Excel 文件操作&#58;加载、保存和修改形状"
+"title": "使用 Aspose.Cells .NET 进行 Excel 文件操作:加载、保存和修改形状"
 "url": "/zh/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

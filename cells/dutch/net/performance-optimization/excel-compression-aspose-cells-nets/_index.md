@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-bestanden kunt verkleinen met Aspose.Cells .NET. Deze handleiding behandelt de installatie, compressieniveaus en prestatieanalyse voor optimaal gegevensbeheer."
-"title": "Excel-bestandsgrootte verkleinen&#58; optimaliseer uw werkmap met Aspose.Cells .NET-compressieniveaus"
+"title": "Excel-bestandsgrootte verkleinen: optimaliseer uw werkmap met Aspose.Cells .NET-compressieniveaus"
 "url": "/nl/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

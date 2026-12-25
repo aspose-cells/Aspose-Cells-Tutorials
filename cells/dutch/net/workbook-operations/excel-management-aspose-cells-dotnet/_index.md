@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u moeiteloos Excel-bestanden in uw .NET-toepassingen kunt beheren met Aspose.Cells. Deze handleiding behandelt het instellen, openen van werkmappen en het wijzigen van werkbladen."
-"title": "Excel-bestandsbeheer in .NET onder de knie krijgen met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Excel-bestandsbeheer in .NET onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/excel-management-aspose-cells-dotnet/"
 "weight": 1
 ---

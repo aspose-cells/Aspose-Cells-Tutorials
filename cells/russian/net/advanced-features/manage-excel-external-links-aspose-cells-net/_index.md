@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Узнайте, как управлять внешними ссылками в Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается эффективная загрузка, изменение и обновление источников данных."
-"title": "Освоение внешних ссылок в Excel с помощью Aspose.Cells .NET&#58; Полное руководство для разработчиков"
+"title": "Освоение внешних ссылок в Excel с помощью Aspose.Cells .NET: Полное руководство для разработчиков"
 "url": "/ru/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

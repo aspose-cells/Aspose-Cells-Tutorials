@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ bong bóng trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, mã hóa bằng C# và mẹo tối ưu hóa."
-"title": "Tạo Biểu đồ bong bóng trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo Biểu đồ bong bóng trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

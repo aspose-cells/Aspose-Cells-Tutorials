@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengekstrak file molekul tertanam (.mol) dari Excel secara efisien menggunakan Aspose.Cells untuk Java. Sederhanakan analisis data kimia Anda dengan panduan langkah demi langkah yang terperinci ini."
-"title": "Ekstrak File .mol dari Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Ekstrak File .mol dari Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/import-export/extract-mol-files-excel-aspose-cells-java/"
 "weight": 1
 ---

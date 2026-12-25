@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ việc tạo và sửa đổi sổ làm việc Excel với Aspose.Cells .NET. Hướng dẫn này bao gồm việc tạo sổ làm việc, thao tác ô, hiệu ứng văn bản như chữ số trên và lưu hiệu quả."
-"title": "Hướng dẫn Aspose.Cells .NET&#58; Cách tạo và sửa đổi sổ làm việc Excel dễ dàng"
+"title": "Hướng dẫn Aspose.Cells .NET: Cách tạo và sửa đổi sổ làm việc Excel dễ dàng"
 "url": "/vi/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

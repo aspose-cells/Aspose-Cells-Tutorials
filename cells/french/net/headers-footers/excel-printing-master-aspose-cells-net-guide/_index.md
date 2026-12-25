@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment imprimer des pages spécifiques d'un classeur Excel avec Aspose.Cells pour .NET. Ce guide présente les techniques, les paramètres de configuration et des conseils de dépannage."
-"title": "Maîtriser l'impression Excel avec Aspose.Cells pour .NET &#58; Guide d'impression de pages spécifiques de classeurs et de feuilles de calcul"
+"title": "Maîtriser l'impression Excel avec Aspose.Cells pour .NET: Guide d'impression de pages spécifiques de classeurs et de feuilles de calcul"
 "url": "/fr/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

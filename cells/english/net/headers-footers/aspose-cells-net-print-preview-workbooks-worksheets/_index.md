@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells .NET&#58; Implement Print Preview for Excel Workbooks and Worksheets"
+title: "Aspose.Cells .NET: Implement Print Preview for Excel Workbooks and Worksheets"
 description: "Learn how to integrate Aspose.Cells for .NET into your project to create print previews of workbooks and worksheets, enhancing presentation quality in your applications."
 date: "2025-04-06"
 weight: 1

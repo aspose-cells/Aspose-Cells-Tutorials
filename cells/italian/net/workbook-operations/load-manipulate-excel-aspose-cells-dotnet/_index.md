@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come caricare, accedere e manipolare file Excel utilizzando Aspose.Cells per .NET. Semplifica il tuo flusso di lavoro con operazioni efficienti sulle cartelle di lavoro."
-"title": "Padroneggia la gestione dei file Excel&#58; carica e manipola con Aspose.Cells per .NET"
+"title": "Padroneggia la gestione dei file Excel: carica e manipola con Aspose.Cells per .NET"
 "url": "/it/net/workbook-operations/load-manipulate-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

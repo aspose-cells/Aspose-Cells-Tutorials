@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menetapkan rumus array, menerapkan gaya angka, menyesuaikan perhitungan, dan menyimpan buku kerja secara efisien menggunakan Aspose.Cells untuk Java."
-"title": "Kuasai Rumus Array Excel dengan Aspose.Cells Java&#58; Sederhanakan Perhitungan dan Pemformatan"
+"title": "Kuasai Rumus Array Excel dengan Aspose.Cells Java: Sederhanakan Perhitungan dan Pemformatan"
 "url": "/id/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

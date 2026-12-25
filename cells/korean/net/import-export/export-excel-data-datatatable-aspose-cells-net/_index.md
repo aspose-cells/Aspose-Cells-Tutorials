@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 DataTable로 데이터를 내보내는 방법을 알아보세요. 이 가이드에서는 단계별 지침과 모범 사례를 제공합니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 데이터를 DataTable로 내보내기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 데이터를 DataTable로 내보내기: 완벽한 가이드"
 "url": "/ko/net/import-export/export-excel-data-datatatable-aspose-cells-net/"
 "weight": 1
 ---

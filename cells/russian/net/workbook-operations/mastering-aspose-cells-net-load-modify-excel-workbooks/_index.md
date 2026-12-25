@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как загружать, изменять и сохранять книги Excel с помощью Aspose.Cells для .NET. Оптимизируйте свои задачи по управлению данными с помощью нашего всеобъемлющего руководства."
-"title": "Освоение Aspose.Cells .NET&#58; Эффективная загрузка и изменение книг Excel"
+"title": "Освоение Aspose.Cells .NET: Эффективная загрузка и изменение книг Excel"
 "url": "/ru/net/workbook-operations/mastering-aspose-cells-net-load-modify-excel-workbooks/"
 "weight": 1
 ---

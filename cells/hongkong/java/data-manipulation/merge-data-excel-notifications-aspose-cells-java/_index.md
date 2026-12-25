@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自動合併 Excel 中的數據，並完成即時通知和智慧標記整合。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 中的資料與通知合併綜合指南"
+"title": "使用 Aspose.Cells Java: 將 Excel 中的資料與通知合併綜合指南"
 "url": "/zh-hant/java/data-manipulation/merge-data-excel-notifications-aspose-cells-java/"
 "weight": 1
 ---

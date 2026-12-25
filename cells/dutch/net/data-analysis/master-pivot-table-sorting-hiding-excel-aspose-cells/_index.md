@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u draaitabelrijen sorteert en verbergt met Aspose.Cells voor .NET. Verbeter uw vaardigheden in data-analyse met deze stapsgewijze handleiding."
-"title": "Master draaitabel sorteren en verbergen in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Master draaitabel sorteren en verbergen in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

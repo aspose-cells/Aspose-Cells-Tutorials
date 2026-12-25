@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Domine la adición de saltos de página en Excel con Aspose.Cells para .NET. Aprenda a mejorar la legibilidad de sus informes configurando y usando esta potente biblioteca."
-"title": "Cómo agregar saltos de página en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo agregar saltos de página en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中建立和設定命名範圍的樣式。透過本逐步指南增強您的資料管理。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中建立和設定命名範圍的樣式&#58;完整指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中建立和設定命名範圍的樣式:完整指南"
 "url": "/zh-hant/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

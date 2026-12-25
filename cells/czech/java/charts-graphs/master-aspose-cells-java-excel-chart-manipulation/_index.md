@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak automatizovat manipulaci s grafy v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá efektivním načítáním, úpravou a ukládáním grafů."
-"title": "Zvládnutí Aspose.Cells v Javě&#58; Zjednodušení manipulace s grafy v Excelu pro vývojáře a analytiky"
+"title": "Zvládnutí Aspose.Cells v Javě: Zjednodušení manipulace s grafy v Excelu pro vývojáře a analytiky"
 "url": "/cs/java/charts-graphs/master-aspose-cells-java-excel-chart-manipulation/"
 "weight": 1
 ---

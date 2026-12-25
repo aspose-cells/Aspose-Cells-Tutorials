@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "使用 Aspose.Cells for Java 在 Excel 中建立大師圖表。了解如何設定、建立工作簿、輸入資料、新增圖表、格式化以及有效地儲存工作簿。"
-"title": "Aspose.Cells for Java&#58;建立和格式化圖表的綜合指南"
+"title": "Aspose.Cells for Java:建立和格式化圖表的綜合指南"
 "url": "/zh-hant/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

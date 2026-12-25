@@ -1,5 +1,5 @@
 ---
-title: "How to Implement and Format Excel Comments Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Master adding and formatting comments in Excel files with Aspose.Cells for .NET. Follow our comprehensive guide to enhance your spreadsheets programmatically."
 date: "2025-04-05"
 weight: 1

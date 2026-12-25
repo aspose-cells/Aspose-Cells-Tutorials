@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีการกำหนดค่า Aspose.Cells สำหรับ Java เพื่อข้ามเวิร์กชีตที่ซ่อนอยู่ในระหว่างการส่งออก เพื่อให้แน่ใจว่าข้อมูลที่ส่งออกออกมาสะอาดและชัดเจน"
-"title": "วิธีป้องกันการส่งออกแผ่นงานที่ซ่อนอยู่ใน Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีป้องกันการส่งออกแผ่นงานที่ซ่อนอยู่ใน Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

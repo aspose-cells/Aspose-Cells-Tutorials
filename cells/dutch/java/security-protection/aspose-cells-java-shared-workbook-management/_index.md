@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u efficiënt gedeelde werkmappen kunt maken en beheren met Aspose.Cells voor Java. Verbeter de samenwerking, beheer revisielogboeken en stroomlijn uw Excel-beheerprocessen."
-"title": "Gedeelde werkboeken in Java onder de knie krijgen met Aspose.Cells&#58; een uitgebreide gids voor beveiliging en bescherming"
+"title": "Gedeelde werkboeken in Java onder de knie krijgen met Aspose.Cells: een uitgebreide gids voor beveiliging en bescherming"
 "url": "/nl/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

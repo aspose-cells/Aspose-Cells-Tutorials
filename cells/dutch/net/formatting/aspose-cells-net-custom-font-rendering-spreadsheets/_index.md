@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je spreadsheets kunt weergeven met aangepaste lettertypen met Aspose.Cells .NET. Deze handleiding behandelt het instellen van standaardlettertypen, het aanpassen van afmetingen en het garanderen van een consistente opmaak op alle platforms."
-"title": "Spreadsheets renderen met aangepaste lettertypen met Aspose.Cells .NET&#58; een complete gids"
+"title": "Spreadsheets renderen met aangepaste lettertypen met Aspose.Cells .NET: een complete gids"
 "url": "/nl/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

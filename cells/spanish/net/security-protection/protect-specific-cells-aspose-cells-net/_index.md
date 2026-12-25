@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a proteger celdas específicas en Excel con Aspose.Cells para .NET. Esta guía explica la configuración, el bloqueo de celdas y la protección de hojas de cálculo con contraseña."
-"title": "Cómo proteger celdas específicas en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo proteger celdas específicas en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/security-protection/protect-specific-cells-aspose-cells-net/"
 "weight": 1
 ---

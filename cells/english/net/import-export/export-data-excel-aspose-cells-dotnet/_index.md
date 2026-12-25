@@ -1,5 +1,5 @@
 ---
-title: "Export Data from Excel Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "Export Data from Excel Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to efficiently export data from Excel files with Aspose.Cells for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-05"
 weight: 1

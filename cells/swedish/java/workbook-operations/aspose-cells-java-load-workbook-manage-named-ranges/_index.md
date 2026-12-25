@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du automatiserar Excel-uppgifter i Java med hjälp av Aspose.Cells. Den här guiden beskriver hur du laddar arbetsböcker och hanterar namngivna områden effektivt."
-"title": "Bemästra arbetsboksoperationer i Java &#5; Läs in Excel-filer och hantera namngivna områden med Aspose.Cells"
+"title": "Bemästra arbetsboksoperationer i Java: Läs in Excel-filer och hantera namngivna områden med Aspose.Cells"
 "url": "/sv/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

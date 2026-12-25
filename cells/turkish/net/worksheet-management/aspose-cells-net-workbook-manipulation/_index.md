@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını ve çalışma sayfalarını nasıl verimli bir şekilde yöneteceğinizi öğrenin. Bu eğitim çalışma kitabı örneklemesini, hücre birleştirmeyi, metin kaydırmayı ve daha fazlasını kapsar."
-"title": ".NET için Aspose.Cells ile Çalışma Kitabı Düzenlemede Ustalaşın&#58; Çalışma Sayfası Yönetimine Kapsamlı Bir Kılavuz"
+"title": ".NET için Aspose.Cells ile Çalışma Kitabı Düzenlemede Ustalaşın: Çalışma Sayfası Yönetimine Kapsamlı Bir Kılavuz"
 "url": "/tr/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

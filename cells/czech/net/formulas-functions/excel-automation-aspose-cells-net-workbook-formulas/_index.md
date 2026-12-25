@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro .NET. Vytvářejte sešity, používejte vzorce jako IFNA a VLOOKUP a efektivně zefektivňujte datové procesy."
-"title": "Automatizace Excelu s Aspose.Cells .NET&#58; Zvládnutí sešitu a výpočtů vzorců"
+"title": "Automatizace Excelu s Aspose.Cells .NET: Zvládnutí sešitu a výpočtů vzorců"
 "url": "/cs/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xóa hiệu quả nhiều hàng khỏi tệp Excel bằng Aspose.Cells .NET. Hướng dẫn này bao gồm cài đặt, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Xóa nhiều hàng trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện về thao tác dữ liệu"
+"title": "Xóa nhiều hàng trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện về thao tác dữ liệu"
 "url": "/vi/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a crear y administrar eficientemente libros compartidos con Aspose.Cells para Java. Mejore la colaboración, mantenga registros de revisión y agilice sus procesos de gestión de Excel."
-"title": "Dominar los libros de trabajo compartidos en Java con Aspose.Cells&#58; una guía completa sobre seguridad y protección"
+"title": "Dominar los libros de trabajo compartidos en Java con Aspose.Cells: una guía completa sobre seguridad y protección"
 "url": "/es/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีหมุนข้อความในเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ Java ปรับปรุงสเปรดชีตของคุณด้วยความสามารถในการอ่านและการออกแบบที่ดีขึ้น"
-"title": "หมุนข้อความในเซลล์ Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "หมุนข้อความในเซลล์ Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

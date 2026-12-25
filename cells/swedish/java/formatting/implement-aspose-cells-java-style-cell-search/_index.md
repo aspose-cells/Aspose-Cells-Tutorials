@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du automatiserar stilbaserade cellsökningar i Excel med Aspose.Cells för Java. Den här guiden behandlar konfiguration, sökning efter stil och programmatisk modifiering av celler."
-"title": "Implementera Aspose.Cells för Java&#50; Bemästra stilbaserad cellsökning i Excel"
+"title": "Implementera Aspose.Cells för Java: Bemästra stilbaserad cellsökning i Excel"
 "url": "/sv/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

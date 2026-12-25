@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt toegang krijgt tot Excel-cellen en deze kunt bewerken op basis van indexering met Aspose.Cells voor .NET, met stapsgewijze codevoorbeelden."
-"title": "Toegang tot Excel-cellen via index met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Toegang tot Excel-cellen via index met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

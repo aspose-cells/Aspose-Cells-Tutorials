@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel Otomatik Kurtarma ayarlarını nasıl yöneteceğinizi öğrenin; böylece C# uygulamalarınızda veri bütünlüğünü ve performans optimizasyonunu garanti altına alın."
-"title": "Aspose.Cells for .NET ile Excel Otomatik Kurtarma Ayarlarını Optimize Edin&#58; Veri Bütünlüğünü ve Performansını Geliştirin"
+"title": "Aspose.Cells for .NET ile Excel Otomatik Kurtarma Ayarlarını Optimize Edin: Veri Bütünlüğünü ve Performansını Geliştirin"
 "url": "/tr/net/performance-optimization/optimize-excel-autorecovery-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menyembunyikan lembar kerja dalam file Excel menggunakan Aspose.Cells Java dengan panduan lengkap ini. Ikuti petunjuk langkah demi langkah dan integrasikan teknik ini ke dalam proyek Anda."
-"title": "Menyembunyikan Lembar Kerja Excel Menggunakan Aspose.Cells Java&#58; Panduan Langkah demi Langkah"
+"title": "Menyembunyikan Lembar Kerja Excel Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah"
 "url": "/id/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

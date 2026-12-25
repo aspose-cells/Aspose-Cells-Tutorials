@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Μάθετε πώς να μετατρέπετε αρχεία Excel σε HTML χρησιμοποιώντας το Aspose.Cells για Java με αυτόν τον ολοκληρωμένο οδηγό. Ακολουθήστε τις οδηγίες βήμα προς βήμα και τις συμβουλές για απρόσκοπτη ενσωμάτωση."
-"title": "Μετατροπή Excel σε HTML σε Java χρησιμοποιώντας το Aspose.Cells®&#58; Οδηγός βήμα προς βήμα"
+"title": "Μετατροπή Excel σε HTML σε Java χρησιμοποιώντας το Aspose.Cells®: Οδηγός βήμα προς βήμα"
 "url": "/el/java/workbook-operations/convert-excel-html-aspose-cells-java/"
 "weight": 1
 ---

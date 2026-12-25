@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a resaltar fácilmente rangos que se intersecan en Excel con Aspose.Cells para .NET. Esta guía abarca la instalación, la implementación de código y aplicaciones prácticas."
-"title": "Resaltar rangos que se intersecan en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Resaltar rangos que se intersecan en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u rijen en kolommen in Excel-spreadsheets efficiënt kunt verbergen met Aspose.Cells en Java. Verbeter vandaag nog uw vaardigheden in gegevensbeheer!"
-"title": "Rijen en kolommen verbergen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Rijen en kolommen verbergen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/worksheet-management/hide-rows-columns-aspose-cells-java/"
 "weight": 1
 ---

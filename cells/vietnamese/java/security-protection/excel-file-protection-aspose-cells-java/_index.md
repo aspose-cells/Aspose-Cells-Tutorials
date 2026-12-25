@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách bảo vệ các tệp Excel của bạn bằng Aspose.Cells trong Java. Hướng dẫn này bao gồm tải, truy cập, bảo vệ và lưu bảng tính một cách an toàn."
-"title": "Bảo mật các tệp Excel của bạn trong Java&#58; Hướng dẫn sử dụng Aspose.Cells để bảo vệ bảng tính"
+"title": "Bảo mật các tệp Excel của bạn trong Java: Hướng dẫn sử dụng Aspose.Cells để bảo vệ bảng tính"
 "url": "/vi/java/security-protection/excel-file-protection-aspose-cells-java/"
 "weight": 1
 ---

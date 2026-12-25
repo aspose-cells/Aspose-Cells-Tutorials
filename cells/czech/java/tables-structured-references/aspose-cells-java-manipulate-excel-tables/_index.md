@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak manipulovat s tabulkami v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá efektivním nastavením, přístupem k datům v tabulkách, jejich úpravami a ukládáním."
-"title": "Aspose.Cells Java&#58; Zvládnutí manipulace s tabulkami v Excelu pomocí buněk"
+"title": "Aspose.Cells Java: Zvládnutí manipulace s tabulkami v Excelu pomocí buněk"
 "url": "/cs/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

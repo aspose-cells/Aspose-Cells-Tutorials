@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET kullanarak elektronik tabloları özel yazı tipleriyle nasıl oluşturacağınızı öğrenin. Bu kılavuz, varsayılan yazı tiplerini ayarlamayı, boyutları ayarlamayı ve platformlar arasında tutarlı biçimlendirmeyi sağlamayı kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Özel Yazı Tipleriyle Elektronik Tablolar Oluşturun Tam Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Özel Yazı Tipleriyle Elektronik Tablolar Oluşturun Tam Bir Kılavuz"
 "url": "/tr/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Học cách quản lý bảng trục Excel bằng Aspose.Cells cho .NET. Nâng cao kỹ năng phân tích dữ liệu của bạn bằng cách tự động hóa báo cáo và cấu hình thuộc tính bảng trục."
-"title": "Làm chủ Pivot Tables trong .NET với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Pivot Tables trong .NET với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/mastering-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как легко интегрировать динамические данные XML в Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются настройка, методы связывания и практические приложения."
-"title": "Свяжите ячейки Excel с данными XML с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Свяжите ячейки Excel с данными XML с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengonversi lembar Excel menjadi gambar berkualitas tinggi dengan mudah menggunakan Aspose.Cells untuk Java. Sempurna untuk presentasi, laporan, dan integrasi web."
-"title": "Mengubah Lembar Excel menjadi Gambar dengan Aspose.Cells di Java&#58; Panduan Lengkap"
+"title": "Mengubah Lembar Excel menjadi Gambar dengan Aspose.Cells di Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/"
 "weight": 1
 ---

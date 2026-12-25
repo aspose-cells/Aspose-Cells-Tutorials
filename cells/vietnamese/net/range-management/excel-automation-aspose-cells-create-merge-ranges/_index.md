@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Tự động hóa Excel với Aspose.Cells&#58; Tạo & Hợp nhất Phạm vi"
+"title": "Tự động hóa Excel với Aspose.Cells: Tạo & Hợp nhất Phạm vi"
 "url": "/vi/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

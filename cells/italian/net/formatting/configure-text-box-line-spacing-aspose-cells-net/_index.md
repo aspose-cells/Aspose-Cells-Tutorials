@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come configurare l'interlinea per le caselle di testo in Excel utilizzando Aspose.Cells .NET. Questa guida illustra come impostare, formattare il testo e salvare le modifiche."
-"title": "Configurare la spaziatura delle righe delle caselle di testo in Excel con Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Configurare la spaziatura delle righe delle caselle di testo in Excel con Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

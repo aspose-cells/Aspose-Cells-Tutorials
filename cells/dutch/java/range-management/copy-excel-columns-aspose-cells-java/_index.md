@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je het kopiëren van kolommen in Excel kunt automatiseren met Aspose.Cells voor Java. Stroomlijn je workflow en verhoog je productiviteit met deze gebruiksvriendelijke handleiding."
-"title": "Excel-kolommen efficiënt kopiëren met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-kolommen efficiënt kopiëren met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/range-management/copy-excel-columns-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak usprawnić stylizację skoroszytu programu Excel i manipulację danymi za pomocą Aspose.Cells Java. Ten przewodnik obejmuje inicjalizację, techniki stylizacji i wydajne przetwarzanie danych."
-"title": "Opanuj stylizację skoroszytu w programie Excel z Aspose.Cells Java&#58; Kompleksowy przewodnik dla programistów"
+"title": "Opanuj stylizację skoroszytu w programie Excel z Aspose.Cells Java: Kompleksowy przewodnik dla programistów"
 "url": "/pl/java/formatting/excel-workbook-styling-aspose-cells-java/"
 "weight": 1
 ---

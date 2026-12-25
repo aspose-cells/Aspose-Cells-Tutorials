@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengonversi buku kerja Excel ke PDF yang sesuai dengan PDFA-1a menggunakan Aspose.Cells untuk Java. Ikuti panduan kepatuhan langkah demi langkah ini."
-"title": "Konversi Excel ke PDF Menggunakan Aspose.Cells Java&#58; Panduan Kepatuhan untuk PDFA-1a"
+"title": "Konversi Excel ke PDF Menggunakan Aspose.Cells Java: Panduan Kepatuhan untuk PDFA-1a"
 "url": "/id/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

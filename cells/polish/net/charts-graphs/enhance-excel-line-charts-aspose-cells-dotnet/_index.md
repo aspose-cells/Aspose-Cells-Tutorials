@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć i dostosować wykresy liniowe programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje dodawanie serii, dostosowywanie elementów i praktyczne zastosowania."
-"title": "Ulepsz wykresy liniowe programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Ulepsz wykresy liniowe programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/enhance-excel-line-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen exporteert naar het XML-gebaseerde SpreadsheetML-formaat met Aspose.Cells voor .NET. Stroomlijn uw workflow voor gegevensbeheer met deze gedetailleerde handleiding."
-"title": "Excel-werkmappen exporteren naar SpreadsheetML met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-werkmappen exporteren naar SpreadsheetML met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/export-excel-workbook-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe je eenvoudig elkaar kruisende bereiken in Excel kunt markeren met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Markeer snijdende bereiken in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Markeer snijdende bereiken in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

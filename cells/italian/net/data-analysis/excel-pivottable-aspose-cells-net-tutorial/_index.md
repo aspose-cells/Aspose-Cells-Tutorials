@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare e gestire le tabelle pivot di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare cartelle di lavoro, configurare i totali, ordinare le opzioni e salvare le modifiche in modo efficiente."
-"title": "Padroneggia le tabelle pivot di Excel con Aspose.Cells in .NET&#58; carica, ordina e salva"
+"title": "Padroneggia le tabelle pivot di Excel con Aspose.Cells in .NET: carica, ordina e salva"
 "url": "/it/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

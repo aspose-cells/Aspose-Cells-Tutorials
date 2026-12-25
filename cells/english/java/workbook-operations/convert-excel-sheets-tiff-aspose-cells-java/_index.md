@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Sheets to TIFF Images Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Convert Excel Sheets to TIFF Images Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to convert Excel sheets to high-quality TIFF images using Aspose.Cells for Java. This guide covers loading workbooks, configuring image options, and rendering worksheets efficiently."
 date: "2025-04-08"
 weight: 1

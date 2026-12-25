@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a convertir fácilmente hojas de Excel a texto con Aspose.Cells para Java. Esta guía abarca la instalación, la configuración y las aplicaciones prácticas."
-"title": "Convertir Excel a texto con Aspose.Cells para Java&#58; una guía completa"
+"title": "Convertir Excel a texto con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

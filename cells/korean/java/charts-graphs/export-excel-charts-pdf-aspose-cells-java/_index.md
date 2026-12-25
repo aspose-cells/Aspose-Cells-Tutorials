@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 차트를 사용자 지정 페이지 크기를 가진 고품질 PDF로 내보내는 방법을 알아보세요. 이 단계별 가이드를 따라 문서 프레젠테이션을 더욱 멋지게 만들어 보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel 차트를 PDF로 내보내기&#58; 사용자 정의 페이지 크기 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel 차트를 PDF로 내보내기: 사용자 정의 페이지 크기 가이드"
 "url": "/ko/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/"
 "weight": 1
 ---

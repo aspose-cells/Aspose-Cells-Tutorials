@@ -1,5 +1,5 @@
 ---
-"description": "Lås upp kraften i Excel med Aspose.Cells för .NET. Lär dig att manipulera ark-ID&#58;n effektivt med vår steg-för-steg-guide."
+"description": "Lås upp kraften i Excel med Aspose.Cells för .NET. Lär dig att manipulera ark-ID:n effektivt med vår steg-för-steg-guide."
 "linktitle": "Använd egenskapen Sheet_SheetId i OpenXml i kalkylbladet"
 "second_title": "Aspose.Cells .NET Excel-bearbetnings-API"
 "title": "Använd egenskapen Sheet_SheetId i OpenXml i kalkylbladet"

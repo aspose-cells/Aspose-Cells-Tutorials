@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zarządzać skoroszytami programu Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje instancje skoroszytów, dostęp do arkuszy, konfiguracje stron, tytuły wydruków i wiele więcej."
-"title": "Opanuj Aspose.Cells Java&#58; Kompleksowy przewodnik po zarządzaniu skoroszytami i arkuszami kalkulacyjnymi"
+"title": "Opanuj Aspose.Cells Java: Kompleksowy przewodnik po zarządzaniu skoroszytami i arkuszami kalkulacyjnymi"
 "url": "/pl/java/worksheet-management/aspose-cells-java-workbook-worksheet-guide/"
 "weight": 1
 ---

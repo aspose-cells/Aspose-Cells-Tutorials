@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u HTML-bestanden in Excel-werkmappen laadt met Aspose.Cells voor .NET, zodat u verzekerd bent van nauwkeurige gegevensconversies."
-"title": "HTML laden in Excel met Aspose.Cells voor .NET&#58; een handleiding voor precisie"
+"title": "HTML laden in Excel met Aspose.Cells voor .NET: een handleiding voor precisie"
 "url": "/nl/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/"
 "weight": 1
 ---

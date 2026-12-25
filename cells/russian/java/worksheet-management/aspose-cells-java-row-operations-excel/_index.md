@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Освойте операции со строками в Excel с помощью Aspose.Cells для Java. Научитесь эффективно вставлять и удалять строки, оптимизируя задачи управления данными."
-"title": "Эффективное управление строками в Excel с помощью Aspose.Cells для Java&#58; Вставка и удаление строк"
+"title": "Эффективное управление строками в Excel с помощью Aspose.Cells для Java: Вставка и удаление строк"
 "url": "/ru/java/worksheet-management/aspose-cells-java-row-operations-excel/"
 "weight": 1
 ---

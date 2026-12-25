@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dodać kontrolkę spinnera w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Dodawanie kontrolki Spinner do programu Excel przy użyciu Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Dodawanie kontrolki Spinner do programu Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-shapes/add-spinner-control-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sao chép và di chuyển hiệu quả các trang tính trong và giữa các sổ làm việc bằng Aspose.Cells cho .NET. Đơn giản hóa các tác vụ quản lý dữ liệu của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ thao tác bảng tính Excel&#58; Sao chép & di chuyển bảng tính bằng Aspose.Cells .NET"
+"title": "Làm chủ thao tác bảng tính Excel: Sao chép & di chuyển bảng tính bằng Aspose.Cells .NET"
 "url": "/vi/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

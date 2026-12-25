@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как улучшить ваши рабочие книги Excel, добавив веб-расширения и области задач с помощью Aspose.Cells для Java, повысив производительность и взаимодействие с данными."
-"title": "Улучшите Excel с помощью Aspose.Cells&#58; Интегрируйте веб-расширения и панели задач с помощью Java"
+"title": "Улучшите Excel с помощью Aspose.Cells: Интегрируйте веб-расширения и панели задач с помощью Java"
 "url": "/ru/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

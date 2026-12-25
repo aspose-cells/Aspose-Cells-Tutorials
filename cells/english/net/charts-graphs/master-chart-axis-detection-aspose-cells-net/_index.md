@@ -1,5 +1,5 @@
 ---
-title: "Master Chart Axis Detection Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Master Chart Axis Detection Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to detect chart axes with Aspose.Cells for .NET. This guide covers setting up, identifying primary and secondary axes in C#, and best practices."
 date: "2025-04-05"
 weight: 1

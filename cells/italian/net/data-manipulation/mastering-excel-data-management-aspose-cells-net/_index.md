@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come gestire e analizzare in modo efficiente i dati di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare cartelle di lavoro, accedere ai fogli di lavoro e contare le celle."
-"title": "Padroneggiare la gestione dei dati di Excel con Aspose.Cells .NET&#58; una guida completa per sviluppatori e analisti"
+"title": "Padroneggiare la gestione dei dati di Excel con Aspose.Cells .NET: una guida completa per sviluppatori e analisti"
 "url": "/it/net/data-manipulation/mastering-excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

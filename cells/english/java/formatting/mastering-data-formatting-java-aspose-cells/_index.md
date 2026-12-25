@@ -1,5 +1,5 @@
 ---
-title: "Master Data Formatting in Java using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Master Data Formatting in Java using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to master data formatting in Java with Aspose.Cells. This guide covers setup, custom styles, conditional formatting, and more."
 date: "2025-04-09"
 weight: 1

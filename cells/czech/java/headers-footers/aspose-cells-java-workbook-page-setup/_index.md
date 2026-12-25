@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu k efektivnímu vytváření sešitů, přidávání listů a úpravě čísel stránek."
-"title": "Aspose.Cells Java&#58; Vytvoření sešitu a nastavení číslování stránek v listech"
+"title": "Aspose.Cells Java: Vytvoření sešitu a nastavení číslování stránek v listech"
 "url": "/cs/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

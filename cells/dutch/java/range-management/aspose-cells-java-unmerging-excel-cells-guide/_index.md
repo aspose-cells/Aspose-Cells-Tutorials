@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je cellen in Excel efficiënt kunt splitsen met Aspose.Cells voor Java met deze uitgebreide handleiding. Ideaal voor datavoorbereiding en rapportgeneratie."
-"title": "Cellen samenvoegen in Excel met Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Cellen samenvoegen in Excel met Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/range-management/aspose-cells-java-unmerging-excel-cells-guide/"
 "weight": 1
 ---

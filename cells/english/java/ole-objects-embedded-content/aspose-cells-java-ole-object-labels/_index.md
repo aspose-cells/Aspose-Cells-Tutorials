@@ -1,5 +1,5 @@
 ---
-title: "Modify & Verify OLE Object Labels in Excel with Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Modify & Verify OLE Object Labels in Excel with Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to modify and verify OLE object labels in Excel using Aspose.Cells for Java. This guide covers setup, coding examples, and practical applications."
 date: "2025-04-07"
 weight: 1

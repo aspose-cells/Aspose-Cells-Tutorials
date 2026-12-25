@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất sổ làm việc Excel sang định dạng SpreadsheetML dựa trên XML bằng Aspose.Cells cho .NET. Hợp lý hóa quy trình quản lý dữ liệu của bạn với hướng dẫn chi tiết này."
-"title": "Xuất sổ làm việc Excel sang SpreadsheetML bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xuất sổ làm việc Excel sang SpreadsheetML bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/export-excel-workbook-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

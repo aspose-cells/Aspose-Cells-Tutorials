@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Zvládněte zabezpečení souborů v Excelu tím, že se naučíte, jak načítat šifrované sešity a ověřovat hesla pomocí Aspose.Cells v .NET. Vylepšete ochranu dat bez námahy."
-"title": "Zabezpečení souborů Excelu&#58; Načítání a ověřování hesel pomocí Aspose.Cells pro .NET"
+"title": "Zabezpečení souborů Excelu: Načítání a ověřování hesel pomocí Aspose.Cells pro .NET"
 "url": "/cs/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

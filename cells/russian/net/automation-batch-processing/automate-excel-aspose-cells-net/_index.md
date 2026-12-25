@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Узнайте, как автоматизировать и управлять задачами Excel с помощью Aspose.Cells для .NET. Это руководство охватывает управление книгами, пользовательские источники данных и передовые практики."
-"title": "Автоматизируйте задачи Excel с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Автоматизируйте задачи Excel с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/automation-batch-processing/automate-excel-aspose-cells-net/"
 "weight": 1
 ---

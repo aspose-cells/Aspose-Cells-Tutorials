@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Cells for Java-t Excel munkafüzetek betöltésére és a munkalaptípusok azonosítására. Sajátítsd el a munkafüzetek műveleteit ezzel az átfogó útmutatóval."
-"title": "Aspose.Cells Java&#58; Excel munkalaptípusok betöltése és azonosítása a hatékony munkafüzet-kezeléshez"
+"title": "Aspose.Cells Java: Excel munkalaptípusok betöltése és azonosítása a hatékony munkafüzet-kezeléshez"
 "url": "/hu/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

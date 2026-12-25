@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Ismerd meg, hogyan automatizálhatsz Excel-feladatokat az Aspose.Cells for Java segítségével. Ez az útmutató a cellastílusok és a kombinált listák vezérlőinek hozzáadását ismerteti, így javítva a táblázataid teljesítményét."
-"title": "Aspose.Cells Java elsajátítása&#58; Cellák formázása és ComboBox vezérlők hozzáadása Excel automatizáláshoz"
+"title": "Aspose.Cells Java elsajátítása: Cellák formázása és ComboBox vezérlők hozzáadása Excel automatizáláshoz"
 "url": "/hu/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

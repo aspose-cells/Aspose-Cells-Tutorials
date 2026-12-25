@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevens in Excel kunt sorteren op celkleur met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Excel-gegevens sorteren op celkleur met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-gegevens sorteren op celkleur met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

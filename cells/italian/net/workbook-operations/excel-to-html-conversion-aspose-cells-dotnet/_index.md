@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire file Excel in HTML utilizzando Aspose.Cells per .NET con opzioni personalizzate. Migliora la condivisione dei dati nelle tue applicazioni."
-"title": "Conversione da Excel a HTML tramite Aspose.Cells .NET&#58; una guida completa"
+"title": "Conversione da Excel a HTML tramite Aspose.Cells .NET: una guida completa"
 "url": "/it/net/workbook-operations/excel-to-html-conversion-aspose-cells-dotnet/"
 "weight": 1
 ---

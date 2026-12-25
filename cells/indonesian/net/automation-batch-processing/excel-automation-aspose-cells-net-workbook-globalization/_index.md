@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan operasi Excel dengan Aspose.Cells untuk .NET, yang mencakup manajemen buku kerja, pengaturan globalisasi, dan perhitungan dinamis."
-"title": "Otomatisasi Excel dengan Aspose.Cells .NET&#58; Menguasai Operasi Buku Kerja & Globalisasi"
+"title": "Otomatisasi Excel dengan Aspose.Cells .NET: Menguasai Operasi Buku Kerja & Globalisasi"
 "url": "/id/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

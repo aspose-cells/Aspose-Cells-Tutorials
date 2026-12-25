@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 명명된 범위 내에서 셀을 효율적으로 식별하고 관리하는 방법을 알아보고 Excel 자동화 작업을 향상시켜 보세요."
-"title": "Aspose.Cells for .NET을 사용하여 명명된 범위의 셀을 식별하는 방법&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 명명된 범위의 셀을 식별하는 방법: 종합 가이드"
 "url": "/ko/net/range-management/identify-cells-named-range-aspose-cells-net/"
 "weight": 1
 ---

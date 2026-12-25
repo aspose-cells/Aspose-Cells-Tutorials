@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser le tri des données dans Excel avec Aspose.Cells pour Java. Ce guide complet couvre la configuration, la mise en œuvre et les options de tri avancées."
-"title": "Automatisez le tri des données Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Automatisez le tri des données Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/data-analysis/excel-data-sorting-aspose-cells-java/"
 "weight": 1
 ---

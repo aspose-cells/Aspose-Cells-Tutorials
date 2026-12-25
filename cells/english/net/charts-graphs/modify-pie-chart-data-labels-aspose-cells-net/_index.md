@@ -1,5 +1,5 @@
 ---
-title: "How to Modify Pie Chart Data Labels in Excel using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "How to Modify Pie Chart Data Labels in Excel using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to customize pie chart data labels in Excel with Aspose.Cells for .NET. Enhance your data visualization skills and improve report clarity."
 date: "2025-04-05"
 weight: 1

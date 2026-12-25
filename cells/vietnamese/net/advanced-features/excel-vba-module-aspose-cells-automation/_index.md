@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng cách thêm mô-đun VBA bằng Aspose.Cells cho .NET. Nâng cao năng suất và hợp lý hóa quy trình làm việc với hướng dẫn toàn diện này."
-"title": "Tự động hóa Excel&#58; Thêm mô-đun VBA vào sổ làm việc Excel bằng Aspose.Cells cho .NET"
+"title": "Tự động hóa Excel: Thêm mô-đun VBA vào sổ làm việc Excel bằng Aspose.Cells cho .NET"
 "url": "/vi/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

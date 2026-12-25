@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a crear y aplicar estilos a libros de Excel con Aspose.Cells para Java. Automatice tareas de Excel, aplique estilos y guarde informes eficientemente."
-"title": "Cree libros de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cree libros de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/getting-started/create-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

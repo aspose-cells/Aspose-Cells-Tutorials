@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel trong Java bằng Aspose.Cells. Hướng dẫn này bao gồm việc tải sổ làm việc và quản lý các phạm vi được đặt tên một cách hiệu quả."
-"title": "Làm chủ các thao tác trên sổ làm việc trong Java&#58; Tải tệp Excel và quản lý các phạm vi được đặt tên bằng Aspose.Cells"
+"title": "Làm chủ các thao tác trên sổ làm việc trong Java: Tải tệp Excel và quản lý các phạm vi được đặt tên bằng Aspose.Cells"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

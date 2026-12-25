@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengoptimalkan tabel pivot dalam file Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semuanya mulai dari menyiapkan lingkungan hingga memodifikasi dan menyegarkan bidang data."
-"title": "Mengoptimalkan Tabel Pivot di Java Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Mengoptimalkan Tabel Pivot di Java Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/data-analysis/optimize-pivot-tables-java-aspose-cells/"
 "weight": 1
 ---

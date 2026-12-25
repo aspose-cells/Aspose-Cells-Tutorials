@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中擷取形狀連接點。本指南涵蓋設定、程式碼實作和實際應用。"
-"title": "使用 Aspose.Cells for .NET 擷取形狀連接點&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 擷取形狀連接點:綜合指南"
 "url": "/zh-hant/net/images-shapes/extract-shape-connection-points-aspose-cells-dotnet/"
 "weight": 1
 ---

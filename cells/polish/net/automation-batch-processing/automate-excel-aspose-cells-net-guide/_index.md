@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować tworzenie i stylizowanie skoroszytów programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje instalację, użytkowanie i zaawansowane funkcje."
-"title": "Automatyzacja skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/automation-batch-processing/automate-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

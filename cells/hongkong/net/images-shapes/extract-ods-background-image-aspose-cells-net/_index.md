@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "透過本綜合指南了解如何使用 Aspose.Cells for .NET 擷取和儲存 ODS 背景影像。"
-"title": "使用 Aspose.Cells for .NET&#58; 擷取 ODS 背景影像逐步指南"
+"title": "使用 Aspose.Cells for .NET: 擷取 ODS 背景影像逐步指南"
 "url": "/zh-hant/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

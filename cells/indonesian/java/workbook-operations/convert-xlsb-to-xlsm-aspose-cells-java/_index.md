@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengonversi file XLSB ke buku kerja XLSM yang mendukung makro menggunakan Aspose.Cells untuk Java. Ikuti panduan lengkap ini dengan contoh kode dan praktik terbaik."
-"title": "Konversi XLSB ke XLSM Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Konversi XLSB ke XLSM Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-java/"
 "weight": 1
 ---

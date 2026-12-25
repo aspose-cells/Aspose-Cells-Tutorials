@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать задачи Excel с помощью Aspose.Cells для .NET. Создавайте рабочие книги, применяйте формулы, такие как IFNA и VLOOKUP, и эффективно оптимизируйте процессы обработки данных."
-"title": "Автоматизация Excel с помощью Aspose.Cells .NET&#58; Освоение вычислений в рабочей книге и формулах"
+"title": "Автоматизация Excel с помощью Aspose.Cells .NET: Освоение вычислений в рабочей книге и формулах"
 "url": "/ru/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

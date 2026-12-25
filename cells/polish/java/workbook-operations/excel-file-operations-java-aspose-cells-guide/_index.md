@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naucz się bez wysiłku zarządzać plikami Excela i analizować je w Javie za pomocą Aspose.Cells. Ten przewodnik obejmuje ładowanie skoroszytów, dostęp do nazwanych zakresów i wiele więcej."
-"title": "Opanuj operacje programu Excel w Javie przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanuj operacje programu Excel w Javie przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/excel-file-operations-java-aspose-cells-guide/"
 "weight": 1
 ---

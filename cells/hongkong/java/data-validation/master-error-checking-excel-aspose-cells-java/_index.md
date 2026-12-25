@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 管理 Excel 中的錯誤檢查選項。本指南涵蓋工作簿建立、工作表存取以及有效保存變更。"
-"title": "使用 Aspose.Cells Java 掌握 Excel 中的錯誤檢查&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 掌握 Excel 中的錯誤檢查:綜合指南"
 "url": "/zh-hant/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

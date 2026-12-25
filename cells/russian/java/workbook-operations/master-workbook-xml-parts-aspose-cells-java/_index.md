@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Мастер частей XML рабочей книги с использованием Aspose.Cells для Java. Узнайте, как добавлять, управлять и искать пользовательские данные XML в рабочих книгах Excel."
-"title": "Как управлять частями XML рабочей книги с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Как управлять частями XML рабочей книги с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

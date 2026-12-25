@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java License Setup and Verification&#58; Complete Guide"
+title: "Aspose.Cells Java License Setup and Verification: Complete Guide"
 description: "Master setting up and verifying your Aspose.Cells Java license with our comprehensive guide. Ensure full access to advanced features effortlessly."
 date: "2025-04-08"
 weight: 1

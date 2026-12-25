@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "透過本綜合指南了解如何使用 Aspose.Cells Java 隱藏 Excel 檔案中的工作表。請按照逐步說明操作並將這些技術整合到您的專案中。"
-"title": "使用 Aspose.Cells Java 隱藏 Excel 工作表&#58;逐步指南"
+"title": "使用 Aspose.Cells Java 隱藏 Excel 工作表:逐步指南"
 "url": "/zh-hant/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как автоматизировать преобразование книг Excel в PDF-файлы с помощью Aspose.Cells для .NET, включая создание книг и управление прерываниями."
-"title": "Конвертируйте Excel в PDF с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Конвертируйте Excel в PDF с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/workbook-operations/excel-to-pdf-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a dividir texto en columnas de forma eficiente con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo convertir texto en columnas en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Cómo convertir texto en columnas en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/data-manipulation/aspose-cells-net-text-to-columns/"
 "weight": 1
 ---

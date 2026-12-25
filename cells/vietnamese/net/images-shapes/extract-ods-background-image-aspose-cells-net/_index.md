@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách trích xuất và lưu ảnh nền ODS bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này."
-"title": "Trích xuất hình ảnh nền ODS bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Trích xuất hình ảnh nền ODS bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

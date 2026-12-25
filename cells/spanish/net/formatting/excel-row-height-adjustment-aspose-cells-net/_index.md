@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a ajustar dinámicamente la altura de las filas en archivos de Excel utilizando Aspose.Cells para .NET, mejorando la presentación y la legibilidad de los datos."
-"title": "Ajustar la altura de fila de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Ajustar la altura de fila de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/formatting/excel-row-height-adjustment-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak převést sešity aplikace Excel do PDF souborů kompatibilních s PDFA-1a pomocí nástroje Aspose.Cells pro Javu. Postupujte podle tohoto podrobného návodu k dodržování předpisů."
-"title": "Převod Excelu do PDF pomocí Aspose.Cells v Javě&#58; Průvodce shodou s PDFA-1a"
+"title": "Převod Excelu do PDF pomocí Aspose.Cells v Javě: Průvodce shodou s PDFA-1a"
 "url": "/cs/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động sao chép nhiều cột trong một bảng tính Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố."
-"title": "Cách sao chép nhiều cột trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách sao chép nhiều cột trong Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

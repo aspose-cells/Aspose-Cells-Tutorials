@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a comprobar si una hoja de cálculo de Excel es una hoja de diálogo con Aspose.Cells para .NET. Impulse su automatización con esta guía detallada."
-"title": "Cómo identificar hojas de diálogo en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Cómo identificar hojas de diálogo en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 簡化 Excel 中的資料管理和圖表建立。本指南提供了有關有效整合資料和圖表的逐步說明。"
-"title": "使用 Aspose.Cells for .NET 在 Excel 中整合主資料和圖表&#58;逐步指南"
+"title": "使用 Aspose.Cells for .NET 在 Excel 中整合主資料和圖表:逐步指南"
 "url": "/zh-hant/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

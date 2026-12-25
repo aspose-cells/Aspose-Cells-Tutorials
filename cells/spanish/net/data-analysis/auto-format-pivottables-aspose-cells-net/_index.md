@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus informes de Excel mediante el formato automático de tablas dinámicas con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Formato automático de tablas dinámicas en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Formato automático de tablas dinámicas en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

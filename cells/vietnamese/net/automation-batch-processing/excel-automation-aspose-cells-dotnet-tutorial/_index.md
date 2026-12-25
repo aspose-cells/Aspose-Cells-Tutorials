@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ tự động hóa Excel với Aspose.Cells .NET. Học cách tự động hóa các tác vụ lặp lại, cấu hình sổ làm việc và xử lý các điểm đánh dấu thông minh một cách hiệu quả."
-"title": "Tự động hóa Excel bằng Aspose.Cells .NET&#58; Hướng dẫn đầy đủ để xử lý Excel nâng cao"
+"title": "Tự động hóa Excel bằng Aspose.Cells .NET: Hướng dẫn đầy đủ để xử lý Excel nâng cao"
 "url": "/vi/net/automation-batch-processing/excel-automation-aspose-cells-dotnet-tutorial/"
 "weight": 1
 ---

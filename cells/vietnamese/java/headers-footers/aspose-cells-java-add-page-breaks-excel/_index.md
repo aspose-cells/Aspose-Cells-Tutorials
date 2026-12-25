@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách thêm ngắt trang trong Excel bằng Aspose.Cells for Java, cải thiện cách trình bày dữ liệu của bạn với định dạng hiệu quả."
-"title": "Thêm ngắt trang trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thêm ngắt trang trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

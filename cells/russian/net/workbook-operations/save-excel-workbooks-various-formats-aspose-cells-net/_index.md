@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как сохранять книги Excel в форматах XLS, XLSX, PDF и т. д. с помощью Aspose.Cells для .NET. Эффективно оптимизируйте рабочие процессы обработки данных."
-"title": "Сохранение книг Excel в различных форматах с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Сохранение книг Excel в различных форматах с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

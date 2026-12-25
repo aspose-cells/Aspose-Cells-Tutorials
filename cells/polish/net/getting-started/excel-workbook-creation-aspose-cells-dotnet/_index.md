@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i stylizować skoroszyty programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje tworzenie skoroszytów, manipulację komórkami, techniki stylizowania i wiele więcej."
-"title": "Tworzenie i stylizowanie skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i stylizowanie skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/excel-workbook-creation-aspose-cells-dotnet/"
 "weight": 1
 ---

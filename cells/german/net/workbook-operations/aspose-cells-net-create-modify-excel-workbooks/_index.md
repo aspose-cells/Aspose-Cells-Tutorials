@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erstellen und bearbeiten Sie Excel-Arbeitsmappen mit Aspose.Cells .NET. Diese Anleitung behandelt die Erstellung von Arbeitsmappen, die Zellbearbeitung, Texteffekte wie Hochstellung und effizientes Speichern."
-"title": "Aspose.Cells .NET-Tutorial&#58; So erstellen und ändern Sie Excel-Arbeitsmappen ganz einfach"
+"title": "Aspose.Cells .NET-Tutorial: So erstellen und ändern Sie Excel-Arbeitsmappen ganz einfach"
 "url": "/de/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

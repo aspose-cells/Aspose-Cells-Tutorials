@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как использовать Aspose.Cells с Java для эффективного определения и управления ячейками в именованных диапазонах в электронных таблицах Excel."
-"title": "Освоение Aspose.Cells Java&#58; Определение ячеек в именованном диапазоне для обработки данных Excel"
+"title": "Освоение Aspose.Cells Java: Определение ячеек в именованном диапазоне для обработки данных Excel"
 "url": "/ru/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

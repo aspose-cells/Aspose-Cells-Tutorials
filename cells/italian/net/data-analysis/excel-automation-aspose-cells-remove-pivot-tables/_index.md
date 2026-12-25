@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare la rimozione delle tabelle pivot in Excel utilizzando Aspose.Cells per .NET. Semplifica l'analisi dei dati e migliora la tua produttività."
-"title": "Automazione di Excel con Aspose.Cells&#58; rimozione efficiente delle tabelle pivot in .NET"
+"title": "Automazione di Excel con Aspose.Cells: rimozione efficiente delle tabelle pivot in .NET"
 "url": "/it/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

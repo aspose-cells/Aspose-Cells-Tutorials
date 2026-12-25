@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Výukový program pro Aspose.Words v Javě"
-"title": "Automatizace Excelu s Aspose.Cells&#58; Načítání, ukládání a nahrazování textu"
+"title": "Automatizace Excelu s Aspose.Cells: Načítání, ukládání a nahrazování textu"
 "url": "/cs/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

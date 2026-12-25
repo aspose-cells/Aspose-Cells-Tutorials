@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일의 스타일과 글꼴을 관리하는 방법을 알아보세요. 이 가이드에서는 통합 문서 설정, 스타일 생성 및 글꼴 사용자 지정에 대해 다룹니다."
-"title": "Aspose.Cells for Java 마스터하기&#58; 고급 Excel 스타일 및 글꼴 관리 가이드"
+"title": "Aspose.Cells for Java 마스터하기: 고급 Excel 스타일 및 글꼴 관리 가이드"
 "url": "/ko/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách mở các tệp Excel được mã hóa bằng Aspose.Cells for Java. Hướng dẫn này cung cấp hướng dẫn từng bước, mẹo và ứng dụng thực tế để quản lý sổ làm việc được bảo mật."
-"title": "Mở khóa các tệp Excel được mã hóa bằng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Mở khóa các tệp Excel được mã hóa bằng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/open-encrypted-excel-files-aspose-cells-java/"
 "weight": 1
 ---

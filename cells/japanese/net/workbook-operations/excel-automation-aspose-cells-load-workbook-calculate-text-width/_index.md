@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使用して Excel タスクを自動化する方法を学びます。このガイドでは、ワークブックの読み込みとセル内のテキスト幅の計算について説明します。"
-"title": "Aspose.Cells for .NET を使用した Excel オートメーション&#58; ワークブックの読み込みとテキスト幅の計算"
+"title": "Aspose.Cells for .NET を使用した Excel オートメーション: ワークブックの読み込みとテキスト幅の計算"
 "url": "/ja/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

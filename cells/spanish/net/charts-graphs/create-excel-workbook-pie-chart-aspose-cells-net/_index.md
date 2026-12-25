@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear y personalizar libros de Excel con gráficos circulares usando Aspose.Cells para .NET. Siga esta guía paso a paso para optimizar sus visualizaciones de datos."
-"title": "Crear un libro de Excel con un gráfico circular usando Aspose.Cells .NET&#58; guía completa"
+"title": "Crear un libro de Excel con un gráfico circular usando Aspose.Cells .NET: guía completa"
 "url": "/es/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/"
 "weight": 1
 ---

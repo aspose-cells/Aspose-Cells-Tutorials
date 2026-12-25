@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно выполнять прямые вычисления в Excel с помощью Aspose.Cells для .NET. Автоматизируйте обработку формул и улучшите управление данными."
-"title": "Формулы прямого расчета в Excel с использованием Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Формулы прямого расчета в Excel с использованием Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

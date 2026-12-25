@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor .NET. Maak werkmappen, pas formules toe zoals IFNA en VLOOKUP en stroomlijn uw gegevensverwerking efficiënt."
-"title": "Excel-automatisering met Aspose.Cells .NET&#58; werkboek- en formuleberekeningen onder de knie krijgen"
+"title": "Excel-automatisering met Aspose.Cells .NET: werkboek- en formuleberekeningen onder de knie krijgen"
 "url": "/nl/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

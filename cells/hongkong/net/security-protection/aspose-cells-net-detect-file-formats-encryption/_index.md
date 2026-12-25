@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 Aspose.Cells for .NET 檢測文件格式並檢查 Excel 文件中的加密。簡化資料管理並確保安全合規性。"
-"title": "使用 Aspose.Cells for .NET&#58; 偵測檔案格式和加密綜合指南"
+"title": "使用 Aspose.Cells for .NET: 偵測檔案格式和加密綜合指南"
 "url": "/zh-hant/net/security-protection/aspose-cells-net-detect-file-formats-encryption/"
 "weight": 1
 ---

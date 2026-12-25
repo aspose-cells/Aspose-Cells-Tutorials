@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come proteggere i tuoi dati sensibili nei file Excel utilizzando la crittografia avanzata con Aspose.Cells per .NET. Proteggi i tuoi documenti in modo efficace."
-"title": "Proteggere i file Excel con crittografia avanzata utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Proteggere i file Excel con crittografia avanzata utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

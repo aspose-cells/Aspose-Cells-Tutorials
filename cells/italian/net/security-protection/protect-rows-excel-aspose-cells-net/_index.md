@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come proteggere le righe in Excel con Aspose.Cells per .NET. Questa guida illustra le tecniche di configurazione, sblocco e blocco, la protezione dei fogli di lavoro e applicazioni pratiche."
-"title": "Come proteggere le righe in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come proteggere le righe in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

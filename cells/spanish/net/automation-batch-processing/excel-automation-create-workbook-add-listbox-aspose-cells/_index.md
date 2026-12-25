@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar Excel con Aspose.Cells para .NET creando libros, añadiendo cuadros de lista y guardando archivos. Ideal para optimizar sus tareas de procesamiento de datos."
-"title": "Automatización de Excel&#58; Crear un libro y agregar un cuadro de lista con Aspose.Cells para .NET"
+"title": "Automatización de Excel: Crear un libro y agregar un cuadro de lista con Aspose.Cells para .NET"
 "url": "/es/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 無縫載入和操作舊式 SXC 檔案。本指南涵蓋了從設定到存取工作表和儲存格的所有內容。"
-"title": "如何在 Java 中使用 Aspose.Cells 載入和存取 SXC 檔案&#58;綜合指南"
+"title": "如何在 Java 中使用 Aspose.Cells 載入和存取 SXC 檔案:綜合指南"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-load-access-sxc-files/"
 "weight": 1
 ---

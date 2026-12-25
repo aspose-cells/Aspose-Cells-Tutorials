@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u rij- en kolomopmaak in Excel kunt automatiseren met Aspose.Cells voor .NET en zo de productiviteit kunt verhogen met C#-code. Ontdek technieken voor tekstuitlijning, lettertypekleur, randen en meer."
-"title": "Rij- en kolomstyling in Excel onder de knie krijgen met Aspose.Cells .NET&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Rij- en kolomstyling in Excel onder de knie krijgen met Aspose.Cells .NET: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/"
 "weight": 1
 ---

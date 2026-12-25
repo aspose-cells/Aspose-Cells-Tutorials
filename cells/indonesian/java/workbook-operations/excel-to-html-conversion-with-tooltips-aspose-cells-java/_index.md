@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengonversi lembar kerja Excel ke halaman HTML interaktif dengan tooltip menggunakan Aspose.Cells untuk Java. Tingkatkan aksesibilitas dan presentasi data di web."
-"title": "Konversi Excel ke HTML dengan Tooltips Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Konversi Excel ke HTML dengan Tooltips Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/"
 "weight": 1
 ---

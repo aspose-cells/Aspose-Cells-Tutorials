@@ -1,5 +1,5 @@
 ---
-title: "How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to create pivot tables in Excel using Aspose.Cells for Java. This step-by-step guide covers setup, data preparation, and customization of pivot tables."
 date: "2025-04-08"
 weight: 1

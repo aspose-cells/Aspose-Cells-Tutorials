@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bảo vệ các hàng trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm các kỹ thuật thiết lập, mở khóa và khóa, bảo vệ bảng tính và các ứng dụng thực tế."
-"title": "Cách bảo vệ hàng trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách bảo vệ hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

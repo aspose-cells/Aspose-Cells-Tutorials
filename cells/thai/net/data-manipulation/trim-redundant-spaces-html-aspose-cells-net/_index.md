@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการตัดช่องว่างที่ซ้ำซ้อนออกจากข้อมูล HTML อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET เพื่อเสริมทักษะการนำเข้าและจัดการข้อมูล Excel ของคุณ"
-"title": "ตัดช่องว่างที่ซ้ำซ้อนออกจาก HTML โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ตัดช่องว่างที่ซ้ำซ้อนออกจาก HTML โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

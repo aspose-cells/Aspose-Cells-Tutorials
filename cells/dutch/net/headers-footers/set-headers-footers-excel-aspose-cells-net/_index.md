@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u programmatisch kop- en voetteksten in Excel kunt instellen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Kopteksten en voetteksten instellen in Excel met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Kopteksten en voetteksten instellen in Excel met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

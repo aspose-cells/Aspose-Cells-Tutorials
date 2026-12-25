@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 C# 透過 Aspose.Cells .NET 在 Excel 中有效地複製迷你圖。透過本詳細指南掌握該流程，其中包含程式碼範例和最佳實踐。"
-"title": "如何使用 Aspose.Cells .NET&#58; 在 Excel 中複製迷你圖C# 開發人員綜合指南"
+"title": "如何使用 Aspose.Cells .NET: 在 Excel 中複製迷你圖C# 開發人員綜合指南"
 "url": "/zh-hant/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

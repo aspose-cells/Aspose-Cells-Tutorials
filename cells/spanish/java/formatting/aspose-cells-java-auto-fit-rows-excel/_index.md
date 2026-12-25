@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a utilizar Aspose.Cells para Java para ajustar automáticamente la altura de las filas en los libros de Excel, garantizando una presentación de datos ordenada y legible."
-"title": "Ajuste automático de filas en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Ajuste automático de filas en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/aspose-cells-java-auto-fit-rows-excel/"
 "weight": 1
 ---

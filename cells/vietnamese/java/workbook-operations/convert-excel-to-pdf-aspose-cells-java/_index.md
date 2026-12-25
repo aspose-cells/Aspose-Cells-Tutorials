@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi tệp Excel thành tệp PDF chất lượng cao một cách liền mạch với Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, cấu hình và các biện pháp thực hành tốt nhất."
-"title": "Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

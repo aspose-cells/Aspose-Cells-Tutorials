@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีใช้ Aspose.Cells สำหรับ Java เพื่อโหลดเวิร์กบุ๊ก Excel และระบุประเภทเวิร์กชีต เชี่ยวชาญการดำเนินการเวิร์กบุ๊กด้วยคู่มือที่ครอบคลุมนี้"
-"title": "Aspose.Cells Java&#58; โหลดและระบุประเภทเวิร์กชีต Excel เพื่อการจัดการเวิร์กบุ๊กที่มีประสิทธิภาพ"
+"title": "Aspose.Cells Java: โหลดและระบุประเภทเวิร์กชีต Excel เพื่อการจัดการเวิร์กบุ๊กที่มีประสิทธิภาพ"
 "url": "/th/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

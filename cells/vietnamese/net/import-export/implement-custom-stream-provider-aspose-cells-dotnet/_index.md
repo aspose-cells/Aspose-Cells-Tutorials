@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách quản lý tài nguyên bên ngoài trong sổ làm việc Excel với Aspose.Cells bằng cách sử dụng các nhà cung cấp luồng tùy chỉnh. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách triển khai nhà cung cấp luồng tùy chỉnh trong Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai nhà cung cấp luồng tùy chỉnh trong Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/import-export/implement-custom-stream-provider-aspose-cells-dotnet/"
 "weight": 1
 ---

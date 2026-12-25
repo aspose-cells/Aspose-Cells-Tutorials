@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a eliminar varias filas de una hoja de cálculo de Excel de forma eficiente con Aspose.Cells para Java. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo dominar la eliminación de filas de Excel en Java con Aspose.Cells&#58; una guía completa"
+"title": "Cómo dominar la eliminación de filas de Excel en Java con Aspose.Cells: una guía completa"
 "url": "/es/java/data-manipulation/excel-row-deletion-aspose-cells-java-guide/"
 "weight": 1
 ---

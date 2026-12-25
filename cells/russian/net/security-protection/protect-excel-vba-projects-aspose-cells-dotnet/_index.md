@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как защитить ваши проекты Excel VBA от несанкционированного доступа с помощью Aspose.Cells for .NET. Это руководство охватывает интеграцию, реализацию и лучшие практики."
-"title": "Защита проектов Excel VBA с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Защита проектов Excel VBA с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/security-protection/protect-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

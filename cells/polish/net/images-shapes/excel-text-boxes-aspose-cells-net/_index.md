@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i dostosowywać pola tekstowe w programie Excel za pomocą pakietu Aspose.Cells for .NET, zwiększając interaktywność i funkcjonalność."
-"title": "Główne pola tekstowe w programie Excel z Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Główne pola tekstowe w programie Excel z Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-shapes/excel-text-boxes-aspose-cells-net/"
 "weight": 1
 ---

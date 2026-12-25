@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengubah string HTML menjadi buku kerja Excel terstruktur menggunakan Aspose.Cells Java. Sederhanakan analisis data Anda dengan langkah-langkah yang mudah diikuti."
-"title": "Konversi HTML ke Excel dengan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Konversi HTML ke Excel dengan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à automatiser vos tâches Excel avec Aspose.Cells pour Java. Ce tutoriel explique comment créer, modifier et enregistrer facilement des classeurs."
-"title": "Automatisation Excel avec Aspose.Cells Java &#58; créez et modifiez des classeurs sans effort"
+"title": "Automatisation Excel avec Aspose.Cells Java: créez et modifiez des classeurs sans effort"
 "url": "/fr/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/"
 "weight": 1
 ---

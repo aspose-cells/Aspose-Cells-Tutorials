@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में VBA प्रोजेक्ट को लोड, एक्सेस और सुरक्षित करना सीखें। यह गाइड सेटअप से लेकर आपकी कार्यपुस्तिकाओं को सुरक्षित करने तक सब कुछ कवर करती है।"
-"title": "Java में Aspose.Cells का उपयोग करके Excel VBA प्रोजेक्ट्स को सुरक्षित करें&#58; एक व्यापक गाइड"
+"title": "Java में Aspose.Cells का उपयोग करके Excel VBA प्रोजेक्ट्स को सुरक्षित करें: एक व्यापक गाइड"
 "url": "/hi/java/security-protection/secure-vba-projects-excel-aspose-cells-java/"
 "weight": 1
 ---

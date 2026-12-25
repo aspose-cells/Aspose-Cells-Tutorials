@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengonversi buku kerja Excel menjadi file SVG yang dapat diskalakan dengan mudah dengan panduan langkah demi langkah tentang penggunaan Aspose.Cells untuk Java, cocok untuk aplikasi web dan presentasi."
-"title": "Konversi Lembar Excel ke SVG menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Konversi Lembar Excel ke SVG menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

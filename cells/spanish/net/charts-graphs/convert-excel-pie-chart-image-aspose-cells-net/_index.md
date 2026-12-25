@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir gráficos circulares de Excel en archivos de imagen con Aspose.Cells para .NET. Esta guía incluye instrucciones paso a paso, ejemplos de código y prácticas recomendadas."
-"title": "Convertir un gráfico circular de Excel en una imagen con Aspose.Cells .NET&#58; una guía paso a paso"
+"title": "Convertir un gráfico circular de Excel en una imagen con Aspose.Cells .NET: una guía paso a paso"
 "url": "/es/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

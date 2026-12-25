@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak efektivně vytvářet a upravovat sešity aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, vytvářením sešitů, úpravou buněk, přiřazováním vzorců a dalšími činnostmi."
-"title": "Zvládnutí operací se sešitem Excelu pomocí Aspose.Cells pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí operací se sešitem Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce"
 "url": "/cs/java/workbook-operations/excel-workbook-creation-modification-aspose-cells-java/"
 "weight": 1
 ---

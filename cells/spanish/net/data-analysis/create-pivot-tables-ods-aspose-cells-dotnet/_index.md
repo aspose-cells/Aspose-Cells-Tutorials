@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear y administrar tablas dinámicas en archivos de hoja de cálculo OpenDocument (ODS) con Aspose.Cells para .NET. Esta guía ofrece un tutorial paso a paso con ejemplos de código."
-"title": "Crear tablas dinámicas en archivos ODS con Aspose.Cells .NET&#58; guía paso a paso"
+"title": "Crear tablas dinámicas en archivos ODS con Aspose.Cells .NET: guía paso a paso"
 "url": "/es/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

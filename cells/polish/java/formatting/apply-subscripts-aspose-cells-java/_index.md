@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak stosować indeksy dolne i górne w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Zastosuj indeksy dolne w programie Excel za pomocą Aspose.Cells dla języka Java&#58; Kompletny przewodnik"
+"title": "Zastosuj indeksy dolne w programie Excel za pomocą Aspose.Cells dla języka Java: Kompletny przewodnik"
 "url": "/pl/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

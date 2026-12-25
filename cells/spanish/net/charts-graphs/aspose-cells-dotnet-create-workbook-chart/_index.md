@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear y configurar libros de trabajo con gráficos utilizando Aspose.Cells .NET, mejorando sus capacidades de visualización de datos sin problemas."
-"title": "Aspose.Cells .NET&#58; Crear libros y gráficos para la automatización de Excel"
+"title": "Aspose.Cells .NET: Crear libros y gráficos para la automatización de Excel"
 "url": "/es/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

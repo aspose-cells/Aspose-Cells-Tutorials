@@ -1,5 +1,5 @@
 ---
-title: "Secure Excel Columns in .NET Using Aspose.Cells&#58; A Step-by-Step Guide"
+title: "Secure Excel Columns in .NET Using Aspose.Cells: A Step-by-Step Guide"
 description: "Learn how to secure specific columns in an Excel worksheet using Aspose.Cells for .NET. This guide covers setting up your environment, locking columns, and protecting worksheets."
 date: "2025-04-06"
 weight: 1

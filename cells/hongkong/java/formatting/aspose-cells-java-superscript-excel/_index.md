@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將上標格式套用至 Excel 儲存格。請按照本逐步指南，使用科學符號等增強您的 Excel 文件。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 儲存格中設定上標&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 儲存格中設定上標:完整指南"
 "url": "/zh-hant/java/formatting/aspose-cells-java-superscript-excel/"
 "weight": 1
 ---

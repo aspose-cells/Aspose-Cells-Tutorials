@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come automatizzare e perfezionare la gestione dei file Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare, modificare e salvare le cartelle di lavoro in modo efficiente."
-"title": "Padroneggia la manipolazione di Excel con Aspose.Cells .NET&#58; una guida completa"
+"title": "Padroneggia la manipolazione di Excel con Aspose.Cells .NET: una guida completa"
 "url": "/it/net/getting-started/excel-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

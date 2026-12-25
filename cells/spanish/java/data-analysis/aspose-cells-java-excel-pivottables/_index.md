@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a crear y manipular libros de Excel y tablas dinámicas con Aspose.Cells para Java. Optimice sus tareas de análisis de datos sin esfuerzo."
-"title": "Domina Aspose.Cells para Java&#58; crea libros de Excel y tablas dinámicas de forma eficiente"
+"title": "Domina Aspose.Cells para Java: crea libros de Excel y tablas dinámicas de forma eficiente"
 "url": "/es/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

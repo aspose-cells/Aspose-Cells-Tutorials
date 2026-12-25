@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как легко выделить пересекающиеся диапазоны в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает установку, реализацию кода и практическое применение."
-"title": "Выделение пересекающихся диапазонов в Excel с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Выделение пересекающихся диапазонов в Excel с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

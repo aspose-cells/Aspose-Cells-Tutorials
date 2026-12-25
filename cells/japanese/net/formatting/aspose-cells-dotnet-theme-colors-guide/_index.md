@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cellsのテーマカラーを.NETアプリケーションで活用し、Excelのスタイルを強化して視覚的に魅力的なスプレッドシートを作成する方法を学びましょう。このステップバイステップガイドに従ってください。"
-"title": "Aspose.Cells .NET テーマカラーをマスターする&#58; Excel スタイル設定の総合ガイド"
+"title": "Aspose.Cells .NET テーマカラーをマスターする: Excel スタイル設定の総合ガイド"
 "url": "/ja/net/formatting/aspose-cells-dotnet-theme-colors-guide/"
 "weight": 1
 ---

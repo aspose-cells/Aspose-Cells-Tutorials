@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à automatiser les zones d'impression Excel avec Aspose.Cells pour Java. Maîtrisez la manipulation des classeurs et optimisez vos tâches de reporting."
-"title": "Automatiser les zones d'impression Excel avec Aspose.Cells pour Java &#58; un guide étape par étape"
+"title": "Automatiser les zones d'impression Excel avec Aspose.Cells pour Java: un guide étape par étape"
 "url": "/fr/java/range-management/excel-print-areas-automation-aspose-cells-java-guide/"
 "weight": 1
 ---

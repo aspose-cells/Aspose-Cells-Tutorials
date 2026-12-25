@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně používat Aspose.Cells .NET k zobrazení vzorců v sešitech aplikace Excel. Tato příručka se zabývá nastavením, manipulací se sešity a praktickými aplikacemi."
-"title": "Zobrazení vzorců v Excelu pomocí Aspose.Cells .NET&#58; Komplexní průvodce efektivní správou sešitů"
+"title": "Zobrazení vzorců v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce efektivní správou sešitů"
 "url": "/cs/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

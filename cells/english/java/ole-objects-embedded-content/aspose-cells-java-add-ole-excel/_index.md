@@ -1,5 +1,5 @@
 ---
-title: "How to Add OLE Objects to Excel using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "How to Add OLE Objects to Excel using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to seamlessly integrate files into Excel spreadsheets as OLE objects with Aspose.Cells for Java. Enhance your data manipulation tasks effectively."
 date: "2025-04-07"
 weight: 1

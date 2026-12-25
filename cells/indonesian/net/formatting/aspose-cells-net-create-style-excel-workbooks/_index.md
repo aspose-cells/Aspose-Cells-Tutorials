@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menata buku kerja Excel menggunakan Aspose.Cells for .NET. Kuasai pembuatan buku kerja otomatis dengan panduan langkah demi langkah ini."
-"title": "Aspose.Cells .NET&#58; Cara Membuat & Menata Buku Kerja Excel Secara Terprogram"
+"title": "Aspose.Cells .NET: Cara Membuat & Menata Buku Kerja Excel Secara Terprogram"
 "url": "/id/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

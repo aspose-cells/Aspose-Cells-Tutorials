@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du enkelt markerar överlappande områden i Excel med Aspose.Cells för .NET. Den här guiden behandlar installation, kodimplementering och praktiska tillämpningar."
-"title": "Markera skärande områden i Excel med hjälp av Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Markera skärande områden i Excel med hjälp av Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

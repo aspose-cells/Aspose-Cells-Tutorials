@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak używać Aspose.Cells z Java do efektywnego identyfikowania i manipulowania komórkami w nazwanych zakresach w arkuszach kalkulacyjnych Excel."
-"title": "Opanowanie Aspose.Cells Java&#58; Identyfikowanie komórek w nazwanym zakresie w celu manipulacji danymi w programie Excel"
+"title": "Opanowanie Aspose.Cells Java: Identyfikowanie komórek w nazwanym zakresie w celu manipulacji danymi w programie Excel"
 "url": "/pl/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

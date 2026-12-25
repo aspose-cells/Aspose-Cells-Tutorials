@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使用して、Excel ファイルをカスタムテーマで強化する方法を学びましょう。このガイドでは、セットアップ、テーマのカスタマイズ、そして実践的な応用例を解説します。"
-"title": "Aspose.Cells .NET を使用した Excel テーマのカスタマイズ&#58; プログラマー向け総合ガイド"
+"title": "Aspose.Cells .NET を使用した Excel テーマのカスタマイズ: プログラマー向け総合ガイド"
 "url": "/ja/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

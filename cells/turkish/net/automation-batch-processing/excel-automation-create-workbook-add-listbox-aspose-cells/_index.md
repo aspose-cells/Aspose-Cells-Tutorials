@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Çalışma kitapları oluşturarak, ListBox'lar ekleyerek ve dosyaları kaydederek Aspose.Cells for .NET ile Excel'i nasıl otomatikleştireceğinizi öğrenin. Veri işleme görevlerinizi kolaylaştırmak için mükemmeldir."
-"title": "Excel Automation&#58; .NET için Aspose.Cells Kullanarak Bir Çalışma Kitabı Oluşturun ve Bir ListBox Ekleyin"
+"title": "Excel Automation: .NET için Aspose.Cells Kullanarak Bir Çalışma Kitabı Oluşturun ve Bir ListBox Ekleyin"
 "url": "/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

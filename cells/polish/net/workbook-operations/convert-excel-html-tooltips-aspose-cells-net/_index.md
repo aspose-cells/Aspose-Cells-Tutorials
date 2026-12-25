@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować pliki Excela na interaktywny kod HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET. Ulepsz swoje środowisko udostępniania danych online."
-"title": "Konwertuj Excela do HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Konwertuj Excela do HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/"
 "weight": 1
 ---

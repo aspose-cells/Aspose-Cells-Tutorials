@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengintegrasikan data web ke dalam lembar kerja Excel Anda menggunakan Aspose.Cells untuk .NET dengan panduan lengkap ini. Sederhanakan alur kerja Anda dengan mengotomatiskan impor data."
-"title": "Mengambil Data Web di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengambil Data Web di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/import-export/retrieve-web-data-excel-aspose-cells-net/"
 "weight": 1
 ---

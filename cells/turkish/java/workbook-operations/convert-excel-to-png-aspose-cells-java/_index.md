@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel sayfalarını yüksek kaliteli PNG görüntülerine nasıl dönüştüreceğinizi öğrenin. Kod örnekleriyle ayrıntılı kılavuzumuzu takip edin."
-"title": "Aspose.Cells for Java Kullanarak Excel'i PNG'ye Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'i PNG'ye Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/java/workbook-operations/convert-excel-to-png-aspose-cells-java/"
 "weight": 1
 ---

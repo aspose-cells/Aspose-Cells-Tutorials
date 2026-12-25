@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να διαχειρίζεστε την προστασία στηλών του Excel με το Aspose.Cells για Java. Ξεκλειδώστε και κλειδώστε στήλες, προστατέψτε φύλλα εργασίας και διασφαλίστε την ασφάλεια των δεδομένων."
-"title": "Προστασία στηλών Master Excel χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας πλήρης οδηγός"
+"title": "Προστασία στηλών Master Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

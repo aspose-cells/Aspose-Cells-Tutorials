@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer les colonnes dupliquées dans Excel avec Aspose.Cells pour .NET. Automatisez la création de classeurs, gérez vos données et exportez-les en toute simplicité."
-"title": "Aspose.Cells .NET &#58; Gérez efficacement les colonnes en double dans les classeurs Excel"
+"title": "Aspose.Cells .NET: Gérez efficacement les colonnes en double dans les classeurs Excel"
 "url": "/fr/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

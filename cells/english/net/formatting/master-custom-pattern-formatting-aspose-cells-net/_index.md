@@ -1,5 +1,5 @@
 ---
-title: "Master Custom Pattern Formatting in Aspose.Cells for .NET&#58; Enhance Excel Reports"
+title: "Master Custom Pattern Formatting in Aspose.Cells for .NET: Enhance Excel Reports"
 description: "Learn how to apply custom pattern formatting using Aspose.Cells for .NET. This guide covers practical examples and techniques for financial reporting and automated report generation."
 date: "2025-04-05"
 weight: 1

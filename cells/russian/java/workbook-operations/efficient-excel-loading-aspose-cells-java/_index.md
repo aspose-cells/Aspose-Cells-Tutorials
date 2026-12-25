@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно загружать и обрабатывать файлы Excel, исключая диаграммы с помощью Aspose.Cells для Java. Оптимизируйте производительность и эффективно управляйте памятью."
-"title": "Как загрузить файлы Excel без диаграмм с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Как загрузить файлы Excel без диаграмм с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/workbook-operations/efficient-excel-loading-aspose-cells-java/"
 "weight": 1
 ---

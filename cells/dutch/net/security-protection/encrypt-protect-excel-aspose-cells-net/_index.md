@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-bestanden kunt versleutelen en beschermen met Aspose.Cells voor .NET. Verbeter de gegevensbeveiliging met wachtwoordbeveiliging en versleutelingstechnieken."
-"title": "Versleutel en beveilig Excel-bestanden met Aspose.Cells voor .NET&#58; een uitgebreide handleiding voor gegevensbescherming"
+"title": "Versleutel en beveilig Excel-bestanden met Aspose.Cells voor .NET: een uitgebreide handleiding voor gegevensbescherming"
 "url": "/nl/net/security-protection/encrypt-protect-excel-aspose-cells-net/"
 "weight": 1
 ---

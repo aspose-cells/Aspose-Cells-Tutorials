@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bảo vệ các dự án Excel VBA của bạn khỏi truy cập trái phép bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm tích hợp, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Bảo mật các dự án Excel VBA bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Bảo mật các dự án Excel VBA bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/protect-excel-vba-projects-aspose-cells-dotnet/"
 "weight": 1
 ---

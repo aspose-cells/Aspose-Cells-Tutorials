@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u uw Excel-werkbladen kunt beschermen met Aspose.Cells voor Java, zodat de gegevensintegriteit gewaarborgd blijft en de benodigde bewerkingen mogelijk blijven. Ga aan de slag met onze uitgebreide handleiding."
-"title": "Hoe u Excel-sheets kunt beveiligen met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Hoe u Excel-sheets kunt beveiligen met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/security-protection/secure-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

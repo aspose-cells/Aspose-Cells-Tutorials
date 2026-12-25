@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come utilizzare Aspose.Cells per Java per creare e personalizzare cartelle di lavoro di Excel. Questa guida illustra la creazione di cartelle di lavoro, le tecniche di stile e le applicazioni pratiche."
-"title": "Stile della cartella di lavoro principale in Java con Aspose.Cells&#58; una guida completa"
+"title": "Stile della cartella di lavoro principale in Java con Aspose.Cells: una guida completa"
 "url": "/it/java/formatting/aspose-cells-java-workbook-styling-guide/"
 "weight": 1
 ---

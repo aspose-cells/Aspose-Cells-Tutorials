@@ -1,5 +1,5 @@
 ---
-title: "Implementing Custom Fonts in Aspose.Cells for Java&#58; A Comprehensive Guide to Consistent Workbook Rendering"
+title: "Implementing Custom Fonts in Aspose.Cells for Java: A Comprehensive Guide to Consistent Workbook Rendering"
 description: "Learn how to ensure consistent Excel workbook rendering with custom fonts using Aspose.Cells for Java. This guide covers setup, configuration, and practical applications."
 date: "2025-04-07"
 weight: 1

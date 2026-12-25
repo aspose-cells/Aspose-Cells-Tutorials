@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "使用 Aspose.Cells for .NET 在 Excel 中進行主資料驗證。學習自動化驗證、配置規則並有效確保資料完整性。"
-"title": "使用 Aspose.Cells for .NET&#58; 在 Excel 中進行資料驗證綜合指南"
+"title": "使用 Aspose.Cells for .NET: 在 Excel 中進行資料驗證綜合指南"
 "url": "/zh-hant/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

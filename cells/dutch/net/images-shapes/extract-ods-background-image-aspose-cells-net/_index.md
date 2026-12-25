@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u een ODS-achtergrondafbeelding kunt extraheren en opslaan met Aspose.Cells voor .NET met deze uitgebreide handleiding."
-"title": "ODS-achtergrondafbeelding extraheren met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "ODS-achtergrondafbeelding extraheren met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

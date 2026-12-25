@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar el proceso de copia de imágenes, gráficos y formas entre hojas de cálculo de Excel utilizando Aspose.Cells para .NET con esta guía completa."
-"title": "Cómo copiar formas entre hojas de cálculo de Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo copiar formas entre hojas de cálculo de Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/images-shapes/copy-shapes-between-sheets-aspose-cells-net/"
 "weight": 1
 ---

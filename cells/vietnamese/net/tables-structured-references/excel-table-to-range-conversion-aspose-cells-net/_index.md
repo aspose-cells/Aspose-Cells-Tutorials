@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả các bảng Excel thành các phạm vi bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật chuyển đổi và ứng dụng thực tế."
-"title": "Chuyển đổi bảng Excel thành phạm vi bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi bảng Excel thành phạm vi bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-structured-references/excel-table-to-range-conversion-aspose-cells-net/"
 "weight": 1
 ---

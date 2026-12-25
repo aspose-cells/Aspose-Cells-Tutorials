@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả các tệp Excel sang định dạng CSV bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tải, cấu hình và lưu sổ làm việc với các bước chi tiết."
-"title": "Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-save-excel-csv/"
 "weight": 1
 ---

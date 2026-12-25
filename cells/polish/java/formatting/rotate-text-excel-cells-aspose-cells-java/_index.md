@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak obracać tekst w komórkach programu Excel za pomocą Aspose.Cells dla języka Java. Ulepsz swoje arkusze kalkulacyjne dzięki lepszej czytelności i projektowi."
-"title": "Obróć tekst w komórkach Excela za pomocą Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Obróć tekst w komórkach Excela za pomocą Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/formatting/rotate-text-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

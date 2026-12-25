@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u rasterlijnen in Excel-spreadsheets kunt verbergen met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding om uw gegevenspresentatie te verbeteren."
-"title": "Rasterlijnen verbergen in Excel met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Rasterlijnen verbergen in Excel met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/formatting/hide-gridlines-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

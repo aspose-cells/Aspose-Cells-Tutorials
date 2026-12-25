@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarındaki paylaşılan formülleri etkin bir şekilde nasıl yöneteceğinizi, sürüm bilgilerini görüntülemeyi ve satır sınırlarını ayarlamayı öğrenin."
-"title": "Java için Master Aspose.Cells&#58; Paylaşılan Formülleri ve Sürüm Bilgilerini Yönetme"
+"title": "Java için Master Aspose.Cells: Paylaşılan Formülleri ve Sürüm Bilgilerini Yönetme"
 "url": "/tr/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

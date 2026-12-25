@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak odczytywać efekty świecenia kształtów w programie Excel za pomocą Aspose.Cells dla .NET. Opanuj sztukę manipulowania właściwościami wizualnymi programowo dzięki temu szczegółowemu samouczkowi C#."
-"title": "Jak odczytać efekty świecenia kształtów w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak odczytać efekty świecenia kształtów w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

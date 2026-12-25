@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan validasi tanggal di Excel menggunakan .NET dan Aspose.Cells untuk integritas data. Ikuti panduan langkah demi langkah ini."
-"title": "Cara Menerapkan Validasi Tanggal di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Cara Menerapkan Validasi Tanggal di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/data-validation/implement-date-validation-net-aspose-cells/"
 "weight": 1
 ---

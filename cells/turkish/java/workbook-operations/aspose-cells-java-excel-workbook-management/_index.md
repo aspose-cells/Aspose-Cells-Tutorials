@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Words Java için bir kod eğitimi"
-"title": "Aspose.Cells Java&#58; Excel Çalışma Kitabı Yönetiminde Ustalaşma"
+"title": "Aspose.Cells Java: Excel Çalışma Kitabı Yönetiminde Ustalaşma"
 "url": "/tr/java/workbook-operations/aspose-cells-java-excel-workbook-management/"
 "weight": 1
 ---

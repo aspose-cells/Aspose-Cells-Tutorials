@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a ocultar filas y columnas en Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo ocultar filas y columnas en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Cómo ocultar filas y columnas en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/range-management/aspose-cells-net-hide-rows-columns-excel/"
 "weight": 1
 ---

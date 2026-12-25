@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल शीट को उच्च-गुणवत्ता वाली PNG छवियों में परिवर्तित करना सीखें। कोड उदाहरणों के साथ हमारी विस्तृत मार्गदर्शिका का पालन करें।"
-"title": "Java के लिए Aspose.Cells का उपयोग करके Excel को PNG में बदलें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.Cells का उपयोग करके Excel को PNG में बदलें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/workbook-operations/convert-excel-to-png-aspose-cells-java/"
 "weight": 1
 ---

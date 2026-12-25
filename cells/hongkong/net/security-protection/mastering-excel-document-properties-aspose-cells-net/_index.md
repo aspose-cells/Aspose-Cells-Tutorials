@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 管理和自訂 Excel 檔案中的文件屬性。本指南涵蓋了從設定到進階使用的所有內容。"
-"title": "使用 Aspose.Cells for .NET 掌握 Excel 文件屬性&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 掌握 Excel 文件屬性:綜合指南"
 "url": "/zh-hant/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

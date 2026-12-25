@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách cải thiện bảng tính Excel của bạn bằng văn bản HTML giàu tính năng bằng Aspose.Cells for Java. Hướng dẫn này cung cấp hướng dẫn từng bước, ứng dụng thực tế và mẹo về hiệu suất."
-"title": "Cách thêm văn bản HTML-Rich trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách thêm văn bản HTML-Rich trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/add-html-rich-text-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u lege kolommen efficiënt uit Excel-bestanden verwijdert met Aspose.Cells voor Java, waarmee u uw gegevensbeheer en workflowautomatisering verbetert."
-"title": "Lege kolommen verwijderen in Excel met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Lege kolommen verwijderen in Excel met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/worksheet-management/delete-blank-columns-aspose-cells-java/"
 "weight": 1
 ---

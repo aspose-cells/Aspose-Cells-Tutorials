@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีการแปลงสตริง HTML ให้เป็นเวิร์กบุ๊ก Excel ที่มีโครงสร้างโดยใช้ Aspose.Cells Java ปรับปรุงการวิเคราะห์ข้อมูลของคุณด้วยขั้นตอนที่ทำตามได้ง่าย"
-"title": "แปลง HTML เป็น Excel ด้วย Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "แปลง HTML เป็น Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

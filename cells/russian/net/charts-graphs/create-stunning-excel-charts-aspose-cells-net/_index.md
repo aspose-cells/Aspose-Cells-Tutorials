@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать и настраивать потрясающие диаграммы Excel с помощью Aspose.Cells для .NET. Это руководство охватывает создание диаграмм, настройку линий сетки и сохранение рабочей книги."
-"title": "Мастер создания диаграмм Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Мастер создания диаграмм Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/create-stunning-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

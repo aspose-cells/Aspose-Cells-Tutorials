@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động sao chép các cột trong Excel bằng Aspose.Cells for Java. Hợp lý hóa quy trình làm việc của bạn và tăng năng suất với hướng dẫn dễ làm theo này."
-"title": "Sao chép các cột Excel hiệu quả bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Sao chép các cột Excel hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/range-management/copy-excel-columns-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells .NET 使用自訂字體呈現電子表格。本指南涵蓋設定預設字體、調整尺寸以及確保跨平台格式一致。"
-"title": "使用 Aspose.Cells .NET&#58; 使用自訂字體渲染電子表格完整指南"
+"title": "使用 Aspose.Cells .NET: 使用自訂字體渲染電子表格完整指南"
 "url": "/zh-hant/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

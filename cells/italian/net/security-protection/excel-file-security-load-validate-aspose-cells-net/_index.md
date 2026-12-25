@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Padroneggia la sicurezza dei file Excel imparando a caricare cartelle di lavoro crittografate e convalidare le password utilizzando Aspose.Cells in .NET. Migliora la protezione dei dati senza sforzo."
-"title": "Sicurezza dei file Excel&#58; carica e convalida le password con Aspose.Cells per .NET"
+"title": "Sicurezza dei file Excel: carica e convalida le password con Aspose.Cells per .NET"
 "url": "/it/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan adhatsz hozzá képeket Excel-megjegyzésekhez az Aspose.Cells for Java használatával. Ez az útmutató mindent lefed a beállítástól a megvalósításig, hatékonyan javítva a táblázataidat."
-"title": "Kép hozzáadása Excel-kommentárhoz az Aspose.Cells segítségével Java-ban&#58; Teljes körű útmutató"
+"title": "Kép hozzáadása Excel-kommentárhoz az Aspose.Cells segítségével Java-ban: Teljes körű útmutató"
 "url": "/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

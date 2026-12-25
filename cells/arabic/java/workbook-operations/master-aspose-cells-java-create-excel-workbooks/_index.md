@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "تعرّف على كيفية أتمتة مهام Excel باستخدام Aspose.Cells لـ Java. يغطي هذا الدليل إنشاء المصنفات، وإدارة مشاريع VBA، وإضافة المراجع."
-"title": "إتقان استخدام Aspose.Cells في Java&#58; إنشاء مصنفات Excel وإدارتها بكفاءة"
+"title": "إتقان استخدام Aspose.Cells في Java: إنشاء مصنفات Excel وإدارتها بكفاءة"
 "url": "/ar/java/workbook-operations/master-aspose-cells-java-create-excel-workbooks/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel XLSB dosyalarını nasıl yöneteceğinizi öğrenin. Bu eğitim, veritabanı bağlantılarını yüklemeyi, değiştirmeyi ve değişiklikleri verimli bir şekilde kaydetmeyi kapsar."
-"title": "Aspose.Cells&#58; ile Java'da Excel XLSB Dosya Yönetimini Üstlenin&#58; Veritabanı Bağlantılarını Yükleyin ve Değiştirin"
+"title": "Aspose.Cells: ile Java'da Excel XLSB Dosya Yönetimini Üstlenin: Veritabanı Bağlantılarını Yükleyin ve Değiştirin"
 "url": "/tr/java/workbook-operations/excel-xlsb-management-aspose-cells-java/"
 "weight": 1
 ---

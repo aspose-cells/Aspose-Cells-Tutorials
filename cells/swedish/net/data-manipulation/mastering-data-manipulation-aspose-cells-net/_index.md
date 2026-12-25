@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt hanterar datamanipulation i .NET med hjälp av Aspose.Cells. Effektivisera dina exporter av Excel-arbetsböcker samtidigt som du bibehåller formateringen."
-"title": "Manipulering av masterdata i .NET med Aspose.Cells&#50; Exportera och formatera Excel-arbetsböcker"
+"title": "Manipulering av masterdata i .NET med Aspose.Cells: Exportera och formatera Excel-arbetsböcker"
 "url": "/sv/net/data-manipulation/mastering-data-manipulation-aspose-cells-net/"
 "weight": 1
 ---

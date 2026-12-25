@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動化和增強您的 Excel 電子表格。本逐步指南涵蓋格式、條件樣式和效能技巧。"
-"title": "使用 Aspose.Cells .NET 掌握資料呈現&#58;使用 C# 設定 Excel 儲存格格式的逐步指南"
+"title": "使用 Aspose.Cells .NET 掌握資料呈現:使用 C# 設定 Excel 儲存格格式的逐步指南"
 "url": "/zh-hant/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

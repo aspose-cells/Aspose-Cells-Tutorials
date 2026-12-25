@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách nâng cao các phép tính giống Excel của bạn với logic tùy chỉnh bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Triển khai tính toán tùy chỉnh trong Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Triển khai tính toán tùy chỉnh trong Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

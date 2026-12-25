@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide&#58; Data Manipulation with Aspose.Cells .NET"
+title: "Comprehensive Guide: Data Manipulation with Aspose.Cells .NET"
 description: "Learn how to automate data-driven tasks using Aspose.Cells for .NET. Master DataTables, Smart Markers, and seamless report generation."
 date: "2025-04-05"
 weight: 1

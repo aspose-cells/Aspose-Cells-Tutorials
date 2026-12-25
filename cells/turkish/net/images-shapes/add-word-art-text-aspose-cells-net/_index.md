@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel dosyalarına Word Art Metni'ni programlı olarak nasıl ekleyeceğinizi öğrenin. Elektronik tablolarınızı yerleşik stillerle geliştirin ve bunları verimli bir şekilde kaydedin."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel'e Word Art Metni Ekleme Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel'e Word Art Metni Ekleme Adım Adım Kılavuz"
 "url": "/tr/net/images-shapes/add-word-art-text-aspose-cells-net/"
 "weight": 1
 ---

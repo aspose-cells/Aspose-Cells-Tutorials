@@ -1,5 +1,5 @@
 ---
-title: "Master Workbook Connections with Aspose.Cells for .NET&#58; Advanced Data Handling in Excel"
+title: "Master Workbook Connections with Aspose.Cells for .NET: Advanced Data Handling in Excel"
 description: "Learn to manage and extract data from Excel workbooks using Aspose.Cells for .NET. This guide covers loading, inspecting, and printing details of workbook connections."
 date: "2025-04-05"
 weight: 1

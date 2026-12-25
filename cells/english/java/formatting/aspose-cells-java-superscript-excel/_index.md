@@ -1,5 +1,5 @@
 ---
-title: "How to Set Superscript in Excel Cells Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Set Superscript in Excel Cells Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to apply superscript formatting to Excel cells using Aspose.Cells for Java. Follow this step-by-step guide to enhance your Excel documents with scientific notations and more."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 透過名稱存取和操作 Excel 中的儲存格。本指南透過程式碼範例提供了逐步方法。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 透過名稱存取 Excel 儲存格逐步指南"
+"title": "如何使用 Aspose.Cells for .NET: 透過名稱存取 Excel 儲存格逐步指南"
 "url": "/zh-hant/net/cell-operations/access-cell-by-name-aspose-cells-net/"
 "weight": 1
 ---

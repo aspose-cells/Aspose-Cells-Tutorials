@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java에서 Aspose.Cells를 사용하여 Excel 피벗 테이블을 로드하고, 스타일을 지정하고, 서식을 지정하는 방법을 알아보세요. 이 포괄적인 가이드는 환경 설정부터 고급 스타일 적용까지 모든 것을 다룹니다."
-"title": "Java에서 Aspose.Cells를 활용한 Excel 피벗 테이블 마스터하기&#58; 데이터 분석을 위한 종합 가이드"
+"title": "Java에서 Aspose.Cells를 활용한 Excel 피벗 테이블 마스터하기: 데이터 분석을 위한 종합 가이드"
 "url": "/ko/java/data-analysis/excel-pivottables-aspose-cells-java-guide/"
 "weight": 1
 ---

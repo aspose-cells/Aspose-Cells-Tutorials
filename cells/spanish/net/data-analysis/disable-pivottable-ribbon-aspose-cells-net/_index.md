@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a deshabilitar la cinta de la tabla dinámica en Excel usando Aspose.Cells para .NET, mejorando la seguridad de los datos y la simplicidad de la interfaz de usuario."
-"title": "Desactivar la cinta de opciones de la tabla dinámica en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Desactivar la cinta de opciones de la tabla dinámica en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

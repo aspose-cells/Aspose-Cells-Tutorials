@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar la visualización y manipulación de datos de Excel con Aspose.Cells para .NET. Domine el formato condicional, los conjuntos de iconos y mucho más."
-"title": "Manipulación de Excel en .NET con Aspose.Cells&#58; una guía completa sobre formato condicional"
+"title": "Manipulación de Excel en .NET con Aspose.Cells: una guía completa sobre formato condicional"
 "url": "/es/net/data-manipulation/mastering-excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

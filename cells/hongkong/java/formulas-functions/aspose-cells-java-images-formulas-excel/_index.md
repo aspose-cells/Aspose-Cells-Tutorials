@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 為 Excel 工作簿新增圖像和公式，增強您的電子表格自訂技能。"
-"title": "掌握 Aspose.Cells Java&#58;在 Excel 工作簿中新增圖像和公式"
+"title": "掌握 Aspose.Cells Java:在 Excel 工作簿中新增圖像和公式"
 "url": "/zh-hant/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

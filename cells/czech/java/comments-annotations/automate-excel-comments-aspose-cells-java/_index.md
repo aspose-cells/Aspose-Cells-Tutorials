@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak automatizovat přidávání komentářů do souborů aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Zefektivněte svůj pracovní postup a efektivně vylepšete úkoly správy dat."
-"title": "Automatizace komentářů v Excelu pomocí Aspose.Cells v Javě&#58; Kompletní průvodce pro vývojáře"
+"title": "Automatizace komentářů v Excelu pomocí Aspose.Cells v Javě: Kompletní průvodce pro vývojáře"
 "url": "/cs/java/comments-annotations/automate-excel-comments-aspose-cells-java/"
 "weight": 1
 ---

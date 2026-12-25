@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel sayfalarını iç içe geçmiş verilerle verimli bir şekilde nasıl dolduracağınızı öğrenin. Bu kılavuz, çalışma kitaplarını ayarlamayı, akıllı işaretçileri uygulamayı ve karmaşık veri kümelerini işlemeyi kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel'i İç İçe Verilerle Doldurun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'i İç İçe Verilerle Doldurun: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/"
 "weight": 1
 ---

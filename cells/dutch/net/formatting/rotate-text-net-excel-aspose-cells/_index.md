@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u tekst in Excel-cellen kunt roteren met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Tekst roteren in Excel-cellen met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Tekst roteren in Excel-cellen met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

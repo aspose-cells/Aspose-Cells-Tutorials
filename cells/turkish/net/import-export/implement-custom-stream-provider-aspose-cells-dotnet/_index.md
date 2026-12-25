@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Özel akış sağlayıcılarını kullanarak Aspose.Cells ile Excel çalışma kitaplarındaki harici kaynakları nasıl yöneteceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for .NET'te Özel Bir Akış Sağlayıcısı Nasıl Uygulanır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET'te Özel Bir Akış Sağlayıcısı Nasıl Uygulanır: Adım Adım Kılavuz"
 "url": "/tr/net/import-export/implement-custom-stream-provider-aspose-cells-dotnet/"
 "weight": 1
 ---

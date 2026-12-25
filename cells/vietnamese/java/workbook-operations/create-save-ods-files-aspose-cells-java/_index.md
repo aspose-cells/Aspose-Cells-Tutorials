@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo và lưu tệp ODS dễ dàng bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến lưu với các tùy chọn lược đồ."
-"title": "Tạo và lưu các tệp ODS bằng Aspose.Cells cho Java&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tạo và lưu các tệp ODS bằng Aspose.Cells cho Java: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/workbook-operations/create-save-ods-files-aspose-cells-java/"
 "weight": 1
 ---

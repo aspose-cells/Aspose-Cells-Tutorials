@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Impara a gestire le dimensioni di pagina di Excel con Aspose.Cells per .NET. Questa guida illustra come impostare e recuperare formati carta come A2, A3, A4 e Letter."
-"title": "Padronanza dell'impostazione di pagina di Excel in .NET con Aspose.Cells&#58; una guida completa"
+"title": "Padronanza dell'impostazione di pagina di Excel in .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/headers-footers/excel-page-setup-aspose-cells-net/"
 "weight": 1
 ---

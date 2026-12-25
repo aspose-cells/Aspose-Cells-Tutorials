@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à améliorer vos classeurs Excel en enregistrant et en appelant des fonctions définies par l'utilisateur (UDF) avec Aspose.Cells pour .NET. Maîtrisez les fonctions personnalisées et optimisez votre traitement de données."
-"title": "Étendez Excel avec Aspose.Cells &#58; enregistrez et appelez des fonctions définies par l'utilisateur (UDF) dans .NET"
+"title": "Étendez Excel avec Aspose.Cells: enregistrez et appelez des fonctions définies par l'utilisateur (UDF) dans .NET"
 "url": "/fr/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

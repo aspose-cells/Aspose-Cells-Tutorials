@@ -1,5 +1,5 @@
 ---
-title: "Create & Style Excel Workbooks with Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Create & Style Excel Workbooks with Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to create and style Excel workbooks using Aspose.Cells for Java. This guide covers workbook creation, cell styling, and PDF export."
 date: "2025-04-08"
 weight: 1

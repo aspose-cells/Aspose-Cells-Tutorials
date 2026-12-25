@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Hợp lý hóa quy trình làm việc của bạn bằng cách thiết lập sổ làm việc và đánh dấu thông minh một cách hiệu quả."
-"title": "Tự động hóa sổ làm việc Excel với Aspose.Cells .NET&#58; Sử dụng Smart Markers để xử lý dữ liệu hiệu quả"
+"title": "Tự động hóa sổ làm việc Excel với Aspose.Cells .NET: Sử dụng Smart Markers để xử lý dữ liệu hiệu quả"
 "url": "/vi/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/"
 "weight": 1
 ---

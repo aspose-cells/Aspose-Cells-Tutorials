@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 報表中實作智慧標記和自訂標籤。透過動態資料綁定簡化報告產生。"
-"title": "掌握 Aspose.Cells .NET&#58;為動態 Excel 報表實作智慧標記和自訂標籤"
+"title": "掌握 Aspose.Cells .NET:為動態 Excel 報表實作智慧標記和自訂標籤"
 "url": "/zh-hant/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

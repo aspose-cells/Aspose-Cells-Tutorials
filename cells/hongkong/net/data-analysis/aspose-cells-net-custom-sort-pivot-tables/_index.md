@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在資料透視表中實作自訂排序。遵循本綜合指南可增強資料分析和決策能力。"
-"title": "使用 Aspose.Cells for .NET 在資料透視表中進行自訂排序&#58;逐步指南"
+"title": "使用 Aspose.Cells for .NET 在資料透視表中進行自訂排序:逐步指南"
 "url": "/zh-hant/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

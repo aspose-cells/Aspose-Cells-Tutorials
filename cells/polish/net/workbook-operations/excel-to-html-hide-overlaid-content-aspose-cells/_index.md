@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować złożone pliki Excela do przyjaznych dla sieci formatów HTML za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ukrywanie nałożonej zawartości za pomocą HtmlSaveOptions, zapewniając wizualnie atrakcyjne i funkcjonalne wyniki."
-"title": "Jak konwertować pliki Excela do HTML za pomocą Aspose.Cells dla .NET&#58; Ukrywanie nałożonej zawartości"
+"title": "Jak konwertować pliki Excela do HTML za pomocą Aspose.Cells dla .NET: Ukrywanie nałożonej zawartości"
 "url": "/pl/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

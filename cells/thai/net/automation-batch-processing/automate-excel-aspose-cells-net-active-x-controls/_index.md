@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "เรียนรู้วิธีการสร้างเวิร์กบุ๊ก Excel โดยอัตโนมัติ เพิ่มตัวควบคุม ActiveX แบบโต้ตอบ และบันทึกโดยใช้ Aspose.Cells สำหรับ .NET เหมาะอย่างยิ่งสำหรับการเพิ่มประสิทธิภาพการทำงานในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูล"
-"title": "สร้างเวิร์กบุ๊ก Excel อัตโนมัติด้วย Aspose.Cells สำหรับ .NET&#58; การสร้างและการจัดการตัวควบคุม ActiveX"
+"title": "สร้างเวิร์กบุ๊ก Excel อัตโนมัติด้วย Aspose.Cells สำหรับ .NET: การสร้างและการจัดการตัวควบคุม ActiveX"
 "url": "/th/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 C# 透過 Aspose.Cells for .NET 提取 OData 詳細資訊。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Cells for .NET 提取 OData 詳細資訊&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for .NET 提取 OData 詳細資訊:綜合指南"
 "url": "/zh-hant/net/import-export/extract-odata-details-aspose-cells-dotnet/"
 "weight": 1
 ---

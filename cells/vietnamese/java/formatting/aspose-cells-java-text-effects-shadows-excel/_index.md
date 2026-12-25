@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách thêm hiệu ứng văn bản, bóng đổ vào hình dạng và TextBox trong Excel bằng Aspose.Cells for Java. Nâng cao bảng tính của bạn bằng các thành phần trực quan động."
-"title": "Làm chủ hiệu ứng đổ bóng văn bản trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hiệu ứng đổ bóng văn bản trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

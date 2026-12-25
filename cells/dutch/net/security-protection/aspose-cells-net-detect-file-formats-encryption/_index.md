@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer bestandsindelingen detecteren en encryptie in Excel-bestanden controleren met Aspose.Cells voor .NET. Stroomlijn gegevensbeheer en zorg voor naleving van de beveiligingsregels."
-"title": "Bestandsindelingen en encryptie detecteren met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Bestandsindelingen en encryptie detecteren met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/aspose-cells-net-detect-file-formats-encryption/"
 "weight": 1
 ---

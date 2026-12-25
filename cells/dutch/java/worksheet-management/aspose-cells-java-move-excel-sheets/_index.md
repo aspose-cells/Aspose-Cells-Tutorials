@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-sheets naadloos kunt verplaatsen, openen en beheren met Aspose.Cells voor Java. Leer hoe u werkmappen kunt bewerken met onze stapsgewijze handleiding."
-"title": "Verplaats moeiteloos Excel-bladen in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Verplaats moeiteloos Excel-bladen in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/worksheet-management/aspose-cells-java-move-excel-sheets/"
 "weight": 1
 ---

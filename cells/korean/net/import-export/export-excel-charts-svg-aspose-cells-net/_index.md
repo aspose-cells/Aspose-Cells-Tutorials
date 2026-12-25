@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 차트를 확장 가능한 벡터 그래픽으로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, 구성 및 실제 활용 방법을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 내보내기&#58; 포괄적인 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 내보내기: 포괄적인 가이드"
 "url": "/ko/net/import-export/export-excel-charts-svg-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
-"description": "Lär dig hur du ändrar Excel-ark-ID&#58;n med Aspose.Cells för .NET. Den här guiden beskriver installation, kodexempel och bästa praxis för effektiv hantering av kalkylblad."
-"title": "Så här ändrar du Excel-ark-ID&#58;n i .NET med hjälp av Aspose.Cells - En omfattande guide"
+"description": "Lär dig hur du ändrar Excel-ark-ID:n med Aspose.Cells för .NET. Den här guiden beskriver installation, kodexempel och bästa praxis för effektiv hantering av kalkylblad."
+"title": "Så här ändrar du Excel-ark-ID:n i .NET med hjälp av Aspose.Cells - En omfattande guide"
 "url": "/sv/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/"
 "weight": 1
 ---

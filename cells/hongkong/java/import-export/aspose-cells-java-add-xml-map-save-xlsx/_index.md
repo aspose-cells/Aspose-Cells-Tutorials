@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells Java 將 XML 對應新增至 Excel 工作簿並將其儲存為 XLSX 檔案。本綜合指南涵蓋設定、實施和最佳實務。"
-"title": "Aspose.Cells Java&#58;如何新增 XML 地圖並儲存為 XLSX（2023 指南）"
+"title": "Aspose.Cells Java:如何新增 XML 地圖並儲存為 XLSX（2023 指南）"
 "url": "/zh-hant/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

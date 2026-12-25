@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Beheer XML-onderdelen van werkmappen met Aspose.Cells voor Java. Leer hoe u aangepaste XML-gegevens in Excel-werkmappen kunt toevoegen, beheren en doorzoeken."
-"title": "Werkmap-XML-onderdelen beheren met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Werkmap-XML-onderdelen beheren met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

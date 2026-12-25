@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk .NET. Sederhanakan alur kerja Anda dengan menyiapkan buku kerja dan penanda cerdas secara efisien."
-"title": "Otomatiskan Buku Kerja Excel dengan Aspose.Cells .NET&#58; Manfaatkan Penanda Cerdas untuk Pemrosesan Data yang Efisien"
+"title": "Otomatiskan Buku Kerja Excel dengan Aspose.Cells .NET: Manfaatkan Penanda Cerdas untuk Pemrosesan Data yang Efisien"
 "url": "/id/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/"
 "weight": 1
 ---

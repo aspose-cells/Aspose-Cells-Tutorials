@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการรีเฟรชตารางสรุปแบบซ้อนกันอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงเวิร์กโฟลว์การวิเคราะห์ข้อมูลของคุณและเพิ่มประสิทธิผลด้วยคำแนะนำทีละขั้นตอนของเรา"
-"title": "วิธีการรีเฟรช PivotTables แบบซ้อนกันโดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการรีเฟรช PivotTables แบบซ้อนกันโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

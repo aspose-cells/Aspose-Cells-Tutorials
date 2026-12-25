@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu k efektivnímu načtení sešitu aplikace Excel a ověřování hesel k pracovním listům. Zvládněte zabezpečení dat s naším podrobným průvodcem."
-"title": "Aspose.Cells Java&#58; Bezpečné načítání a ověřování hesel z tabulek Excelu"
+"title": "Aspose.Cells Java: Bezpečné načítání a ověřování hesel z tabulek Excelu"
 "url": "/cs/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

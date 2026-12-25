@@ -1,5 +1,5 @@
 ---
-title: "Secure Excel VBA Projects Using Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Secure Excel VBA Projects Using Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to load, access, and secure VBA projects in Excel using Aspose.Cells for Java. This guide covers everything from setup to securing your workbooks."
 date: "2025-04-09"
 weight: 1

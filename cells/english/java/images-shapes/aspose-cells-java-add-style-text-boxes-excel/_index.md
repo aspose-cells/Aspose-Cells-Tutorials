@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java Tutorial&#58; Add & Style Text Boxes in Excel"
+title: "Aspose.Cells Java Tutorial: Add & Style Text Boxes in Excel"
 description: "Learn how to add and style text boxes in Excel using Aspose.Cells for Java. Enhance your reports with custom annotations, hyperlinks, and more."
 date: "2025-04-07"
 weight: 1

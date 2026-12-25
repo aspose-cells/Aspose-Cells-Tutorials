@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak efektywnie odczytywać wątki komentarzy z plików programu Excel przy użyciu narzędzia Aspose.Cells dla platformy .NET. Dzięki temu rozwiniesz swoje umiejętności zarządzania danymi i współpracy."
-"title": "Odczyt komentarzy wątkowych w programie Excel przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Odczyt komentarzy wątkowych w programie Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

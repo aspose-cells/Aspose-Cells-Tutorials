@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengekspor diagram slicer Excel ke PDF menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, petunjuk langkah demi langkah, dan aplikasi praktis."
-"title": "Ekspor Excel Slicer ke PDF Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Ekspor Excel Slicer ke PDF Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengintegrasikan gambar ke Excel dengan Aspose.Cells for .NET. Panduan lengkap ini mencakup pemuatan gambar, pembuatan tabel data, dan penggunaan Smart Markers."
-"title": "Cara Mengintegrasikan Gambar ke Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengintegrasikan Gambar ke Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/integrate-images-into-excel-using-aspose-cells-dotnet/"
 "weight": 1
 ---

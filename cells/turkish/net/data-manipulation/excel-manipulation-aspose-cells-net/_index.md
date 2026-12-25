@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel dosyası düzenleme konusunda uzmanlaşın. Excel dosyalarındaki şekilleri zahmetsizce yüklemeyi, kaydetmeyi ve değiştirmeyi öğrenin."
-"title": "Aspose.Cells .NET&#58; ile Excel Dosyası Düzenleme Şekilleri Yükleyin, Kaydedin ve Değiştirin"
+"title": "Aspose.Cells .NET: ile Excel Dosyası Düzenleme Şekilleri Yükleyin, Kaydedin ve Değiştirin"
 "url": "/tr/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengelola dan menganalisis file Excel dengan mudah di Java dengan Aspose.Cells. Panduan ini mencakup cara memuat buku kerja, mengakses rentang bernama, dan banyak lagi."
-"title": "Menguasai Operasi Excel di Java menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Operasi Excel di Java menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/workbook-operations/excel-file-operations-java-aspose-cells-guide/"
 "weight": 1
 ---

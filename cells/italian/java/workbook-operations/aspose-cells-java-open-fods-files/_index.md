@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come aprire e manipolare i file FODS in Java utilizzando Aspose.Cells. Questa guida illustra la configurazione, le istruzioni dettagliate e le best practice."
-"title": "Come aprire i file FODS usando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come aprire i file FODS usando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/workbook-operations/aspose-cells-java-open-fods-files/"
 "weight": 1
 ---

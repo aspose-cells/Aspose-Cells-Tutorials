@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells .NET&#58; Stream-Based Excel File Manipulation"
+title: "Mastering Aspose.Cells .NET: Stream-Based Excel File Manipulation"
 description: "Learn to efficiently open and modify Excel files using Aspose.Cells with FileStream in .NET. Automate your data handling tasks seamlessly."
 date: "2025-04-06"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u de dynamische generatie van Excel-rapporten kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, sjabloonverwerking en praktische toepassingen."
-"title": "Automatiseer Excel-rapporten met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Automatiseer Excel-rapporten met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/automation-batch-processing/automate-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

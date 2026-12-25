@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan pemformatan bersyarat untuk baris alternatif menggunakan Aspose.Cells untuk .NET. Sempurnakan laporan Excel Anda dengan panduan yang mudah diikuti ini."
-"title": "Master Aspose.Cells .NET&#58; Terapkan Pemformatan Bersyarat ke Baris Alternatif di Excel"
+"title": "Master Aspose.Cells .NET: Terapkan Pemformatan Bersyarat ke Baris Alternatif di Excel"
 "url": "/id/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

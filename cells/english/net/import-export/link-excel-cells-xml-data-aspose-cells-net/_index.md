@@ -1,5 +1,5 @@
 ---
-title: "Link Excel Cells to XML Data Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Link Excel Cells to XML Data Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly integrate dynamic XML data into Excel using Aspose.Cells for .NET. This tutorial covers setup, linking techniques, and practical applications."
 date: "2025-04-05"
 weight: 1

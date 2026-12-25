@@ -1,5 +1,5 @@
 ---
-title: "Customize Pivot Table Labels in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Customize Pivot Table Labels in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to customize pivot table labels with Aspose.Cells for .NET. This guide covers overriding default settings, implementing globalization features, and saving as PDFs."
 date: "2025-04-05"
 weight: 1

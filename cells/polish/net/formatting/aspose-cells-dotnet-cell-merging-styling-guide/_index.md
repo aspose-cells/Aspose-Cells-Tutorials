@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak scalać komórki i stosować style za pomocą Aspose.Cells dla .NET. Ulepsz automatyzację programu Excel za pomocą niestandardowych czcionek, kolorów i funkcji scalania komórek."
-"title": "Aspose.Cells dla .NET&#58; Opanowanie scalania i stylizowania komórek w skoroszytach programu Excel"
+"title": "Aspose.Cells dla .NET: Opanowanie scalania i stylizowania komórek w skoroszytach programu Excel"
 "url": "/pl/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

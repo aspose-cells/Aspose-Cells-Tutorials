@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells .NET 配置 Excel 中文字方塊的行距。本指南涵蓋設定、格式化文字以及儲存變更。"
-"title": "使用 Aspose.Cells .NET 在 Excel 中配置文字方塊行距&#58;逐步指南"
+"title": "使用 Aspose.Cells .NET 在 Excel 中配置文字方塊行距:逐步指南"
 "url": "/zh-hant/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tạo biểu đồ chuyên sâu trong Excel bằng Aspose.Cells for Java. Tìm hiểu cách thiết lập, tạo sổ làm việc, nhập dữ liệu, thêm biểu đồ, định dạng và lưu sổ làm việc hiệu quả."
-"title": "Aspose.Cells for Java&#58; Hướng dẫn toàn diện về cách tạo và định dạng biểu đồ"
+"title": "Aspose.Cells for Java: Hướng dẫn toàn diện về cách tạo và định dạng biểu đồ"
 "url": "/vi/java/charts-graphs/mastering-aspose-cells-java-chart-creation-guide/"
 "weight": 1
 ---

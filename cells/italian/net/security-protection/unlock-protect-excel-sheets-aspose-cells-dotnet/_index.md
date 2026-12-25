@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come sbloccare e proteggere i fogli di lavoro Excel con Aspose.Cells in C#. Questa guida illustra come sbloccare tutte le colonne, bloccarne solo alcune e proteggere i fogli di lavoro."
-"title": "Sblocca e proteggi i fogli Excel usando Aspose.Cells in C#&#58; una guida completa"
+"title": "Sblocca e proteggi i fogli Excel usando Aspose.Cells in C#: una guida completa"
 "url": "/it/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

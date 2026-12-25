@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a criar, salvar e personalizar configurações de página em pastas de trabalho do Excel usando o Aspose.Cells para Java. Perfeito para automatizar relatórios e processamento de dados."
-"title": "Domine o Aspose.Cells Java&#58; Instanciando e Configurando Pastas de Trabalho do Excel para uma Configuração de Página Eficaz"
+"title": "Domine o Aspose.Cells Java: Instanciando e Configurando Pastas de Trabalho do Excel para uma Configuração de Página Eficaz"
 "url": "/pt/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

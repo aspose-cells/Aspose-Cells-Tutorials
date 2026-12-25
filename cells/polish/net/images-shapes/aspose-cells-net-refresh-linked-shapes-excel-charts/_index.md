@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak odświeżać połączone kształty na wykresach programu Excel za pomocą Aspose.Cells dla .NET i C#. Doskonal swoje umiejętności dynamicznej reprezentacji danych."
-"title": "Aspose.Cells .NET&#58; Odświeżaj wykresy i połączone kształty w programie Excel efektywnie za pomocą języka C#"
+"title": "Aspose.Cells .NET: Odświeżaj wykresy i połączone kształty w programie Excel efektywnie za pomocą języka C#"
 "url": "/pl/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

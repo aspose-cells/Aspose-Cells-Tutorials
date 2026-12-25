@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 高效載入和處理 Excel 檔案並排除圖表。優化效能並有效管理記憶體。"
-"title": "如何使用 Aspose.Cells for Java 載入不含圖表的 Excel 檔案&#58;綜合指南"
+"title": "如何使用 Aspose.Cells for Java 載入不含圖表的 Excel 檔案:綜合指南"
 "url": "/zh-hant/java/workbook-operations/efficient-excel-loading-aspose-cells-java/"
 "weight": 1
 ---

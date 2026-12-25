@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie die Excel-Dateiverwaltung mit Aspose.Cells für Java automatisieren. Verwalten Sie Dokumenteigenschaften, legen Sie Sprachen fest und speichern Sie Dateien in verschiedenen Formaten."
-"title": "Excel-Automatisierung mit Aspose.Cells Java&#58; Arbeitsmappeneigenschaften verwalten und Dateien effizient speichern"
+"title": "Excel-Automatisierung mit Aspose.Cells Java: Arbeitsmappeneigenschaften verwalten und Dateien effizient speichern"
 "url": "/de/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

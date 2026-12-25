@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как автоматизировать создание и настройку рабочих книг Excel с помощью Aspose.Cells для Java. Повысьте производительность, освоив операции с рабочими книгами."
-"title": "Создание и настройка рабочих книг Excel с помощью Aspose.Cells Java&#58; Пошаговое руководство"
+"title": "Создание и настройка рабочих книг Excel с помощью Aspose.Cells Java: Пошаговое руководство"
 "url": "/ru/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak automatyzować zadania w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje stylizowanie komórek i dodawanie kontrolek pól kombi, co usprawnia działanie arkuszy kalkulacyjnych."
-"title": "Opanowanie Aspose.Cells Java&#58; Stylizowanie komórek i dodawanie kontrolek ComboBox do automatyzacji programu Excel"
+"title": "Opanowanie Aspose.Cells Java: Stylizowanie komórek i dodawanie kontrolek ComboBox do automatyzacji programu Excel"
 "url": "/pl/java/data-validation/aspose-cells-java-styling-combo-box-controls/"
 "weight": 1
 ---

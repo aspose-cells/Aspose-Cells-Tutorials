@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 以程式設計方式輕鬆地將影像新增至 Excel 檔案。遵循我們包含 C# 程式碼範例的綜合指南。"
-"title": "如何使用 Aspose.Cells .NET 將圖像新增至 Excel&#58;開發人員逐步指南"
+"title": "如何使用 Aspose.Cells .NET 將圖像新增至 Excel:開發人員逐步指南"
 "url": "/zh-hant/net/images-shapes/add-pictures-excel-aspose-cells-net/"
 "weight": 1
 ---

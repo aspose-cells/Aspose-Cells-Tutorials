@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a manipular cuadros de texto en archivos de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar libros, acceder a hojas de cálculo y modificar el contenido de los cuadros de texto de forma eficiente."
-"title": "Manipulación de cuadros de texto en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Manipulación de cuadros de texto en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать рабочие книги Excel и стилизовать ячейки с помощью Aspose.Cells в Java. Это руководство охватывает создание рабочих книг, управление рабочими листами и стили ячеек."
-"title": "Автоматизация Excel с помощью Aspose.Cells для Java&#58; Руководство по стилю рабочей книги и ячеек"
+"title": "Автоматизация Excel с помощью Aspose.Cells для Java: Руководство по стилю рабочей книги и ячеек"
 "url": "/ru/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/"
 "weight": 1
 ---

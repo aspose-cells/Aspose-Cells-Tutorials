@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tải, sửa đổi và lưu sổ làm việc Excel bằng Aspose.Cells cho .NET. Đơn giản hóa các tác vụ quản lý dữ liệu của bạn với hướng dẫn toàn diện của chúng tôi."
-"title": "Làm chủ Aspose.Cells .NET&#58; Tải và Sửa đổi Sổ làm việc Excel một cách Hiệu quả"
+"title": "Làm chủ Aspose.Cells .NET: Tải và Sửa đổi Sổ làm việc Excel một cách Hiệu quả"
 "url": "/vi/net/workbook-operations/mastering-aspose-cells-net-load-modify-excel-workbooks/"
 "weight": 1
 ---

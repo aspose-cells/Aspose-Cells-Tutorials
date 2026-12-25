@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara membaca komentar berulir dari file Excel secara efisien menggunakan Aspose.Cells untuk .NET, yang akan meningkatkan keterampilan kolaborasi dan manajemen data Anda."
-"title": "Membaca Komentar Berulir di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Membaca Komentar Berulir di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

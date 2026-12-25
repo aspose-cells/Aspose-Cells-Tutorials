@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a otimizar o carregamento de tabelas dinâmicas com o Aspose.Cells para Java. Este guia aborda o processamento eficiente de dados, a atualização de tabelas dinâmicas e a melhoria do desempenho."
-"title": "Otimize o carregamento da tabela dinâmica em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Otimize o carregamento da tabela dinâmica em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/"
 "weight": 1
 ---

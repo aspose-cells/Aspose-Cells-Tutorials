@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser et maîtriser les tableaux croisés dynamiques Excel avec Aspose.Cells pour .NET. Ce guide explique comment charger des classeurs, configurer les totaux, trier et enregistrer efficacement les modifications."
-"title": "Maîtrisez les tableaux croisés dynamiques Excel avec Aspose.Cells dans .NET &#58; Charger, trier et enregistrer"
+"title": "Maîtrisez les tableaux croisés dynamiques Excel avec Aspose.Cells dans .NET: Charger, trier et enregistrer"
 "url": "/fr/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

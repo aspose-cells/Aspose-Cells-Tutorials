@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak bir çalışma sayfasının ölçekleme faktörünü nasıl hesaplayacağınızı öğrenin. Excel içeriğinizin basılı sayfalara mükemmel şekilde uymasını sağlamak için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells .NET&#58;te Sayfa Düzeni Ölçekleme Faktörünü Hesaplama Tam Bir Kılavuz"
+"title": "Aspose.Cells .NET:te Sayfa Düzeni Ölçekleme Faktörünü Hesaplama Tam Bir Kılavuz"
 "url": "/tr/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

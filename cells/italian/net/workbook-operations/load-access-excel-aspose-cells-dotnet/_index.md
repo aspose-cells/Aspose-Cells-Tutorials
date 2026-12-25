@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come caricare e accedere in modo efficiente alle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida fornisce istruzioni dettagliate, esempi di codice e best practice."
-"title": "Come caricare e accedere alle cartelle di lavoro di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come caricare e accedere alle cartelle di lavoro di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/workbook-operations/load-access-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

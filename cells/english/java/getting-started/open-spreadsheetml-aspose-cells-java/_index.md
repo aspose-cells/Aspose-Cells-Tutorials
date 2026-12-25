@@ -1,5 +1,5 @@
 ---
-title: "How to Open SpreadsheetML Files Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Open SpreadsheetML Files Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to efficiently open and process SpreadsheetML files in Java with Aspose.Cells. This comprehensive guide covers setup, implementation, and troubleshooting."
 date: "2025-04-07"
 weight: 1

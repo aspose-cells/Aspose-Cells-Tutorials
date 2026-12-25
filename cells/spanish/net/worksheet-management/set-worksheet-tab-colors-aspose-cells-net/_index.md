@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a configurar los colores de las pestañas de las hojas de cálculo en Excel con Aspose.Cells para .NET. Esta guía abarca todo, desde abrir archivos hasta guardar cambios, optimizando la organización de sus hojas de cálculo."
-"title": "Configurar los colores de las pestañas de una hoja de cálculo en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Configurar los colores de las pestañas de una hoja de cálculo en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiungere effetti di ombreggiatura al testo nei report di Excel utilizzando Aspose.Cells per .NET. Questa guida dettagliata illustra installazione, configurazione ed esempi di codice."
-"title": "Come applicare l'ombreggiatura del testo in Excel utilizzando Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Come applicare l'ombreggiatura del testo in Excel utilizzando Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come eseguire calcoli diretti in modo efficiente in Excel con Aspose.Cells per .NET. Automatizza l'elaborazione delle formule e migliora la gestione dei dati."
-"title": "Formule di calcolo diretto in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Formule di calcolo diretto in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

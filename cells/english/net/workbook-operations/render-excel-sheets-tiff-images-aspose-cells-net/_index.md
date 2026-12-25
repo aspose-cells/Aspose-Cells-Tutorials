@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Sheets to TIFF Images Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Convert Excel Sheets to TIFF Images Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to convert Excel sheets into high-quality TIFF images using Aspose.Cells for .NET. This guide covers setup, configuration, and rendering with LZW compression."
 date: "2025-04-05"
 weight: 1

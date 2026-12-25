@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a utilizar Aspose.Cells con Java para identificar y manipular celdas dentro de rangos con nombre en hojas de cálculo de Excel de manera eficiente."
-"title": "Dominar Aspose.Cells Java&#58; Identificar celdas en un rango con nombre para la manipulación de datos de Excel"
+"title": "Dominar Aspose.Cells Java: Identificar celdas en un rango con nombre para la manipulación de datos de Excel"
 "url": "/es/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

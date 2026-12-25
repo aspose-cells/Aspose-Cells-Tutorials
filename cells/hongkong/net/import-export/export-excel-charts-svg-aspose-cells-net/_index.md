@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 圖表匯出為可縮放向量圖形。本指南涵蓋設定、配置和實際應用。"
-"title": "使用 Aspose.Cells for .NET 將 Excel 圖表匯出為 SVG&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 將 Excel 圖表匯出為 SVG:綜合指南"
 "url": "/zh-hant/net/import-export/export-excel-charts-svg-aspose-cells-net/"
 "weight": 1
 ---

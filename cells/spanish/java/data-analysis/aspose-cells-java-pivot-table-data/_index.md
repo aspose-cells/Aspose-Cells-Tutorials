@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a acceder y manipular datos de tablas dinámicas en archivos de Excel usando Aspose.Cells con Java. Esta guía abarca la configuración, la carga de libros, el acceso a hojas de cálculo y más."
-"title": "Dominando Aspose.Cells para Java&#58; Acceder a datos de tablas dinámicas en archivos de Excel"
+"title": "Dominando Aspose.Cells para Java: Acceder a datos de tablas dinámicas en archivos de Excel"
 "url": "/es/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

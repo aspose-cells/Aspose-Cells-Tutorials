@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u werkmappen met grafieken kunt maken en configureren met Aspose.Cells .NET, waarmee u uw mogelijkheden voor datavisualisatie naadloos kunt uitbreiden."
-"title": "Aspose.Cells .NET&#58; Werkmap en grafiek maken voor Excel-automatisering"
+"title": "Aspose.Cells .NET: Werkmap en grafiek maken voor Excel-automatisering"
 "url": "/nl/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

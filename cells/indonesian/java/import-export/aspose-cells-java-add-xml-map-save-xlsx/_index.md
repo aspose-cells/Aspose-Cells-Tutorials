@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menggunakan Aspose.Cells Java untuk menambahkan peta XML ke buku kerja Excel dan menyimpannya sebagai file XLSX. Panduan lengkap ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Aspose.Cells Java&#58; Cara Menambahkan Peta XML dan Menyimpannya sebagai XLSX (Panduan 2023)"
+"title": "Aspose.Cells Java: Cara Menambahkan Peta XML dan Menyimpannya sebagai XLSX (Panduan 2023)"
 "url": "/id/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

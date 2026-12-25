@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar y formatear archivos de Excel fácilmente con Aspose.Cells para Java. Esta guía explica cómo crear libros, formatear celdas y guardarlas."
-"title": "Cómo crear y formatear celdas de Excel con Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Cómo crear y formatear celdas de Excel con Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/formatting/aspose-cells-java-excel-automation-guide/"
 "weight": 1
 ---

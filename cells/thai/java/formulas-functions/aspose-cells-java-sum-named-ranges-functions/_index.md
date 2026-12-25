@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการคำนวณผลรวมอัตโนมัติในแผ่นงาน Excel หลายแผ่นโดยใช้ช่วงที่มีชื่อและ Aspose.Cells สำหรับ Java เชี่ยวชาญเวิร์กโฟลว์การประมวลผลข้อมูลที่มีประสิทธิภาพ"
-"title": "การรวมค่าด้วยช่วงที่มีชื่อใน Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "การรวมค่าด้วยช่วงที่มีชื่อใน Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

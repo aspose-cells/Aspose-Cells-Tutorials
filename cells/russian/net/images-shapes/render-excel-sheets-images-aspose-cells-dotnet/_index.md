@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как легко отображать листы Excel как изображения с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, конфигурацию и реализацию для визуально привлекательных презентаций."
-"title": "Преобразование таблиц Excel в изображения с помощью Aspose.Cells for .NET&#58; Подробное руководство"
+"title": "Преобразование таблиц Excel в изображения с помощью Aspose.Cells for .NET: Подробное руководство"
 "url": "/ru/net/images-shapes/render-excel-sheets-images-aspose-cells-dotnet/"
 "weight": 1
 ---

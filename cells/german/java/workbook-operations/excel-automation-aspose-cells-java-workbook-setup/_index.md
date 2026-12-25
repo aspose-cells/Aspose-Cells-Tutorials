@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben automatisieren, indem Sie Arbeitsmappen- und Arbeitsblattseiten mit Aspose.Cells für Java konfigurieren. Optimieren Sie Ihre Datenverarbeitungs-Workflows effizient."
-"title": "Excel-Automatisierung&#58; Konfigurieren Sie Arbeitsmappen- und Arbeitsblattseiten mit Aspose.Cells Java"
+"title": "Excel-Automatisierung: Konfigurieren Sie Arbeitsmappen- und Arbeitsblattseiten mit Aspose.Cells Java"
 "url": "/de/java/workbook-operations/excel-automation-aspose-cells-java-workbook-setup/"
 "weight": 1
 ---

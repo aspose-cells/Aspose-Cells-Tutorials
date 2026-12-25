@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u formuletekst uit Excel-cellen kunt extraheren met Aspose.Cells en Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe FormulaText in Aspose.Cells voor Java te implementeren&#58; een stapsgewijze handleiding"
+"title": "Hoe FormulaText in Aspose.Cells voor Java te implementeren: een stapsgewijze handleiding"
 "url": "/nl/java/formulas-functions/implementing-formula-text-aspose-cells-java-guide/"
 "weight": 1
 ---

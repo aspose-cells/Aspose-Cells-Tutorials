@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengonversi lembar Excel menjadi teks dengan mudah menggunakan Aspose.Cells untuk Java. Panduan ini mencakup instalasi, konfigurasi, dan aplikasi praktis."
-"title": "Konversi Excel ke Teks Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Konversi Excel ke Teks Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

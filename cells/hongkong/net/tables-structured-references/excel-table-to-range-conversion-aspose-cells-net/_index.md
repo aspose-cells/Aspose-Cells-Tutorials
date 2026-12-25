@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 表格有效率地轉換為範圍。本指南涵蓋設定、轉換技術和實際應用。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 表格轉換為範圍綜合指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 表格轉換為範圍綜合指南"
 "url": "/zh-hant/net/tables-structured-references/excel-table-to-range-conversion-aspose-cells-net/"
 "weight": 1
 ---

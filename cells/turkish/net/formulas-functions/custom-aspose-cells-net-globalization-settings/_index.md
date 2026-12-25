@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Çok dilli uygulamalar için küreselleştirme ayarlarına odaklanarak Aspose.Cells .NET ile hücre formüllerini nasıl özelleştireceğinizi öğrenin. Geliştiriciler için kapsamlı bir kılavuz."
-"title": "Aspose.Cells .NET&#58;de Hücre Formüllerini Özelleştirme Küreselleştirme Ayarları Kılavuzu"
+"title": "Aspose.Cells .NET:de Hücre Formüllerini Özelleştirme Küreselleştirme Ayarları Kılavuzu"
 "url": "/tr/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "En kodhandledning för Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#50; Hantera frågetabeldata i Excel"
+"title": "Aspose.Cells .NET: Hantera frågetabeldata i Excel"
 "url": "/sv/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

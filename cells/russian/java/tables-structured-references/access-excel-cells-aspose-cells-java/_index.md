@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как получить доступ к ячейкам Excel и управлять ими по имени с помощью Aspose.Cells для Java, что повышает читаемость кода и удобство его обслуживания. Идеально подходит для разработчиков, работающих с большими наборами данных."
-"title": "Доступ к ячейкам Excel по имени с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Доступ к ячейкам Excel по имени с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/tables-structured-references/access-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a extraer rutas XML de tablas de Excel con Aspose.Cells para Java. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas para una integración de datos fluida."
-"title": "Extraer la ruta XML de Excel con Aspose.Cells Java&#58; guía paso a paso"
+"title": "Extraer la ruta XML de Excel con Aspose.Cells Java: guía paso a paso"
 "url": "/es/java/import-export/extract-xml-path-excel-aspose-cells-java/"
 "weight": 1
 ---

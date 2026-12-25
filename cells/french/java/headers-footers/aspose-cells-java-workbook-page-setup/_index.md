@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour créer des classeurs, ajouter des feuilles de calcul et personnaliser efficacement les numéros de page."
-"title": "Aspose.Cells Java &#58; Création d'un classeur et définition des numéros de page dans les feuilles de calcul"
+"title": "Aspose.Cells Java: Création d'un classeur et définition des numéros de page dans les feuilles de calcul"
 "url": "/fr/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

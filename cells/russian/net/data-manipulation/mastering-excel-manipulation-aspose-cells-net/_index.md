@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать визуализацию и обработку данных Excel с помощью Aspose.Cells для .NET. Освойте условное форматирование, наборы иконок и многое другое."
-"title": "Обработка Excel в .NET с использованием Aspose.Cells&#58; Полное руководство по условному форматированию"
+"title": "Обработка Excel в .NET с использованием Aspose.Cells: Полное руководство по условному форматированию"
 "url": "/ru/net/data-manipulation/mastering-excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt importerar data med formler till Excel-kalkylblad med Aspose.Cells för .NET. Den här guiden behandlar installation, anpassade objekt i C# och formelintegration."
-"title": "Importera data med formler till Excel med hjälp av Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Importera data med formler till Excel med hjälp av Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

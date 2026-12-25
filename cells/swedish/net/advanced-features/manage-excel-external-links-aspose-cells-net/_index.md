@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Lär dig hur du hanterar externa länkar i Excel med Aspose.Cells för .NET. Den här guiden beskriver hur du laddar, modifierar och uppdaterar datakällor effektivt."
-"title": "Bemästra externa länkar i Excel med Aspose.Cells .NET &#58; En omfattande guide för utvecklare"
+"title": "Bemästra externa länkar i Excel med Aspose.Cells .NET: En omfattande guide för utvecklare"
 "url": "/sv/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

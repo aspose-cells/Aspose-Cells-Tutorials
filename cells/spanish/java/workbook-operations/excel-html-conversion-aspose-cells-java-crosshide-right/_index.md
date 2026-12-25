@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a convertir archivos Excel a HTML con Aspose.Cells para Java, utilizando el método CrossHideRight para manejar el contenido superpuesto de manera efectiva."
-"title": "Conversión de Excel a HTML mediante Aspose.Cells Java&#58; Domine la técnica CrossHideRight"
+"title": "Conversión de Excel a HTML mediante Aspose.Cells Java: Domine la técnica CrossHideRight"
 "url": "/es/java/workbook-operations/excel-html-conversion-aspose-cells-java-crosshide-right/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir hojas de Excel en imágenes con Aspose.Cells para .NET. Esta guía explica cómo cargar libros, convertir hojas en archivos JPEG o PNG y guardarlas de forma eficiente."
-"title": "Convertir hojas de Excel en imágenes con Aspose.Cells .NET&#58; una guía completa"
+"title": "Convertir hojas de Excel en imágenes con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/images-shapes/convert-excel-sheets-to-images-aspose-cells-net/"
 "weight": 1
 ---

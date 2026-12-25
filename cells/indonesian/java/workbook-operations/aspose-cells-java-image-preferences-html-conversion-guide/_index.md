@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengatur preferensi gambar dalam konversi HTML menggunakan Aspose.Cells untuk Java. Panduan ini memastikan visual berkualitas tinggi saat mengonversi file Excel yang kompleks."
-"title": "Aspose.Cells Java&#58; Cara Mengatur Preferensi Gambar untuk Konversi HTML File Excel"
+"title": "Aspose.Cells Java: Cara Mengatur Preferensi Gambar untuk Konversi HTML File Excel"
 "url": "/id/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

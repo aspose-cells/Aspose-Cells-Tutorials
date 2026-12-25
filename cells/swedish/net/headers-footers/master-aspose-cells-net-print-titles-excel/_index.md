@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du använder Aspose.Cells för .NET för att automatisera inställningen av utskriftstitlar i Excel, vilket säkerställer att rubriker syns på varje utskriven sida."
-"title": "Master Aspose.Cells .NET&#50; Automatisera utskrift av titlar i Excel-arbetsböcker"
+"title": "Master Aspose.Cells .NET: Automatisera utskrift av titlar i Excel-arbetsböcker"
 "url": "/sv/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

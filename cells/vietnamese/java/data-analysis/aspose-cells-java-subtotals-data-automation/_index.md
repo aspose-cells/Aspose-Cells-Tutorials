@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động áp dụng tổng phụ trong Excel bằng Aspose.Cells for Java, giúp nâng cao hiệu quả phân tích dữ liệu của bạn một cách dễ dàng."
-"title": "Tự động hóa tổng phụ Excel trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa tổng phụ Excel trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/aspose-cells-java-subtotals-data-automation/"
 "weight": 1
 ---

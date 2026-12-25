@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u programmatisch Excel-bestandsversies kunt ophalen met Aspose.Cells voor Java. Deze handleiding behandelt alle stappen, van installatie tot implementatie, en garandeert compatibiliteit met verschillende Excel-formaten."
-"title": "Hoe Excel-bestandsversies op te halen met Aspose.Cells voor Java&#58; een handleiding voor ontwikkelaars"
+"title": "Hoe Excel-bestandsversies op te halen met Aspose.Cells voor Java: een handleiding voor ontwikkelaars"
 "url": "/nl/java/workbook-operations/retrieve-excel-file-versions-aspose-cells-java/"
 "weight": 1
 ---

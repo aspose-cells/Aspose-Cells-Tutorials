@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Учебник по коду для Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Управление данными QueryTable в Excel"
+"title": "Aspose.Cells .NET: Управление данными QueryTable в Excel"
 "url": "/ru/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中新增分頁符，透過高效率的格式增強資料呈現。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中新增分頁符號&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中新增分頁符號:綜合指南"
 "url": "/zh-hant/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

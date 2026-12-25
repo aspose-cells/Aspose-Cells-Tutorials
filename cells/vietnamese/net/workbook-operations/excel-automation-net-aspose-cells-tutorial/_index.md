@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng .NET và Aspose.Cells. Hướng dẫn này bao gồm cách mở, viết và lưu sổ làm việc hiệu quả."
-"title": "Tự động hóa Excel trong .NET&#58; Mở, Viết và Lưu Sổ làm việc với Aspose.Cells"
+"title": "Tự động hóa Excel trong .NET: Mở, Viết và Lưu Sổ làm việc với Aspose.Cells"
 "url": "/vi/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

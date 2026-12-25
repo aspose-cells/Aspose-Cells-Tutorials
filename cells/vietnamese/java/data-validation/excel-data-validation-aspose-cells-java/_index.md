@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tạo và áp dụng danh sách xác thực dữ liệu trong Excel bằng Aspose.Cells for Java. Đảm bảo tính toàn vẹn của dữ liệu và giảm lỗi với hướng dẫn toàn diện này."
-"title": "Cách tạo danh sách xác thực dữ liệu Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách tạo danh sách xác thực dữ liệu Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/data-validation/excel-data-validation-aspose-cells-java/"
 "weight": 1
 ---

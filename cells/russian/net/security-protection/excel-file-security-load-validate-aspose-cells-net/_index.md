@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Освойте безопасность файлов Excel, научившись загружать зашифрованные книги и проверять пароли с помощью Aspose.Cells в .NET. Улучшите защиту данных без усилий."
-"title": "Безопасность файлов Excel&#58; загрузка и проверка паролей с помощью Aspose.Cells для .NET"
+"title": "Безопасность файлов Excel: загрузка и проверка паролей с помощью Aspose.Cells для .NET"
 "url": "/ru/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

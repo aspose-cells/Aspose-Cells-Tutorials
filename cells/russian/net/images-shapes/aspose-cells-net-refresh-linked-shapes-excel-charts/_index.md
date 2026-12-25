@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как обновлять связанные фигуры в диаграммах Excel с помощью Aspose.Cells для .NET и C#. Совершенствуйте свои навыки динамического представления данных."
-"title": "Aspose.Cells .NET&#58; Эффективное обновление связанных фигур в диаграммах Excel с помощью C#"
+"title": "Aspose.Cells .NET: Эффективное обновление связанных фигур в диаграммах Excel с помощью C#"
 "url": "/ru/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

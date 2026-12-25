@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Automatyzacja programu Excel z Aspose.Cells&#58; Tworzenie i scalanie zakresów"
+"title": "Automatyzacja programu Excel z Aspose.Cells: Tworzenie i scalanie zakresów"
 "url": "/pl/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

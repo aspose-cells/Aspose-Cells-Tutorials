@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีจัดการไฟล์ Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ Java รวมถึงการโหลดเวิร์กบุ๊กและการนับเซลล์ เหมาะอย่างยิ่งสำหรับการทำงานวิเคราะห์ข้อมูลแบบอัตโนมัติ"
-"title": "การทำงานของ Excel ที่มีประสิทธิภาพใน Java&#58; การโหลดเวิร์กบุ๊กและการนับเซลล์ด้วย Aspose.Cells"
+"title": "การทำงานของ Excel ที่มีประสิทธิภาพใน Java: การโหลดเวิร์กบุ๊กและการนับเซลล์ด้วย Aspose.Cells"
 "url": "/th/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

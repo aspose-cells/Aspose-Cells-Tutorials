@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать условное форматирование в Excel с помощью Aspose.Cells для Java. Оптимизируйте свой рабочий процесс и повысьте производительность, эффективно применяя динамические правила."
-"title": "Автоматизируйте условное форматирование Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Автоматизируйте условное форматирование Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/"
 "weight": 1
 ---

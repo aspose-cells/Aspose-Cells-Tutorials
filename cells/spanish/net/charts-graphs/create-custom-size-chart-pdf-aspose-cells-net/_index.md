@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a usar Aspose.Cells para .NET para crear gráficos PDF con tamaños de página personalizados. Siga esta guía paso a paso para optimizar la preparación de documentos y la generación de informes."
-"title": "Cree un PDF de tabla de tamaños personalizados con Aspose.Cells .NET&#58; Guía paso a paso"
+"title": "Cree un PDF de tabla de tamaños personalizados con Aspose.Cells .NET: Guía paso a paso"
 "url": "/es/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/"
 "weight": 1
 ---

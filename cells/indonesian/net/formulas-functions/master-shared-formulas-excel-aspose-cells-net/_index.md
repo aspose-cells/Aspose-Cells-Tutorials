@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan rumus bersama di Excel menggunakan Aspose.Cells untuk .NET. Panduan ini menawarkan petunjuk langkah demi langkah dan menyoroti manfaat mengotomatiskan tugas Excel."
-"title": "Menguasai Rumus Bersama di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Rumus Bersama di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/formulas-functions/master-shared-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

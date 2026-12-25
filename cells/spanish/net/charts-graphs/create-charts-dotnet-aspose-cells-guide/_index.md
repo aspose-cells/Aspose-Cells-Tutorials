@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear y personalizar gráficos en aplicaciones .NET con Aspose.Cells. Esta guía paso a paso abarca todo, desde la configuración hasta la personalización para la visualización de datos."
-"title": "Cree gráficos en .NET con Aspose.Cells&#58; una guía paso a paso"
+"title": "Cree gráficos en .NET con Aspose.Cells: una guía paso a paso"
 "url": "/es/net/charts-graphs/create-charts-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

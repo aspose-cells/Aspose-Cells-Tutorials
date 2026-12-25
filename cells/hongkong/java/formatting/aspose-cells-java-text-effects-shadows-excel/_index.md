@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 為 Excel 中的形狀和文字方塊新增文字效果陰影。使用動態視覺元素增強您的電子表格。"
-"title": "使用 Aspose.Cells Java 掌握 Excel 中的文字效果陰影&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 掌握 Excel 中的文字效果陰影:綜合指南"
 "url": "/zh-hant/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak sprawdzić, czy arkusz kalkulacyjny programu Excel jest arkuszem dialogowym, korzystając z Aspose.Cells dla platformy .NET. Zwiększ automatyzację dzięki temu szczegółowemu przewodnikowi."
-"title": "Jak identyfikować arkusze dialogowe w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Jak identyfikować arkusze dialogowe w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

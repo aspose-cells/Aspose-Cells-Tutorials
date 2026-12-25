@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à gérer les opérations sur les fichiers en Java avec Aspose.Cells. Ce guide explique comment lire, écrire et traiter efficacement les fichiers de données."
-"title": "Maîtrisez la gestion des fichiers Java avec Aspose.Cells &#58; lecture, écriture et traitement efficaces des données"
+"title": "Maîtrisez la gestion des fichiers Java avec Aspose.Cells: lecture, écriture et traitement efficaces des données"
 "url": "/fr/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/"
 "weight": 1
 ---

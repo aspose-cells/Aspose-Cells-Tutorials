@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mejorar sus gráficos de Excel personalizando las formas de las etiquetas de datos con Aspose.Cells para .NET. Esta guía abarca todo, desde la configuración hasta las aplicaciones prácticas."
-"title": "Personalizar la forma de las etiquetas de datos de gráficos de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Personalizar la forma de las etiquetas de datos de gráficos de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/charts-graphs/customize-chart-data-labels-excel-aspose-cells-net/"
 "weight": 1
 ---

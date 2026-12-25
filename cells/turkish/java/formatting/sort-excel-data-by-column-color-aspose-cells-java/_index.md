@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel verilerini sütun rengine göre verimli bir şekilde nasıl sıralayacağınızı öğrenin. Bu kılavuz ön koşulları, uygulama adımlarını ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells Java&#58;yı Kullanarak Excel Verilerini Sütun Rengine Göre Sıralama Nasıl Yapılır? Tam Kılavuz"
+"title": "Aspose.Cells Java:yı Kullanarak Excel Verilerini Sütun Rengine Göre Sıralama Nasıl Yapılır? Tam Kılavuz"
 "url": "/tr/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

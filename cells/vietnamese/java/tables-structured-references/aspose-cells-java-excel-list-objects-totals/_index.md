@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động hóa các đối tượng danh sách Excel bằng Aspose.Cells for Java, cho phép tổng hợp các hàng và tính toán liền mạch. Hoàn hảo cho việc báo cáo dữ liệu và quản lý hàng tồn kho."
-"title": "Làm chủ Aspose.Cells Java&#58; Tự động hóa danh sách đối tượng và tổng số trong Excel để quản lý dữ liệu nâng cao"
+"title": "Làm chủ Aspose.Cells Java: Tự động hóa danh sách đối tượng và tổng số trong Excel để quản lý dữ liệu nâng cao"
 "url": "/vi/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

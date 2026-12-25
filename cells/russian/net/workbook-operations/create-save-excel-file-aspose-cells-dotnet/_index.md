@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как создавать, настраивать и сохранять файлы Excel с помощью Aspose.Cells для .NET. Это всеобъемлющее руководство охватывает настройку, кодирование и практические приложения."
-"title": "Как создавать и сохранять файлы Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Как создавать и сохранять файлы Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/"
 "weight": 1
 ---

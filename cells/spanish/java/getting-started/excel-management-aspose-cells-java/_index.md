@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a gestionar archivos de Excel fácilmente con Aspose.Cells para Java. Esta guía completa explica cómo instanciar, manipular y guardar libros de trabajo fácilmente."
-"title": "Dominando la gestión de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Dominando la gestión de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/getting-started/excel-management-aspose-cells-java/"
 "weight": 1
 ---

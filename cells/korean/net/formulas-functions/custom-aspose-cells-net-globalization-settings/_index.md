@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET을 사용하여 셀 수식을 사용자 지정하는 방법을 알아보세요. 다국어 애플리케이션의 글로벌화 설정에 중점을 둡니다. 개발자를 위한 종합 가이드입니다."
-"title": "Aspose.Cells .NET에서 셀 수식 사용자 지정하기&#58; 글로벌화 설정 가이드"
+"title": "Aspose.Cells .NET에서 셀 수식 사용자 지정하기: 글로벌화 설정 가이드"
 "url": "/ko/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

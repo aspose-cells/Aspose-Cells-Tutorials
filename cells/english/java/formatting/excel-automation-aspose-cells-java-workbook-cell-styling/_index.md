@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells for Java&#58; Workbook & Cell Styling Guide"
+title: "Excel Automation with Aspose.Cells for Java: Workbook & Cell Styling Guide"
 description: "Learn how to automate Excel workbooks and style cells using Aspose.Cells in Java. This guide covers workbook creation, worksheet management, and cell styling."
 date: "2025-04-07"
 weight: 1

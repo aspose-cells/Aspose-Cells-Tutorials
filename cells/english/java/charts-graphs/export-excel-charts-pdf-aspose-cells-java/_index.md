@@ -1,5 +1,5 @@
 ---
-title: "Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide"
+title: "Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide"
 description: "Learn how to export Excel charts as high-quality PDFs with custom page sizes using Aspose.Cells for Java. Follow this step-by-step guide to enhance your document presentations."
 date: "2025-04-07"
 weight: 1

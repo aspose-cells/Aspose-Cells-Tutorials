@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a cargar, modificar y guardar tablas dinámicas en Excel con Aspose.Cells para Java. Ideal para análisis de datos, generación de informes automatizados y paneles de BI."
-"title": "Dominar las tablas dinámicas en Excel con Aspose.Cells para Java&#58; una guía completa para el análisis de datos"
+"title": "Dominar las tablas dinámicas en Excel con Aspose.Cells para Java: una guía completa para el análisis de datos"
 "url": "/es/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo sổ làm việc và bảng động bằng Aspose.Cells cho .NET. Tự động hóa các tác vụ Excel với các tính năng nâng cao như truyền công thức."
-"title": "Sổ làm việc Excel động với Aspose.Cells .NET&#58; Hướng dẫn tự động hóa & xử lý hàng loạt"
+"title": "Sổ làm việc Excel động với Aspose.Cells .NET: Hướng dẫn tự động hóa & xử lý hàng loạt"
 "url": "/vi/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

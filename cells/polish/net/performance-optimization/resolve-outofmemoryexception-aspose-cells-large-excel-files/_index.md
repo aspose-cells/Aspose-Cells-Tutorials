@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak obsługiwać duże pliki programu Excel bez napotykania wyjątku OutOfMemoryException, korzystając z Aspose.Cells dla platformy .NET. Zoptymalizuj wykorzystanie pamięci i zapewnij płynne przetwarzanie danych dzięki naszemu przewodnikowi krok po kroku."
-"title": "Jak rozwiązać OutOfMemoryException w Aspose.Cells dla .NET&#58; Obsługa dużych plików Excela"
+"title": "Jak rozwiązać OutOfMemoryException w Aspose.Cells dla .NET: Obsługa dużych plików Excela"
 "url": "/pl/net/performance-optimization/resolve-outofmemoryexception-aspose-cells-large-excel-files/"
 "weight": 1
 ---

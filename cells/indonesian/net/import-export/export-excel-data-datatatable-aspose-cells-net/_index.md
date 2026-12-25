@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengekspor data dari Excel ke DataTable menggunakan Aspose.Cells untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan praktik terbaik."
-"title": "Mengekspor Data Excel ke DataTable Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Mengekspor Data Excel ke DataTable Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/import-export/export-excel-data-datatatable-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak tworzyć i zarządzać zakładkami PDF za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie skoroszytów, konfigurowanie zakładek i eksportowanie jako PDF."
-"title": "Jak tworzyć zakładki PDF w Javie za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Jak tworzyć zakładki PDF w Javie za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/guide-create-pdf-bookmarks-java-aspose-cells/"
 "weight": 1
 ---

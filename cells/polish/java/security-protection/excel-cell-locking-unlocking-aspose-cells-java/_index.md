@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zabezpieczyć skoroszyty programu Excel, blokując lub odblokowując komórki za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje łatwe tworzenie, modyfikowanie i ochronę arkuszy kalkulacyjnych."
-"title": "Odblokowywanie i blokowanie komórek Excela za pomocą Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Odblokowywanie i blokowanie komórek Excela za pomocą Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menerapkan fungsi kustom di Excel menggunakan Aspose.Cells for .NET. Sempurnakan lembar kerja Anda dengan perhitungan yang disesuaikan."
-"title": "Cara Menerapkan Fungsi Kustom di Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan Fungsi Kustom di Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/formulas-functions/implement-custom-functions-aspose-cells-net/"
 "weight": 1
 ---

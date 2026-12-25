@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ thác nước bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao kỹ năng trực quan hóa dữ liệu của bạn."
-"title": "Cách tạo biểu đồ thác nước trong .NET bằng Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Cách tạo biểu đồ thác nước trong .NET bằng Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/create-waterfall-chart-aspose-cells-net/"
 "weight": 1
 ---

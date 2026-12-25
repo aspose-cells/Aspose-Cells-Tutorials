@@ -1,5 +1,5 @@
 ---
-title: "Convert Apple Numbers to PDF Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Convert Apple Numbers to PDF Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to convert Apple Numbers spreadsheets into PDFs using Aspose.Cells for Java. This guide covers setup, implementation, and best practices."
 date: "2025-04-07"
 weight: 1

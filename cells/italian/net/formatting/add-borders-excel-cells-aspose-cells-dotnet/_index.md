@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiungere bordi alle celle di Excel con Aspose.Cells per .NET in C#. Migliora l'aspetto e la leggibilità dei tuoi fogli di calcolo."
-"title": "Come aggiungere bordi alle celle di Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come aggiungere bordi alle celle di Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

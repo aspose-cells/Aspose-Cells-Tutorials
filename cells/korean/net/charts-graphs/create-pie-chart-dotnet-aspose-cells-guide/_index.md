@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net에 대한 코드 튜토리얼"
-"title": "Aspose.Cells를 사용하여 .NET에서 파이 차트 만들기&#58; 완벽한 가이드"
+"title": "Aspose.Cells를 사용하여 .NET에서 파이 차트 만들기: 완벽한 가이드"
 "url": "/ko/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

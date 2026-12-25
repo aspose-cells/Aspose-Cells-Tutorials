@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u draaitabellen in Excel kunt laden, wijzigen en opslaan met Aspose.Cells voor Java. Ideaal voor data-analyse, geautomatiseerde rapportage en BI-dashboards."
-"title": "Draaitabellen in Excel onder de knie krijgen met Aspose.Cells voor Java&#58; een uitgebreide handleiding voor gegevensanalyse"
+"title": "Draaitabellen in Excel onder de knie krijgen met Aspose.Cells voor Java: een uitgebreide handleiding voor gegevensanalyse"
 "url": "/nl/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/"
 "weight": 1
 ---

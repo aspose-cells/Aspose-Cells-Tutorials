@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser la création et la mise en forme de classeurs Excel en Java avec Aspose.Cells. Ce guide couvre la configuration, la manipulation de classeurs et les techniques de mise en forme des cellules."
-"title": "Aspose.Cells pour Java &#58; Comment créer et formater efficacement des classeurs Excel"
+"title": "Aspose.Cells pour Java: Comment créer et formater efficacement des classeurs Excel"
 "url": "/fr/java/getting-started/aspose-cells-java-workbook-creation-guide/"
 "weight": 1
 ---

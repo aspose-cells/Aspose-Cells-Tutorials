@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar tareas de Excel en Java con Aspose.Cells. Esta guía explica cómo cargar libros y administrar rangos con nombre de forma eficiente."
-"title": "Dominar las operaciones de libros de trabajo en Java&#58; cargar archivos de Excel y administrar rangos con nombre con Aspose.Cells"
+"title": "Dominar las operaciones de libros de trabajo en Java: cargar archivos de Excel y administrar rangos con nombre con Aspose.Cells"
 "url": "/es/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/"
 "weight": 1
 ---

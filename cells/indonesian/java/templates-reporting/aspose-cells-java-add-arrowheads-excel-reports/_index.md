@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menyempurnakan laporan Excel Anda dengan kepala panah menggunakan Aspose.Cells untuk Java. Sempurna untuk visualisasi data dan representasi diagram."
-"title": "Menguasai Laporan Excel&#58; Menambahkan Kepala Panah di Aspose.Cells untuk Java"
+"title": "Menguasai Laporan Excel: Menambahkan Kepala Panah di Aspose.Cells untuk Java"
 "url": "/id/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

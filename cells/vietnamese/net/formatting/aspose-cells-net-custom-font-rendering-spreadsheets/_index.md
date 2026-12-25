@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo bảng tính với phông chữ tùy chỉnh bằng Aspose.Cells .NET. Hướng dẫn này bao gồm cách thiết lập phông chữ mặc định, điều chỉnh kích thước và đảm bảo định dạng nhất quán trên các nền tảng."
-"title": "Kết xuất bảng tính với phông chữ tùy chỉnh bằng Aspose.Cells .NET&#58; Hướng dẫn đầy đủ"
+"title": "Kết xuất bảng tính với phông chữ tùy chỉnh bằng Aspose.Cells .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

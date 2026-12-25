@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Kód oktatóanyag az Aspose.Words Java-hoz"
-"title": "Aspose.Cells Java&#58; Verzió megjelenítése és megosztott munkafüzet létrehozása"
+"title": "Aspose.Cells Java: Verzió megjelenítése és megosztott munkafüzet létrehozása"
 "url": "/hu/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

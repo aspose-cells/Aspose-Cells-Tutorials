@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Pelajari cara mengotomatiskan pembuatan buku kerja Excel, menambahkan kontrol ActiveX interaktif, dan menyimpannya menggunakan Aspose.Cells untuk .NET. Sempurna untuk meningkatkan produktivitas dalam lingkungan berbasis data."
-"title": "Mengotomatiskan Buku Kerja Excel dengan Aspose.Cells untuk .NET&#58; Membuat dan Mengelola Kontrol ActiveX"
+"title": "Mengotomatiskan Buku Kerja Excel dengan Aspose.Cells untuk .NET: Membuat dan Mengelola Kontrol ActiveX"
 "url": "/id/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

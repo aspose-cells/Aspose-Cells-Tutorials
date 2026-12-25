@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à supprimer les sauts de page dans les feuilles de calcul Excel avec Aspose.Cells pour .NET grâce à ce guide étape par étape. Idéal pour une mise en page fluide de vos documents."
-"title": "Supprimer les sauts de page dans Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Supprimer les sauts de page dans Excel à l'aide d'Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

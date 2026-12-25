@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak dodawać podziały stron w programie Excel za pomocą pakietu Aspose.Cells for Java, wzbogacając prezentację danych dzięki wydajnemu formatowaniu."
-"title": "Dodawanie podziałów stron w programie Excel przy użyciu Aspose.Cells dla języka Java&#58; Kompleksowy przewodnik"
+"title": "Dodawanie podziałów stron w programie Excel przy użyciu Aspose.Cells dla języka Java: Kompleksowy przewodnik"
 "url": "/pl/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

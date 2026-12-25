@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET kullanarak Excel çalışma kitaplarına köprü metinlerini nasıl etkili bir şekilde ekleyeceğinizi öğrenin. Bu kılavuz, geliştiriciler için temel adımları ve teknikleri kapsar."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel'de Köprüler Ekleme Geliştiriciler İçin Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel'de Köprüler Ekleme Geliştiriciler İçin Adım Adım Kılavuz"
 "url": "/tr/net/advanced-features/aspose-cells-net-add-hyperlinks-excel/"
 "weight": 1
 ---

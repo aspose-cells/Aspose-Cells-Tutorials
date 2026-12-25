@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Array Formulas with Aspose.Cells Java&#58; Streamline Calculations and Formatting"
+title: "Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting"
 description: "Learn to set array formulas, apply number styles, customize calculations, and save workbooks efficiently using Aspose.Cells for Java."
 date: "2025-04-08"
 weight: 1

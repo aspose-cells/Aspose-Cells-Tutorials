@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar el estilo de filas y columnas de Excel con Aspose.Cells para .NET y mejore su productividad con código C#. Descubra técnicas para la alineación de texto, el color de fuente, los bordes y más."
-"title": "Cómo dominar el estilo de filas y columnas en Excel con Aspose.Cells .NET&#58; una guía completa para desarrolladores"
+"title": "Cómo dominar el estilo de filas y columnas en Excel con Aspose.Cells .NET: una guía completa para desarrolladores"
 "url": "/es/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à personnaliser les couleurs des onglets des feuilles de calcul dans Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, le codage et les applications pratiques."
-"title": "Définir la couleur des onglets d'une feuille de calcul Excel à l'aide d'Aspose.Cells pour Java &#58; un guide complet"
+"title": "Définir la couleur des onglets d'une feuille de calcul Excel à l'aide d'Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

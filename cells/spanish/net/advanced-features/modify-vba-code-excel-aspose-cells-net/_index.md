@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar y modificar macros de VBA en Excel con Aspose.Cells para .NET. Esta guía abarca la comprobación de firmas, la modificación de módulos y las prácticas recomendadas."
-"title": "Modificar código VBA en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Modificar código VBA en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/advanced-features/modify-vba-code-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Create PDF Bookmarks in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "How to Create PDF Bookmarks in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to create and manage PDF bookmarks using Aspose.Cells for Java. This guide covers loading workbooks, configuring bookmarks, and exporting as PDF."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 그라데이션 채우기로 Excel 보고서를 개선하고 셀을 병합하여 데이터 표현을 간소화하는 방법을 알아보세요. 단계별 가이드입니다."
-"title": "Excel 사용자 지정&#58; Aspose.Cells for .NET을 사용하여 그라데이션 채우기를 적용하고 셀을 병합하는 방법"
+"title": "Excel 사용자 지정: Aspose.Cells for .NET을 사용하여 그라데이션 채우기를 적용하고 셀을 병합하는 방법"
 "url": "/ko/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

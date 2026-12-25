@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować arkusze Excela na obrazy za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów, renderowanie arkuszy jako JPEG lub PNG i ich wydajne zapisywanie."
-"title": "Konwertuj arkusze Excela na obrazy za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj arkusze Excela na obrazy za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-shapes/convert-excel-sheets-to-images-aspose-cells-net/"
 "weight": 1
 ---

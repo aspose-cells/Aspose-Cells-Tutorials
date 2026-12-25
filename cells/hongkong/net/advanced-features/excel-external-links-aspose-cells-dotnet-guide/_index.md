@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 管理和顯示 Excel 工作簿中的外部連結。本指南涵蓋設定、載入工作簿和迭代連結。"
-"title": "使用 Aspose.Cells for .NET 掌握 Excel 外部連結&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 掌握 Excel 外部連結:綜合指南"
 "url": "/zh-hant/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

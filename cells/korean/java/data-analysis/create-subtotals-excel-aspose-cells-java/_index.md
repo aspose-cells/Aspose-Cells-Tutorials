@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 소계를 자동으로 생성하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 소계 만들기&#58; 포괄적인 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 소계 만들기: 포괄적인 가이드"
 "url": "/ko/java/data-analysis/create-subtotals-excel-aspose-cells-java/"
 "weight": 1
 ---

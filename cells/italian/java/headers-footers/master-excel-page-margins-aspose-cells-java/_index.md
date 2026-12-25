@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come impostare i margini di pagina in Excel tramite codice utilizzando Aspose.Cells per Java. Questa guida illustra la creazione di cartelle di lavoro, l'accesso ai fogli di lavoro e la configurazione dei margini."
-"title": "Come impostare i margini di pagina di Excel utilizzando Aspose.Cells in Java&#58; una guida completa"
+"title": "Come impostare i margini di pagina di Excel utilizzando Aspose.Cells in Java: una guida completa"
 "url": "/it/java/headers-footers/master-excel-page-margins-aspose-cells-java/"
 "weight": 1
 ---

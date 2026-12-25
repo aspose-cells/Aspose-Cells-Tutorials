@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中自動執行基於樣式的儲存格搜尋。本指南涵蓋設定、按樣式搜尋以及以程式方式修改儲存格。"
-"title": "為 Java 實作 Aspose.Cells&#58;掌握 Excel 中基於樣式的儲存格搜尋"
+"title": "為 Java 實作 Aspose.Cells:掌握 Excel 中基於樣式的儲存格搜尋"
 "url": "/zh-hant/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

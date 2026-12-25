@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Padroneggia la gestione degli eventi degli oggetti di disegno in Excel utilizzando Aspose.Cells per Java. Impara a manipolare le forme e a convertire le cartelle di lavoro in PDF."
-"title": "Gestione degli eventi degli oggetti di disegno di Excel con Aspose.Cells in Java&#58; una guida completa"
+"title": "Gestione degli eventi degli oggetti di disegno di Excel con Aspose.Cells in Java: una guida completa"
 "url": "/it/java/images-shapes/mastering-draw-object-event-handling-excel-aspose-cells-java/"
 "weight": 1
 ---

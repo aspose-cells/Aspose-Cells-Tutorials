@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come unire e formattare le celle in Excel con Aspose.Cells per Java. Questa guida illustra l'unione, la formattazione, l'adattamento automatico delle righe e applicazioni pratiche."
-"title": "Come unire e formattare le celle in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come unire e formattare le celle in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

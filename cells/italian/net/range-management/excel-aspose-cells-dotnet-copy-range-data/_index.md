@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come copiare in modo efficiente i dati tra intervalli in Excel utilizzando Aspose.Cells per .NET. Manipolazione dei dati master senza alterare la formattazione originale."
-"title": "Copiare dati in Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Copiare dati in Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/range-management/excel-aspose-cells-dotnet-copy-range-data/"
 "weight": 1
 ---

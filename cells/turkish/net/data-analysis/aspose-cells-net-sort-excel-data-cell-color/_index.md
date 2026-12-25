@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de verileri hücre rengine göre nasıl sıralayacağınızı öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for .NET Kullanarak Excel Verilerini Hücre Rengine Göre Sıralama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak Excel Verilerini Hücre Rengine Göre Sıralama: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wykrywać osie wykresu za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, identyfikację osi głównych i pomocniczych w C# oraz najlepsze praktyki."
-"title": "Wykrywanie osi wykresu głównego przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Wykrywanie osi wykresu głównego przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

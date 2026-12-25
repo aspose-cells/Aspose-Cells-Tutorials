@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak dostosować kolory kart arkusza kalkulacyjnego w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, kodowanie i praktyczne zastosowania."
-"title": "Ustawianie koloru karty arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells dla języka Java&#58; Kompletny przewodnik"
+"title": "Ustawianie koloru karty arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells dla języka Java: Kompletny przewodnik"
 "url": "/pl/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

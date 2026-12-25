@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak ukryć linie siatki w arkuszach kalkulacyjnych programu Excel przy użyciu Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć prezentację danych."
-"title": "Ukryj linie siatki w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Ukryj linie siatki w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/formatting/hide-gridlines-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

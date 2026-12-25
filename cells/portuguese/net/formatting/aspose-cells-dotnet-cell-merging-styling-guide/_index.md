@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a mesclar células e aplicar estilos usando o Aspose.Cells para .NET. Aprimore sua automação do Excel com fontes, cores e funcionalidades de mesclagem de células personalizadas."
-"title": "Aspose.Cells para .NET&#58; Dominando a Mesclagem e o Estilo de Células em Pastas de Trabalho do Excel"
+"title": "Aspose.Cells para .NET: Dominando a Mesclagem e o Estilo de Células em Pastas de Trabalho do Excel"
 "url": "/pt/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Sao chép hàng chính trong Excel với Aspose.Cells cho .NET. Học cách tự động hóa các tác vụ, giữ nguyên định dạng và cải thiện quy trình làm việc của bạn bằng C#."
-"title": "Tự động sao chép hàng Excel bằng Aspose.Cells .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tự động sao chép hàng Excel bằng Aspose.Cells .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/automation-batch-processing/excel-row-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

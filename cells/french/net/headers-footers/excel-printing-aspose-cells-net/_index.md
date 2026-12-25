@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Maîtrisez les fonctionnalités d'impression avancées d'Excel avec Aspose.Cells .NET. Activez le quadrillage, imprimez les titres et bien plus encore pour améliorer la présentation de vos données."
-"title": "Impression Excel avec Aspose.Cells .NET &#58; Améliorez les en-têtes et les pieds de page pour une meilleure présentation des données"
+"title": "Impression Excel avec Aspose.Cells .NET: Améliorez les en-têtes et les pieds de page pour une meilleure présentation des données"
 "url": "/fr/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

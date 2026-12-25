@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как управлять сводными таблицами Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, загрузку рабочей книги и расширенные настройки, такие как промежуточные итоги и сортировка."
-"title": "Манипулирование сводными таблицами Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Манипулирование сводными таблицами Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/"
 "weight": 1
 ---

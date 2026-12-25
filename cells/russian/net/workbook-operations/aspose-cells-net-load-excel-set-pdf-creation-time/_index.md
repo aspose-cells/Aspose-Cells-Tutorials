@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как загружать файлы Excel и устанавливать пользовательское время создания для PDF-файлов с помощью Aspose.Cells в .NET. Эффективно улучшайте рабочие процессы управления документами."
-"title": "Освоение Aspose.Cells&#58; Загрузка файлов Excel и установка времени создания PDF в .NET"
+"title": "Освоение Aspose.Cells: Загрузка файлов Excel и установка времени создания PDF в .NET"
 "url": "/ru/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

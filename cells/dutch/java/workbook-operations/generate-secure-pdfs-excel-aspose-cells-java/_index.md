@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u beveiligde PDF's genereert uit Excel-bestanden met Aspose.Cells voor Java. Deze handleiding behandelt het instellen van wachtwoorden, machtigingen en het optimaliseren van de prestaties."
-"title": "Genereer beveiligde PDF's vanuit Excel met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Genereer beveiligde PDF's vanuit Excel met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/generate-secure-pdfs-excel-aspose-cells-java/"
 "weight": 1
 ---

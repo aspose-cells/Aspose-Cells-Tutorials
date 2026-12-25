@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u datascenario's in Excel kunt automatiseren en beheren met Aspose.Cells voor Java. Deze handleiding biedt stapsgewijze instructies voor het programmatisch maken, beheren en opslaan van Excel-scenario's."
-"title": "Excel-scenario's maken met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-scenario's maken met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

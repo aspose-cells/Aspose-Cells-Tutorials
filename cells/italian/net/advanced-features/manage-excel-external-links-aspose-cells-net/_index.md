@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Scopri come gestire i collegamenti esterni in Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare, modificare e aggiornare in modo efficiente le origini dati."
-"title": "Padroneggiare i collegamenti esterni in Excel con Aspose.Cells .NET&#58; una guida completa per gli sviluppatori"
+"title": "Padroneggiare i collegamenti esterni in Excel con Aspose.Cells .NET: una guida completa per gli sviluppatori"
 "url": "/it/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

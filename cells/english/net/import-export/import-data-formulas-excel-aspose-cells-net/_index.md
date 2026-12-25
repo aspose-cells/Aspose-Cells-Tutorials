@@ -1,5 +1,5 @@
 ---
-title: "Import Data with Formulas into Excel using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Import Data with Formulas into Excel using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to efficiently import data with formulas into Excel worksheets using Aspose.Cells for .NET. This guide covers setup, custom objects in C#, and formula integration."
 date: "2025-04-05"
 weight: 1

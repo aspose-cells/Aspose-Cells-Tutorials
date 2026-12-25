@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie den Excel-Druck mit Aspose.Cells für Java automatisieren. Diese Anleitung behandelt die Erstellung von Arbeitsmappen, den Zugriff auf Arbeitsblätter und die Druckautomatisierung, um Ihre Dokumenten-Workflows zu optimieren."
-"title": "Automatisieren Sie den Excel-Druck in Java&#58; Umfassende Anleitung mit Aspose.Cells für Kopf- und Fußzeilen"
+"title": "Automatisieren Sie den Excel-Druck in Java: Umfassende Anleitung mit Aspose.Cells für Kopf- und Fußzeilen"
 "url": "/de/java/headers-footers/automate-excel-printing-aspose-cells-java/"
 "weight": 1
 ---

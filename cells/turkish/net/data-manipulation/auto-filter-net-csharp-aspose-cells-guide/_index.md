@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel dosyalarında veri filtrelemenin nasıl otomatikleştirileceğini öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": ".NET C# ile Aspose.Cells&#58;te AutoFilter Uygulaması Kapsamlı Bir Kılavuz"
+"title": ".NET C# ile Aspose.Cells:te AutoFilter Uygulaması Kapsamlı Bir Kılavuz"
 "url": "/tr/net/data-manipulation/auto-filter-net-csharp-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Create and Manage Named Ranges in Excel Files"
+title: "Aspose.Cells Java: Create and Manage Named Ranges in Excel Files"
 description: "Learn how to create, manage, and manipulate named ranges using Aspose.Cells for Java. This tutorial guides you through setting up your environment and mastering key features with code examples."
 date: "2025-04-07"
 weight: 1

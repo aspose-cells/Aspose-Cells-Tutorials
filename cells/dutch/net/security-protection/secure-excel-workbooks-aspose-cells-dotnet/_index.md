@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u werkmappen kunt beveiligen en de beveiliging ervan kunt opheffen, eigenschappen kunt beheren en de integriteit van gegevens kunt garanderen met Aspose.Cells voor .NET in uw .NET-toepassingen."
-"title": "Excel-werkmappen beveiligen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-werkmappen beveiligen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/secure-excel-workbooks-aspose-cells-dotnet/"
 "weight": 1
 ---

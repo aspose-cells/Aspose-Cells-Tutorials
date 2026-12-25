@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come copiare in modo efficiente i fogli di lavoro tra le cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Semplifica la gestione dei dati con questo tutorial dettagliato."
-"title": "Copiare fogli di lavoro Excel tra cartelle di lavoro utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Copiare fogli di lavoro Excel tra cartelle di lavoro utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/worksheet-management/copy-excel-worksheets-aspose-cells-net/"
 "weight": 1
 ---

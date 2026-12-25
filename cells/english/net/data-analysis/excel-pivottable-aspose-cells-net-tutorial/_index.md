@@ -1,5 +1,5 @@
 ---
-title: "Master Excel PivotTables with Aspose.Cells in .NET&#58; Load, Sort & Save"
+title: "Master Excel PivotTables with Aspose.Cells in .NET: Load, Sort & Save"
 description: "Learn how to automate and master Excel PivotTables using Aspose.Cells for .NET. This guide covers loading workbooks, configuring totals, sorting options, and saving changes efficiently."
 date: "2025-04-05"
 weight: 1

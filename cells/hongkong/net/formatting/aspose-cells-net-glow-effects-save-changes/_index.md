@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 應用輝光效果來增強您的 Excel 檔案。本指南涵蓋載入工作簿、修改形狀和儲存變更。"
-"title": "使用 Aspose.Cells .NET 掌握 Excel 發光效果&#58;格式化並儲存變更的逐步指南"
+"title": "使用 Aspose.Cells .NET 掌握 Excel 發光效果:格式化並儲存變更的逐步指南"
 "url": "/zh-hant/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

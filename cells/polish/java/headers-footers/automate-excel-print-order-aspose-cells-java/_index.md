@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zautomatyzować konfigurację kolejności drukowania w plikach Excela za pomocą Aspose.Cells for Java dzięki temu szczegółowemu samouczkowi. Usprawnij swój przepływ pracy."
-"title": "Automatyzacja kolejności drukowania w programie Excel za pomocą Aspose.Cells for Java&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja kolejności drukowania w programie Excel za pomocą Aspose.Cells for Java: Kompleksowy przewodnik"
 "url": "/pl/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET を使って、Excel の高度な印刷機能をマスターしましょう。グリッド線や印刷見出しなどを有効にして、データのプレゼンテーションを改善できます。"
-"title": "Aspose.Cells .NET を使用した Excel 印刷&#58; ヘッダーとフッターを強化してデータのプレゼンテーションを向上"
+"title": "Aspose.Cells .NET を使用した Excel 印刷: ヘッダーとフッターを強化してデータのプレゼンテーションを向上"
 "url": "/ja/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

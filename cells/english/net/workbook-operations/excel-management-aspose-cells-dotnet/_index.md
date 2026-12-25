@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel File Management in .NET with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Mastering Excel File Management in .NET with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to effortlessly manage Excel files in your .NET applications using Aspose.Cells. This guide covers setup, opening workbooks, and modifying worksheets."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả bảng tính Excel sang định dạng markdown bằng Aspose.Cells cho .NET, đảm bảo tính toàn vẹn của dữ liệu và tối ưu hóa hiệu suất."
-"title": "Chuyển đổi Excel sang Markdown bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi Excel sang Markdown bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/excel-to-markdown-aspose-cells-net/"
 "weight": 1
 ---

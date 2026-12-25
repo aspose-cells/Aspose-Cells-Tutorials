@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Chart Manipulation with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Automate Excel Chart Manipulation with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Master automating Excel chart manipulation using Aspose.Cells for .NET. This guide covers setup, reading, modifying, and saving charts in C#."
 date: "2025-04-05"
 weight: 1

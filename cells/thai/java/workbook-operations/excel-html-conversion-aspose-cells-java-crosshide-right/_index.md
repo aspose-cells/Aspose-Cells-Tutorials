@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการแปลงไฟล์ Excel เป็น HTML ด้วย Aspose.Cells สำหรับ Java โดยใช้เมธอด CrossHideRight เพื่อจัดการเนื้อหาที่ซ้อนทับอย่างมีประสิทธิภาพ"
-"title": "การแปลง Excel เป็น HTML โดยใช้เทคนิค Aspose.Cells Java&#58; Master CrossHideRight"
+"title": "การแปลง Excel เป็น HTML โดยใช้เทคนิค Aspose.Cells Java: Master CrossHideRight"
 "url": "/th/java/workbook-operations/excel-html-conversion-aspose-cells-java-crosshide-right/"
 "weight": 1
 ---

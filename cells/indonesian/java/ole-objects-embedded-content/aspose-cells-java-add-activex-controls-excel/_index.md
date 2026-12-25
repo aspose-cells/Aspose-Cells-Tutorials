@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengintegrasikan kontrol ActiveX ke dalam file Excel menggunakan Aspose.Cells untuk Java. Ikuti panduan langkah demi langkah ini untuk menyempurnakan lembar kerja Anda dengan elemen dinamis."
-"title": "Cara Menambahkan Kontrol ActiveX ke Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Kontrol ActiveX ke Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/ole-objects-embedded-content/aspose-cells-java-add-activex-controls-excel/"
 "weight": 1
 ---

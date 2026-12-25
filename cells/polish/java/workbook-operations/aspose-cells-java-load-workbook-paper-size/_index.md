@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do zarządzania skoroszytami programu Excel poprzez ładowanie plików, uzyskiwanie dostępu do arkuszy kalkulacyjnych i sprawdzanie ustawień rozmiaru papieru."
-"title": "Zarządzanie skoroszytami w Javie&#58; ładowanie i sprawdzanie rozmiaru papieru w programie Excel za pomocą Aspose.Cells"
+"title": "Zarządzanie skoroszytami w Javie: ładowanie i sprawdzanie rozmiaru papieru w programie Excel za pomocą Aspose.Cells"
 "url": "/pl/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

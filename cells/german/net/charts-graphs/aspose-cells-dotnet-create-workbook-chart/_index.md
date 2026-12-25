@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells .NET Arbeitsmappen mit Diagrammen erstellen und konfigurieren und so Ihre Datenvisualisierungsfunktionen nahtlos verbessern."
-"title": "Aspose.Cells .NET&#58; Erstellen Sie Arbeitsmappen und Diagramme für die Excel-Automatisierung"
+"title": "Aspose.Cells .NET: Erstellen Sie Arbeitsmappen und Diagramme für die Excel-Automatisierung"
 "url": "/de/net/charts-graphs/aspose-cells-dotnet-create-workbook-chart/"
 "weight": 1
 ---

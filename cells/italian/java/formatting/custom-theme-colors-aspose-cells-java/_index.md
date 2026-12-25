@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come migliorare i report di Excel con colori a tema personalizzati utilizzando Aspose.Cells per Java. Segui questa guida completa per applicare in modo efficace schemi di colori personalizzati."
-"title": "Padroneggiare i colori dei temi personalizzati in Aspose.Cells Java&#58; una guida completa"
+"title": "Padroneggiare i colori dei temi personalizzati in Aspose.Cells Java: una guida completa"
 "url": "/it/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

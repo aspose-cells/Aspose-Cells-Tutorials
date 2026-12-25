@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 對資料透視表行進行排序和隱藏。透過本逐步指南增強您的數據分析技能。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 中的資料透視表排序與隱藏綜合指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 中的資料透視表排序與隱藏綜合指南"
 "url": "/zh-hant/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

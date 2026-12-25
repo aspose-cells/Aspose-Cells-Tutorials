@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare e personalizzare cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Padroneggia la generazione automatica di cartelle di lavoro con questa guida passo passo."
-"title": "Aspose.Cells .NET&#58; come creare e formattare cartelle di lavoro Excel a livello di programmazione"
+"title": "Aspose.Cells .NET: come creare e formattare cartelle di lavoro Excel a livello di programmazione"
 "url": "/it/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

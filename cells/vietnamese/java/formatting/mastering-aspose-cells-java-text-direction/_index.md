@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách thiết lập hướng văn bản trong ô Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tạo sổ làm việc, thiết lập giá trị ô và lưu tệp."
-"title": "Làm chủ hướng văn bản trong ô Excel với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hướng văn bản trong ô Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/mastering-aspose-cells-java-text-direction/"
 "weight": 1
 ---

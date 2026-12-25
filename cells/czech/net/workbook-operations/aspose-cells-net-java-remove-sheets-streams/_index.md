@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Výukový program pro Aspose.Cells.Net"
-"title": "Zvládnutí Aspose.Cells .NET&#58; Odstranění listů a zpracování streamů"
+"title": "Zvládnutí Aspose.Cells .NET: Odstranění listů a zpracování streamů"
 "url": "/cs/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

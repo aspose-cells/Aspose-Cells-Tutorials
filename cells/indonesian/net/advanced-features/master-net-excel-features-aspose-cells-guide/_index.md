@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tingkatkan aplikasi .NET Anda dengan fitur Excel tingkat lanjut menggunakan Aspose.Cells. Pelajari pengaturan direktori, manajemen lembar kerja, dan perlindungan data."
-"title": "Menguasai Fitur .NET Excel Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Fitur .NET Excel Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/advanced-features/master-net-excel-features-aspose-cells-guide/"
 "weight": 1
 ---

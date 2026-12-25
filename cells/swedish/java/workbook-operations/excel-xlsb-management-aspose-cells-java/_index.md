@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du hanterar Excel XLSB-filer med Aspose.Cells för Java. Den här handledningen beskriver hur du laddar, ändrar databaskopplingar och sparar ändringar effektivt."
-"title": "Bemästra Excel XLSB-filhantering i Java med Aspose.Cells &#50; Ladda och ändra databasanslutningar"
+"title": "Bemästra Excel XLSB-filhantering i Java med Aspose.Cells: Ladda och ändra databasanslutningar"
 "url": "/sv/java/workbook-operations/excel-xlsb-management-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan visualisasi dan manipulasi data Excel dengan Aspose.Cells untuk .NET. Kuasai pemformatan bersyarat, set ikon, dan banyak lagi."
-"title": "Manipulasi Excel di .NET menggunakan Aspose.Cells&#58; Panduan Lengkap Pemformatan Bersyarat"
+"title": "Manipulasi Excel di .NET menggunakan Aspose.Cells: Panduan Lengkap Pemformatan Bersyarat"
 "url": "/id/net/data-manipulation/mastering-excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

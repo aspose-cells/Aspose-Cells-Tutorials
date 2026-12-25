@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Dowiedz się, jak tworzyć dynamiczne raporty Excela przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje inicjalizację skoroszytu, wprowadzanie danych, ikony warunkowe i efektywne zapisywanie pracy."
-"title": "Opanuj dynamiczne raporty Excela z Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Opanuj dynamiczne raporty Excela z Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/templates-reporting/aspose-cells-net-dynamic-excel-reports-guide/"
 "weight": 1
 ---

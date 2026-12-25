@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java için Aspose.Cells'i kullanarak OpenDocument Spreadsheet (ODS) dosyalarını nasıl verimli bir şekilde okuyup doğrulayacağınızı öğrenin. Bu kapsamlı kılavuz, kurulum, çalışma sayfalarını okuma, hücre doğrulama ve daha fazlasını kapsar."
-"title": "Aspose.Cells Java Eğitimi&#58; ODS Dosyalarını Etkili Şekilde Nasıl Okur ve Doğrularsınız"
+"title": "Aspose.Cells Java Eğitimi: ODS Dosyalarını Etkili Şekilde Nasıl Okur ve Doğrularsınız"
 "url": "/tr/java/import-export/aspose-cells-java-read-validate-ods-files/"
 "weight": 1
 ---

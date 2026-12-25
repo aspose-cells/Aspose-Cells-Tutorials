@@ -1,5 +1,5 @@
 ---
-title: "Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to efficiently copy shapes between Excel worksheets with Aspose.Cells for .NET. Streamline your data visualization tasks and automate repetitive processes."
 date: "2025-04-05"
 weight: 1

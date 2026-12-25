@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल सूची ऑब्जेक्ट को स्वचालित करना सीखें, जिससे कुल पंक्तियों और गणनाओं को सहजता से सक्षम किया जा सके। डेटा रिपोर्टिंग और इन्वेंट्री प्रबंधन के लिए बिल्कुल सही।"
-"title": "मास्टर Aspose.Cells Java&#58; उन्नत डेटा प्रबंधन के लिए Excel सूची ऑब्जेक्ट और योग को स्वचालित करें"
+"title": "मास्टर Aspose.Cells Java: उन्नत डेटा प्रबंधन के लिए Excel सूची ऑब्जेक्ट और योग को स्वचालित करें"
 "url": "/hi/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

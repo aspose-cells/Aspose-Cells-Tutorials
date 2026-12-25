@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la optimización de gráficos de Excel utilizando Aspose.Cells .NET para cambiar el tamaño de las etiquetas de datos, mejorar la administración de libros de trabajo y mejorar las presentaciones."
-"title": "Optimización de gráficos de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Optimización de gráficos de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire fogli Excel in immagini TIFF di alta qualità utilizzando Aspose.Cells per .NET. Questa guida illustra l'installazione, la configurazione e il rendering con compressione LZW."
-"title": "Convertire fogli Excel in immagini TIFF utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Convertire fogli Excel in immagini TIFF utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/workbook-operations/render-excel-sheets-tiff-images-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak wyodrębnić ścieżki XML z obiektów Excel ListObjects przy użyciu Aspose.Cells dla .NET. Opanuj manipulację danymi i integrację dzięki temu samouczkowi krok po kroku."
-"title": "Wyodrębnij ścieżki XML z obiektów ListObjects programu Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij ścieżki XML z obiektów ListObjects programu Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-manipulation/aspose-cells-net-extract-xml-listobjects/"
 "weight": 1
 ---

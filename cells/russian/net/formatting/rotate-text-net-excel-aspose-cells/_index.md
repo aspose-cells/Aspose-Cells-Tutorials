@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как вращать текст в ячейках Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Поворот текста в ячейках Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Поворот текста в ячейках Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

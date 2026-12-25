@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java के साथ Excel वर्कबुक में सेल लॉक करने का तरीका जानें। चरण-दर-चरण निर्देशों और सर्वोत्तम अभ्यासों के साथ अपने डेटा को सुरक्षित करें।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में कोशिकाओं को लॉक करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में कोशिकाओं को लॉक करें: एक व्यापक गाइड"
 "url": "/hi/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

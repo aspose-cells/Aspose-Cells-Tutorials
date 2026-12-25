@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何檢查 Aspose.Cells for Java 版本並確定 XLS/XLSX 格式的最大行數/列數。使用 Maven/Gradle 設定掌握工作簿操作。"
-"title": "Aspose.Cells for Java&#58;檢查版本和 Excel 限制（XLS/XLSX）"
+"title": "Aspose.Cells for Java:檢查版本和 Excel 限制（XLS/XLSX）"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je Excel-werkmappen in Java kunt maken en beheren met Aspose.Cells. Deze handleiding behandelt de installatie, het maken van werkmappen, benoemde bereiken en praktische toepassingen."
-"title": "Excel-werkmappen maken en beheren met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-werkmappen maken en beheren met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/aspose-cells-java-excel-workbook-creation-guide/"
 "weight": 1
 ---

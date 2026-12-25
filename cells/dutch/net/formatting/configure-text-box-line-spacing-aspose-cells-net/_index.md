@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u de regelafstand voor tekstvakken in Excel configureert met Aspose.Cells .NET. Deze handleiding behandelt het instellen en opmaken van tekst en het opslaan van uw wijzigingen."
-"title": "Regelafstand voor tekstvakken configureren in Excel met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Regelafstand voor tekstvakken configureren in Excel met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

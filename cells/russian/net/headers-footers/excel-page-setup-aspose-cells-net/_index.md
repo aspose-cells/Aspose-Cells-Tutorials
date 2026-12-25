@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Изучите настройки размеров страницы Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются настройка и получение размеров бумаги, таких как A2, A3, A4 и Letter."
-"title": "Мастерство настройки страницы Excel в .NET с использованием Aspose.Cells&#58; Полное руководство"
+"title": "Мастерство настройки страницы Excel в .NET с использованием Aspose.Cells: Полное руководство"
 "url": "/ru/net/headers-footers/excel-page-setup-aspose-cells-net/"
 "weight": 1
 ---

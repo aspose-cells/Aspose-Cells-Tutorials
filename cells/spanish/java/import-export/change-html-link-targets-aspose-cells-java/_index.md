@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a cambiar los destinos de los hipervínculos en archivos de Excel exportados como HTML con Aspose.Cells para Java. Mejore el SEO y la experiencia del usuario."
-"title": "Cambiar los destinos de los enlaces HTML mediante Aspose.Cells en Java&#58; una guía completa"
+"title": "Cambiar los destinos de los enlaces HTML mediante Aspose.Cells en Java: una guía completa"
 "url": "/es/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

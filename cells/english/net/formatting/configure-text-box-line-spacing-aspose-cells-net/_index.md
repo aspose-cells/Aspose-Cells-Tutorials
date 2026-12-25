@@ -1,5 +1,5 @@
 ---
-title: "Configure Text Box Line Spacing in Excel with Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Configure Text Box Line Spacing in Excel with Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to configure line spacing for text boxes in Excel using Aspose.Cells .NET. This guide covers setting up, formatting text, and saving your changes."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 檔案轉換為 PDF，並採用強大的錯誤處理策略。非常適合批次和數據報告。"
-"title": "使用 Aspose.Cells for Java 將 Excel 渲染為 PDF 並進行錯誤處理&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 將 Excel 渲染為 PDF 並進行錯誤處理:綜合指南"
 "url": "/zh-hant/java/workbook-operations/render-excel-pdf-aspose-cells-java-error-handling/"
 "weight": 1
 ---

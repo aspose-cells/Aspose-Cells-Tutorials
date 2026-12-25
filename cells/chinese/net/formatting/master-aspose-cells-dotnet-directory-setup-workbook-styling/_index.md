@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "学习如何使用 .NET 中的 Aspose.Cells 设置目录并设置 Excel 工作簿的样式。本指南涵盖安装、目录管理和工作簿样式设置，并提供实际示例。"
-"title": "掌握 Aspose.Cells .NET&#58; 目录设置和工作簿样式以实现 Excel 自动化"
+"title": "掌握 Aspose.Cells .NET: 目录设置和工作簿样式以实现 Excel 自动化"
 "url": "/zh/net/formatting/master-aspose-cells-dotnet-directory-setup-workbook-styling/"
 "weight": 1
 ---

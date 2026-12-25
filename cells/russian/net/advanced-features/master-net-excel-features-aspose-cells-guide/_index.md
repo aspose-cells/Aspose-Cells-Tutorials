@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Улучшите свое приложение .NET с помощью расширенных функций Excel с помощью Aspose.Cells. Изучите настройку каталогов, управление рабочими листами и защиту данных."
-"title": "Освойте возможности .NET Excel с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте возможности .NET Excel с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/net/advanced-features/master-net-excel-features-aspose-cells-guide/"
 "weight": 1
 ---

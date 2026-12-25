@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u VBA-macro's in Excel kunt automatiseren en wijzigen met Aspose.Cells voor .NET. Deze handleiding behandelt het controleren van handtekeningen, het aanpassen van modules en best practices."
-"title": "VBA-code in Excel wijzigen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "VBA-code in Excel wijzigen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/modify-vba-code-excel-aspose-cells-net/"
 "weight": 1
 ---

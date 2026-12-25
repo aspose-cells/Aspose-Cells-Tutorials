@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất tệp Excel hiệu quả bằng Aspose.Cells cho .NET, bao gồm thiết lập, cấu hình và tích hợp vào các ứng dụng web."
-"title": "Cách xuất tệp Excel trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Cách xuất tệp Excel trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/export-excel-files-net-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel dosyalarına programatik olarak zahmetsizce resim eklemeyi öğrenin. C# kod örneklerinin yer aldığı kapsamlı rehberimizi takip edin."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'e Resim Ekleme Geliştiriciler İçin Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'e Resim Ekleme Geliştiriciler İçin Adım Adım Kılavuz"
 "url": "/tr/net/images-shapes/add-pictures-excel-aspose-cells-net/"
 "weight": 1
 ---

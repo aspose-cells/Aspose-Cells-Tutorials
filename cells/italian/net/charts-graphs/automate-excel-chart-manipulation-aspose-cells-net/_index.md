@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara a automatizzare la manipolazione dei grafici Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come configurare, leggere, modificare e salvare grafici in C#."
-"title": "Automatizza la manipolazione dei grafici Excel con Aspose.Cells .NET&#58; una guida completa"
+"title": "Automatizza la manipolazione dei grafici Excel con Aspose.Cells .NET: una guida completa"
 "url": "/it/net/charts-graphs/automate-excel-chart-manipulation-aspose-cells-net/"
 "weight": 1
 ---

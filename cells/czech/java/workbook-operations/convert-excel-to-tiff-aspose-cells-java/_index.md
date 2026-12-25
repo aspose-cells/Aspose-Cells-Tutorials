@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak efektivně převádět soubory Excelu do obrázků TIFF pomocí Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, procesem převodu a zpětnými voláními průběhu."
-"title": "Komplexní průvodce&#58; Převod Excelu do TIFF pomocí Aspose.Cells v Javě"
+"title": "Komplexní průvodce: Převod Excelu do TIFF pomocí Aspose.Cells v Javě"
 "url": "/cs/java/workbook-operations/convert-excel-to-tiff-aspose-cells-java/"
 "weight": 1
 ---

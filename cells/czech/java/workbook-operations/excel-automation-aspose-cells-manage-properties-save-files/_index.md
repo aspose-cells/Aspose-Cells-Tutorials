@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak automatizovat správu souborů v Excelu pomocí Aspose.Cells pro Javu. Spravujte vlastnosti dokumentů, nastavujte jazyky a ukládejte soubory v různých formátech."
-"title": "Automatizace Excelu s Aspose.Cells v Javě&#58; Správa vlastností sešitu a efektivní ukládání souborů"
+"title": "Automatizace Excelu s Aspose.Cells v Javě: Správa vlastností sešitu a efektivní ukládání souborů"
 "url": "/cs/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

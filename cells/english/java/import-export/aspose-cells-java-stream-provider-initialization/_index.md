@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; How to Initialize a Custom Stream Provider for Efficient File Management"
+title: "Aspose.Cells Java: How to Initialize a Custom Stream Provider for Efficient File Management"
 description: "Learn how to set up and manage a custom stream provider with Aspose.Cells for Java. Enhance your file output path management in Java applications."
 date: "2025-04-08"
 weight: 1

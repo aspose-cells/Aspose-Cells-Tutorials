@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách bảo vệ bảng tính Excel của bạn bằng Aspose.Cells for Java, đảm bảo tính toàn vẹn của dữ liệu trong khi vẫn cho phép các thao tác cần thiết. Bắt đầu với hướng dẫn toàn diện của chúng tôi."
-"title": "Cách bảo mật bảng tính Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách bảo mật bảng tính Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/security-protection/secure-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

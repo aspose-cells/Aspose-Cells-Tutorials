@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menyesuaikan pengaturan cetak Excel dengan Aspose.Cells untuk Java, termasuk pengaturan area cetak dan pengelolaan tajuk. Ideal bagi pengembang yang menginginkan manajemen dokumen Excel yang efisien."
-"title": "Menguasai Pengaturan Cetak Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap untuk Pengembang"
+"title": "Menguasai Pengaturan Cetak Excel Menggunakan Aspose.Cells Java: Panduan Lengkap untuk Pengembang"
 "url": "/id/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u naadloos geregistreerde verwijzingen kunt toevoegen aan uw Excel VBA-projecten met Aspose.Cells voor .NET. Stroomlijn uw automatiseringstaken met deze gedetailleerde handleiding."
-"title": "Verwijzingen toevoegen in VBA-projecten met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Verwijzingen toevoegen in VBA-projecten met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

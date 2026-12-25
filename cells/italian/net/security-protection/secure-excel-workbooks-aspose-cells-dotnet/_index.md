@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come proteggere e rimuovere la protezione dalle cartelle di lavoro, gestire le proprietà e garantire l'integrità dei dati utilizzando Aspose.Cells per .NET nelle tue applicazioni .NET."
-"title": "Come proteggere le cartelle di lavoro di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come proteggere le cartelle di lavoro di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/security-protection/secure-excel-workbooks-aspose-cells-dotnet/"
 "weight": 1
 ---

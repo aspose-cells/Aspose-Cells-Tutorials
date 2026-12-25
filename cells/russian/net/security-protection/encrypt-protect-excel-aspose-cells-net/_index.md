@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как шифровать и защищать файлы Excel с помощью Aspose.Cells для .NET. Повысьте безопасность данных с помощью защиты паролем и методов шифрования."
-"title": "Шифрование и защита файлов Excel с помощью Aspose.Cells for .NET&#58; Полное руководство по защите данных"
+"title": "Шифрование и защита файлов Excel с помощью Aspose.Cells for .NET: Полное руководство по защите данных"
 "url": "/ru/net/security-protection/encrypt-protect-excel-aspose-cells-net/"
 "weight": 1
 ---

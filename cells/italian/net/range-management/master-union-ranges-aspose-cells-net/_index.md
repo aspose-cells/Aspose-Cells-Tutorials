@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come unire e formattare in modo efficiente gli intervalli in Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Unione di intervalli in Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Unione di intervalli in Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

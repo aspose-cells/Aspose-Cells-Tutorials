@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak Excel'de dinamik liste nesnelerinin nasıl oluşturulacağını ve yapılandırılacağını öğrenin. Veri analizinizi ve raporlamanızı geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel Liste Nesneleri Oluşturma Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel Liste Nesneleri Oluşturma Adım Adım Kılavuz"
 "url": "/tr/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/"
 "weight": 1
 ---

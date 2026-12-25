@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tạo các phạm vi hợp nhất trong Excel, cải thiện khả năng trình bày và đọc dữ liệu."
-"title": "Tạo Union Range trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo Union Range trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/range-management/create-union-range-excel-aspose-cells-java/"
 "weight": 1
 ---

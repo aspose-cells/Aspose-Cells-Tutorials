@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中實作文字長度驗證，確保資料完整性並減少錯誤。請按照本逐步指南實現無縫整合。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 中實作文字長度驗證&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 中實作文字長度驗證:逐步指南"
 "url": "/zh-hant/java/data-validation/implement-text-length-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

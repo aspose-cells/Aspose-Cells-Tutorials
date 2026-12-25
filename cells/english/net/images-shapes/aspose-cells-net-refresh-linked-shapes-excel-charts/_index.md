@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells .NET&#58; Refresh Excel Charts Linked Shapes Efficiently with C#"
+title: "Aspose.Cells .NET: Refresh Excel Charts Linked Shapes Efficiently with C#"
 description: "Learn how to refresh linked shapes in Excel charts using Aspose.Cells for .NET and C#. Perfect your dynamic data representation skills."
 date: "2025-04-05"
 weight: 1

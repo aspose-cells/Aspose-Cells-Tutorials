@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om webquery's in Excel-werkmappen te beheren. Verbeter uw gegevensverwerking met deze gedetailleerde tutorial."
-"title": "Master Aspose.Cells Java voor webquery's in Excel&#58; een uitgebreide handleiding"
+"title": "Master Aspose.Cells Java voor webquery's in Excel: een uitgebreide handleiding"
 "url": "/nl/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

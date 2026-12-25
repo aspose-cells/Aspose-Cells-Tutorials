@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak spravovat a zobrazovat externí odkazy v sešitech aplikace Excel pomocí nástroje Aspose.Cells pro .NET. Tato příručka se zabývá nastavením, načítáním sešitů a procházením odkazů."
-"title": "Zvládnutí externích odkazů v Excelu s Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí externích odkazů v Excelu s Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

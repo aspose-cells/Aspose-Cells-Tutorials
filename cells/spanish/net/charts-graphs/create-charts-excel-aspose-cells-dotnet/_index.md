@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar la creación de gráficos en Excel con Aspose.Cells para .NET. Esta guía explica cómo crear instancias de libros, agregar datos, configurar gráficos y guardar archivos."
-"title": "Cómo crear gráficos en Excel con Aspose.Cells para .NET&#58; Guía para desarrolladores"
+"title": "Cómo crear gráficos en Excel con Aspose.Cells para .NET: Guía para desarrolladores"
 "url": "/es/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

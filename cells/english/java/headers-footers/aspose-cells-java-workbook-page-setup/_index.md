@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Creating a Workbook and Setting Page Numbers in Worksheets"
+title: "Aspose.Cells Java: Creating a Workbook and Setting Page Numbers in Worksheets"
 description: "Learn how to use Aspose.Cells for Java to create workbooks, add worksheets, and customize page numbers efficiently."
 date: "2025-04-09"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Opanuj inicjowanie i stylizowanie skoroszytów programu Excel za pomocą Aspose.Cells dla języka Java. Ten przewodnik obejmuje konfigurację skoroszytu, modyfikację komórek i techniki stylizowania."
-"title": "Inicjalizacja skoroszytu programu Excel i stylizacja komórek za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Inicjalizacja skoroszytu programu Excel i stylizacja komórek za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come gestire le versioni delle cartelle di lavoro di Excel e le opzioni di caricamento utilizzando Aspose.Cells per Java. Segui questa guida passo passo per migliorare le tue capacità di gestione dei dati con esempi pratici."
-"title": "Gestire le versioni delle cartelle di lavoro e le opzioni di caricamento in Aspose.Cells per Java&#58; una guida completa"
+"title": "Gestire le versioni delle cartelle di lavoro e le opzioni di caricamento in Aspose.Cells per Java: una guida completa"
 "url": "/it/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

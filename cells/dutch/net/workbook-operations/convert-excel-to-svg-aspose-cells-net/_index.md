@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkbladen kunt converteren naar schaalbare vectorafbeeldingen (SVG) met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding om uw documentautomatiseringstools te verbeteren."
-"title": "Converteer Excel naar SVG met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer Excel naar SVG met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/"
 "weight": 1
 ---

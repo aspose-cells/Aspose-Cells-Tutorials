@@ -1,5 +1,5 @@
 ---
-title: "How to Hide Rows and Columns in Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to hide rows and columns in Excel with Aspose.Cells for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-05"
 weight: 1

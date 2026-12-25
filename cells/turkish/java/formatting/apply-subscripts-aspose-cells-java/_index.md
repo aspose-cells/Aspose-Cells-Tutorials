@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel'de alt simgeler ve üst simgelerin nasıl uygulanacağını öğrenin. Bu adım adım kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel'de Alt Dizinleri Uygulama&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'de Alt Dizinleri Uygulama: Tam Bir Kılavuz"
 "url": "/tr/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

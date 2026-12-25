@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cập nhật nguồn dữ liệu biểu đồ Excel của bạn bằng Aspose.Cells cho .NET với hướng dẫn chi tiết này. Hoàn hảo để tự động hóa các tập dữ liệu động."
-"title": "Thay đổi nguồn dữ liệu biểu đồ Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Thay đổi nguồn dữ liệu biểu đồ Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/update-excel-chart-data-source-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a limitar el número de páginas en archivos PDF generados a partir de archivos de Excel con Aspose.Cells para Java. Esta guía ofrece instrucciones paso a paso y aplicaciones prácticas."
-"title": "Cómo limitar las páginas de un PDF en Java con Aspose.Cells&#58; guía paso a paso"
+"title": "Cómo limitar las páginas de un PDF en Java con Aspose.Cells: guía paso a paso"
 "url": "/es/java/workbook-operations/limit-pages-pdf-aspose-cells-java/"
 "weight": 1
 ---

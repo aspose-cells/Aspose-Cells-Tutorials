@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java에서 Aspose.Cells를 사용하여 SmartMarkers를 구현하고 Person 클래스를 사용하여 동적 데이터 보고를 자동화하는 방법을 알아보세요. Excel 자동화를 간소화하는 단계별 가이드입니다."
-"title": "Aspose.Cells Java 튜토리얼&#58; Person 클래스를 사용하여 동적 Excel 보고서를 위한 SmartMarkers 구현"
+"title": "Aspose.Cells Java 튜토리얼: Person 클래스를 사용하여 동적 Excel 보고서를 위한 SmartMarkers 구현"
 "url": "/ko/java/templates-reporting/aspose-cells-java-smartmarkers-person-class/"
 "weight": 1
 ---

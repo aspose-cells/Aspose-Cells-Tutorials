@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zabezpieczyć skoroszyty programu Excel, stosując ochronę przed zapisem i przypisując autorstwo za pomocą Aspose.Cells dla platformy .NET. Zwiększ bezpieczeństwo danych, zachowując jednocześnie rozliczalność."
-"title": "Zabezpieczanie skoroszytów programu Excel w środowisku .NET&nbsp; Implementacja ochrony przed zapisem i przypisywanie autorów za pomocą Aspose.Cells"
+"title": "Zabezpieczanie skoroszytów programu Excel w środowisku .NET  Implementacja ochrony przed zapisem i przypisywanie autorów za pomocą Aspose.Cells"
 "url": "/pl/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells .NET&#58; Directory Setup & Workbook Styling for Excel Automation"
+title: "Master Aspose.Cells .NET: Directory Setup & Workbook Styling for Excel Automation"
 description: "Learn to set up directories and style Excel workbooks using Aspose.Cells in .NET. This guide covers installation, directory management, and workbook styling with practical examples."
 date: "2025-04-05"
 weight: 1

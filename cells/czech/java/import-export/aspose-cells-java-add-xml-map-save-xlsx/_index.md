@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak používat Aspose.Cells v Javě k přidávání map XML do sešitů aplikace Excel a jejich ukládání jako souborů XLSX. Tato komplexní příručka se zabývá nastavením, implementací a osvědčenými postupy."
-"title": "Aspose.Cells Java&#58; Jak přidat mapy XML a uložit je jako XLSX (Průvodce 2023)"
+"title": "Aspose.Cells Java: Jak přidat mapy XML a uložit je jako XLSX (Průvodce 2023)"
 "url": "/cs/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

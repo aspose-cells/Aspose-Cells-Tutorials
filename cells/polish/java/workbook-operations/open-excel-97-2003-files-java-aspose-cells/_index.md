@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak bezproblemowo otwierać starsze pliki Microsoft Excel przy użyciu potężnej biblioteki Aspose.Cells w Javie. Poznaj konfigurację, użytkowanie i rzeczywiste aplikacje."
-"title": "Otwieranie plików Excel 97/2003 w Javie za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Otwieranie plików Excel 97/2003 w Javie za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/open-excel-97-2003-files-java-aspose-cells/"
 "weight": 1
 ---

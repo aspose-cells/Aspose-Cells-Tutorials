@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la generación de archivos de Excel con Aspose.Cells para Java y marcadores inteligentes. Optimice la gestión de datos y su flujo de trabajo hoy mismo."
-"title": "Dominando Aspose.Cells Java&#58; Utilizando marcadores inteligentes para datos dinámicos en hojas de cálculo"
+"title": "Dominando Aspose.Cells Java: Utilizando marcadores inteligentes para datos dinámicos en hojas de cálculo"
 "url": "/es/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/"
 "weight": 1
 ---

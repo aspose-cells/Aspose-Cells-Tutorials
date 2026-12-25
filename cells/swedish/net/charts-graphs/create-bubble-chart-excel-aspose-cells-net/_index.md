@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du skapar och anpassar bubbeldiagram i Excel med Aspose.Cells för .NET. Den här guiden behandlar installation, kodning med C# och optimeringstips."
-"title": "Skapa ett bubbeldiagram i Excel med hjälp av Aspose.Cells .NET &#58; En steg-för-steg-guide"
+"title": "Skapa ett bubbeldiagram i Excel med hjälp av Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/"
 "weight": 1
 ---

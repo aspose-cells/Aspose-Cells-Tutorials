@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно отфильтровывать пустые ячейки из наборов данных Excel с помощью Aspose.Cells для Java. Оптимизируйте анализ данных с помощью этого пошагового руководства."
-"title": "Как отфильтровать пустые ячейки в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как отфильтровать пустые ячейки в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/data-analysis/filter-blank-cells-excel-aspose-java/"
 "weight": 1
 ---

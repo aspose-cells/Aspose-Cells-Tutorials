@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan menyesuaikan diagram waterfall dengan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah ini untuk meningkatkan keterampilan visualisasi data Anda."
-"title": "Cara Membuat Bagan Waterfall di .NET menggunakan Aspose.Cells&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Bagan Waterfall di .NET menggunakan Aspose.Cells: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/create-waterfall-chart-aspose-cells-net/"
 "weight": 1
 ---

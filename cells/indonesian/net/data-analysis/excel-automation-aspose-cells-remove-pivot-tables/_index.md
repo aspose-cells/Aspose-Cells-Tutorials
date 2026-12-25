@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan penghapusan tabel pivot di Excel menggunakan Aspose.Cells untuk .NET. Sederhanakan analisis data dan tingkatkan produktivitas Anda."
-"title": "Otomatisasi Excel dengan Aspose.Cells&#58; Hapus Tabel Pivot Secara Efisien di .NET"
+"title": "Otomatisasi Excel dengan Aspose.Cells: Hapus Tabel Pivot Secara Efisien di .NET"
 "url": "/id/net/data-analysis/excel-automation-aspose-cells-remove-pivot-tables/"
 "weight": 1
 ---

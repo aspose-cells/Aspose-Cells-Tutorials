@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come padroneggiare le formule array utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Padroneggiare le formule di matrice in .NET con Aspose.Cells&#58; una guida completa"
+"title": "Padroneggiare le formule di matrice in .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/formulas-functions/mastering-aspose-cells-net-array-formulas/"
 "weight": 1
 ---

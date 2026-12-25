@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Học cách quản lý các phiên bản và định dạng sổ làm việc Excel bằng Aspose.Cells for Java. Truy xuất thông tin phiên bản, cấu hình tuân thủ Open XML và nhiều hơn nữa."
-"title": "Quản lý sổ làm việc chính trong Aspose.Cells for Java&#58; Quản lý các phiên bản và định dạng Excel một cách hiệu quả"
+"title": "Quản lý sổ làm việc chính trong Aspose.Cells for Java: Quản lý các phiên bản và định dạng Excel một cách hiệu quả"
 "url": "/vi/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

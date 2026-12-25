@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как использовать Aspose.Cells для Java для загрузки файлов Excel с предупреждающим обратным вызовом, гарантируя бесперебойную обработку сложных рабочих книг."
-"title": "Aspose.Cells Java&#58; Реализует предупреждающий обратный вызов для загрузки книг Excel"
+"title": "Aspose.Cells Java: Реализует предупреждающий обратный вызов для загрузки книг Excel"
 "url": "/ru/java/workbook-operations/aspose-cells-java-loading-warning-callback/"
 "weight": 1
 ---

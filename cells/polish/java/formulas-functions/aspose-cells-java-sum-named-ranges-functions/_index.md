@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak zautomatyzować obliczenia sum w wielu arkuszach Excela, używając nazwanych zakresów i Aspose.Cells dla Java. Opanuj wydajne przepływy pracy przetwarzania danych."
-"title": "Sumowanie wartości z nazwanymi zakresami w Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Sumowanie wartości z nazwanymi zakresami w Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

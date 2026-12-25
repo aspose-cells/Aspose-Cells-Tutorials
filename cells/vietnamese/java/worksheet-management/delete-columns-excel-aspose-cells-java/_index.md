@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách xóa các cột khỏi sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn toàn diện này bao gồm việc tải, sửa đổi và lưu sổ làm việc với các ví dụ mã chi tiết."
-"title": "Cách xóa cột trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách xóa cột trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

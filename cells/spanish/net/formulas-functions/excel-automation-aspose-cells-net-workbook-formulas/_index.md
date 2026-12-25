@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para .NET. Cree libros, aplique fórmulas como IFNA y BUSCARV, y optimice sus procesos de datos."
-"title": "Automatización de Excel con Aspose.Cells .NET&#58; Dominio de cálculos con fórmulas y libros de trabajo"
+"title": "Automatización de Excel con Aspose.Cells .NET: Dominio de cálculos con fórmulas y libros de trabajo"
 "url": "/es/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

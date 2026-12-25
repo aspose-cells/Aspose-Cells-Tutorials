@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sắp xếp hợp lý việc quản lý tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm việc tải, sửa đổi và lưu sổ làm việc hiệu quả."
-"title": "Quản lý Excel hiệu quả trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Quản lý Excel hiệu quả trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/performance-optimization/master-aspose-cells-java-excel-management/"
 "weight": 1
 ---

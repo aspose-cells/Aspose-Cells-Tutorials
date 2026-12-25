@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách hợp nhất nhiều tệp Excel thành một và đổi tên các trang tính theo trình tự bằng Aspose.Cells cho .NET. Nâng cao năng suất và hợp lý hóa quy trình làm việc với hướng dẫn toàn diện này."
-"title": "Cách hợp nhất và đổi tên các trang tính Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách hợp nhất và đổi tên các trang tính Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

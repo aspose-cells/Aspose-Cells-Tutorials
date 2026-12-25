@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно удалить несколько строк из листа Excel с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, реализация и передовые практики."
-"title": "Освоение удаления строк Excel в Java с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Освоение удаления строк Excel в Java с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/java/data-manipulation/excel-row-deletion-aspose-cells-java-guide/"
 "weight": 1
 ---

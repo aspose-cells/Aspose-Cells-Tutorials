@@ -1,5 +1,5 @@
 ---
-title: "Customizing Cell Formulas in Aspose.Cells .NET&#58; Globalization Settings Guide"
+title: "Customizing Cell Formulas in Aspose.Cells .NET: Globalization Settings Guide"
 description: "Learn how to customize cell formulas with Aspose.Cells .NET, focusing on globalization settings for multilingual applications. A comprehensive guide for developers."
 date: "2025-04-06"
 weight: 1

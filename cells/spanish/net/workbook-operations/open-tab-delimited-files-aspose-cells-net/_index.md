@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a abrir archivos delimitados por tabulaciones de forma eficiente con Aspose.Cells para .NET en sus proyectos de C#. Esta guía abarca la configuración y consejos de rendimiento."
-"title": "Cómo abrir archivos delimitados por tabulaciones con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo abrir archivos delimitados por tabulaciones con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/workbook-operations/open-tab-delimited-files-aspose-cells-net/"
 "weight": 1
 ---

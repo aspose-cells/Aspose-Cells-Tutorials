@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как эффективно загружать и получать доступ к книгам Excel с помощью Aspose.Cells for .NET. Это руководство содержит пошаговые инструкции, примеры кода и передовые практики."
-"title": "Как загружать и получать доступ к книгам Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Как загружать и получать доступ к книгам Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/workbook-operations/load-access-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

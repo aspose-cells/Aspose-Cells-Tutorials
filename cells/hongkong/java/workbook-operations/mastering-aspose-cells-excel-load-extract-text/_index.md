@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 工作簿中有效地載入、存取和提取文字。本指南涵蓋了從設定到高級功能的所有內容。"
-"title": "掌握 Aspose.Cells for Java&#58;有效率地從 Excel 工作簿載入和擷取文本"
+"title": "掌握 Aspose.Cells for Java:有效率地從 Excel 工作簿載入和擷取文本"
 "url": "/zh-hant/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Export Excel Charts to SVG with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Export Excel Charts to SVG with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to export Excel charts as scalable vector graphics using Aspose.Cells for .NET. This guide covers setup, configuration, and practical applications."
 date: "2025-04-05"
 weight: 1

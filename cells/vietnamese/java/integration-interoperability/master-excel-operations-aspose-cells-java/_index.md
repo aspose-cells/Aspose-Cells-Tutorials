@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Học cách tự động hóa các tác vụ Excel bằng Aspose.Cells for Java, bao gồm tải sổ làm việc, thiết lập tùy chọn toàn cầu hóa, thêm tổng phụ, tính toán công thức và tự động điều chỉnh cột."
-"title": "Làm chủ tự động hóa Excel trong Java bằng Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ tự động hóa Excel trong Java bằng Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

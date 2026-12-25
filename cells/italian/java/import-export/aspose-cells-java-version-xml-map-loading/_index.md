@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come verificare la versione di Aspose.Cells per Java e caricare file Excel con mappe XML incorporate. Questa guida fornisce istruzioni dettagliate per una gestione dei dati ottimale."
-"title": "Aspose.Cells Java&#58; come verificare la versione e caricare mappe XML nei file Excel"
+"title": "Aspose.Cells Java: come verificare la versione e caricare mappe XML nei file Excel"
 "url": "/it/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kuasai validasi data di Excel dengan Aspose.Cells untuk .NET. Pelajari cara mengotomatiskan validasi, mengonfigurasi aturan, dan memastikan integritas data secara efisien."
-"title": "Validasi Data di Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Validasi Data di Excel menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la copia de filas en Excel con Aspose.Cells para .NET. Aprenda a automatizar tareas, conservar el formato y optimizar sus flujos de trabajo con C#."
-"title": "Automatizar la copia de filas de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Automatizar la copia de filas de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/automation-batch-processing/excel-row-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

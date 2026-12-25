@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u een watervaldiagram maakt en aanpast met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding om uw vaardigheden in datavisualisatie te verbeteren."
-"title": "Hoe u een watervaldiagram in .NET maakt met behulp van Aspose.Cells&#58; een stapsgewijze handleiding"
+"title": "Hoe u een watervaldiagram in .NET maakt met behulp van Aspose.Cells: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/create-waterfall-chart-aspose-cells-net/"
 "weight": 1
 ---

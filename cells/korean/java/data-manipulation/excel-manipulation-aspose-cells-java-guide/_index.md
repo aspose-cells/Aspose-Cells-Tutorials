@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일에서 도형을 효율적으로 로드, 저장 및 조작하는 방법을 알아보세요. 이 튜토리얼에서는 환경 설정부터 고급 도형 관리까지 모든 것을 다룹니다."
-"title": "Java에서 Aspose.Cells를 활용한 Excel 조작 마스터하기&#58; 도형 로드, 저장 및 관리"
+"title": "Java에서 Aspose.Cells를 활용한 Excel 조작 마스터하기: 도형 로드, 저장 및 관리"
 "url": "/ko/java/data-manipulation/excel-manipulation-aspose-cells-java-guide/"
 "weight": 1
 ---

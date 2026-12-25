@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET kullanarak Excel görevlerini nasıl otomatikleştireceğinizi öğrenin. Çalışma kitaplarını ve akıllı işaretçileri verimli bir şekilde ayarlayarak iş akışınızı kolaylaştırın."
-"title": "Excel Çalışma Kitaplarını Aspose.Cells .NET ile Otomatikleştirin&#58; Verimli Veri İşleme için Akıllı İşaretleyicileri Kullanın"
+"title": "Excel Çalışma Kitaplarını Aspose.Cells .NET ile Otomatikleştirin: Verimli Veri İşleme için Akıllı İşaretleyicileri Kullanın"
 "url": "/tr/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/"
 "weight": 1
 ---

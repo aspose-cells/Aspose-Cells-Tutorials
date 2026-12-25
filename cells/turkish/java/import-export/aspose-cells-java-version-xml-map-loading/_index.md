@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java için Aspose.Cells sürümünü nasıl kontrol edeceğinizi ve gömülü XML haritaları içeren Excel dosyalarını nasıl yükleyeceğinizi öğrenin. Bu kılavuz, sorunsuz veri yönetimi için adım adım talimatlar sağlar."
-"title": "Aspose.Cells Java&#58; Excel Dosyalarında Sürümü Kontrol Etme ve XML Haritalarını Yükleme"
+"title": "Aspose.Cells Java: Excel Dosyalarında Sürümü Kontrol Etme ve XML Haritalarını Yükleme"
 "url": "/tr/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

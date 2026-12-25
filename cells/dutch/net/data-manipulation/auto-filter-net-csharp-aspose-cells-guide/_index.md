@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevensfiltering in Excel-bestanden kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "AutoFilter implementeren in .NET C# met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "AutoFilter implementeren in .NET C# met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/data-manipulation/auto-filter-net-csharp-aspose-cells-guide/"
 "weight": 1
 ---

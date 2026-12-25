@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習使用 Aspose.Cells for .NET 自動化 Excel 行和列樣式，使用 C# 程式碼提高生產力。探索文字對齊、字體著色、邊框等技術。"
-"title": "使用 Aspose.Cells .NET&#58; 掌握 Excel 中的行和列樣式開發人員綜合指南"
+"title": "使用 Aspose.Cells .NET: 掌握 Excel 中的行和列樣式開發人員綜合指南"
 "url": "/zh-hant/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/"
 "weight": 1
 ---

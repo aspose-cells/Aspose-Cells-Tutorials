@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om afbeeldingen en formules toe te voegen aan Excel-werkmappen, zodat u uw vaardigheden in het aanpassen van spreadsheets kunt verbeteren."
-"title": "Aspose.Cells Java onder de knie krijgen&#58; afbeeldingen en formules toevoegen in Excel-werkmappen"
+"title": "Aspose.Cells Java onder de knie krijgen: afbeeldingen en formules toevoegen in Excel-werkmappen"
 "url": "/nl/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

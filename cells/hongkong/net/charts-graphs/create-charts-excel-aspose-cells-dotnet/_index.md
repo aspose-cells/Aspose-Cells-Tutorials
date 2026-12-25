@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中自動建立圖表。本指南涵蓋實例化工作簿、新增資料、設定圖表和儲存檔案。"
-"title": "如何使用 Aspose.Cells for .NET 在 Excel 中建立圖表&#58;開發者指南"
+"title": "如何使用 Aspose.Cells for .NET 在 Excel 中建立圖表:開發者指南"
 "url": "/zh-hant/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

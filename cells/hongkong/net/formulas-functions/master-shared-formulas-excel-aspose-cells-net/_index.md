@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中實作共用公式。本指南提供逐步說明並強調自動化 Excel 任務的好處。"
-"title": "使用 Aspose.Cells for .NET&#58; 掌握 Excel 中的共享公式綜合指南"
+"title": "使用 Aspose.Cells for .NET: 掌握 Excel 中的共享公式綜合指南"
 "url": "/zh-hant/net/formulas-functions/master-shared-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

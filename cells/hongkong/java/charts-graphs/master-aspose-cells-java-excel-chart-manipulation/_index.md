@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 自動執行 Excel 圖表操作。本指南涵蓋如何有效地載入、修改和儲存圖表。"
-"title": "掌握 Aspose.Cells Java&#58;簡化開發人員與分析師的 Excel 圖表操作"
+"title": "掌握 Aspose.Cells Java:簡化開發人員與分析師的 Excel 圖表操作"
 "url": "/zh-hant/java/charts-graphs/master-aspose-cells-java-excel-chart-manipulation/"
 "weight": 1
 ---

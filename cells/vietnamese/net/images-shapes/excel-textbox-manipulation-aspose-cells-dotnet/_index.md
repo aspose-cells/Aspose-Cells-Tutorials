@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thao tác hộp văn bản trong tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tải sổ làm việc, truy cập bảng tính và sửa đổi nội dung hộp văn bản một cách hiệu quả."
-"title": "Thao tác hộp văn bản Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Thao tác hộp văn bản Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

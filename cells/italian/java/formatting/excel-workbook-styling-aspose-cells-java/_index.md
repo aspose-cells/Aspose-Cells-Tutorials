@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come semplificare lo stile e la manipolazione dei dati delle cartelle di lavoro di Excel utilizzando Aspose.Cells Java. Questa guida illustra l'inizializzazione, le tecniche di stile e la gestione efficiente dei dati."
-"title": "Stile della cartella di lavoro principale in Excel con Aspose.Cells Java&#58; una guida completa per gli sviluppatori"
+"title": "Stile della cartella di lavoro principale in Excel con Aspose.Cells Java: una guida completa per gli sviluppatori"
 "url": "/it/java/formatting/excel-workbook-styling-aspose-cells-java/"
 "weight": 1
 ---

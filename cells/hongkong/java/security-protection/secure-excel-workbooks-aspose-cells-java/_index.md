@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Java 中的 Aspose.Cells 透過套用寫入保護和設定作者來保護您的 Excel 工作簿。請按照本逐步指南來增強資料安全性。"
-"title": "使用 Java 中的 Aspose.Cells 保護 Excel 工作簿&#58;應用寫入保護和作者身份"
+"title": "使用 Java 中的 Aspose.Cells 保護 Excel 工作簿:應用寫入保護和作者身份"
 "url": "/zh-hant/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

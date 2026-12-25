@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Excel-afdrukgebieden kunt automatiseren met Aspose.Cells voor Java. Beheers werkmapbewerking en stroomlijn uw rapportagetaken efficiënt."
-"title": "Automatiseer Excel-afdrukgebieden met Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Automatiseer Excel-afdrukgebieden met Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/range-management/excel-print-areas-automation-aspose-cells-java-guide/"
 "weight": 1
 ---

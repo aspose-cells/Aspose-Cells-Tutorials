@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir des feuilles de calcul Excel en images PNG transparentes à l'aide d'Aspose.Cells pour .NET, améliorant ainsi vos capacités de présentation de données."
-"title": "Création de fichiers PNG transparents à partir d'Excel à l'aide d'Aspose.Cells .NET &#58; guide étape par étape"
+"title": "Création de fichiers PNG transparents à partir d'Excel à l'aide d'Aspose.Cells .NET: guide étape par étape"
 "url": "/fr/net/workbook-operations/create-transparent-png-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-spreadsheets kunt converteren naar interactieve HTML-pagina's met tooltips met Aspose.Cells voor Java. Verbeter de toegankelijkheid en presentatie van gegevens op het web."
-"title": "Converteer Excel naar HTML met tooltips met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Converteer Excel naar HTML met tooltips met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/"
 "weight": 1
 ---

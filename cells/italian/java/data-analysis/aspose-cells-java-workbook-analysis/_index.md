@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come analizzare in modo efficiente le cartelle di lavoro di Excel con Aspose.Cells per Java. Questa guida illustra come caricare cartelle di lavoro, iterare fogli di lavoro e verificare la presenza di forme e celle inizializzate."
-"title": "Analisi di cartelle di lavoro e fogli di lavoro in Java utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Analisi di cartelle di lavoro e fogli di lavoro in Java utilizzando Aspose.Cells: una guida completa"
 "url": "/it/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

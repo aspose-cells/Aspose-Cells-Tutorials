@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何检查 Aspose.Cells for Java 版本以及如何加载嵌入 XML 映射的 Excel 文件。本指南提供无缝数据管理的分步说明。"
-"title": "Aspose.Cells Java&#58; 如何在 Excel 文件中检查版本和加载 XML 映射"
+"title": "Aspose.Cells Java: 如何在 Excel 文件中检查版本和加载 XML 映射"
 "url": "/zh/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

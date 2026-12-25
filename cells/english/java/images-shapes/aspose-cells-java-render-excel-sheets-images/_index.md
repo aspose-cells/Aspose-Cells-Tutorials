@@ -1,5 +1,5 @@
 ---
-title: "How to Render Excel Sheets as Images with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Render Excel Sheets as Images with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to transform your Excel data into high-quality images using Aspose.Cells for Java. This guide covers all steps from setup to rendering, ensuring seamless data visualization."
 date: "2025-04-09"
 weight: 1

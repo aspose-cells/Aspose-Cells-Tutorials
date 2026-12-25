@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать корректировку ширины столбцов в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию кода и практическое применение."
-"title": "Автоматизация ширины столбцов Excel&#58; Автоподбор столбцов с помощью Aspose.Cells для .NET"
+"title": "Автоматизация ширины столбцов Excel: Автоподбор столбцов с помощью Aspose.Cells для .NET"
 "url": "/ru/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/"
 "weight": 1
 ---

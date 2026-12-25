@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u de beveiliging en prestaties kunt verbeteren door VBA-macro's uit Excel-werkmappen uit te sluiten met Aspose.Cells voor Java. Volg deze uitgebreide handleiding met stapsgewijze instructies."
-"title": "VBA-macro's uitsluiten van Excel-werkmappen met Aspose.Cells voor Java&#58; een beveiligingsgids"
+"title": "VBA-macro's uitsluiten van Excel-werkmappen met Aspose.Cells voor Java: een beveiligingsgids"
 "url": "/nl/java/security-protection/exclude-vba-macros-aspose-cells-java/"
 "weight": 1
 ---

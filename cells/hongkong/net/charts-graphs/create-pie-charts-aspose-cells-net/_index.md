@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 建立帶有引線的動態圓餅圖。請按照本指南來增強您的資料視覺化技能。"
-"title": "在 Aspose.Cells .NET 中建立帶有引線的圓餅圖&#58;綜合指南"
+"title": "在 Aspose.Cells .NET 中建立帶有引線的圓餅圖:綜合指南"
 "url": "/zh-hant/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

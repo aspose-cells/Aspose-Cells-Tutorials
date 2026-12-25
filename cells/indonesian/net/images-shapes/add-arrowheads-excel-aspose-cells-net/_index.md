@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan dokumen Excel Anda dengan menambahkan tanda panah menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pengaturan, penerapan kode, dan aplikasi praktis."
-"title": "Cara Menambahkan Kepala Panah di Excel dengan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Kepala Panah di Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/add-arrowheads-excel-aspose-cells-net/"
 "weight": 1
 ---

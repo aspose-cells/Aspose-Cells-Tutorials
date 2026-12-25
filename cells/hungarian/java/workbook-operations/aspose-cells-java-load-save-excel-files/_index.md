@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tanuld meg, hogyan tölthetsz be, manipulálhatsz és menthetsz hatékonyan Excel fájlokat az Aspose.Cells for Java segítségével ebből az átfogó útmutatóból."
-"title": "Az Aspose.Cells Java-ban való elsajátítása&#58; Excel fájlok hatékony betöltése és mentése"
+"title": "Az Aspose.Cells Java-ban való elsajátítása: Excel fájlok hatékony betöltése és mentése"
 "url": "/hu/java/workbook-operations/aspose-cells-java-load-save-excel-files/"
 "weight": 1
 ---

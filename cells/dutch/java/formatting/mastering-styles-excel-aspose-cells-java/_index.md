@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u programmatisch aangepaste stijlen kunt maken en toepassen op uw Excel-bestanden met Aspose.Cells voor Java. Verbeter de leesbaarheid en integreer naadloos in uw workflows voor gegevensbeheer."
-"title": "Excel-stijlen in Java onder de knie krijgen met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Excel-stijlen in Java onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/formatting/mastering-styles-excel-aspose-cells-java/"
 "weight": 1
 ---

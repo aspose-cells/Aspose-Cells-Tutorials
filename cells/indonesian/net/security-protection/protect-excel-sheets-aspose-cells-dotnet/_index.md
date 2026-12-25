@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara melindungi lembar Excel Anda menggunakan Aspose.Cells untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah tentang pengaturan perlindungan lembar kerja, memastikan integritas dan keamanan data."
-"title": "Cara Mengamankan Lembar Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengamankan Lembar Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-protection/protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

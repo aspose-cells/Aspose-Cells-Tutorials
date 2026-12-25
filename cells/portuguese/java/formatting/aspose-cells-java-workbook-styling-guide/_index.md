@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a usar o Aspose.Cells para Java para criar e estilizar pastas de trabalho do Excel. Este guia aborda a criação de pastas de trabalho, técnicas de estilização e aplicações práticas."
-"title": "Domine o estilo de pasta de trabalho em Java com Aspose.Cells&#58; um guia completo"
+"title": "Domine o estilo de pasta de trabalho em Java com Aspose.Cells: um guia completo"
 "url": "/pt/java/formatting/aspose-cells-java-workbook-styling-guide/"
 "weight": 1
 ---

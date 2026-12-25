@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Nâng cao ứng dụng .NET của bạn với các tính năng Excel nâng cao bằng Aspose.Cells. Tìm hiểu cách thiết lập thư mục, quản lý bảng tính và bảo vệ dữ liệu."
-"title": "Làm chủ các tính năng của .NET Excel bằng Aspose.Cells&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ các tính năng của .NET Excel bằng Aspose.Cells: Hướng dẫn đầy đủ"
 "url": "/vi/net/advanced-features/master-net-excel-features-aspose-cells-guide/"
 "weight": 1
 ---

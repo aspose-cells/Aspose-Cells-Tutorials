@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour créer et styliser des classeurs Excel. Ce guide couvre la création de classeurs, les techniques de stylisme et leurs applications pratiques."
-"title": "Maîtrisez le style des classeurs en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtrisez le style des classeurs en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/formatting/aspose-cells-java-workbook-styling-guide/"
 "weight": 1
 ---

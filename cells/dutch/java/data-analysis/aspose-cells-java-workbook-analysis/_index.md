@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-werkmappen efficiënt kunt analyseren met Aspose.Cells voor Java. Deze handleiding behandelt het laden van werkmappen, het itereren van werkbladen en het controleren op vormen en geïnitialiseerde cellen."
-"title": "Werkboek- en werkbladanalyse in Java onder de knie krijgen met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Werkboek- en werkbladanalyse in Java onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

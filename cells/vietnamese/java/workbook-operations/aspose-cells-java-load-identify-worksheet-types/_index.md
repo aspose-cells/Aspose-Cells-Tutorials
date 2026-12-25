@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tải sổ làm việc Excel và xác định loại bảng tính. Nắm vững các thao tác trên sổ làm việc với hướng dẫn toàn diện này."
-"title": "Aspose.Cells Java&#58; Tải và Xác định Các Loại Bảng Tính Excel để Quản lý Sổ Làm việc Hiệu quả"
+"title": "Aspose.Cells Java: Tải và Xác định Các Loại Bảng Tính Excel để Quản lý Sổ Làm việc Hiệu quả"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

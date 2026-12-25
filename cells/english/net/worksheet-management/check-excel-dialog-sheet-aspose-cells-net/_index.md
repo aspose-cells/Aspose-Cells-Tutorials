@@ -1,5 +1,5 @@
 ---
-title: "How to Identify Dialog Sheets in Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "How to Identify Dialog Sheets in Excel Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to check if an Excel worksheet is a dialog sheet using Aspose.Cells for .NET. Boost your automation with this detailed guide."
 date: "2025-04-06"
 weight: 1

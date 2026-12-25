@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a extraer rutas XML de ListObjects de Excel con Aspose.Cells para .NET. Domine la manipulación e integración de datos con este tutorial paso a paso."
-"title": "Extraer rutas XML de ListObjects de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Extraer rutas XML de ListObjects de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/data-manipulation/aspose-cells-net-extract-xml-listobjects/"
 "weight": 1
 ---

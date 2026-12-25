@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come esportare cartelle di lavoro Excel nel formato SpreadsheetML basato su XML utilizzando Aspose.Cells per .NET. Semplifica il tuo flusso di lavoro di gestione dei dati con questa guida dettagliata."
-"title": "Esportare cartelle di lavoro Excel in SpreadsheetML utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Esportare cartelle di lavoro Excel in SpreadsheetML utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/workbook-operations/export-excel-workbook-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

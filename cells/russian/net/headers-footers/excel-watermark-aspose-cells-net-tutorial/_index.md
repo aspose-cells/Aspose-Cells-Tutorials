@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как добавлять и настраивать водяные знаки в таблицах Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются настройка, реализация и функции безопасности."
-"title": "Как добавить водяные знаки в Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Как добавить водяные знаки в Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

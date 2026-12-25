@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как создавать, сохранять и настраивать параметры страниц в книгах Excel с помощью Aspose.Cells для Java. Идеально подходит для автоматизации отчетов и обработки данных."
-"title": "Мастер Aspose.Cells Java&#58; Создание и настройка рабочих книг Excel для эффективной настройки страницы"
+"title": "Мастер Aspose.Cells Java: Создание и настройка рабочих книг Excel для эффективной настройки страницы"
 "url": "/ru/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

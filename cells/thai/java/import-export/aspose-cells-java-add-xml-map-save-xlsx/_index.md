@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีใช้ Aspose.Cells Java เพื่อเพิ่มแผนที่ XML ลงในเวิร์กบุ๊ก Excel และบันทึกเป็นไฟล์ XLSX คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "Aspose.Cells Java&#58; วิธีเพิ่มแผนที่ XML และบันทึกเป็น XLSX (คู่มือปี 2023)"
+"title": "Aspose.Cells Java: วิธีเพิ่มแผนที่ XML และบันทึกเป็น XLSX (คู่มือปี 2023)"
 "url": "/th/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

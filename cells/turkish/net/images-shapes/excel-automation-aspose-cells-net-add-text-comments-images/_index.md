@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aspose.Cells for .NET kullanarak metin, yorum ve resim ekleyerek Excel görevlerini nasıl otomatikleştireceğinizi öğrenin. Veri yönetimi sürecinizi verimli bir şekilde kolaylaştırın."
-"title": "Aspose.Cells ile Excel Otomasyonu&#58; Hücrelere Metin, Yorumlar ve Resimler Ekleyin"
+"title": "Aspose.Cells ile Excel Otomasyonu: Hücrelere Metin, Yorumlar ve Resimler Ekleyin"
 "url": "/tr/net/images-shapes/excel-automation-aspose-cells-net-add-text-comments-images/"
 "weight": 1
 ---

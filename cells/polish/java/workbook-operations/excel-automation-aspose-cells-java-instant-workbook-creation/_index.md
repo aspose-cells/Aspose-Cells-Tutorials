@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak automatyzować zadania w programie Excel za pomocą Aspose.Cells for Java. Twórz, modyfikuj i zapisuj skoroszyty wydajnie, jednocześnie usprawniając swój przepływ pracy."
-"title": "Automatyzacja programu Excel z Aspose.Cells&#58; Natychmiastowe tworzenie i manipulacja skoroszytem w języku Java"
+"title": "Automatyzacja programu Excel z Aspose.Cells: Natychmiastowe tworzenie i manipulacja skoroszytem w języku Java"
 "url": "/pl/java/workbook-operations/excel-automation-aspose-cells-java-instant-workbook-creation/"
 "weight": 1
 ---

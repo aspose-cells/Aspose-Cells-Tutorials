@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "कार्यपुस्तिकाएँ बनाने, कार्यपत्रक जोड़ने और पृष्ठ संख्याओं को कुशलतापूर्वक अनुकूलित करने के लिए Aspose.Cells for Java का उपयोग करना सीखें।"
-"title": "Aspose.Cells Java&#58; वर्कबुक बनाना और वर्कशीट में पेज नंबर सेट करना"
+"title": "Aspose.Cells Java: वर्कबुक बनाना और वर्कशीट में पेज नंबर सेट करना"
 "url": "/hi/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

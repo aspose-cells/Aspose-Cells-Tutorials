@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách xuất biểu đồ cắt Excel sang PDF bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, hướng dẫn từng bước và ứng dụng thực tế."
-"title": "Xuất Excel Slicer sang PDF bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xuất Excel Slicer sang PDF bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

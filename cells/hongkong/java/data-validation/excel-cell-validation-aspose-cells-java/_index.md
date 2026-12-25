@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Java 中的 Aspose.Cells 實作 Excel 儲存格驗證。本指南涵蓋載入工作簿、應用資料規則和確保準確性。"
-"title": "使用 Aspose.Cells Java 進行 Excel 單元格驗證&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 進行 Excel 單元格驗證:綜合指南"
 "url": "/zh-hant/java/data-validation/excel-cell-validation-aspose-cells-java/"
 "weight": 1
 ---

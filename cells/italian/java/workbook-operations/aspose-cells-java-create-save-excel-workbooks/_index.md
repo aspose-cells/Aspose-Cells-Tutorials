@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come automatizzare la creazione e la gestione di cartelle di lavoro Excel utilizzando Aspose.Cells per Java. Questa guida illustra come creare istanze, salvare e impostare le proprietà di impostazione pagina."
-"title": "Aspose.Cells Java - Creare e salvare cartelle di lavoro Excel&#58; una guida passo passo"
+"title": "Aspose.Cells Java - Creare e salvare cartelle di lavoro Excel: una guida passo passo"
 "url": "/it/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

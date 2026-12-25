@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно загружать, получать доступ и изменять книги Excel с помощью Aspose.Cells для Java. Идеально подходит для автоматизации отчетов или интеграции функций Excel в ваши приложения Java."
-"title": "Мастер Aspose.Cells for Java&#58; эффективная загрузка и изменение книг Excel"
+"title": "Мастер Aspose.Cells for Java: эффективная загрузка и изменение книг Excel"
 "url": "/ru/java/workbook-operations/aspose-cells-java-load-modify-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Opanuj manipulację skoroszytem w Javie z Aspose.Cells. Naucz się bezproblemowo uzyskiwać dostęp, modyfikować i zapisywać pliki Excel."
-"title": "Manipulacja skoroszytem programu Excel w Javie przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Manipulacja skoroszytem programu Excel w Javie przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/java-aspose-cells-workbook-manipulation/"
 "weight": 1
 ---

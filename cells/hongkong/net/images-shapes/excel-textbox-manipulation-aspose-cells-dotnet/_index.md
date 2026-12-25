@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 操作 Excel 檔案中的文字方塊。本指南涵蓋如何有效地載入工作簿、存取工作表以及修改文字方塊內容。"
-"title": "使用 Aspose.Cells for .NET&#58; 進行 Excel 文字方塊操作逐步指南"
+"title": "使用 Aspose.Cells for .NET: 進行 Excel 文字方塊操作逐步指南"
 "url": "/zh-hant/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

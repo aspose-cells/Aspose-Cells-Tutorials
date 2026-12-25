@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-bestanden kunt beveiligen met wachtwoordbeveiliging en encryptie met Aspose.Cells voor Java. Bescherm gevoelige gegevens moeiteloos."
-"title": "Versleuteling en beveiliging van Excel-werkmappen met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Versleuteling en beveiliging van Excel-werkmappen met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/excel-workbook-encryption-aspose-cells-java/"
 "weight": 1
 ---

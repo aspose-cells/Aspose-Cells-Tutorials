@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak sortować dane w programie Excel według koloru komórki za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje instalację, implementację i praktyczne zastosowania."
-"title": "Jak sortować dane w programie Excel według koloru komórki za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Jak sortować dane w programie Excel według koloru komórki za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie ładować tylko widoczne arkusze w programie Excel przy użyciu Aspose.Cells dla platformy .NET, zwiększając wydajność i optymalizując aplikacje .NET."
-"title": "Ładowanie tylko widocznych arkuszy w programie Excel przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ładowanie tylko widocznych arkuszy w programie Excel przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/load-visible-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

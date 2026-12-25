@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Zvládněte správu dat v Excelu pomocí Aspose.Cells pro .NET. Naučte se efektivně načítat, přistupovat k souborům ODS a ověřovat je ve vašich .NET aplikacích."
-"title": "Efektivní správa dat v Excelu s Aspose.Cells .NET&#58; Načítání, přístup a ověřování dat v souborech ODS"
+"title": "Efektivní správa dat v Excelu s Aspose.Cells .NET: Načítání, přístup a ověřování dat v souborech ODS"
 "url": "/cs/net/data-manipulation/excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

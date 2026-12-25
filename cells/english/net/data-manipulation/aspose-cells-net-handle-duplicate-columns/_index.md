@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells .NET&#58; Efficiently Manage Duplicate Columns in Excel Workbooks"
+title: "Aspose.Cells .NET: Efficiently Manage Duplicate Columns in Excel Workbooks"
 description: "Learn how to handle duplicate columns in Excel using Aspose.Cells for .NET. Automate workbook creation, manage data, and export seamlessly."
 date: "2025-04-05"
 weight: 1

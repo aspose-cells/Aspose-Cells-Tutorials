@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiungere e personalizzare le filigrane nei fogli Excel utilizzando Aspose.Cells per .NET. Questa guida illustra le funzionalità di configurazione, implementazione e sicurezza."
-"title": "Come aggiungere filigrane in Excel utilizzando Aspose.Cells .NET&#58; una guida completa"
+"title": "Come aggiungere filigrane in Excel utilizzando Aspose.Cells .NET: una guida completa"
 "url": "/it/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

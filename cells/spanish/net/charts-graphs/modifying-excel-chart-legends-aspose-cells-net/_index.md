@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a modificar fácilmente las leyendas de los gráficos de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar libros, editar las propiedades de las leyendas y guardar los cambios de forma eficiente."
-"title": "Modificar las leyendas de los gráficos de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Modificar las leyendas de los gráficos de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/charts-graphs/modifying-excel-chart-legends-aspose-cells-net/"
 "weight": 1
 ---

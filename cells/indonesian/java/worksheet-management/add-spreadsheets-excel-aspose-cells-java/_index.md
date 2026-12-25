@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menambahkan lembar kerja ke berkas Excel secara terprogram menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Menambahkan Lembar Kerja di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Lembar Kerja di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/"
 "weight": 1
 ---

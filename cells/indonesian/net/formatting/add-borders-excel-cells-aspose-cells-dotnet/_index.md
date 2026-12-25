@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan batas pada sel Excel dengan Aspose.Cells for .NET menggunakan C#. Tingkatkan daya tarik visual dan keterbacaan lembar kerja Anda."
-"title": "Cara Menambahkan Batas ke Sel Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Batas ke Sel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

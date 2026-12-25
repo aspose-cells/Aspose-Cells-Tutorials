@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel hücrelerindeki metni nasıl döndüreceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": ".NET için Aspose.Cells Kullanarak Excel Hücrelerindeki Metni Döndürme&#58; Tam Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak Excel Hücrelerindeki Metni Döndürme: Tam Kılavuz"
 "url": "/tr/net/formatting/rotate-text-net-excel-aspose-cells/"
 "weight": 1
 ---

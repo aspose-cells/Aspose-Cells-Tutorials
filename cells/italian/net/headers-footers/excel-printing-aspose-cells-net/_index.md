@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Padroneggia le funzionalità avanzate di stampa di Excel con Aspose.Cells .NET. Abilita griglie, intestazioni di stampa e altro ancora per migliorare la presentazione dei tuoi dati."
-"title": "Stampa Excel con Aspose.Cells .NET&#58; intestazioni e piè di pagina migliorati per una presentazione dei dati migliorata"
+"title": "Stampa Excel con Aspose.Cells .NET: intestazioni e piè di pagina migliorati per una presentazione dei dati migliorata"
 "url": "/it/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

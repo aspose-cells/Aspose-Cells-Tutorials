@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come rimuovere la protezione e gestire i fogli di lavoro Excel utilizzando Aspose.Cells per .NET. Segui la nostra guida passo passo per semplificare l'accesso e l'elaborazione dei dati."
-"title": "Come rimuovere la protezione dai fogli di lavoro Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come rimuovere la protezione dai fogli di lavoro Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/security-protection/unprotect-excel-sheets-aspose-cells-dot-net-guide/"
 "weight": 1
 ---

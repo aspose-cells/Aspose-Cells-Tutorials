@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java を使用して、Excel にテキストボックスを追加し、スタイルを設定する方法を学びます。カスタム注釈やハイパーリンクなどを追加して、レポートを充実させましょう。"
-"title": "Aspose.Cells Java チュートリアル&#58; Excel にテキスト ボックスを追加してスタイルを設定する"
+"title": "Aspose.Cells Java チュートリアル: Excel にテキスト ボックスを追加してスタイルを設定する"
 "url": "/ja/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

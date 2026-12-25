@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengonversi lembar Excel menjadi gambar berkualitas tinggi dengan kontrol piksel yang tepat menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup teknik penyiapan, konfigurasi, dan rendering."
-"title": "Master Image Rendering di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Master Image Rendering di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-shapes/master-image-rendering-excel-aspose-cells-net/"
 "weight": 1
 ---

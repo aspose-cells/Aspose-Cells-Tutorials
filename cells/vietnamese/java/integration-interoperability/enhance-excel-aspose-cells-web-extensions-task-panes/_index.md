@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách nâng cao bảng tính Excel của bạn bằng cách thêm tiện ích mở rộng web và ngăn tác vụ với Aspose.Cells for Java, cải thiện năng suất và tương tác dữ liệu."
-"title": "Cải thiện Excel với Aspose.Cells&#58; Tích hợp Tiện ích mở rộng Web và Bảng tác vụ bằng Java"
+"title": "Cải thiện Excel với Aspose.Cells: Tích hợp Tiện ích mở rộng Web và Bảng tác vụ bằng Java"
 "url": "/vi/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

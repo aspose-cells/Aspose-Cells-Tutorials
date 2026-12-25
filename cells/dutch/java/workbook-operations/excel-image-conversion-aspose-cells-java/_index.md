@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-werkbladen kunt converteren naar hoogwaardige afbeeldingen met behulp van Java en Aspose.Cells. Deze uitgebreide handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Excel naar afbeelding converteren in Java&#58; een stapsgewijze handleiding met Aspose.Cells"
+"title": "Excel naar afbeelding converteren in Java: een stapsgewijze handleiding met Aspose.Cells"
 "url": "/nl/java/workbook-operations/excel-image-conversion-aspose-cells-java/"
 "weight": 1
 ---

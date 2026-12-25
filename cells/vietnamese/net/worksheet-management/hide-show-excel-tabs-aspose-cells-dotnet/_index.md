@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách ẩn hoặc hiển thị tab hiệu quả trong Excel với Aspose.Cells cho .NET. Nâng cao kỹ năng quản lý bảng tính và cải thiện khả năng sử dụng."
-"title": "Ẩn hoặc Hiển thị Tab Excel Sử dụng Aspose.Cells cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Ẩn hoặc Hiển thị Tab Excel Sử dụng Aspose.Cells cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/worksheet-management/hide-show-excel-tabs-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java ile özel bir akış sağlayıcısının nasıl kurulacağını ve yönetileceğini öğrenin. Java uygulamalarınızda dosya çıktı yolu yönetiminizi geliştirin."
-"title": "Aspose.Cells Java&#58; Verimli Dosya Yönetimi için Özel Bir Akış Sağlayıcısı Nasıl Başlatılır"
+"title": "Aspose.Cells Java: Verimli Dosya Yönetimi için Özel Bir Akış Sağlayıcısı Nasıl Başlatılır"
 "url": "/tr/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

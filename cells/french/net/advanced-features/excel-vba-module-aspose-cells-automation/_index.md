@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser vos tâches Excel en ajoutant un module VBA avec Aspose.Cells pour .NET. Améliorez votre productivité et rationalisez vos flux de travail grâce à ce guide complet."
-"title": "Automatisation Excel &#58; ajout d'un module VBA aux classeurs Excel à l'aide d'Aspose.Cells pour .NET"
+"title": "Automatisation Excel: ajout d'un module VBA aux classeurs Excel à l'aide d'Aspose.Cells pour .NET"
 "url": "/fr/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

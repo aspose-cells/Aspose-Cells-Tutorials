@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel pasta grafiklerini resim dosyalarına nasıl dönüştüreceğinizi öğrenin. Bu kılavuz adım adım talimatlar, kod örnekleri ve en iyi uygulamaları içerir."
-"title": "Excel Pasta Grafiğini Aspose.Cells .NET&#58;i Kullanarak Resme Dönüştürme Adım Adım Kılavuz"
+"title": "Excel Pasta Grafiğini Aspose.Cells .NET:i Kullanarak Resme Dönüştürme Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

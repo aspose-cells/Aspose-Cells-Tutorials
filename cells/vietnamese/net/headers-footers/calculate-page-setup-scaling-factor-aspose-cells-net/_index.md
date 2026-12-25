@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tính hệ số tỷ lệ của bảng tính bằng Aspose.Cells cho .NET. Thực hiện theo hướng dẫn từng bước này để đảm bảo nội dung Excel của bạn vừa vặn hoàn hảo trên các trang in."
-"title": "Tính toán hệ số tỷ lệ thiết lập trang trong Aspose.Cells .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tính toán hệ số tỷ lệ thiết lập trang trong Aspose.Cells .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

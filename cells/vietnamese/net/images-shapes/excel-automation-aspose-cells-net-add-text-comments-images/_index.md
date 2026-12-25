@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng cách thêm văn bản, bình luận và hình ảnh bằng Aspose.Cells cho .NET. Hợp lý hóa quy trình quản lý dữ liệu của bạn một cách hiệu quả."
-"title": "Tự động hóa Excel với Aspose.Cells&#58; Thêm văn bản, bình luận và hình ảnh vào ô"
+"title": "Tự động hóa Excel với Aspose.Cells: Thêm văn bản, bình luận và hình ảnh vào ô"
 "url": "/vi/net/images-shapes/excel-automation-aspose-cells-net-add-text-comments-images/"
 "weight": 1
 ---

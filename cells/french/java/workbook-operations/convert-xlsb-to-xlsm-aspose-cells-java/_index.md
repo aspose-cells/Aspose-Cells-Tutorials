@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à convertir des fichiers XLSB en classeurs XLSM avec macros grâce à Aspose.Cells pour Java. Suivez ce guide complet avec des exemples de code et des bonnes pratiques."
-"title": "Convertir XLSB en XLSM avec Aspose.Cells pour Java &#58; guide étape par étape"
+"title": "Convertir XLSB en XLSM avec Aspose.Cells pour Java: guide étape par étape"
 "url": "/fr/java/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-java/"
 "weight": 1
 ---

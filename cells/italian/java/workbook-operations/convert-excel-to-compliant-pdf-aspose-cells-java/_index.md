@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come convertire le cartelle di lavoro di Excel in PDF compatibili con Aspose.Cells per Java, garantendo la conformità agli standard di settore come PDF/A. Perfeziona le tue competenze di conversione dei dati."
-"title": "Convertire Excel in PDF compatibile utilizzando Aspose.Cells in Java&#58; una guida completa"
+"title": "Convertire Excel in PDF compatibile utilizzando Aspose.Cells in Java: una guida completa"
 "url": "/it/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/"
 "weight": 1
 ---

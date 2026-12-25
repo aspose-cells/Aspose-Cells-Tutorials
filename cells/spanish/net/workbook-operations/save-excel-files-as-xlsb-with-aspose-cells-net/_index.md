@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a guardar archivos de Excel en formato XLSB con Aspose.Cells para .NET. Esta guía abarca la instalación, ejemplos de código y aplicaciones prácticas."
-"title": "Guardar archivos de Excel en formato XLSB con Aspose.Cells .NET&#58; una guía completa"
+"title": "Guardar archivos de Excel en formato XLSB con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/workbook-operations/save-excel-files-as-xlsb-with-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe je met Aspose.Cells voor .NET kunt controleren of een Excel-werkblad een dialoogblad is. Verbeter je automatisering met deze gedetailleerde handleiding."
-"title": "Dialoogbladen in Excel identificeren met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Dialoogbladen in Excel identificeren met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/check-excel-dialog-sheet-aspose-cells-net/"
 "weight": 1
 ---

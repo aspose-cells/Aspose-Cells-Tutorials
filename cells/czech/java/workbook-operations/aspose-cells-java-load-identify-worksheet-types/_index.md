@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak používat Aspose.Cells pro Javu k načítání sešitů aplikace Excel a identifikaci typů listů. Zvládněte operace se sešity s touto komplexní příručkou."
-"title": "Aspose.Cells Java&#58; Načítání a identifikace typů pracovních listů Excelu pro efektivní správu sešitů"
+"title": "Aspose.Cells Java: Načítání a identifikace typů pracovních listů Excelu pro efektivní správu sešitů"
 "url": "/cs/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

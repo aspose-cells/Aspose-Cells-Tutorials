@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u dynamisch gekoppelde afbeeldingen in Excel-bestanden kunt invoegen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, implementatie en probleemoplossing voor naadloze integratie."
-"title": "Hoe u gekoppelde afbeeldingen in Excel invoegt met Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u gekoppelde afbeeldingen in Excel invoegt met Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/images-shapes/insert-linked-pictures-excel-aspose-cells-java/"
 "weight": 1
 ---

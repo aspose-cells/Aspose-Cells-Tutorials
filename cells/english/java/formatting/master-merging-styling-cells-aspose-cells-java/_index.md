@@ -1,5 +1,5 @@
 ---
-title: "How to Merge and Style Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Merge and Style Cells in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to merge and style cells in Excel with Aspose.Cells for Java. This guide covers merging, styling, auto-fitting rows, and practical applications."
 date: "2025-04-08"
 weight: 1

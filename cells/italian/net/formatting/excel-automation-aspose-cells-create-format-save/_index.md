@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara ad automatizzare le attività di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la creazione di cartelle di lavoro, la formattazione e il salvataggio dei dati, migliorando la tua produttività."
-"title": "Automazione di Excel con Aspose.Cells .NET&#58; crea, formatta e salva cartelle di lavoro in modo efficiente"
+"title": "Automazione di Excel con Aspose.Cells .NET: crea, formatta e salva cartelle di lavoro in modo efficiente"
 "url": "/it/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

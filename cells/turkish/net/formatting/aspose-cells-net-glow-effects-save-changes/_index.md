@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak parıltı efektleri uygulayarak Excel dosyalarınızı nasıl geliştireceğinizi öğrenin. Bu kılavuz çalışma kitaplarını yüklemeyi, şekilleri değiştirmeyi ve değişiklikleri kaydetmeyi kapsar."
-"title": "Aspose.Cells .NET&#58; ile Excel Parıltı Efektlerinde Ustalaşma Değişiklikleri Biçimlendirme ve Kaydetme İçin Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET: ile Excel Parıltı Efektlerinde Ustalaşma Değişiklikleri Biçimlendirme ve Kaydetme İçin Adım Adım Kılavuz"
 "url": "/tr/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

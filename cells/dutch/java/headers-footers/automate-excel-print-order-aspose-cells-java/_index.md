@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u de configuratie van afdrukorders in Excel-bestanden kunt automatiseren met Aspose.Cells voor Java met deze gedetailleerde tutorial. Stroomlijn uw workflow efficiënt."
-"title": "Automatiseer de afdrukvolgorde van Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Automatiseer de afdrukvolgorde van Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

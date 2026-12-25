@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak programově vytvářet a aplikovat vlastní styly na soubory Excelu pomocí Aspose.Cells pro Javu. Zlepšete čitelnost a bezproblémově je integrujte do svých pracovních postupů správy dat."
-"title": "Zvládnutí stylů Excelu v Javě s Aspose.Cells&#58; Komplexní průvodce"
+"title": "Zvládnutí stylů Excelu v Javě s Aspose.Cells: Komplexní průvodce"
 "url": "/cs/java/formatting/mastering-styles-excel-aspose-cells-java/"
 "weight": 1
 ---

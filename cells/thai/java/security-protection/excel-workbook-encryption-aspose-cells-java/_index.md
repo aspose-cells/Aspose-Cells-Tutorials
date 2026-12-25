@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการรักษาความปลอดภัยไฟล์ Excel ด้วยการป้องกันด้วยรหัสผ่านและการเข้ารหัสโดยใช้ Aspose.Cells สำหรับ Java ปกป้องข้อมูลที่ละเอียดอ่อนได้อย่างง่ายดาย"
-"title": "การเข้ารหัสและการป้องกันสมุดงาน Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "การเข้ารหัสและการป้องกันสมุดงาน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/security-protection/excel-workbook-encryption-aspose-cells-java/"
 "weight": 1
 ---

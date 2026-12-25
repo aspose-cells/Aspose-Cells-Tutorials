@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Efficient Workbook Management in Memory"
+title: "Mastering Aspose.Cells Java: Efficient Workbook Management in Memory"
 description: "Learn how to create, save, and load Excel workbooks using Aspose.Cells for Java directly from memory. Streamline your workflows with custom paper sizes and PDF conversions."
 date: "2025-04-08"
 weight: 1

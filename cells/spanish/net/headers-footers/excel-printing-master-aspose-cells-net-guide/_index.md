@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a imprimir páginas específicas de un libro de Excel con Aspose.Cells para .NET. Esta guía abarca técnicas, opciones de configuración y consejos para la solución de problemas."
-"title": "Domine la impresión en Excel con Aspose.Cells para .NET&#58; una guía para imprimir páginas específicas de libros y hojas de trabajo"
+"title": "Domine la impresión en Excel con Aspose.Cells para .NET: una guía para imprimir páginas específicas de libros y hojas de trabajo"
 "url": "/es/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

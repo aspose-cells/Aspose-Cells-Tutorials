@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как использовать Aspose.Cells для Java для управления рабочими книгами Excel, загружая файлы, открывая рабочие листы и проверяя настройки размера бумаги."
-"title": "Мастер управления рабочими книгами в Java&#58; загрузка и проверка размера бумаги Excel с помощью Aspose.Cells"
+"title": "Мастер управления рабочими книгами в Java: загрузка и проверка размера бумаги Excel с помощью Aspose.Cells"
 "url": "/ru/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

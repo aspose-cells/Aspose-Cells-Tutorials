@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a administrar conexiones externas en archivos XLSB con Aspose.Cells para .NET. Esta guía explica cómo leer, modificar y guardar conexiones de bases de datos de forma eficiente."
-"title": "Administración de conexiones externas en archivos XLSB con Aspose.Cells .NET&#58; una guía completa"
+"title": "Administración de conexiones externas en archivos XLSB con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

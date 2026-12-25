@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara memanipulasi tabel Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, akses, modifikasi, dan penyimpanan data tabel secara efisien."
-"title": "Aspose.Cells Java&#58; Menguasai Manipulasi Tabel Excel melalui Sel"
+"title": "Aspose.Cells Java: Menguasai Manipulasi Tabel Excel melalui Sel"
 "url": "/id/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Çalışma kitabı yönetimi, küreselleştirme ayarları ve dinamik hesaplamaları kapsayan Aspose.Cells for .NET ile Excel işlemlerini otomatikleştirmeyi öğrenin."
-"title": "Aspose.Cells .NET&#58; ile Excel Otomasyonu Ana Çalışma Kitabı İşlemleri ve Küreselleşme"
+"title": "Aspose.Cells .NET: ile Excel Otomasyonu Ana Çalışma Kitabı İşlemleri ve Küreselleşme"
 "url": "/tr/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak vylepšit soubory Excelu aplikací efektů záře pomocí Aspose.Cells pro .NET. Tato příručka popisuje načítání sešitů, úpravu tvarů a ukládání změn."
-"title": "Zvládnutí efektů záře v Excelu s Aspose.Cells .NET&#58; Podrobný návod k formátování a ukládání změn"
+"title": "Zvládnutí efektů záře v Excelu s Aspose.Cells .NET: Podrobný návod k formátování a ukládání změn"
 "url": "/cs/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

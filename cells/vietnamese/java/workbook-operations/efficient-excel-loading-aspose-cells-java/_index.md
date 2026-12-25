@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tải và xử lý tệp Excel hiệu quả trong khi loại trừ biểu đồ bằng Aspose.Cells for Java. Tối ưu hóa hiệu suất và quản lý bộ nhớ hiệu quả."
-"title": "Cách tải tệp Excel không có biểu đồ bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tải tệp Excel không có biểu đồ bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/efficient-excel-loading-aspose-cells-java/"
 "weight": 1
 ---

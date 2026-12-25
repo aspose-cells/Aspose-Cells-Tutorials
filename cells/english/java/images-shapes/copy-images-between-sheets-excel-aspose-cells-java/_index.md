@@ -1,5 +1,5 @@
 ---
-title: "Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to effortlessly copy images between sheets in Excel using the Aspose.Cells library with this detailed Java guide."
 date: "2025-04-08"
 weight: 1

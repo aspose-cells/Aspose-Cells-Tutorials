@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengotomatiskan dan menyempurnakan penanganan file Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup cara memuat, memodifikasi, dan menyimpan buku kerja secara efisien."
-"title": "Kuasai Manipulasi Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi Excel dengan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/excel-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

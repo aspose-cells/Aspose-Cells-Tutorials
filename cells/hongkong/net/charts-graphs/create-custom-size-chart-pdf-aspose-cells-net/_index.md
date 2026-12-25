@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 建立具有自訂頁面大小的圖表 PDF。請按照本逐步指南來增強您的文件準備和報告。"
-"title": "使用 Aspose.Cells .NET&#58; 建立自訂尺寸圖表 PDF逐步指南"
+"title": "使用 Aspose.Cells .NET: 建立自訂尺寸圖表 PDF逐步指南"
 "url": "/zh-hant/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/"
 "weight": 1
 ---

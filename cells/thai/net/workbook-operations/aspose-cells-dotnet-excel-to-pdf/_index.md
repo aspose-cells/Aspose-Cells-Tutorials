@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อแปลงไฟล์ Excel เป็น PDF อย่างมีประสิทธิภาพ คู่มือนี้ครอบคลุมถึงการติดตั้ง การจัดการไฟล์แบบไดนามิก และเคล็ดลับในการแก้ไขปัญหา"
-"title": "Aspose.Cells สำหรับ .NET&#58; แปลง Excel เป็น PDF ใน C# - คู่มือที่ครอบคลุม"
+"title": "Aspose.Cells สำหรับ .NET: แปลง Excel เป็น PDF ใน C# - คู่มือที่ครอบคลุม"
 "url": "/th/net/workbook-operations/aspose-cells-dotnet-excel-to-pdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare le attività di Excel utilizzando Aspose.Cells per Java. Questo tutorial illustra come creare, modificare e salvare cartelle di lavoro con facilità."
-"title": "Automazione di Excel con Aspose.Cells Java&#58; crea e modifica cartelle di lavoro senza sforzo"
+"title": "Automazione di Excel con Aspose.Cells Java: crea e modifica cartelle di lavoro senza sforzo"
 "url": "/it/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/"
 "weight": 1
 ---

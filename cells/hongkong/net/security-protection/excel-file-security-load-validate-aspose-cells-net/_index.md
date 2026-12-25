@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "透過學習如何使用 .NET 中的 Aspose.Cells 載入加密工作簿和驗證密碼來掌握 Excel 檔案安全性。輕鬆增強資料保護。"
-"title": "Excel 檔案安全&#58;使用 Aspose.Cells for .NET 載入並驗證密碼"
+"title": "Excel 檔案安全:使用 Aspose.Cells for .NET 載入並驗證密碼"
 "url": "/zh-hant/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het maken van werkmappen, het toepassen van formules en meer."
-"title": "Automatiseer Excel-taken in .NET met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Automatiseer Excel-taken in .NET met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/automation-batch-processing/automate-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

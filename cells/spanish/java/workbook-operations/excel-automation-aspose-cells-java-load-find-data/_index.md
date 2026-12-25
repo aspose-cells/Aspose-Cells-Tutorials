@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar tareas de Excel con Aspose.Cells para Java. Esta guía explica cómo cargar libros y buscar datos de forma eficiente."
-"title": "Automatización de Excel con Aspose.Cells Java&#58; Cargar y buscar datos en libros"
+"title": "Automatización de Excel con Aspose.Cells Java: Cargar y buscar datos en libros"
 "url": "/es/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

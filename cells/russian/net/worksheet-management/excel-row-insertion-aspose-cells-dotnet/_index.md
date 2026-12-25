@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно вставлять и заполнять строки в Excel с помощью Aspose.Cells для .NET, улучшая свои навыки обработки данных."
-"title": "Как вставлять и заполнять строки в Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Как вставлять и заполнять строки в Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/worksheet-management/excel-row-insertion-aspose-cells-dotnet/"
 "weight": 1
 ---

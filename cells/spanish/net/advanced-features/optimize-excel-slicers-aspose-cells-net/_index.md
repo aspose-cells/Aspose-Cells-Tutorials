@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a optimizar las segmentaciones de datos de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar libros, configurar las propiedades de las segmentaciones de datos y guardar archivos."
-"title": "Optimizar las segmentaciones de datos de Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Optimizar las segmentaciones de datos de Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

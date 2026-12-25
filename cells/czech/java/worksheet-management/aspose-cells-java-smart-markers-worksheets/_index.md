@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak automatizovat generování souborů Excelu pomocí Aspose.Cells pro Javu s inteligentními značkami. Zjednodušte správu dat a optimalizujte svůj pracovní postup ještě dnes."
-"title": "Zvládnutí Aspose.Cells v Javě&#58; Využití inteligentních značek pro dynamická data v pracovních listech"
+"title": "Zvládnutí Aspose.Cells v Javě: Využití inteligentních značek pro dynamická data v pracovních listech"
 "url": "/cs/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/"
 "weight": 1
 ---

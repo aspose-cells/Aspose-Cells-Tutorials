@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak używać Aspose.Cells for .NET do otwierania i modyfikowania plików Excel za pośrednictwem FileStream, konfigurowania podziałów stron i rozwijania umiejętności automatyzacji pracy z programem Excel."
-"title": "Opanuj manipulację plikami .NET Excel za pomocą Aspose.Cells&#58; FileStream i przewodnik po podziałach stron"
+"title": "Opanuj manipulację plikami .NET Excel za pomocą Aspose.Cells: FileStream i przewodnik po podziałach stron"
 "url": "/pl/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

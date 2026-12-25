@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak za pomocą Aspose.Cells for .NET zautomatyzować ustawianie tytułów wydruków w programie Excel, dzięki czemu nagłówki pozostaną widoczne na każdej drukowanej stronie."
-"title": "Master Aspose.Cells .NET&#58; Automatyzacja tytułów wydruków w skoroszytach programu Excel"
+"title": "Master Aspose.Cells .NET: Automatyzacja tytułów wydruków w skoroszytach programu Excel"
 "url": "/pl/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

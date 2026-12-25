@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Bu kapsamlı kılavuzla Aspose.Cells .NET kullanarak Excel tablolarına yorum eklemeyi öğrenin. Daha iyi veri yönetimi ve işbirliği için elektronik tablolarınızı geliştirin."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel Tablolarına Yorum Ekleme Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel Tablolarına Yorum Ekleme Adım Adım Kılavuz"
 "url": "/tr/net/comments-annotations/aspose-cells-net-add-comments-excel-tables/"
 "weight": 1
 ---

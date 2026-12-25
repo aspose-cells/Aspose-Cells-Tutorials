@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Excel'de dinamik koşullu biçimlendirmeyi uygulamak için Java için Aspose.Cells'i nasıl kullanacağınızı öğrenin. Elektronik tablolarınızı kolay takip edilebilir eğitimler ve kod örnekleriyle geliştirin."
-"title": "Aspose.Cells Java&#58;da Koşullu Biçimlendirmeyi Öğrenmek Tam Bir Kılavuz"
+"title": "Aspose.Cells Java:da Koşullu Biçimlendirmeyi Öğrenmek Tam Bir Kılavuz"
 "url": "/tr/java/formatting/aspose-cells-java-conditional-formatting-guide/"
 "weight": 1
 ---

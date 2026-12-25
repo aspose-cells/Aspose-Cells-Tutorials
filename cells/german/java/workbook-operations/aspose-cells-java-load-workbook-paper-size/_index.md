@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java Excel-Arbeitsmappen verwalten, indem Sie Dateien laden, auf Arbeitsblätter zugreifen und die Papierformateinstellungen überprüfen."
-"title": "Master-Arbeitsmappenverwaltung in Java&#58; Laden und Überprüfen der Excel-Papiergröße mit Aspose.Cells"
+"title": "Master-Arbeitsmappenverwaltung in Java: Laden und Überprüfen der Excel-Papiergröße mit Aspose.Cells"
 "url": "/de/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

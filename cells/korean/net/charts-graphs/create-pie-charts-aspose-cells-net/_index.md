@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 지시선이 있는 동적 원형 차트를 만드는 방법을 알아보세요. 이 가이드를 따라 데이터 시각화 기술을 향상시키세요."
-"title": "Aspose.Cells .NET에서 리더선이 있는 원형 차트 만들기&#58; 종합 가이드"
+"title": "Aspose.Cells .NET에서 리더선이 있는 원형 차트 만들기: 종합 가이드"
 "url": "/ko/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

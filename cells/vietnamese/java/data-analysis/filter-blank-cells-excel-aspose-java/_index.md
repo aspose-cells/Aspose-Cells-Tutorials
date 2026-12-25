@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách lọc hiệu quả các ô trống khỏi tập dữ liệu Excel của bạn bằng Aspose.Cells for Java. Hợp lý hóa phân tích dữ liệu của bạn với hướng dẫn từng bước này."
-"title": "Cách lọc ô trống trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách lọc ô trống trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/data-analysis/filter-blank-cells-excel-aspose-java/"
 "weight": 1
 ---

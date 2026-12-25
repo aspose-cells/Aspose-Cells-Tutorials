@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a utilizar Aspose.Cells para Java para crear libros de trabajo, agregar hojas de trabajo y personalizar números de página de manera eficiente."
-"title": "Aspose.Cells Java&#58; Creación de un libro de trabajo y configuración de números de página en hojas de trabajo"
+"title": "Aspose.Cells Java: Creación de un libro de trabajo y configuración de números de página en hojas de trabajo"
 "url": "/es/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

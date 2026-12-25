@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar el reemplazo de etiquetas de Excel y a exportar libros como PDF de alta calidad con Aspose.Cells para .NET. Optimice sus flujos de trabajo de documentos."
-"title": "Reemplazo de etiquetas en Excel y exportación a PDF con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Reemplazo de etiquetas en Excel y exportación a PDF con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

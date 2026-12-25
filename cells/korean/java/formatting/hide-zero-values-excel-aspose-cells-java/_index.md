@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 0값을 숨기고 스프레드시트에서 데이터의 명확성과 표현을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 0 값 숨기기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 0 값 숨기기: 완벽한 가이드"
 "url": "/ko/java/formatting/hide-zero-values-excel-aspose-cells-java/"
 "weight": 1
 ---

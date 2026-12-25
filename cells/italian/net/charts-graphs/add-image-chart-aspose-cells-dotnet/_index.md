@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiungere immagini ai grafici in .NET utilizzando Aspose.Cells. Migliora le tue visualizzazioni dati con istruzioni dettagliate ed esempi di codice."
-"title": "Come aggiungere un'immagine a un grafico con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come aggiungere un'immagine a un grafico con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/add-image-chart-aspose-cells-dotnet/"
 "weight": 1
 ---

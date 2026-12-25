@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a agregar un control de giro en Excel con Aspose.Cells para .NET. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo agregar un control de giro a Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo agregar un control de giro a Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/images-shapes/add-spinner-control-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

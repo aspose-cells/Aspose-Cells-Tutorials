@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách thêm hình ảnh vào chú thích Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến triển khai, giúp cải thiện bảng tính của bạn một cách hiệu quả."
-"title": "Thêm hình ảnh vào bình luận Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Thêm hình ảnh vào bình luận Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/"
 "weight": 1
 ---

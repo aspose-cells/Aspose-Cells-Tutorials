@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengelola dan mencetak buku kerja Excel secara efisien menggunakan Aspose.Cells for .NET. Panduan ini mencakup pemuatan, rendering, dan pencetakan lembar kerja dengan pengaturan khusus."
-"title": "Kuasai Pencetakan Excel dalam .NET dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Kuasai Pencetakan Excel dalam .NET dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

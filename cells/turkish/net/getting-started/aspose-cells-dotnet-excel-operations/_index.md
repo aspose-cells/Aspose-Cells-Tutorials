@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Excel dosyalarındaki hücreleri bulmak ve hesaplamak için Aspose.Cells for .NET'i nasıl kullanacağınızı öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi, hücre değerlerini aramayı ve formül hesaplamalarını kapsar."
-"title": ".NET&#58; için Aspose.Cells'i Ustalaştırın Excel İşlemleri Kolaylaştırıldı"
+"title": ".NET: için Aspose.Cells'i Ustalaştırın Excel İşlemleri Kolaylaştırıldı"
 "url": "/tr/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

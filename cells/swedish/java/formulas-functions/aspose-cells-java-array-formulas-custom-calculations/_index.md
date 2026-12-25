@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig att ställa in matrisformler, tillämpa talstilar, anpassa beräkningar och spara arbetsböcker effektivt med Aspose.Cells för Java."
-"title": "Bemästra Excel-matrisformler med Aspose.Cells Java &#5; Effektivisera beräkningar och formatering"
+"title": "Bemästra Excel-matrisformler med Aspose.Cells Java: Effektivisera beräkningar och formatering"
 "url": "/sv/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

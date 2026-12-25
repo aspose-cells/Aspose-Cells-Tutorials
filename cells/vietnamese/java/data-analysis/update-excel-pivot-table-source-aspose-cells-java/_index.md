@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách cập nhật dữ liệu nguồn bảng trục trong Excel bằng Aspose.Cells for Java trong khi vẫn duy trì cấu hình. Hướng dẫn này bao gồm thiết lập, ví dụ mã và các biện pháp thực hành tốt nhất."
-"title": "Cách cập nhật nguồn bảng Pivot Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách cập nhật nguồn bảng Pivot Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/"
 "weight": 1
 ---

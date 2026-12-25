@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как без усилий отобразить строки и столбцы в файлах Excel с помощью Aspose.Cells для Java. Автоматизируйте управление данными с помощью этого всеобъемлющего руководства."
-"title": "Отображение строк и столбцов в Excel с помощью Aspose.Cells Java&#58; Пошаговое руководство"
+"title": "Отображение строк и столбцов в Excel с помощью Aspose.Cells Java: Пошаговое руководство"
 "url": "/ru/java/worksheet-management/unhide-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

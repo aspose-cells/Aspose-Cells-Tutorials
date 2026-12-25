@@ -1,5 +1,5 @@
 ---
-title: "How to Sign and Validate Excel Files Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "How to Sign and Validate Excel Files Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to secure your Excel files with digital signatures using Aspose.Cells for .NET. This guide covers signing, validating, and best practices."
 date: "2025-04-05"
 weight: 1

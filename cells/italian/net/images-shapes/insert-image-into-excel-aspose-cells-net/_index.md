@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come scaricare e inserire immagini nelle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida fornisce passaggi dettagliati, esempi di codice in Java e C# e applicazioni pratiche."
-"title": "Come inserire immagini in Excel utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come inserire immagini in Excel utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/images-shapes/insert-image-into-excel-aspose-cells-net/"
 "weight": 1
 ---

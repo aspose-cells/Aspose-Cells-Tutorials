@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
-"title": "Konvertierung von Excel in HTML&#58; Optimieren Sie die Bildqualität mit Aspose.Cells"
+"title": "Konvertierung von Excel in HTML: Optimieren Sie die Bildqualität mit Aspose.Cells"
 "url": "/de/net/workbook-operations/excel-to-html-conversion-aspose-cells-image-quality/"
 "weight": 1
 ---

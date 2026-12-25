@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengelola skenario Excel secara terprogram menggunakan Aspose.Cells untuk .NET, yang akan meningkatkan keterampilan analisis data dan otomatisasi Anda."
-"title": "Kuasai Manajemen Skenario Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manajemen Skenario Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

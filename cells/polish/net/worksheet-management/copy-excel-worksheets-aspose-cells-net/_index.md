@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak efektywnie kopiować arkusze kalkulacyjne między skoroszytami programu Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij zarządzanie danymi dzięki temu szczegółowemu samouczkowi."
-"title": "Kopiowanie arkuszy kalkulacyjnych programu Excel między skoroszytami za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Kopiowanie arkuszy kalkulacyjnych programu Excel między skoroszytami za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/copy-excel-worksheets-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách quản lý các phiên bản sổ làm việc Excel và tùy chọn tải bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để nâng cao khả năng xử lý dữ liệu của bạn bằng các ví dụ thực tế."
-"title": "Quản lý phiên bản sổ làm việc & tùy chọn tải trong Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý phiên bản sổ làm việc & tùy chọn tải trong Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

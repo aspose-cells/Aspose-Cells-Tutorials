@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Výukový program pro Aspose.Cells.Net"
-"title": "Automatizace Excelu s Aspose.Cells&#58; Vytváření a slučování oblastí"
+"title": "Automatizace Excelu s Aspose.Cells: Vytváření a slučování oblastí"
 "url": "/cs/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

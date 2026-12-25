@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "学习如何使用 Aspose.Cells for Java 自动创建和管理 Excel 工作簿。本指南涵盖实例化、保存和设置页面设置属性。"
-"title": "Aspose.Cells Java&#58; 创建和保存 Excel 工作簿 - 分步指南"
+"title": "Aspose.Cells Java: 创建和保存 Excel 工作簿 - 分步指南"
 "url": "/zh/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

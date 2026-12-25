@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chèn hình ảnh được liên kết động vào tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố để tích hợp liền mạch."
-"title": "Cách chèn hình ảnh liên kết vào Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách chèn hình ảnh liên kết vào Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/images-shapes/insert-linked-pictures-excel-aspose-cells-java/"
 "weight": 1
 ---

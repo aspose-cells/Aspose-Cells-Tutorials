@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как динамически регулировать высоту строк в файлах Excel с помощью Aspose.Cells для .NET, улучшая представление данных и удобочитаемость."
-"title": "Настройка высоты строки Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Настройка высоты строки Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/formatting/excel-row-height-adjustment-aspose-cells-net/"
 "weight": 1
 ---

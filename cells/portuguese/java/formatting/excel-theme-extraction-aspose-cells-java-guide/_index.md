@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a extrair e gerenciar temas de pastas de trabalho do Excel usando o Aspose.Cells para Java. Este guia aborda configuração, exemplos de código e práticas recomendadas."
-"title": "Extraindo Temas do Excel em Java Usando Aspose.Cells&#58; Um Guia Completo"
+"title": "Extraindo Temas do Excel em Java Usando Aspose.Cells: Um Guia Completo"
 "url": "/pt/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

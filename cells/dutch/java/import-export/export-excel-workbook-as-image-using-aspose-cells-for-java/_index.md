@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-werkmappen naar afbeeldingen converteert met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, configuratie en aanpassing van afbeeldingen met praktische voorbeelden."
-"title": "Excel-werkmap exporteren als afbeelding met Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Excel-werkmap exporteren als afbeelding met Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

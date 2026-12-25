@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen kunt maken en vormgeven met Aspose.Cells voor .NET. Deze handleiding behandelt het maken van werkmappen, het bewerken van cellen, stylingtechnieken en meer."
-"title": "Excel-werkmappen maken en stylen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Excel-werkmappen maken en stylen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/excel-workbook-creation-aspose-cells-dotnet/"
 "weight": 1
 ---

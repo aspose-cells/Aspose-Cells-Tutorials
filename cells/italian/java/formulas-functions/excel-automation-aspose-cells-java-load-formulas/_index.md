@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come automatizzare le attività di Excel utilizzando Aspose.Cells per Java. Questa guida illustra come caricare cartelle di lavoro e applicare formule condivise in modo efficiente."
-"title": "Automazione di Excel in Java&#58; caricamento di cartelle di lavoro e applicazione di formule condivise con Aspose.Cells"
+"title": "Automazione di Excel in Java: caricamento di cartelle di lavoro e applicazione di formule condivise con Aspose.Cells"
 "url": "/it/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć, konfigurować i zarządzać skoroszytami programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje instalację, tworzenie skoroszytów, wprowadzanie danych, dostosowywanie czcionek i zarządzanie katalogami."
-"title": "Jak tworzyć i konfigurować skoroszyty programu Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć i konfigurować skoroszyty programu Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 輕鬆建立和儲存 ODS 檔案。本指南涵蓋了從設定到使用架構選項儲存的所有內容。"
-"title": "使用 Aspose.Cells for Java&#58; 建立和儲存 ODS 檔案開發者指南"
+"title": "使用 Aspose.Cells for Java: 建立和儲存 ODS 檔案開發者指南"
 "url": "/zh-hant/java/workbook-operations/create-save-ods-files-aspose-cells-java/"
 "weight": 1
 ---

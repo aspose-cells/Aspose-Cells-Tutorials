@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à gérer et manipuler efficacement les données Excel avec Aspose.Cells pour Java. Ce guide aborde le chargement de classeurs, l'accès aux cellules et l'itération dans les ensembles de données."
-"title": "Maîtrisez la gestion des données Excel en Java avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtrisez la gestion des données Excel en Java avec Aspose.Cells: un guide complet"
 "url": "/fr/java/data-manipulation/excel-data-management-java-aspose-cells/"
 "weight": 1
 ---

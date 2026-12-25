@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách sắp xếp dữ liệu Excel hiệu quả theo màu cột bằng Aspose.Cells for Java. Hướng dẫn này bao gồm các điều kiện tiên quyết, các bước triển khai và ứng dụng thực tế."
-"title": "Cách sắp xếp dữ liệu Excel theo màu cột bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách sắp xếp dữ liệu Excel theo màu cột bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

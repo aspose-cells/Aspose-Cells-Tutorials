@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak ustawić szerokość kolumny w pikselach za pomocą Aspose.Cells dla Java. Ten przewodnik obejmuje instalację, przykłady kodu i praktyczne zastosowania."
-"title": "Ustaw szerokość kolumny w pikselach za pomocą Aspose.Cells dla Java&#58; Kompletny przewodnik"
+"title": "Ustaw szerokość kolumny w pikselach za pomocą Aspose.Cells dla Java: Kompletny przewodnik"
 "url": "/pl/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

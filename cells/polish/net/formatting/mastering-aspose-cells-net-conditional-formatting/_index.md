@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się stosować dynamiczne formatowanie warunkowe w programie Excel za pomocą Aspose.Cells dla .NET. Ulepsz prezentację i analizę danych, korzystając ze skal kolorów, zestawów ikon i dziesięciu najważniejszych reguł."
-"title": "Opanuj formatowanie warunkowe w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj formatowanie warunkowe w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

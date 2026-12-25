@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer Excel-werkmappen maken en stylen met Aspose.Cells voor Java. Leer Excel-taken automatiseren, WordArt-stijlen toepassen en grote datasets efficiënt optimaliseren."
-"title": "Excel-werkmap maken en opmaken met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Excel-werkmap maken en opmaken met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/excel-workbook-creation-aspose-cells-java/"
 "weight": 1
 ---

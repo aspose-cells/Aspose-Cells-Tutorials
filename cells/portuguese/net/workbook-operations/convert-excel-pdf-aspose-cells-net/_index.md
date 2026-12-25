@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a converter arquivos do Excel em PDFs com eficiência usando o Aspose.Cells .NET. Este tutorial aborda os processos de configuração, carregamento e conversão com exemplos de código."
-"title": "Guia completo&#58; converter Excel para PDF usando Aspose.Cells .NET"
+"title": "Guia completo: converter Excel para PDF usando Aspose.Cells .NET"
 "url": "/pt/net/workbook-operations/convert-excel-pdf-aspose-cells-net/"
 "weight": 1
 ---

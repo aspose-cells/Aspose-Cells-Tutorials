@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie odświeżać zagnieżdżone tabele przestawne za pomocą Aspose.Cells dla .NET. Usprawnij swój proces analizy danych i zwiększ produktywność dzięki naszemu przewodnikowi krok po kroku."
-"title": "Jak odświeżyć zagnieżdżone tabele przestawne za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak odświeżyć zagnieżdżone tabele przestawne za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

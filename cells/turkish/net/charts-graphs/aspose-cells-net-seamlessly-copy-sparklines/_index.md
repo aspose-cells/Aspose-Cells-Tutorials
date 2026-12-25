@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET ile C# kullanarak Excel'de kıvılcım çizgilerini nasıl etkili bir şekilde kopyalayacağınızı öğrenin. Kod örnekleri ve en iyi uygulamalarla dolu bu ayrıntılı kılavuzla süreci ustalıkla yönetin."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel'de Sparkline'ları Nasıl Kopyalayabilirsiniz? C# Geliştiricileri İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: Kullanarak Excel'de Sparkline'ları Nasıl Kopyalayabilirsiniz? C# Geliştiricileri İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

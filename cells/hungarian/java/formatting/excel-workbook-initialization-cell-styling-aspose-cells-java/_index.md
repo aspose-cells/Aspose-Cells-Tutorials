@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Sajátítsa el az Excel-munkafüzetek inicializálását és formázását az Aspose.Cells for Java segítségével. Ez az útmutató a munkafüzetek beállítását, a cellák módosítását és a formázási technikákat ismerteti."
-"title": "Excel munkafüzet inicializálása és cellastílusok Aspose.Cells használatával Java-ban&#58; Átfogó útmutató"
+"title": "Excel munkafüzet inicializálása és cellastílusok Aspose.Cells használatával Java-ban: Átfogó útmutató"
 "url": "/hu/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

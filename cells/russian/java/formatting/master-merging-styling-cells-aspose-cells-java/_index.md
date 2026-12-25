@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как объединять и стилизовать ячейки в Excel с помощью Aspose.Cells для Java. Это руководство охватывает объединение, стили, автоматическую подгонку строк и практические приложения."
-"title": "Как объединить и стилизовать ячейки в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как объединить и стилизовать ячейки в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

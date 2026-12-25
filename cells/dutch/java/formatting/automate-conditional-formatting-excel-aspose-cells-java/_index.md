@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u voorwaardelijke opmaak in Excel kunt automatiseren met Aspose.Cells voor Java. Stroomlijn uw workflow en verbeter uw productiviteit door dynamische regels efficiënt toe te passen."
-"title": "Automatiseer voorwaardelijke opmaak in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Automatiseer voorwaardelijke opmaak in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/"
 "weight": 1
 ---

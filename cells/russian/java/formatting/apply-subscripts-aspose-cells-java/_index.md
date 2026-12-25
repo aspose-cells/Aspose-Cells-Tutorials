@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как применять подстрочные и надстрочные индексы в Excel с помощью Aspose.Cells для Java. Это пошаговое руководство охватывает настройку, реализацию и практическое применение."
-"title": "Применение индексов в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Применение индексов в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

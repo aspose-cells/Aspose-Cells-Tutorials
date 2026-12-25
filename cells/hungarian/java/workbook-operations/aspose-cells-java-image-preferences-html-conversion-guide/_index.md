@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan állíthatja be a képbeállításokat HTML-konverzió során az Aspose.Cells for Java használatával. Ez az útmutató kiváló minőségű vizuális megjelenítést biztosít összetett Excel-fájlok konvertálásakor."
-"title": "Aspose.Cells Java-ban&#58; Képbeállítások beállítása Excel fájlok HTML konvertálásához"
+"title": "Aspose.Cells Java-ban: Képbeállítások beállítása Excel fájlok HTML konvertálásához"
 "url": "/hu/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/"
 "weight": 1
 ---

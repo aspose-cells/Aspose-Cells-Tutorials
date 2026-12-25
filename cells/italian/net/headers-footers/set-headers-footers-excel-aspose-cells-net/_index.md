@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come impostare intestazioni e piè di pagina in Excel tramite codice utilizzando Aspose.Cells per .NET. Questa guida illustra installazione, configurazione e applicazioni pratiche."
-"title": "Impostare intestazioni e piè di pagina in Excel utilizzando Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Impostare intestazioni e piè di pagina in Excel utilizzando Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

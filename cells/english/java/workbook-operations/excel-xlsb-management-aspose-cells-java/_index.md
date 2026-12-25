@@ -1,5 +1,5 @@
 ---
-title: "Master Excel XLSB File Management in Java with Aspose.Cells&#58; Load and Modify DB Connections"
+title: "Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections"
 description: "Learn how to manage Excel XLSB files using Aspose.Cells for Java. This tutorial covers loading, modifying database connections, and saving changes efficiently."
 date: "2025-04-09"
 weight: 1

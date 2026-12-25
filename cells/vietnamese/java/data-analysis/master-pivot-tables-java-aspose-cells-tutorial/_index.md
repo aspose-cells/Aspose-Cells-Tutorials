@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tạo và quản lý bảng trục hiệu quả trong Java bằng Aspose.Cells. Hướng dẫn từng bước này bao gồm mọi thứ từ thiết lập đến các kỹ thuật phân tích dữ liệu nâng cao."
-"title": "Làm chủ Pivot Tables trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện về phân tích dữ liệu"
+"title": "Làm chủ Pivot Tables trong Java với Aspose.Cells: Hướng dẫn toàn diện về phân tích dữ liệu"
 "url": "/vi/java/data-analysis/master-pivot-tables-java-aspose-cells-tutorial/"
 "weight": 1
 ---

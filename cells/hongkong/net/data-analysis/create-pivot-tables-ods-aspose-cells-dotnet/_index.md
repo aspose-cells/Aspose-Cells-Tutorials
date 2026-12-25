@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 OpenDocument 電子表格 (ODS) 檔案中建立和管理資料透視表。本指南提供了帶有程式碼範例的逐步教學。"
-"title": "使用 Aspose.Cells .NET 在 ODS 檔案中建立資料透視表&#58;逐步指南"
+"title": "使用 Aspose.Cells .NET 在 ODS 檔案中建立資料透視表:逐步指南"
 "url": "/zh-hant/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

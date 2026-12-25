@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně spravovat sešity a listy aplikace Excel pomocí Aspose.Cells pro .NET. Tento tutoriál se zabývá vytvářením instancí sešitů, slučováním buněk, zalamováním textu a dalšími oblastmi."
-"title": "Manipulace s hlavním sešitem pomocí Aspose.Cells pro .NET&#58; Komplexní průvodce správou pracovních listů"
+"title": "Manipulace s hlavním sešitem pomocí Aspose.Cells pro .NET: Komplexní průvodce správou pracovních listů"
 "url": "/cs/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

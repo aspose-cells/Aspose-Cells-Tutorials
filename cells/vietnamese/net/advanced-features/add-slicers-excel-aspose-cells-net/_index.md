@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm bộ lọc vào bảng Excel một cách linh hoạt bằng Aspose.Cells cho .NET, chuyển đổi báo cáo tĩnh thành bảng thông tin tương tác."
-"title": "Cách Thêm Slicer Vào Bảng Excel Sử Dụng Aspose.Cells Cho .NET&#58; Hướng Dẫn Toàn Diện"
+"title": "Cách Thêm Slicer Vào Bảng Excel Sử Dụng Aspose.Cells Cho .NET: Hướng Dẫn Toàn Diện"
 "url": "/vi/net/advanced-features/add-slicers-excel-aspose-cells-net/"
 "weight": 1
 ---

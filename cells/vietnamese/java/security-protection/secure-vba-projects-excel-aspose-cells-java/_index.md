@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tải, truy cập và bảo mật các dự án VBA trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến bảo mật sổ làm việc của bạn."
-"title": "Bảo mật các dự án Excel VBA bằng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Bảo mật các dự án Excel VBA bằng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/secure-vba-projects-excel-aspose-cells-java/"
 "weight": 1
 ---

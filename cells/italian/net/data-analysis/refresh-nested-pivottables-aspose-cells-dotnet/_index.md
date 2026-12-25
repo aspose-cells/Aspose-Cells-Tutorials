@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aggiornare in modo efficiente le tabelle pivot nidificate utilizzando Aspose.Cells per .NET. Semplifica il flusso di lavoro di analisi dei dati e aumenta la produttività con la nostra guida passo passo."
-"title": "Come aggiornare le tabelle pivot nidificate utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come aggiornare le tabelle pivot nidificate utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-analysis/refresh-nested-pivottables-aspose-cells-dotnet/"
 "weight": 1
 ---

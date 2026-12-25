@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wydajnie wstawiać wiersze do plików Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, najlepsze praktyki i wskazówki dotyczące wydajności dla programistów."
-"title": "Wstawianie wiersza w programie Excel przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik dla programistów C#"
+"title": "Wstawianie wiersza w programie Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik dla programistów C#"
 "url": "/pl/net/worksheet-management/excel-insert-row-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Workbooks with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Automate Excel Workbooks with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to automate Excel workbook creation and styling using Aspose.Cells for .NET. This guide covers installation, usage, and advanced features."
 date: "2025-04-05"
 weight: 1

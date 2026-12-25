@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare le attività di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra il caricamento delle cartelle di lavoro e il calcolo della larghezza del testo nelle celle."
-"title": "Automazione di Excel con Aspose.Cells per .NET&#58; carica la cartella di lavoro e calcola la larghezza del testo"
+"title": "Automazione di Excel con Aspose.Cells per .NET: carica la cartella di lavoro e calcola la larghezza del testo"
 "url": "/it/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

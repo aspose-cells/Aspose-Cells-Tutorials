@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Научитесь задавать формулы массива, применять стили чисел, настраивать вычисления и эффективно сохранять рабочие книги с помощью Aspose.Cells для Java."
-"title": "Освойте формулы массива Excel с помощью Aspose.Cells Java&#58; Оптимизируйте вычисления и форматирование"
+"title": "Освойте формулы массива Excel с помощью Aspose.Cells Java: Оптимизируйте вычисления и форматирование"
 "url": "/ru/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

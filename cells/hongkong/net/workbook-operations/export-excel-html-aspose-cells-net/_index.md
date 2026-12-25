@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "透過本綜合指南了解如何使用 Aspose.Cells for .NET 將 Excel 檔案無縫轉換為互動式 HTML。非常適合網路發布和數據共享。"
-"title": "使用 Aspose.Cells for .NET 將 Excel 匯出為 HTML&#58;完整指南"
+"title": "使用 Aspose.Cells for .NET 將 Excel 匯出為 HTML:完整指南"
 "url": "/zh-hant/net/workbook-operations/export-excel-html-aspose-cells-net/"
 "weight": 1
 ---

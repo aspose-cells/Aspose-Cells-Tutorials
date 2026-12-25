@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Java 中的 Aspose.Cells 配置資料透視表選項，包括顯示空值和儲存變更。今天就增強您的數據分析技能。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中配置資料透視表選項&#58;完整指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中配置資料透視表選項:完整指南"
 "url": "/zh-hant/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

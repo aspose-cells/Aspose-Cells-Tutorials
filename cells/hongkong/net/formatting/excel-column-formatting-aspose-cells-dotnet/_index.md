@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動化和增強 Excel 列格式，確保電子表格的一致性和效率。"
-"title": "使用 Aspose.Cells .NET&#58; 自動化 Excel 欄位格式化綜合指南"
+"title": "使用 Aspose.Cells .NET: 自動化 Excel 欄位格式化綜合指南"
 "url": "/zh-hant/net/formatting/excel-column-formatting-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak manipulować tabelami Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, dostęp, modyfikację i wydajne zapisywanie danych tabeli."
-"title": "Aspose.Cells Java&#58; Opanowanie manipulacji tabelami Excela za pomocą komórek"
+"title": "Aspose.Cells Java: Opanowanie manipulacji tabelami Excela za pomocą komórek"
 "url": "/pl/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

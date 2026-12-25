@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "C# dilinde Aspose.Cells ile Excel sayfalarının kilidini açmayı ve korumayı öğrenin. Bu kılavuz tüm sütunların kilidini açmayı, belirli olanları kilitlemeyi ve çalışma sayfalarınızı güvenceye almayı kapsar."
-"title": "C#&#58;te Aspose.Cells Kullanarak Excel Sayfalarının Kilidini Açın ve Koruyun Tam Bir Kılavuz"
+"title": "C#:te Aspose.Cells Kullanarak Excel Sayfalarının Kilidini Açın ve Koruyun Tam Bir Kılavuz"
 "url": "/tr/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

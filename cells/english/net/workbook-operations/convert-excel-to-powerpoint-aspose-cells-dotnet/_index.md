@@ -1,5 +1,5 @@
 ---
-title: "How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide"
 description: "Automate the conversion of Excel files to PowerPoint presentations using Aspose.Cells for .NET, saving time and ensuring accuracy."
 date: "2025-04-05"
 weight: 1

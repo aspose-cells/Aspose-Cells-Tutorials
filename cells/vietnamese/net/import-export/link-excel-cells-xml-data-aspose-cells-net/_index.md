@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tích hợp liền mạch dữ liệu XML động vào Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật liên kết và ứng dụng thực tế."
-"title": "Liên kết các ô Excel với dữ liệu XML bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Liên kết các ô Excel với dữ liệu XML bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

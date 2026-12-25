@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarını özel kaynak yönetimiyle PDF'ye nasıl dönüştüreceğinizi öğrenin. Belge iş akışlarınızı verimli bir şekilde kolaylaştırın."
-"title": "Kapsamlı Kılavuz&#58; Java'da Aspose.Cells Kullanarak Excel'den PDF'e Dönüştürme"
+"title": "Kapsamlı Kılavuz: Java'da Aspose.Cells Kullanarak Excel'den PDF'e Dönüştürme"
 "url": "/tr/java/workbook-operations/excel-to-pdf-conversion-aspose-cells-java/"
 "weight": 1
 ---

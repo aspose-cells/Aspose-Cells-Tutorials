@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Nắm vững cách xử lý sự kiện đối tượng vẽ trong Excel bằng Aspose.Cells cho Java. Học cách thao tác hình dạng và chuyển đổi sổ làm việc sang PDF."
-"title": "Xử lý sự kiện đối tượng vẽ Excel với Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Xử lý sự kiện đối tượng vẽ Excel với Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-shapes/mastering-draw-object-event-handling-excel-aspose-cells-java/"
 "weight": 1
 ---

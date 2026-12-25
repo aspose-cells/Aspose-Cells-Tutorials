@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du kan förbättra dina Excel-arbetsböcker genom att lägga till webbtillägg och åtgärdsfönster med Aspose.Cells för Java, vilket förbättrar produktiviteten och datainteraktionen."
-"title": "Förbättra Excel med Aspose.Cells &#53; Integrera webbtillägg och aktivitetsfönster med Java"
+"title": "Förbättra Excel med Aspose.Cells: Integrera webbtillägg och aktivitetsfönster med Java"
 "url": "/sv/java/integration-interoperability/enhance-excel-aspose-cells-web-extensions-task-panes/"
 "weight": 1
 ---

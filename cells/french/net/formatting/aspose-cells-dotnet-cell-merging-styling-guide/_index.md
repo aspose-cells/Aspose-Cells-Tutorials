@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à fusionner des cellules et à appliquer des styles avec Aspose.Cells pour .NET. Optimisez l'automatisation de vos opérations Excel grâce à des polices, des couleurs et des fonctionnalités de fusion de cellules personnalisées."
-"title": "Aspose.Cells pour .NET &#58; Maîtriser la fusion et le style des cellules dans les classeurs Excel"
+"title": "Aspose.Cells pour .NET: Maîtriser la fusion et le style des cellules dans les classeurs Excel"
 "url": "/fr/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

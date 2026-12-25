@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a rotar texto dentro de formas en Excel con Aspose.Cells para .NET. Esta guía paso a paso mejorará sus habilidades de presentación de datos."
-"title": "Cómo rotar texto con formas en Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo rotar texto con formas en Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/images-shapes/rotate-text-shapes-excel-aspose-cells-net/"
 "weight": 1
 ---

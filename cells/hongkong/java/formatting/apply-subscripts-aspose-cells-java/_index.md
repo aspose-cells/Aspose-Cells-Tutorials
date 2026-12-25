@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中套用下標和上標。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中套用下標&#58;完整指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中套用下標:完整指南"
 "url": "/zh-hant/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

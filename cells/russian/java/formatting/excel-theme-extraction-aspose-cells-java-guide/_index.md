@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как извлекать и управлять темами из книг Excel с помощью Aspose.Cells для Java. В этом руководстве описывается настройка, примеры кода и передовые практики."
-"title": "Извлечение тем Excel в Java с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Извлечение тем Excel в Java с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/java/formatting/excel-theme-extraction-aspose-cells-java-guide/"
 "weight": 1
 ---

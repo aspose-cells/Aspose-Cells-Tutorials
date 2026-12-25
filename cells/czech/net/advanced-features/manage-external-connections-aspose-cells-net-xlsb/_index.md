@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Naučte se, jak spravovat externí připojení v souborech XLSB pomocí Aspose.Cells pro .NET. Tato příručka se zabývá efektivním čtením, úpravou a ukládáním databázových připojení."
-"title": "Správa externích připojení v souborech XLSB pomocí Aspose.Cells .NET&#58; Komplexní průvodce"
+"title": "Správa externích připojení v souborech XLSB pomocí Aspose.Cells .NET: Komplexní průvodce"
 "url": "/cs/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

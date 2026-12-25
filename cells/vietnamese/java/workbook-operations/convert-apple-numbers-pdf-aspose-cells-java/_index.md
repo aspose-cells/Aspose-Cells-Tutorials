@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chuyển đổi bảng tính Apple Numbers thành PDF bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi Apple Numbers sang PDF bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi Apple Numbers sang PDF bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/convert-apple-numbers-pdf-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser vos tâches Excel avec Aspose.Cells pour .NET. Créez des classeurs, appliquez des formules comme IFNA et RECHERCHEV, et optimisez efficacement vos processus de données."
-"title": "Automatisation d'Excel avec Aspose.Cells .NET &#58; maîtriser les calculs de classeurs et de formules"
+"title": "Automatisation d'Excel avec Aspose.Cells .NET: maîtriser les calculs de classeurs et de formules"
 "url": "/fr/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

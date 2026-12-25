@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "透過本逐步指南了解如何使用 Aspose.Cells for Java 將 Excel 工作簿無縫轉換為可擴展的 SVG 文件，非常適合 Web 應用程式和簡報。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 工作表轉換為 SVG綜合指南"
+"title": "使用 Aspose.Cells Java: 將 Excel 工作表轉換為 SVG綜合指南"
 "url": "/zh-hant/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

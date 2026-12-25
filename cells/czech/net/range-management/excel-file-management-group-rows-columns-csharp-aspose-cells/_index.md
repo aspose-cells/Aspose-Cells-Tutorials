@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně seskupovat a spravovat řádky/sloupce v souborech Excelu pomocí C# s Aspose.Cells. Zlepšete si své dovednosti v analýze dat ještě dnes."
-"title": "Seskupování řádků a sloupců v souborech Excelu pomocí jazyka C#&#58; Komplexní průvodce Aspose.Cells"
+"title": "Seskupování řádků a sloupců v souborech Excelu pomocí jazyka C#: Komplexní průvodce Aspose.Cells"
 "url": "/cs/net/range-management/excel-file-management-group-rows-columns-csharp-aspose-cells/"
 "weight": 1
 ---

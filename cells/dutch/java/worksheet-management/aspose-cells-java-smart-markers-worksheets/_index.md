@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-bestandsgeneratie kunt automatiseren met Aspose.Cells voor Java met slimme markeringen. Stroomlijn uw gegevensbeheer en optimaliseer uw workflow vandaag nog."
-"title": "Aspose.Cells Java onder de knie krijgen&#58; slimme markeringen gebruiken voor dynamische gegevens in werkbladen"
+"title": "Aspose.Cells Java onder de knie krijgen: slimme markeringen gebruiken voor dynamische gegevens in werkbladen"
 "url": "/nl/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/"
 "weight": 1
 ---

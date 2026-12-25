@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u draaitabellen in OpenDocument Spreadsheet (ODS)-bestanden kunt maken en beheren met Aspose.Cells voor .NET. Deze handleiding biedt een stapsgewijze handleiding met codevoorbeelden."
-"title": "Draaitabellen maken in ODS-bestanden met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Draaitabellen maken in ODS-bestanden met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

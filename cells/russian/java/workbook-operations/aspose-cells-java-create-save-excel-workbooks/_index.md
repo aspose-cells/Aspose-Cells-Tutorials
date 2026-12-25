@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как автоматизировать создание и управление книгами Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается создание экземпляров, сохранение и настройка свойств страницы."
-"title": "Aspose.Cells Java&#58; Создание и сохранение рабочих книг Excel — пошаговое руководство"
+"title": "Aspose.Cells Java: Создание и сохранение рабочих книг Excel — пошаговое руководство"
 "url": "/ru/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

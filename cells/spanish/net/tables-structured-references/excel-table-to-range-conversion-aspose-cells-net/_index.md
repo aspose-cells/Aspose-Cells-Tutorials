@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a convertir eficientemente tablas de Excel en rangos con Aspose.Cells para .NET. Esta guía abarca la configuración, las técnicas de conversión y sus aplicaciones prácticas."
-"title": "Convertir tablas de Excel en rangos con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Convertir tablas de Excel en rangos con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/tables-structured-references/excel-table-to-range-conversion-aspose-cells-net/"
 "weight": 1
 ---

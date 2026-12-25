@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a agregar hojas de cálculo a archivos de Excel mediante programación con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Agregar hojas de cálculo a archivos de Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Agregar hojas de cálculo a archivos de Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/worksheet-management/add-worksheets-aspose-cells-dotnet/"
 "weight": 1
 ---

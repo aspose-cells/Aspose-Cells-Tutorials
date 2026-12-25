@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à fusionner efficacement des cellules dans des fichiers Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, la détection et la fusion de cellules, avec des exemples de code."
-"title": "Annuler la fusion de cellules Excel en Java à l'aide d'Aspose.Cells &#58; un guide étape par étape"
+"title": "Annuler la fusion de cellules Excel en Java à l'aide d'Aspose.Cells: un guide étape par étape"
 "url": "/fr/java/range-management/unmerge-excel-cells-aspose-cells-java-guide/"
 "weight": 1
 ---

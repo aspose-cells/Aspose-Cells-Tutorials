@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tải, sửa đổi và lưu bảng trục trong Excel bằng Aspose.Cells for Java. Lý tưởng cho phân tích dữ liệu, báo cáo tự động và bảng thông tin BI."
-"title": "Làm chủ Pivot Table trong Excel bằng Aspose.Cells for Java&#58; Hướng dẫn toàn diện về phân tích dữ liệu"
+"title": "Làm chủ Pivot Table trong Excel bằng Aspose.Cells for Java: Hướng dẫn toàn diện về phân tích dữ liệu"
 "url": "/vi/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/"
 "weight": 1
 ---

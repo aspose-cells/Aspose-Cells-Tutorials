@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel, Word ve PowerPoint'te dosya formatı algılamada ustalaşın. Belge işlemeyi verimli bir şekilde nasıl otomatikleştireceğinizi öğrenin."
-"title": "Aspose.Cells .NET ile Dosya Biçimlerini Algılama&#58; Çalışma Kitabı İşlemleri İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET ile Dosya Biçimlerini Algılama: Çalışma Kitabı İşlemleri İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 自動執行 Excel 任務。本指南涵蓋如何載入工作簿和有效地找到資料。"
-"title": "使用 Aspose.Cells Java 實現 Excel 自動化&#58;在工作簿中載入和尋找數據"
+"title": "使用 Aspose.Cells Java 實現 Excel 自動化:在工作簿中載入和尋找數據"
 "url": "/zh-hant/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

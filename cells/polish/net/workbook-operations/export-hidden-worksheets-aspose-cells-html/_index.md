@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak eksportować ukryte arkusze kalkulacyjne z plików Excel do HTML za pomocą Aspose.Cells dla .NET. Zapewnij pełną widoczność danych dzięki temu szczegółowemu przewodnikowi."
-"title": "Eksportuj ukryte arkusze kalkulacyjne do HTML za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Eksportuj ukryte arkusze kalkulacyjne do HTML za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/export-hidden-worksheets-aspose-cells-html/"
 "weight": 1
 ---

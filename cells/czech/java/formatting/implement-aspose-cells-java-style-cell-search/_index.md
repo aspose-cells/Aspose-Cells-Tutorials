@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak automatizovat vyhledávání buněk na základě stylů v Excelu pomocí Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, vyhledáváním podle stylu a programovou úpravou buněk."
-"title": "Implementace Aspose.Cells pro Javu&#58; Zvládnutí vyhledávání buněk na základě stylů v Excelu"
+"title": "Implementace Aspose.Cells pro Javu: Zvládnutí vyhledávání buněk na základě stylů v Excelu"
 "url": "/cs/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

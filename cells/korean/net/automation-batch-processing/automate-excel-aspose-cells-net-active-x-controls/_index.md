@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 생성을 자동화하고, 대화형 ActiveX 컨트롤을 추가하고, 저장하는 방법을 알아보세요. 데이터 기반 환경에서 생산성을 향상시키는 데 적합합니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 자동화&#58; ActiveX 컨트롤 생성 및 관리"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 자동화: ActiveX 컨트롤 생성 및 관리"
 "url": "/ko/net/automation-batch-processing/automate-excel-aspose-cells-net-active-x-controls/"
 "weight": 1
 ---

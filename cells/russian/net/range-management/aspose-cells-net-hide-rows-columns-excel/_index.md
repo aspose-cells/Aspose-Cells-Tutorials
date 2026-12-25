@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как скрыть строки и столбцы в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Как скрыть строки и столбцы в Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Как скрыть строки и столбцы в Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/range-management/aspose-cells-net-hide-rows-columns-excel/"
 "weight": 1
 ---

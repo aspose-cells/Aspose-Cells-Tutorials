@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как использовать Aspose.Cells для .NET для открытия и обработки файлов Excel через FileStream, настройки разрывов страниц и улучшения навыков автоматизации Excel."
-"title": "Мастер манипуляций с файлами Excel .NET с помощью Aspose.Cells&#58; Руководство по FileStream и разрывам страниц"
+"title": "Мастер манипуляций с файлами Excel .NET с помощью Aspose.Cells: Руководство по FileStream и разрывам страниц"
 "url": "/ru/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

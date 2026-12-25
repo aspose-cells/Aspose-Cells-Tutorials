@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kopiowanie wierszy głównych w programie Excel z Aspose.Cells dla .NET. Naucz się automatyzować zadania, zachowywać formatowanie i ulepszać przepływy pracy za pomocą języka C#."
-"title": "Zautomatyzuj kopiowanie wierszy programu Excel za pomocą Aspose.Cells .NET&#58; Kompletny przewodnik"
+"title": "Zautomatyzuj kopiowanie wierszy programu Excel za pomocą Aspose.Cells .NET: Kompletny przewodnik"
 "url": "/pl/net/automation-batch-processing/excel-row-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

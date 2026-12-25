@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tự động xử lý tệp Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm tải, sửa đổi và lưu sổ làm việc hiệu quả."
-"title": "Thao tác sổ làm việc Excel trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Thao tác sổ làm việc Excel trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET용 Aspose.Cells 라이선스를 설정하고 인증하여 애플리케이션이 제한 없이 실행되도록 하는 방법을 알아보세요. 실제 예제와 함께 이 포괄적인 가이드를 따라해 보세요."
-"title": ".NET에서 Aspose.Cells 라이선스를 설정하고 확인하는 방법&#58; 완벽한 가이드"
+"title": ".NET에서 Aspose.Cells 라이선스를 설정하고 확인하는 방법: 완벽한 가이드"
 "url": "/ko/net/getting-started/aspose-cells-license-setup-dotnet-guide/"
 "weight": 1
 ---

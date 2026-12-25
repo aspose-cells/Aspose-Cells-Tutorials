@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuat dan menerapkan daftar validasi data di Excel menggunakan Aspose.Cells untuk Java. Pastikan integritas data dan kurangi kesalahan dengan panduan lengkap ini."
-"title": "Cara Membuat Daftar Validasi Data Excel dengan Aspose.Cells untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Daftar Validasi Data Excel dengan Aspose.Cells untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/data-validation/excel-data-validation-aspose-cells-java/"
 "weight": 1
 ---

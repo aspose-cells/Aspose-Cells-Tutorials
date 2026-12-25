@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Vorgänge mit Aspose.Cells für .NET automatisieren, einschließlich Arbeitsmappenverwaltung, Globalisierungseinstellungen und dynamischer Berechnungen."
-"title": "Excel-Automatisierung mit Aspose.Cells .NET&#58; Master Workbook Operations & Globalisierung"
+"title": "Excel-Automatisierung mit Aspose.Cells .NET: Master Workbook Operations & Globalisierung"
 "url": "/de/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

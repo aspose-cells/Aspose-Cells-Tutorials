@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a automatizar la creación y el formato de libros de Excel en Java con Aspose.Cells. Esta guía abarca la configuración, la manipulación de libros y las técnicas de formato de celdas."
-"title": "Aspose.Cells para Java&#58; Cómo crear y formatear libros de Excel de forma eficiente"
+"title": "Aspose.Cells para Java: Cómo crear y formatear libros de Excel de forma eficiente"
 "url": "/es/java/getting-started/aspose-cells-java-workbook-creation-guide/"
 "weight": 1
 ---

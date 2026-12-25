@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-bestanden dynamisch kunt vullen met Aspose.Cells en DataTables in uw .NET-applicaties. Volg deze complete handleiding om de efficiëntie van uw gegevensmanipulatie te verbeteren."
-"title": "Slimme markeringen integreren met DataTables in Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Slimme markeringen integreren met DataTables in Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/data-manipulation/integrate-smart-markers-datatables-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer moeiteloos Excel-bestanden beheren en analyseren in Java met Aspose.Cells. Deze handleiding behandelt het laden van werkmappen, het openen van benoemde bereiken en meer."
-"title": "Leer Excel-bewerkingen in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Leer Excel-bewerkingen in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/excel-file-operations-java-aspose-cells-guide/"
 "weight": 1
 ---

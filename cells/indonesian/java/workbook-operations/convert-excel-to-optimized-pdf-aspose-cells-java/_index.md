@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengonversi file Excel ke PDF yang dioptimalkan dengan Aspose.Cells untuk Java. Panduan ini mencakup pemuatan buku kerja, pengaturan opsi pengoptimalan, dan penyimpanan sebagai PDF."
-"title": "Konversi Excel ke PDF yang Dioptimalkan menggunakan Aspose.Cells Java&#58; Panduan Langkah demi Langkah"
+"title": "Konversi Excel ke PDF yang Dioptimalkan menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah"
 "url": "/id/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/"
 "weight": 1
 ---

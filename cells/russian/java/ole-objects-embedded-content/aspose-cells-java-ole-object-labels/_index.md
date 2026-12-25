@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как изменять и проверять метки объектов OLE в Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, примеры кодирования и практические приложения."
-"title": "Изменение и проверка меток объектов OLE в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Изменение и проверка меток объектов OLE в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

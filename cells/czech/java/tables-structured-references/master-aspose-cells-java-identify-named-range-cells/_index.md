@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak používat Aspose.Cells s Javou k efektivní identifikaci a manipulaci s buňkami v pojmenovaných oblastech v tabulkách Excelu."
-"title": "Zvládnutí Aspose.Cells v Javě&#58; Identifikace buněk v pojmenované oblasti pro manipulaci s daty v Excelu"
+"title": "Zvládnutí Aspose.Cells v Javě: Identifikace buněk v pojmenované oblasti pro manipulaci s daty v Excelu"
 "url": "/cs/java/tables-structured-references/master-aspose-cells-java-identify-named-range-cells/"
 "weight": 1
 ---

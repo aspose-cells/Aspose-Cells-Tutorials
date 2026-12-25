@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý và hiển thị các liên kết ngoài trong sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, tải sổ làm việc và lặp qua các liên kết."
-"title": "Làm chủ liên kết ngoài Excel với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ liên kết ngoài Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

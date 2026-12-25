@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं को सुरक्षित करने का तरीका जानें। संवेदनशील डेटा की सुरक्षा के लिए पासवर्ड सुरक्षा और मजबूत एन्क्रिप्शन लागू करें।"
-"title": "Aspose.Cells for Java&#58; पासवर्ड सुरक्षा और एन्क्रिप्शन के साथ Excel कार्यपुस्तिकाओं को सुरक्षित करें"
+"title": "Aspose.Cells for Java: पासवर्ड सुरक्षा और एन्क्रिप्शन के साथ Excel कार्यपुस्तिकाओं को सुरक्षित करें"
 "url": "/hi/java/security-protection/aspose-cells-java-secure-excel-workbooks/"
 "weight": 1
 ---

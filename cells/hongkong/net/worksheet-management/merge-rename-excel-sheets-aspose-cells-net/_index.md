@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將多個 Excel 檔案合併為一個並依序重新命名工作表。透過這份綜合指南提高生產力並簡化工作流程。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 合併和重新命名 Excel 工作表逐步指南"
+"title": "如何使用 Aspose.Cells for .NET: 合併和重新命名 Excel 工作表逐步指南"
 "url": "/zh-hant/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/"
 "weight": 1
 ---

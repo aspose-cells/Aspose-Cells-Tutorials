@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách điền dữ liệu lồng nhau vào bảng tính Excel một cách hiệu quả bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập sổ làm việc, triển khai các điểm đánh dấu thông minh và xử lý các tập dữ liệu phức tạp."
-"title": "Điền dữ liệu lồng nhau vào Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Điền dữ liệu lồng nhau vào Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/"
 "weight": 1
 ---

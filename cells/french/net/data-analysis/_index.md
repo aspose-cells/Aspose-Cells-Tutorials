@@ -1,6 +1,6 @@
 ---
 "description": "Apprenez de puissantes techniques d'analyse de données à l'aide de tableaux croisés dynamiques, de filtrage, de tri et de fonctionnalités Excel avancées avec Aspose.Cells .NET."
-"title": "Analyse de données Excel &#58; informations et rapports avancés"
+"title": "Analyse de données Excel: informations et rapports avancés"
 "url": "/fr/net/data-analysis/"
 "weight": 10
 ---

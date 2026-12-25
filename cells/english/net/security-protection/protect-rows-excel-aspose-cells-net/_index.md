@@ -1,5 +1,5 @@
 ---
-title: "How to Protect Rows in Excel Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "How to Protect Rows in Excel Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to protect rows in Excel with Aspose.Cells for .NET. This guide covers setup, unlocking and locking techniques, worksheet protection, and real-world applications."
 date: "2025-04-06"
 weight: 1

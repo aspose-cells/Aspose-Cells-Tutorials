@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naucz się optymalizować skoroszyty programu Excel w Javie za pomocą Aspose.Cells, aby zwiększyć wydajność i zmniejszyć zużycie pamięci. Ten przewodnik obejmuje konfigurację skoroszytu, zarządzanie arkuszami, scalanie komórek, hiperłącza i wydajne techniki zapisywania."
-"title": "Optymalizacja skoroszytów programu Excel w języku Java przy użyciu Aspose.Cells&#58; Przewodnik po wydajności"
+"title": "Optymalizacja skoroszytów programu Excel w języku Java przy użyciu Aspose.Cells: Przewodnik po wydajności"
 "url": "/pl/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 鎖定或解鎖儲存格來保護您的 Excel 工作簿。本指南介紹如何輕鬆建立、修改和保護工作表。"
-"title": "使用 Aspose.Cells for Java 解鎖和鎖定 Excel 儲存格&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 解鎖和鎖定 Excel 儲存格:綜合指南"
 "url": "/zh-hant/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

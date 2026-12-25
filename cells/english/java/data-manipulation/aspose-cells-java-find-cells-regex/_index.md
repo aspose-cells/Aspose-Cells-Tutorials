@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Find Cells Using Regular Expressions in Excel"
+title: "Mastering Aspose.Cells Java: Find Cells Using Regular Expressions in Excel"
 description: "Learn how to use Aspose.Cells for Java to find cells with regex patterns in Excel. Enhance your data manipulation skills with this comprehensive guide."
 date: "2025-04-07"
 weight: 1

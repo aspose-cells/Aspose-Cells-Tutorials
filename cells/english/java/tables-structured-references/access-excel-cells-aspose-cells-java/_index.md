@@ -1,5 +1,5 @@
 ---
-title: "Access Excel Cells by Name Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Access Excel Cells by Name Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to access and manipulate Excel cells by name with Aspose.Cells for Java, enhancing code readability and maintainability. Ideal for developers working with large datasets."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách truy cập và thao tác dữ liệu bảng trục trong tệp Excel bằng Aspose.Cells với Java. Hướng dẫn này bao gồm thiết lập, tải sổ làm việc, truy cập bảng tính và nhiều hơn nữa."
-"title": "Làm chủ Aspose.Cells cho Java&#58; Truy cập dữ liệu bảng Pivot trong tệp Excel"
+"title": "Làm chủ Aspose.Cells cho Java: Truy cập dữ liệu bảng Pivot trong tệp Excel"
 "url": "/vi/java/data-analysis/aspose-cells-java-pivot-table-data/"
 "weight": 1
 ---

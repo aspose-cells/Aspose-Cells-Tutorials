@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как использовать Aspose.Cells для .NET для создания безопасных, защищенных паролем PDF-документов. Повысьте безопасность документов без усилий."
-"title": "Создавайте защищенные PDF-файлы с помощью Aspose.Cells for .NET&#58; Защита паролем и функции безопасности"
+"title": "Создавайте защищенные PDF-файлы с помощью Aspose.Cells for .NET: Защита паролем и функции безопасности"
 "url": "/ru/net/security-protection/secure-pdf-creation-aspose-cells-net/"
 "weight": 1
 ---

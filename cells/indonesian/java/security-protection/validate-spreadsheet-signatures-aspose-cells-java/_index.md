@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara memvalidasi tanda tangan digital dalam file Excel menggunakan Aspose.Cells untuk Java, memastikan integritas dan keamanan data dengan panduan langkah demi langkah kami."
-"title": "Cara Memvalidasi Tanda Tangan Digital Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Memvalidasi Tanda Tangan Digital Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

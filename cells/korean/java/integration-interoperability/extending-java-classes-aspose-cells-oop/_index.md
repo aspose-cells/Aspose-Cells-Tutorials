@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 강력한 스프레드시트 기능을 통합하는 동시에 객체 지향 프로그래밍(OOP) 원칙을 사용하여 Java에서 클래스를 확장하는 방법을 알아보세요."
-"title": "Aspose.Cells를 활용한 Java 클래스 확장 마스터하기&#58; OOP 및 스프레드시트 통합 가이드"
+"title": "Aspose.Cells를 활용한 Java 클래스 확장 마스터하기: OOP 및 스프레드시트 통합 가이드"
 "url": "/ko/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

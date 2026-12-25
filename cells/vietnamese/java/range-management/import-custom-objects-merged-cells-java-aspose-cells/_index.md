@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách nhập hiệu quả các đối tượng tùy chỉnh vào các ô đã hợp nhất trong Excel bằng Aspose.Cells for Java. Làm chủ việc xử lý dữ liệu với hướng dẫn toàn diện này."
-"title": "Nhập Đối tượng Tùy chỉnh vào Ô Excel Đã hợp nhất Sử dụng Aspose.Cells cho Java&#58; Hướng dẫn Toàn diện"
+"title": "Nhập Đối tượng Tùy chỉnh vào Ô Excel Đã hợp nhất Sử dụng Aspose.Cells cho Java: Hướng dẫn Toàn diện"
 "url": "/vi/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

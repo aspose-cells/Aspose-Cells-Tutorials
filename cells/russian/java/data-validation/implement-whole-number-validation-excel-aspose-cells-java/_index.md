@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как реализовать проверку данных целых чисел в Excel с помощью Aspose.Cells для Java. Это пошаговое руководство охватывает настройку, реализацию и практическое применение."
-"title": "Реализуйте проверку данных целых чисел в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Реализуйте проверку данных целых чисел в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

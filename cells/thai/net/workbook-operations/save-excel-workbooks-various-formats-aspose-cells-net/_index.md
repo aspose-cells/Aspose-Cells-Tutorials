@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีบันทึกเวิร์กบุ๊ก Excel เป็น XLS, XLSX, PDF และอื่นๆ โดยใช้ Aspose.Cells สำหรับ .NET เพิ่มประสิทธิภาพเวิร์กโฟลว์ข้อมูลของคุณอย่างมีประสิทธิภาพ"
-"title": "บันทึกสมุดงาน Excel ในรูปแบบต่างๆ ด้วย Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "บันทึกสมุดงาน Excel ในรูปแบบต่างๆ ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

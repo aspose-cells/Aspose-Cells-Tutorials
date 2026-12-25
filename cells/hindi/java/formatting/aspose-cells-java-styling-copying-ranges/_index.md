@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells Java का उपयोग करके श्रेणियों को स्टाइल और कॉपी करना सीखें, ताकि Excel डेटा की बेहतर प्रस्तुति हो सके। वित्तीय रिपोर्ट और वैज्ञानिक डेटासेट के लिए बिल्कुल सही।"
-"title": "मास्टर डेटा प्रेजेंटेशन&#58; Aspose.Cells Java में स्टाइलिंग और कॉपीइंग रेंज"
+"title": "मास्टर डेटा प्रेजेंटेशन: Aspose.Cells Java में स्टाइलिंग और कॉपीइंग रेंज"
 "url": "/hi/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

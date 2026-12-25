@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a exportar mapas XML desde archivos de Excel con Aspose.Cells para .NET. Esta guía explica cómo configurar su entorno, escribir código y optimizar el rendimiento."
-"title": "Exportar mapas XML de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Exportar mapas XML de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/import-export/export-excel-xml-maps-aspose-cells-dotnet/"
 "weight": 1
 ---

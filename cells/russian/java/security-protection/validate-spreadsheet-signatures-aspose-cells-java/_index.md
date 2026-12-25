@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как проверять цифровые подписи в файлах Excel с помощью Aspose.Cells для Java, обеспечивая целостность и безопасность данных с помощью нашего пошагового руководства."
-"title": "Как проверить цифровые подписи Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как проверить цифровые подписи Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

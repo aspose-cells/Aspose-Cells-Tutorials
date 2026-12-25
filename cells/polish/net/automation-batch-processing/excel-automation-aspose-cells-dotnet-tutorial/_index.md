@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Opanuj automatyzację programu Excel dzięki Aspose.Cells .NET. Naucz się automatyzować powtarzalne zadania, konfigurować skoroszyty i wydajnie przetwarzać inteligentne znaczniki."
-"title": "Automatyzacja programu Excel przy użyciu Aspose.Cells .NET&#58; Kompletny przewodnik po zaawansowanym przetwarzaniu w programie Excel"
+"title": "Automatyzacja programu Excel przy użyciu Aspose.Cells .NET: Kompletny przewodnik po zaawansowanym przetwarzaniu w programie Excel"
 "url": "/pl/net/automation-batch-processing/excel-automation-aspose-cells-dotnet-tutorial/"
 "weight": 1
 ---

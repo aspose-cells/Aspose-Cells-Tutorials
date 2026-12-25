@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Научитесь автоматизировать задачи Excel с помощью Aspose.Cells для Java, включая загрузку рабочих книг, настройку параметров глобализации, добавление промежуточных итогов, вычисление формул и автоматическую подгонку столбцов."
-"title": "Освойте автоматизацию Excel на Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Освойте автоматизацию Excel на Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

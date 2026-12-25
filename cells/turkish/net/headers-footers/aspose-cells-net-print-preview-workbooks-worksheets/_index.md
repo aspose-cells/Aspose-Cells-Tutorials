@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Uygulamalarınızdaki sunum kalitesini artırmak için çalışma kitaplarının ve çalışma sayfalarının baskı önizlemelerini oluşturmak amacıyla Aspose.Cells for .NET'i projenize nasıl entegre edeceğinizi öğrenin."
-"title": "Aspose.Cells .NET&#58; Excel Çalışma Kitapları ve Çalışma Sayfaları için Baskı Önizleme'yi Uygulama"
+"title": "Aspose.Cells .NET: Excel Çalışma Kitapları ve Çalışma Sayfaları için Baskı Önizleme'yi Uygulama"
 "url": "/tr/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

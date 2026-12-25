@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Κύρια τμήματα XML βιβλίου εργασίας χρησιμοποιώντας το Aspose.Cells για Java. Μάθετε πώς να προσθέτετε, να διαχειρίζεστε και να αναζητάτε προσαρμοσμένα δεδομένα XML σε βιβλία εργασίας του Excel."
-"title": "Πώς να διαχειριστείτε τμήματα XML βιβλίου εργασίας με το Aspose.Cells για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να διαχειριστείτε τμήματα XML βιβλίου εργασίας με το Aspose.Cells για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

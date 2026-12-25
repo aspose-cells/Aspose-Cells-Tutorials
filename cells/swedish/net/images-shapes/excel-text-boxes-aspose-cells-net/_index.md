@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du skapar och anpassar textrutor i Excel med Aspose.Cells för .NET, vilket förbättrar interaktivitet och funktionalitet."
-"title": "Behärska textrutor i Excel med Aspose.Cells .NET &#5; En omfattande guide"
+"title": "Behärska textrutor i Excel med Aspose.Cells .NET: En omfattande guide"
 "url": "/sv/net/images-shapes/excel-text-boxes-aspose-cells-net/"
 "weight": 1
 ---

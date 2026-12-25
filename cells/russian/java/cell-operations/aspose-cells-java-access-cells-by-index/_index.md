@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как получить доступ к ячейкам Excel и управлять ими программно с помощью Aspose.Cells для Java. Идеально подходит для автоматизации отчетов и бесшовной интеграции данных."
-"title": "Доступ к ячейкам Excel по индексу в Aspose.Cells для Java&#58; Полное руководство"
+"title": "Доступ к ячейкам Excel по индексу в Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/cell-operations/aspose-cells-java-access-cells-by-index/"
 "weight": 1
 ---

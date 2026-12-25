@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du effektivt hanterar delade formler i Excel-arbetsböcker med Aspose.Cells för Java, inklusive visning av versionsinformation och inställning av radgränser."
-"title": "Master Aspose.Cells för Java &#58; Hantera delade formler och versionsinformation"
+"title": "Master Aspose.Cells för Java: Hantera delade formler och versionsinformation"
 "url": "/sv/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

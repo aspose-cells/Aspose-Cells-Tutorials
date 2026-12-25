@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Un tutorial de código para Aspose.Cells Net"
-"title": "Crear un gráfico circular en .NET con Aspose.Cells&#58; una guía completa"
+"title": "Crear un gráfico circular en .NET con Aspose.Cells: una guía completa"
 "url": "/es/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

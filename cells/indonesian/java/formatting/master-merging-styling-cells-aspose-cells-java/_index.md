@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menggabungkan dan menata sel di Excel dengan Aspose.Cells untuk Java. Panduan ini mencakup penggabungan, penataan, penyesuaian baris secara otomatis, dan aplikasi praktis."
-"title": "Cara Menggabungkan dan Menata Sel di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menggabungkan dan Menata Sel di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

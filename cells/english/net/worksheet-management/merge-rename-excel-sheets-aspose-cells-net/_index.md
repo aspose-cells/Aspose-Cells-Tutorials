@@ -1,5 +1,5 @@
 ---
-title: "How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to merge multiple Excel files into one and rename sheets sequentially using Aspose.Cells for .NET. Enhance productivity and streamline workflows with this comprehensive guide."
 date: "2025-04-05"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Array Formulas in .NET with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Mastering Array Formulas in .NET with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to master array formulas using Aspose.Cells for .NET. This guide covers setup, implementation, and real-world applications."
 date: "2025-04-05"
 weight: 1

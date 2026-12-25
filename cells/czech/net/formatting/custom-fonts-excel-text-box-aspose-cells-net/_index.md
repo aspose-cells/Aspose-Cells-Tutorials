@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak nastavit vlastní písma v textových polích Excelu pomocí Aspose.Cells pro .NET. Ovládněte styling písma a vylepšete vizuální atraktivitu svých excelových sestav."
-"title": "Použití vlastních písem v textových polích aplikace Excel s Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Použití vlastních písem v textových polích aplikace Excel s Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

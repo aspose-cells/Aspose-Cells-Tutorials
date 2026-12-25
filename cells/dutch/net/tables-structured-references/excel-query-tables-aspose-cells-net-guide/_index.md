@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-querytabellen kunt lezen, wijzigen en opslaan met Aspose.Cells voor .NET. Stroomlijn uw workflow voor gegevensbeheer."
-"title": "Excel-querytabellen onder de knie krijgen met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Excel-querytabellen onder de knie krijgen met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-structured-references/excel-query-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

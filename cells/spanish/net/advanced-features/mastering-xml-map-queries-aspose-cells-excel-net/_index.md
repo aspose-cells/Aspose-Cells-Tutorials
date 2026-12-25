@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a consultar mapas XML de forma eficaz en Excel con Aspose.Cells para .NET. Esta guía incluye consejos de configuración, implementación y optimización."
-"title": "Domine las consultas de mapas XML en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Domine las consultas de mapas XML en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/advanced-features/mastering-xml-map-queries-aspose-cells-excel-net/"
 "weight": 1
 ---

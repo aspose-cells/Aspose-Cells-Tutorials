@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara a gestire e automatizzare i collegamenti ipertestuali in Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come configurare, recuperare, modificare ed eliminare i collegamenti ipertestuali in modo efficiente."
-"title": "Padroneggia la gestione dei collegamenti ipertestuali in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggia la gestione dei collegamenti ipertestuali in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/advanced-features/excel-hyperlink-management-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a configurar el orden de páginas para imprimir documentos de Excel con Aspose.Cells .NET. Siga esta guía paso a paso para controlar con precisión el diseño de impresión de su libro."
-"title": "Cómo configurar el orden de páginas en Excel usando Aspose.Cells .NET&#58; una guía completa"
+"title": "Cómo configurar el orden de páginas en Excel usando Aspose.Cells .NET: una guía completa"
 "url": "/es/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

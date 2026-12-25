@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a manipular datos eficientemente en Excel con Aspose.Cells para Java. Esta guía explica cómo agregar cadenas, números, fechas y más."
-"title": "Dominando la manipulación de datos en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Dominando la manipulación de datos en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/data-manipulation/mastering-data-manipulation-excel-aspose-cells-java/"
 "weight": 1
 ---

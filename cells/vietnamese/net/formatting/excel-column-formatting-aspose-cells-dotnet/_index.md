@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa và cải thiện định dạng cột Excel bằng Aspose.Cells cho .NET, đảm bảo tính nhất quán và hiệu quả trong bảng tính của bạn."
-"title": "Tự động định dạng cột Excel với Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động định dạng cột Excel với Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/formatting/excel-column-formatting-aspose-cells-dotnet/"
 "weight": 1
 ---

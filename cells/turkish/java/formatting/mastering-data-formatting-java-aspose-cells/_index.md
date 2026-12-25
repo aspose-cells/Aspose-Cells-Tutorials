@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells ile Java'da veri biçimlendirmede ustalaşmayı öğrenin. Bu kılavuz kurulum, özel stiller, koşullu biçimlendirme ve daha fazlasını kapsar."
-"title": "Aspose.Cells&#58;i Kullanarak Java'da Ana Veri Biçimlendirme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells:i Kullanarak Java'da Ana Veri Biçimlendirme Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formatting/mastering-data-formatting-java-aspose-cells/"
 "weight": 1
 ---

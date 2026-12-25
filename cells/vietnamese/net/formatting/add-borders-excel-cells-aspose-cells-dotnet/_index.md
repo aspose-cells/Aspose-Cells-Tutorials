@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm đường viền vào ô Excel bằng Aspose.Cells cho .NET sử dụng C#. Tăng cường tính hấp dẫn trực quan và khả năng đọc của bảng tính."
-"title": "Cách Thêm Đường Viền Vào Các Ô Trong Excel Sử Dụng Aspose.Cells Cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Đường Viền Vào Các Ô Trong Excel Sử Dụng Aspose.Cells Cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

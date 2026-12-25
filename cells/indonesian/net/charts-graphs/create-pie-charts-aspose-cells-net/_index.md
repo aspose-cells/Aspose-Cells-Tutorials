@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat diagram pai dinamis dengan garis acuan menggunakan Aspose.Cells for .NET. Ikuti panduan ini untuk meningkatkan keterampilan visualisasi data Anda."
-"title": "Membuat Diagram Lingkaran dengan Garis Pemimpin di Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Membuat Diagram Lingkaran dengan Garis Pemimpin di Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/create-pie-charts-aspose-cells-net/"
 "weight": 1
 ---

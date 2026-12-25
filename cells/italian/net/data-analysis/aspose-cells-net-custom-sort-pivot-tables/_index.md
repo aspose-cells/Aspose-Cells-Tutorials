@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come implementare l'ordinamento personalizzato nelle tabelle pivot con Aspose.Cells per .NET. Segui questa guida completa per migliorare l'analisi dei dati e il processo decisionale."
-"title": "Ordinamento personalizzato nelle tabelle pivot utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Ordinamento personalizzato nelle tabelle pivot utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

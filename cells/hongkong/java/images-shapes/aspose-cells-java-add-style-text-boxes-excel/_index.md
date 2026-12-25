@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中新增和設定文字方塊的樣式。使用自訂註解、超連結等增強您的報告。"
-"title": "Aspose.Cells Java 教學&#58;在 Excel 中新增和設定文字方塊的樣式"
+"title": "Aspose.Cells Java 教學:在 Excel 中新增和設定文字方塊的樣式"
 "url": "/zh-hant/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

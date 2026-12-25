@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak stosować wbudowane formaty liczbowe za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje formatowanie daty, procentu i waluty w plikach Excela za pomocą C#, zapewniając precyzyjną prezentację danych."
-"title": "Opanowanie wbudowanych formatów liczbowych w Aspose.Cells dla .NET&#58; Kompleksowy przewodnik po formatowaniu programu Excel za pomocą języka C#"
+"title": "Opanowanie wbudowanych formatów liczbowych w Aspose.Cells dla .NET: Kompleksowy przewodnik po formatowaniu programu Excel za pomocą języka C#"
 "url": "/pl/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

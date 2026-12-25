@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come copiare in modo efficiente intervalli denominati nei file Excel utilizzando Aspose.Cells per .NET con questa guida completa. Padroneggia la gestione degli intervalli e migliora le tue capacità di manipolazione dei dati."
-"title": "Copiare intervalli denominati in C# utilizzando Aspose.Cells&#58; una guida passo passo"
+"title": "Copiare intervalli denominati in C# utilizzando Aspose.Cells: una guida passo passo"
 "url": "/it/net/range-management/copy-named-ranges-csharp-aspose-cells-guide/"
 "weight": 1
 ---

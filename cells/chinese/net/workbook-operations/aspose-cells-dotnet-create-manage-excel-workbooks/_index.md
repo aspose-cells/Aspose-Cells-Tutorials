@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net 代码教程"
-"title": "Aspose.Cells .NET&#58;创建和管理Excel工作簿"
+"title": "Aspose.Cells .NET:创建和管理Excel工作簿"
 "url": "/zh/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

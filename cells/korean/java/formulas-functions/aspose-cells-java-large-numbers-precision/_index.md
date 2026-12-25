@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일에서 큰 숫자의 정밀도를 유지하는 방법을 알아보세요. 이 가이드에서는 설정, 구성 및 실제 적용 방법을 다룹니다."
-"title": "Java에서 Aspose.Cells를 사용하여 큰 숫자의 정밀도 유지&#58; 종합 가이드"
+"title": "Java에서 Aspose.Cells를 사용하여 큰 숫자의 정밀도 유지: 종합 가이드"
 "url": "/ko/java/formulas-functions/aspose-cells-java-large-numbers-precision/"
 "weight": 1
 ---

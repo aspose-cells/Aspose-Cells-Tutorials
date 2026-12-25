@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a analisar pastas de trabalho do Excel com eficiência com o Aspose.Cells para Java. Este guia aborda o carregamento de pastas de trabalho, a iteração de planilhas e a verificação de formas e células inicializadas."
-"title": "Análise de planilhas e livros de exercícios em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Análise de planilhas e livros de exercícios em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/data-analysis/aspose-cells-java-workbook-analysis/"
 "weight": 1
 ---

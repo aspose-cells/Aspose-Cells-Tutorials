@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a conectar fácilmente una base de datos de Access con Excel usando Aspose.Cells para .NET. Esta guía abarca todo, desde la configuración de su entorno hasta la automatización de informes de Excel."
-"title": "Integración de bases de datos de Access con Excel mediante Aspose.Cells .NET&#58; una guía completa"
+"title": "Integración de bases de datos de Access con Excel mediante Aspose.Cells .NET: una guía completa"
 "url": "/es/net/import-export/access-db-excel-aspose-cells-net-integration/"
 "weight": 1
 ---

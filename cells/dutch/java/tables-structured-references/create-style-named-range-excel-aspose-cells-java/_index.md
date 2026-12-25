@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u benoemde bereiken in Excel kunt maken en vormgeven met Aspose.Cells voor Java. Verbeter uw gegevensbeheer met deze stapsgewijze handleiding."
-"title": "Benoemde bereiken maken en opmaken in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Benoemde bereiken maken en opmaken in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

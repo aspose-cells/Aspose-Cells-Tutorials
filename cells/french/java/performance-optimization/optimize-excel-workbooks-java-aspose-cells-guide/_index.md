@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à optimiser vos classeurs Excel en Java avec Aspose.Cells pour des performances accrues et une utilisation mémoire réduite. Ce guide couvre la configuration des classeurs, la gestion des feuilles de calcul, la fusion de cellules, les hyperliens et des techniques d'enregistrement efficaces."
-"title": "Optimiser les classeurs Excel en Java à l'aide d'Aspose.Cells &#58; un guide des performances"
+"title": "Optimiser les classeurs Excel en Java à l'aide d'Aspose.Cells: un guide des performances"
 "url": "/fr/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

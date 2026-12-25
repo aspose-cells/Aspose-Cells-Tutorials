@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come aprire e gestire facilmente i file SXC con Aspose.Cells per .NET. Questa guida illustra l'installazione, la lettura dei dati e la gestione delle directory."
-"title": "Come aprire i file SXC utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come aprire i file SXC utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/workbook-operations/open-sxc-files-aspose-cells-net/"
 "weight": 1
 ---

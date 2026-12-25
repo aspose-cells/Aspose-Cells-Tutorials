@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells for Java&#58; Create Excel Workbooks & PivotTables Efficiently"
+title: "Mastering Aspose.Cells for Java: Create Excel Workbooks & PivotTables Efficiently"
 description: "Learn how to create and manipulate Excel workbooks and PivotTables with Aspose.Cells for Java. Streamline your data analysis tasks effortlessly."
 date: "2025-04-07"
 weight: 1

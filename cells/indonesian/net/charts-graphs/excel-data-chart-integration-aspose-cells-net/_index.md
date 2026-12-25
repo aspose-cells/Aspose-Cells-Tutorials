@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyederhanakan pengelolaan data dan pembuatan bagan di Excel menggunakan Aspose.Cells for .NET. Panduan ini menyediakan petunjuk langkah demi langkah tentang cara mengintegrasikan data dan bagan secara efisien."
-"title": "Integrasi Data Master & Bagan di Excel dengan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Integrasi Data Master & Bagan di Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Grouping Rows & Columns in Excel Files Using C#&#58; A Comprehensive Guide with Aspose.Cells"
+title: "Grouping Rows & Columns in Excel Files Using C#: A Comprehensive Guide with Aspose.Cells"
 description: "Learn how to efficiently group and manage rows/columns in Excel files using C# with Aspose.Cells. Enhance your data analysis skills today."
 date: "2025-04-05"
 weight: 1

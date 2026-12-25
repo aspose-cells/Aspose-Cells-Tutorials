@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Excel çalışma kitaplarına resim ve formül eklemek için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin ve elektronik tablo özelleştirme becerilerinizi geliştirin."
-"title": "Aspose.Cells Java&#58;da Ustalaşma Excel Çalışma Kitaplarına Resim ve Formüller Ekleme"
+"title": "Aspose.Cells Java:da Ustalaşma Excel Çalışma Kitaplarına Resim ve Formüller Ekleme"
 "url": "/tr/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

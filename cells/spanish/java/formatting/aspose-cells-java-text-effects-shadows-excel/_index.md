@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a añadir sombras con efectos de texto a formas y cuadros de texto en Excel con Aspose.Cells para Java. Mejore sus hojas de cálculo con elementos visuales dinámicos."
-"title": "Domine los efectos de texto y las sombras en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Domine los efectos de texto y las sombras en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

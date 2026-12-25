@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować pliki Excela do jednostronicowych plików PDF za pomocą Aspose.Cells dla .NET. Uprość prezentację danych dzięki temu łatwemu w użyciu przewodnikowi."
-"title": "Konwersja Excela do jednostronicowego PDF przy użyciu Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Konwersja Excela do jednostronicowego PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/convert-excel-single-page-pdf-aspose-cells/"
 "weight": 1
 ---

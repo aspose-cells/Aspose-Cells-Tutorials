@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells .NET&#58; Create Workbook & Chart for Excel Automation"
+title: "Aspose.Cells .NET: Create Workbook & Chart for Excel Automation"
 description: "Learn how to create and configure workbooks with charts using Aspose.Cells .NET, enhancing your data visualization capabilities seamlessly."
 date: "2025-04-05"
 weight: 1

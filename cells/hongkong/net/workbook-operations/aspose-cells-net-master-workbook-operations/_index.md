@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地載入工作簿、存取儲存格和追蹤儲存格先例。透過我們的綜合指南提升您的資料處理技能。"
-"title": "掌握 Aspose.Cells .NET 中的工作簿操作&#58;載入 Excel 檔案並有效追蹤儲存格引用"
+"title": "掌握 Aspose.Cells .NET 中的工作簿操作:載入 Excel 檔案並有效追蹤儲存格引用"
 "url": "/zh-hant/net/workbook-operations/aspose-cells-net-master-workbook-operations/"
 "weight": 1
 ---

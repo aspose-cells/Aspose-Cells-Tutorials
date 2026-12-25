@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u grafiekassen kunt detecteren met Aspose.Cells voor .NET. Deze handleiding behandelt het instellen en identificeren van primaire en secundaire assen in C#, en bespreekt best practices."
-"title": "Detectie van hoofdkaartassen met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Detectie van hoofdkaartassen met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

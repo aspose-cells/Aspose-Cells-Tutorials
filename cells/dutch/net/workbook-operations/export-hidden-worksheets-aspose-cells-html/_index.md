@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u verborgen werkbladen van Excel-bestanden naar HTML exporteert met Aspose.Cells voor .NET. Zorg voor volledige zichtbaarheid van uw gegevens met deze gedetailleerde handleiding."
-"title": "Verborgen werkbladen exporteren naar HTML met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Verborgen werkbladen exporteren naar HTML met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/export-hidden-worksheets-aspose-cells-html/"
 "weight": 1
 ---

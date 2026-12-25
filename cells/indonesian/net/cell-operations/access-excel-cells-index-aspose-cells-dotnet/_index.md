@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengakses dan memanipulasi sel Excel secara efisien berdasarkan indeks menggunakan Aspose.Cells untuk .NET, dengan contoh kode langkah demi langkah."
-"title": "Mengakses Sel Excel dengan Indeks Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengakses Sel Excel dengan Indeks Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

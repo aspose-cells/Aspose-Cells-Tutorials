@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat úlohy v Excelu přidáním modulu VBA pomocí Aspose.Cells pro .NET. Zvyšte produktivitu a zefektivnite pracovní postupy s tímto komplexním průvodcem."
-"title": "Automatizace Excelu&#58; Přidání modulu VBA do sešitů Excelu pomocí Aspose.Cells pro .NET"
+"title": "Automatizace Excelu: Přidání modulu VBA do sešitů Excelu pomocí Aspose.Cells pro .NET"
 "url": "/cs/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

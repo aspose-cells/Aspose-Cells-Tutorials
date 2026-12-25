@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells for .NET을 사용하여 FileStream을 통해 Excel 파일을 열고 조작하고, 페이지 나누기를 구성하고, Excel 자동화 기술을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Cells&#58; FileStream 및 페이지 나누기를 사용한 .NET Excel 파일 조작 마스터 가이드"
+"title": "Aspose.Cells: FileStream 및 페이지 나누기를 사용한 .NET Excel 파일 조작 마스터 가이드"
 "url": "/ko/net/workbook-operations/aspose-cells-dotnet-excel-manipulation-stream-page-breaks/"
 "weight": 1
 ---

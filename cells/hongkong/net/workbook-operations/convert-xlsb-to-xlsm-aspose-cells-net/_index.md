@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 XLSB 檔案無縫轉換為 XLSM。按照我們的逐步指南，立即增強您的 Excel 工作簿操作。"
-"title": "使用 Aspose.Cells for .NET 將 XLSB 轉換為 XLSM&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 將 XLSB 轉換為 XLSM:綜合指南"
 "url": "/zh-hant/net/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-net/"
 "weight": 1
 ---

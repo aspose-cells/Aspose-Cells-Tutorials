@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java ile Excel çalışma kitapları ve PivotTable'ları nasıl oluşturacağınızı ve yöneteceğinizi öğrenin. Veri analizi görevlerinizi zahmetsizce kolaylaştırın."
-"title": "Java için Aspose.Cells'i Ustalaştırın&#58; Excel Çalışma Kitapları ve PivotTable'ları Verimli Şekilde Oluşturun"
+"title": "Java için Aspose.Cells'i Ustalaştırın: Excel Çalışma Kitapları ve PivotTable'ları Verimli Şekilde Oluşturun"
 "url": "/tr/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

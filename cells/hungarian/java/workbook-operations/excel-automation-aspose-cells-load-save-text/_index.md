@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Kód oktatóanyag az Aspose.Words Java-hoz"
-"title": "Excel automatizálás az Aspose.Cells segítségével&#58; Szöveg betöltése, mentése és cseréje"
+"title": "Excel automatizálás az Aspose.Cells segítségével: Szöveg betöltése, mentése és cseréje"
 "url": "/hu/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

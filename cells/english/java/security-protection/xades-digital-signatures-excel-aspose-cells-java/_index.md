@@ -1,5 +1,5 @@
 ---
-title: "Implement XAdES Digital Signatures in Excel using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Implement XAdES Digital Signatures in Excel using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to secure your Excel documents with XAdES digital signatures using Aspose.Cells for Java. This guide covers setup, code examples, and practical applications."
 date: "2025-04-09"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "How to Insert Linked Pictures in Excel using Aspose.Cells for Java&#58; A Step-by-Step Guide"
+title: "How to Insert Linked Pictures in Excel using Aspose.Cells for Java: A Step-by-Step Guide"
 description: "Learn how to dynamically insert linked pictures into Excel files using Aspose.Cells for Java. This guide covers setup, implementation, and troubleshooting for seamless integration."
 date: "2025-04-08"
 weight: 1

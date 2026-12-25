@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Domine la inicialización y el estilo de libros de Excel con Aspose.Cells para Java. Esta guía abarca la configuración de libros, la modificación de celdas y las técnicas de estilo."
-"title": "Inicialización de libros de Excel y estilos de celdas con Aspose.Cells Java&#58; una guía completa"
+"title": "Inicialización de libros de Excel y estilos de celdas con Aspose.Cells Java: una guía completa"
 "url": "/es/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/"
 "weight": 1
 ---

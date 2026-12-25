@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Words Java için bir kod eğitimi"
-"title": "Aspose.Cells Java&#58; Sürümü Görüntüle ve Paylaşılan Çalışma Kitabı Oluştur"
+"title": "Aspose.Cells Java: Sürümü Görüntüle ve Paylaşılan Çalışma Kitabı Oluştur"
 "url": "/tr/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

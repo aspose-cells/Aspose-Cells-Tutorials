@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động lọc các ô trống trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Tự động lọc ô trống Excel với Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tự động lọc ô trống Excel với Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/automation-batch-processing/automate-excel-blank-cell-filtering-aspose-cells-net/"
 "weight": 1
 ---

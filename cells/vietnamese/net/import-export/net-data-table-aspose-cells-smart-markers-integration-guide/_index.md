@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tích hợp .NET DataTables và Aspose.Cells Smart Markers cho các báo cáo Excel động. Làm theo hướng dẫn từng bước này để tự động hóa các tác vụ bảng tính một cách liền mạch trong các ứng dụng .NET của bạn."
-"title": "Tích hợp .NET DataTable với Aspose.Cells Smart Markers&#58; Hướng dẫn từng bước"
+"title": "Tích hợp .NET DataTable với Aspose.Cells Smart Markers: Hướng dẫn từng bước"
 "url": "/vi/net/import-export/net-data-table-aspose-cells-smart-markers-integration-guide/"
 "weight": 1
 ---

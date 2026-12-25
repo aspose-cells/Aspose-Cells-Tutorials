@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel dosyalarındaki metin kutularını nasıl düzenleyeceğinizi öğrenin. Bu kılavuz, çalışma kitaplarını yüklemeyi, çalışma sayfalarına erişmeyi ve metin kutusu içeriğini etkili bir şekilde değiştirmeyi kapsar."
-"title": ".NET için Aspose.Cells Kullanarak Excel TextBox Manipülasyonu&#58; Adım Adım Kılavuz"
+"title": ".NET için Aspose.Cells Kullanarak Excel TextBox Manipülasyonu: Adım Adım Kılavuz"
 "url": "/tr/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

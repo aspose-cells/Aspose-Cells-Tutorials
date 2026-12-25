@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách giảm kích thước tệp Excel bằng Aspose.Cells .NET. Hướng dẫn này bao gồm thiết lập, mức độ nén và phân tích hiệu suất để quản lý dữ liệu được tối ưu hóa."
-"title": "Giảm kích thước tệp Excel&#58; Tối ưu hóa sổ làm việc của bạn với các mức nén Aspose.Cells .NET"
+"title": "Giảm kích thước tệp Excel: Tối ưu hóa sổ làm việc của bạn với các mức nén Aspose.Cells .NET"
 "url": "/vi/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

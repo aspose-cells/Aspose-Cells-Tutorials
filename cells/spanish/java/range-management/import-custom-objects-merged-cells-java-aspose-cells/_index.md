@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a importar objetos personalizados eficientemente en celdas combinadas de Excel con Aspose.Cells para Java. Domine el manejo de datos con esta guía completa."
-"title": "Importar objetos personalizados en celdas fusionadas de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Importar objetos personalizados en celdas fusionadas de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách triển khai sắp xếp tùy chỉnh trong PivotTables với Aspose.Cells cho .NET. Thực hiện theo hướng dẫn toàn diện này để phân tích dữ liệu và ra quyết định nâng cao."
-"title": "Sắp xếp tùy chỉnh trong PivotTables bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Sắp xếp tùy chỉnh trong PivotTables bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

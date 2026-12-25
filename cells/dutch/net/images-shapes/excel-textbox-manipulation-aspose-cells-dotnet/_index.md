@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u tekstvakken in Excel-bestanden kunt bewerken met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen, het openen van werkbladen en het efficiënt wijzigen van de inhoud van tekstvakken."
-"title": "Manipulatie van Excel-tekstvakken met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Manipulatie van Excel-tekstvakken met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-shapes/excel-textbox-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

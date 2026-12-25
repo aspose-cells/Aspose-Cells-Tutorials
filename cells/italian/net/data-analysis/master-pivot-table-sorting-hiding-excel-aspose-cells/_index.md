@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come ordinare e nascondere le righe di una tabella pivot utilizzando Aspose.Cells per .NET. Migliora le tue competenze di analisi dei dati con questa guida passo passo."
-"title": "Padroneggia l'ordinamento e l'occultamento delle tabelle pivot in Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggia l'ordinamento e l'occultamento delle tabelle pivot in Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 以程式設計方式擷取 Excel 檔案版本。本指南涵蓋從設定到實施的所有步驟，確保跨不同 Excel 格式的相容性。"
-"title": "如何使用 Aspose.Cells for Java&#58; 擷取 Excel 檔案版本開發者指南"
+"title": "如何使用 Aspose.Cells for Java: 擷取 Excel 檔案版本開發者指南"
 "url": "/zh-hant/java/workbook-operations/retrieve-excel-file-versions-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a personalizar la configuración de impresión de Excel con Aspose.Cells para Java, incluyendo la configuración de áreas de impresión y la gestión de encabezados. Ideal para desarrolladores que buscan una gestión eficiente de documentos de Excel."
-"title": "Domine la configuración de impresión de Excel con Aspose.Cells Java&#58; una guía completa para desarrolladores"
+"title": "Domine la configuración de impresión de Excel con Aspose.Cells Java: una guía completa para desarrolladores"
 "url": "/es/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe je horizontale en verticale pagina-einden in Excel verwijdert met Aspose.Cells voor Java. Stroomlijn je documentvoorbereiding met deze gedetailleerde handleiding."
-"title": "Pagina-einden wissen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Pagina-einden wissen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

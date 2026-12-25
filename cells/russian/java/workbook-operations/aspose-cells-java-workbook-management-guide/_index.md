@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как управлять версиями и форматами книг Excel с помощью Aspose.Cells для Java. Извлекайте информацию о версии, настраивайте соответствие Open XML и многое другое."
-"title": "Мастер управления рабочими книгами в Aspose.Cells for Java&#58; Эффективное управление версиями и форматами Excel"
+"title": "Мастер управления рабочими книгами в Aspose.Cells for Java: Эффективное управление версиями и форматами Excel"
 "url": "/ru/java/workbook-operations/aspose-cells-java-workbook-management-guide/"
 "weight": 1
 ---

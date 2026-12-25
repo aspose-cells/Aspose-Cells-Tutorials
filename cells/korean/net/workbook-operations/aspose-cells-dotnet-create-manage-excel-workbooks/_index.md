@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net에 대한 코드 튜토리얼"
-"title": "Aspose.Cells .NET&#58; Excel 통합 문서 만들기 및 관리"
+"title": "Aspose.Cells .NET: Excel 통합 문서 만들기 및 관리"
 "url": "/ko/net/workbook-operations/aspose-cells-dotnet-create-manage-excel-workbooks/"
 "weight": 1
 ---

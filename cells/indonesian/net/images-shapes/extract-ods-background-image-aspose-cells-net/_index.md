@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengekstrak dan menyimpan gambar latar belakang ODS menggunakan Aspose.Cells untuk .NET dengan panduan lengkap ini."
-"title": "Ekstrak Gambar Latar Belakang ODS Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Ekstrak Gambar Latar Belakang ODS Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

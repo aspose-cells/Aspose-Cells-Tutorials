@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a aplicar formatos de números y estilos de fecha personalizados utilizando Aspose.Cells para Java, mejorando la presentación de datos en hojas de cálculo de Excel."
-"title": "Dominando la presentación de datos en Excel&#58; Formato de números y fechas personalizado con Aspose.Cells para Java"
+"title": "Dominando la presentación de datos en Excel: Formato de números y fechas personalizado con Aspose.Cells para Java"
 "url": "/es/java/formatting/aspose-cells-java-data-formatting-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 開啟加密的 Excel 檔案。本指南提供了管理安全工作簿的逐步說明、提示和實際應用。"
-"title": "使用 Java 中的 Aspose.Cells 解鎖加密的 Excel 檔案&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 解鎖加密的 Excel 檔案:綜合指南"
 "url": "/zh-hant/java/security-protection/open-encrypted-excel-files-aspose-cells-java/"
 "weight": 1
 ---

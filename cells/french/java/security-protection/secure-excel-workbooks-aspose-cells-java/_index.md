@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Découvrez comment sécuriser vos classeurs Excel avec Aspose.Cells en Java en appliquant une protection en écriture et en définissant un auteur. Suivez ce guide étape par étape pour une sécurité renforcée des données."
-"title": "Sécuriser les classeurs Excel avec Aspose.Cells en Java &#58; appliquer la protection en écriture et la paternité"
+"title": "Sécuriser les classeurs Excel avec Aspose.Cells en Java: appliquer la protection en écriture et la paternité"
 "url": "/fr/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

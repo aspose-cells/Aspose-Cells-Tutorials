@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u tekstvervangingen in Excel-bestanden kunt automatiseren met behulp van regex met Aspose.Cells voor Java. Deze stapsgewijze handleiding behandelt initialisatie, configuratie en praktische toepassingen."
-"title": "Regex-vervanging uitvoeren in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Regex-vervanging uitvoeren in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/data-manipulation/regex-replacement-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

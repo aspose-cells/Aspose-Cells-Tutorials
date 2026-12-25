@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động tạo biểu đồ trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cách tạo sổ làm việc, thêm dữ liệu, cấu hình biểu đồ và lưu tệp."
-"title": "Cách tạo biểu đồ trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách tạo biểu đồ trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

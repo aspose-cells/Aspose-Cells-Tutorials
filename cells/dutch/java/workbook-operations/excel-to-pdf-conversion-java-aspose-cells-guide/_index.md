@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer Excel-bestanden converteren naar PDF met de krachtige Aspose.Cells-bibliotheek in Java. Volg deze uitgebreide handleiding voor naadloze documentconversie."
-"title": "Efficiënte Excel naar PDF-conversie in Java met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Efficiënte Excel naar PDF-conversie in Java met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/excel-to-pdf-conversion-java-aspose-cells-guide/"
 "weight": 1
 ---

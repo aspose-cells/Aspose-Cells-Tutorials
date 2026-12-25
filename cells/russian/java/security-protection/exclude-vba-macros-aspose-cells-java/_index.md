@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как повысить безопасность и производительность, исключив макросы VBA из книг Excel с помощью Aspose.Cells для Java. Следуйте этому подробному руководству с пошаговыми инструкциями."
-"title": "Как исключить макросы VBA из книг Excel с помощью Aspose.Cells для Java&#58; Руководство по безопасности"
+"title": "Как исключить макросы VBA из книг Excel с помощью Aspose.Cells для Java: Руководство по безопасности"
 "url": "/ru/java/security-protection/exclude-vba-macros-aspose-cells-java/"
 "weight": 1
 ---

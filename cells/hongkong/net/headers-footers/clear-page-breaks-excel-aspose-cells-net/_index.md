@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "透過本逐步指南了解如何使用 Aspose.Cells for .NET 清除 Excel 工作表中的分頁符號。非常適合確保無縫的文件佈局。"
-"title": "使用 Aspose.Cells for .NET&#58; 清除 Excel 中的分頁符號綜合指南"
+"title": "使用 Aspose.Cells for .NET: 清除 Excel 中的分頁符號綜合指南"
 "url": "/zh-hant/net/headers-footers/clear-page-breaks-excel-aspose-cells-net/"
 "weight": 1
 ---

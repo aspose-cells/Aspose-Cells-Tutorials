@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitaplarını nasıl güvence altına alacağınızı öğrenin. Hassas verileri korumak için parola koruması ve güçlü şifreleme uygulayın."
-"title": "Java için Aspose.Cells ile Güvenli Excel Çalışma Kitapları&#58; Parola Koruması ve Şifreleme"
+"title": "Java için Aspose.Cells ile Güvenli Excel Çalışma Kitapları: Parola Koruması ve Şifreleme"
 "url": "/tr/java/security-protection/aspose-cells-java-secure-excel-workbooks/"
 "weight": 1
 ---

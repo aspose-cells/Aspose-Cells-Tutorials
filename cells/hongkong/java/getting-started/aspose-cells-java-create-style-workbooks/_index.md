@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 建立和設定 Excel 工作簿的樣式。本指南涵蓋工作簿建立、儲存格樣式和 PDF 匯出。"
-"title": "使用 Aspose.Cells Java&#58; 建立和設定 Excel 工作簿的樣式綜合指南"
+"title": "使用 Aspose.Cells Java: 建立和設定 Excel 工作簿的樣式綜合指南"
 "url": "/zh-hant/java/getting-started/aspose-cells-java-create-style-workbooks/"
 "weight": 1
 ---

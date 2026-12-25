@@ -1,5 +1,5 @@
 ---
-title: "Extract ODS Background Image Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Extract ODS Background Image Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to extract and save an ODS background image using Aspose.Cells for .NET with this comprehensive guide."
 date: "2025-04-06"
 weight: 1

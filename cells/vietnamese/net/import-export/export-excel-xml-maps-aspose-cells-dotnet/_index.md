@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất bản đồ XML từ tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập môi trường, viết mã và tối ưu hóa hiệu suất."
-"title": "Xuất bản đồ Excel XML bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xuất bản đồ Excel XML bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/import-export/export-excel-xml-maps-aspose-cells-dotnet/"
 "weight": 1
 ---

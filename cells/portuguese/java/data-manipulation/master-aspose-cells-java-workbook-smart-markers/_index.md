@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a configurar e usar o Aspose.Cells Java para um processamento eficiente de dados do Excel com marcadores inteligentes. Aprimore seus aplicativos Java dominando técnicas de inserção dinâmica de dados."
-"title": "Domine o Aspose.Cells Java&#58; Instanciando pastas de trabalho e aproveitando marcadores inteligentes para manipulação de dados"
+"title": "Domine o Aspose.Cells Java: Instanciando pastas de trabalho e aproveitando marcadores inteligentes para manipulação de dados"
 "url": "/pt/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/"
 "weight": 1
 ---

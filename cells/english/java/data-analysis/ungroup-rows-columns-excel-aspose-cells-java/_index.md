@@ -1,5 +1,5 @@
 ---
-title: "How to Ungroup Rows & Columns in Excel using Aspose.Cells Java&#58; A Step-by-Step Guide"
+title: "How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide"
 description: "Learn how to ungroup rows and columns in Excel files efficiently with Aspose.Cells for Java. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-08"
 weight: 1

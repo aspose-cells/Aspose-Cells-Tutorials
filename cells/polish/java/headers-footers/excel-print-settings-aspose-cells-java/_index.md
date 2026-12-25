@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak dostosować ustawienia drukowania w programie Excel za pomocą Aspose.Cells for Java, w tym ustawianie obszarów drukowania i zarządzanie nagłówkami. Idealne dla programistów poszukujących wydajnego zarządzania dokumentami w programie Excel."
-"title": "Opanuj ustawienia drukowania w programie Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik dla programistów"
+"title": "Opanuj ustawienia drukowania w programie Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik dla programistów"
 "url": "/pl/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

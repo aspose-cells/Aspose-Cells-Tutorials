@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come automatizzare le sostituzioni di testo nei file Excel utilizzando espressioni regolari con Aspose.Cells per Java. Questa guida passo passo illustra l'inizializzazione, la configurazione e le applicazioni pratiche."
-"title": "Come eseguire la sostituzione di espressioni regolari in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come eseguire la sostituzione di espressioni regolari in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/data-manipulation/regex-replacement-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

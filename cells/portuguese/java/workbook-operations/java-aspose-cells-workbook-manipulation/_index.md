@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Domine a manipulação de planilhas em Java com Aspose.Cells. Aprenda a acessar, modificar e salvar arquivos do Excel com facilidade."
-"title": "Manipulação de pasta de trabalho do Excel em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Manipulação de pasta de trabalho do Excel em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/workbook-operations/java-aspose-cells-workbook-manipulation/"
 "weight": 1
 ---

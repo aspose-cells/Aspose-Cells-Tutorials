@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a optimizar libros de Excel con Aspose.Cells para .NET eliminando estilos no utilizados, reduciendo el tamaño de archivo y mejorando el rendimiento de la aplicación. Ideal para análisis de datos, informes financieros y flujos de trabajo automatizados."
-"title": "Optimice el rendimiento de Excel con Aspose.Cells&#58; elimine estilos no utilizados y mejore la eficiencia"
+"title": "Optimice el rendimiento de Excel con Aspose.Cells: elimine estilos no utilizados y mejore la eficiencia"
 "url": "/es/net/formatting/optimize-excel-aspose-cells-remove-unused-styles/"
 "weight": 1
 ---

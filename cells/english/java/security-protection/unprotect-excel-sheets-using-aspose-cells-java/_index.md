@@ -1,5 +1,5 @@
 ---
-title: "How to Unprotect Excel Worksheets Using Aspose.Cells for Java&#58; A Step-by-Step Guide"
+title: "How to Unprotect Excel Worksheets Using Aspose.Cells for Java: A Step-by-Step Guide"
 description: "Learn how to unprotect Excel worksheets using Aspose.Cells in Java. This guide covers setup, implementation, and practical applications."
 date: "2025-04-09"
 weight: 1

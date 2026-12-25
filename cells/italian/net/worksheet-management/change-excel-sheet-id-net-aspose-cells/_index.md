@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come modificare gli ID dei fogli di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, gli esempi di codice e le best practice per una gestione efficiente dei fogli di lavoro."
-"title": "Come modificare gli ID dei fogli Excel in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Come modificare gli ID dei fogli Excel in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/"
 "weight": 1
 ---

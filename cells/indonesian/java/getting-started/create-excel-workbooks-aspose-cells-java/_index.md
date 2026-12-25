@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara membuat dan menata buku kerja Excel menggunakan Aspose.Cells untuk Java. Otomatiskan tugas Excel, terapkan gaya, dan simpan laporan secara efisien."
-"title": "Membuat Buku Kerja Excel dengan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Membuat Buku Kerja Excel dengan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/getting-started/create-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

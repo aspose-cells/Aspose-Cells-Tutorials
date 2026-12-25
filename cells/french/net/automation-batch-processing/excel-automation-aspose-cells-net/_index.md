@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour .NET. Ce guide explique comment créer des classeurs, renseigner des données et définir efficacement des liens externes."
-"title": "Automatisation Excel avec Aspose.Cells .NET &#58; Créer un classeur et définir des liens externes"
+"title": "Automatisation Excel avec Aspose.Cells .NET: Créer un classeur et définir des liens externes"
 "url": "/fr/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

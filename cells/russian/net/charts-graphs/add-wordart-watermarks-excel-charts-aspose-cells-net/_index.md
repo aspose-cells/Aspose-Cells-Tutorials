@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить ваши диаграммы Excel с помощью водяных знаков WordArt с помощью Aspose.Cells для .NET. Эффективно защитите и брендируйте свои данные."
-"title": "Добавление водяных знаков WordArt в диаграммы Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Добавление водяных знаков WordArt в диаграммы Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

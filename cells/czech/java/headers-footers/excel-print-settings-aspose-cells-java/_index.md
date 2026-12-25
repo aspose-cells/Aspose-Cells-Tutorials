@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak přizpůsobit nastavení tisku v Excelu pomocí Aspose.Cells pro Javu, včetně nastavení oblastí tisku a správy záhlaví. Ideální pro vývojáře, kteří hledají efektivní správu dokumentů v Excelu."
-"title": "Zvládnutí nastavení tisku v Excelu pomocí Aspose.Cells v Javě&#58; Komplexní průvodce pro vývojáře"
+"title": "Zvládnutí nastavení tisku v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce pro vývojáře"
 "url": "/cs/java/headers-footers/excel-print-settings-aspose-cells-java/"
 "weight": 1
 ---

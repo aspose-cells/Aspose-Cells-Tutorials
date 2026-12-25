@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarındaki dijital imzaları nasıl doğrulayacağınızı öğrenin; adım adım kılavuzumuzla veri bütünlüğünü ve güvenliğini sağlayın."
-"title": "Aspose.Cells for Java Kullanarak Excel Dijital İmzalarını Doğrulama&#58; Tam Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel Dijital İmzalarını Doğrulama: Tam Bir Kılavuz"
 "url": "/tr/java/security-protection/validate-spreadsheet-signatures-aspose-cells-java/"
 "weight": 1
 ---

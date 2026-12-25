@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara melindungi lembar kerja Excel Anda dengan Aspose.Cells untuk Java, memastikan integritas data sekaligus memungkinkan operasi yang diperlukan. Mulailah dengan panduan lengkap kami."
-"title": "Cara Mengamankan Lembar Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengamankan Lembar Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/security-protection/secure-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

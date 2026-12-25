@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách lập trình thêm Văn bản nghệ thuật Word vào tệp Excel bằng Aspose.Cells cho .NET. Cải thiện bảng tính của bạn bằng các kiểu tích hợp và lưu chúng một cách hiệu quả."
-"title": "Thêm văn bản nghệ thuật Word vào Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm văn bản nghệ thuật Word vào Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-shapes/add-word-art-text-aspose-cells-net/"
 "weight": 1
 ---

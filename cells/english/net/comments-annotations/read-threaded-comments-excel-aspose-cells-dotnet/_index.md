@@ -1,5 +1,5 @@
 ---
-title: "Read Threaded Comments in Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Read Threaded Comments in Excel Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to efficiently read threaded comments from Excel files using Aspose.Cells for .NET, enhancing your data management and collaboration skills."
 date: "2025-04-06"
 weight: 1

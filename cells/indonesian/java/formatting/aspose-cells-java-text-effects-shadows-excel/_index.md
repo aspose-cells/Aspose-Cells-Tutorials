@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menambahkan efek teks bayangan ke bentuk dan kotak teks di Excel menggunakan Aspose.Cells untuk Java. Sempurnakan lembar kerja Anda dengan elemen visual yang dinamis."
-"title": "Menguasai Efek Teks Bayangan di Excel menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Menguasai Efek Teks Bayangan di Excel menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

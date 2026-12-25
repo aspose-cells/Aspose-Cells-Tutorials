@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt läser stora Excel-filer med Aspose.Cells för .NET, optimerar minnesanvändningen och förbättrar prestandan i dina applikationer."
-"title": "Läs stora Excel-filer effektivt med Aspose.Cells .NET &#5; En guide till prestandaoptimering"
+"title": "Läs stora Excel-filer effektivt med Aspose.Cells .NET: En guide till prestandaoptimering"
 "url": "/sv/net/performance-optimization/efficiently-read-large-excel-files-aspose-cells-dot-net/"
 "weight": 1
 ---

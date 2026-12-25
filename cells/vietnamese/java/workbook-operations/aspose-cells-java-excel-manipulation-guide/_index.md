@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách thao tác sổ làm việc Excel trong Java bằng Aspose.Cells. Hướng dẫn này bao gồm khởi tạo sổ làm việc, thêm trang tính và hình ảnh, thiết lập vị trí hình ảnh và lưu tệp hiệu quả."
-"title": "Hướng dẫn Java Aspose.Cells&#58; Làm chủ thao tác bảng tính Excel"
+"title": "Hướng dẫn Java Aspose.Cells: Làm chủ thao tác bảng tính Excel"
 "url": "/vi/java/workbook-operations/aspose-cells-java-excel-manipulation-guide/"
 "weight": 1
 ---

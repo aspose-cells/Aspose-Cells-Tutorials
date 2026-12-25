@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come accedere e manipolare in modo efficiente le celle di Excel tramite indice utilizzando Aspose.Cells per .NET, con esempi di codice dettagliati."
-"title": "Accesso alle celle di Excel tramite indice utilizzando Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Accesso alle celle di Excel tramite indice utilizzando Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/cell-operations/access-excel-cells-index-aspose-cells-dotnet/"
 "weight": 1
 ---

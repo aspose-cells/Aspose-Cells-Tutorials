@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer efficacement la manipulation des données dans .NET grâce à Aspose.Cells. Optimisez vos exportations de classeurs Excel tout en conservant la mise en forme."
-"title": "Manipulation des données de base dans .NET avec Aspose.Cells &#58; exportation et mise en forme de classeurs Excel"
+"title": "Manipulation des données de base dans .NET avec Aspose.Cells: exportation et mise en forme de classeurs Excel"
 "url": "/fr/net/data-manipulation/mastering-data-manipulation-aspose-cells-net/"
 "weight": 1
 ---

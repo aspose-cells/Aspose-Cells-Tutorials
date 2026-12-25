@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как автоматизировать конфигурацию порядка печати в файлах Excel с помощью Aspose.Cells для Java с помощью этого подробного руководства. Эффективно оптимизируйте свой рабочий процесс."
-"title": "Автоматизируйте порядок печати Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Автоматизируйте порядок печати Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Filtering with Aspose.Cells in Java&#58; A Comprehensive Guide to AutoFilter Implementation"
+title: "Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation"
 description: "Learn how to automate Excel filtering using Aspose.Cells for Java. This guide covers workbook initialization, auto-filter application, and saving filtered data efficiently."
 date: "2025-04-07"
 weight: 1

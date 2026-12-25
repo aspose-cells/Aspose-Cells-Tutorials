@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u gegevensvalidatielijsten in Excel kunt maken en toepassen met Aspose.Cells voor Java. Zorg voor data-integriteit en verminder fouten met deze uitgebreide handleiding."
-"title": "Een Excel-gegevensvalidatielijst maken met Aspose.Cells voor Java&#58; een stapsgewijze handleiding"
+"title": "Een Excel-gegevensvalidatielijst maken met Aspose.Cells voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/data-validation/excel-data-validation-aspose-cells-java/"
 "weight": 1
 ---

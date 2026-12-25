@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как защитить ваши книги Excel с помощью защиты от записи и указания авторства с помощью Aspose.Cells для .NET. Повысьте безопасность данных, сохраняя при этом подотчетность."
-"title": "Защита рабочих книг Excel в .NET&#58; Реализация защиты от записи и указания автора с помощью Aspose.Cells"
+"title": "Защита рабочих книг Excel в .NET: Реализация защиты от записи и указания автора с помощью Aspose.Cells"
 "url": "/ru/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

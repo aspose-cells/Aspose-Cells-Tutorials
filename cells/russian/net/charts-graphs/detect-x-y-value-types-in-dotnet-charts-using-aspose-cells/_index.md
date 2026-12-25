@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как определить типы значений X и Y в диаграммах Excel с помощью Aspose.Cells для .NET. Улучшите свои навыки анализа данных с помощью этого пошагового руководства."
-"title": "Определение типов значений X и Y в диаграммах .NET с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Определение типов значений X и Y в диаграммах .NET с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/net/charts-graphs/detect-x-y-value-types-in-dotnet-charts-using-aspose-cells/"
 "weight": 1
 ---

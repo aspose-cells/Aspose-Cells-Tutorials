@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak ulepszyć raporty Excela za pomocą niestandardowych kolorów motywu przy użyciu Aspose.Cells for Java. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby skutecznie stosować dostosowane schematy kolorów."
-"title": "Opanowanie niestandardowych kolorów motywu w Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Opanowanie niestandardowych kolorów motywu w Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

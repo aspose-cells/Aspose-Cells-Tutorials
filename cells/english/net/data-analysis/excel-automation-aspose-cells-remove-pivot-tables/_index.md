@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells&#58; Efficiently Remove Pivot Tables in .NET"
+title: "Excel Automation with Aspose.Cells: Efficiently Remove Pivot Tables in .NET"
 description: "Learn how to automate the removal of pivot tables in Excel using Aspose.Cells for .NET. Streamline data analysis and enhance your productivity."
 date: "2025-04-05"
 weight: 1

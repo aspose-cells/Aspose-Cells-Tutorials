@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menerapkan subskrip dan superskrip di Excel menggunakan Aspose.Cells untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Menerapkan Subskrip di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Menerapkan Subskrip di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

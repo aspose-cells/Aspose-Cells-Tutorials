@@ -1,5 +1,5 @@
 ---
-title: "How to Open CSV Files Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Open CSV Files Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently open and manage CSV files using Aspose.Cells for .NET. This guide covers setup, usage, and performance optimization."
 date: "2025-04-05"
 weight: 1

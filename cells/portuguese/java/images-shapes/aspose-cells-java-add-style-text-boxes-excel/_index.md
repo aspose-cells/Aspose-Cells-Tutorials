@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a adicionar e estilizar caixas de texto no Excel usando o Aspose.Cells para Java. Aprimore seus relatórios com anotações personalizadas, hiperlinks e muito mais."
-"title": "Tutorial Java Aspose.Cells&#58; Adicionar e estilizar caixas de texto no Excel"
+"title": "Tutorial Java Aspose.Cells: Adicionar e estilizar caixas de texto no Excel"
 "url": "/pt/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

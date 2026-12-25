@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tối ưu hóa các slicer Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm việc tải sổ làm việc, cấu hình các thuộc tính của slicer và lưu tệp."
-"title": "Tối ưu hóa Excel Slicer bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tối ưu hóa Excel Slicer bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/advanced-features/optimize-excel-slicers-aspose-cells-net/"
 "weight": 1
 ---

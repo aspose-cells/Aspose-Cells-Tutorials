@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как объединить ячейки в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и лучшие практики для эффективного представления данных."
-"title": "Как объединить ячейки Excel с помощью Aspose.Cells .NET&#58; Руководство разработчика"
+"title": "Как объединить ячейки Excel с помощью Aspose.Cells .NET: Руководство разработчика"
 "url": "/ru/net/cell-operations/excel-cell-merging-aspose-cells-net-guide/"
 "weight": 1
 ---

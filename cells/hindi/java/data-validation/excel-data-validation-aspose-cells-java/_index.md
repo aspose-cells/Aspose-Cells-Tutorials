@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में डेटा सत्यापन सूचियाँ बनाना और लागू करना सीखें। इस व्यापक गाइड के साथ डेटा अखंडता सुनिश्चित करें और त्रुटियों को कम करें।"
-"title": "Aspose.Cells for Java के साथ Excel डेटा सत्यापन सूची कैसे बनाएं&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Cells for Java के साथ Excel डेटा सत्यापन सूची कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/data-validation/excel-data-validation-aspose-cells-java/"
 "weight": 1
 ---

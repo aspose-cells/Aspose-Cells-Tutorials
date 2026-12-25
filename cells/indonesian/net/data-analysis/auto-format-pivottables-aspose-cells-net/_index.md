@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menyempurnakan laporan Excel Anda dengan memformat PivotTable secara otomatis menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Format Otomatis PivotTable di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Format Otomatis PivotTable di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-analysis/auto-format-pivottables-aspose-cells-net/"
 "weight": 1
 ---

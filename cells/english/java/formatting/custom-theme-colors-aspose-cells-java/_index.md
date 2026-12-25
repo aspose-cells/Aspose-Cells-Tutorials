@@ -1,5 +1,5 @@
 ---
-title: "Mastering Custom Theme Colors in Aspose.Cells Java&#58; A Complete Guide"
+title: "Mastering Custom Theme Colors in Aspose.Cells Java: A Complete Guide"
 description: "Learn how to enhance Excel reports with custom theme colors using Aspose.Cells for Java. Follow this comprehensive guide to apply tailored color schemes effectively."
 date: "2025-04-08"
 weight: 1

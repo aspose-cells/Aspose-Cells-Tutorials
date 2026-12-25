@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u rijen en kolommen in Excel-bestanden efficiënt kunt degroeperen met Aspose.Cells voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Rijen en kolommen in Excel degroeperen met Aspose.Cells Java&#58; een stapsgewijze handleiding"
+"title": "Rijen en kolommen in Excel degroeperen met Aspose.Cells Java: een stapsgewijze handleiding"
 "url": "/nl/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

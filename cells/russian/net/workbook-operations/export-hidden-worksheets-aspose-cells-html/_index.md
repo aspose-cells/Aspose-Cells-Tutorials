@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как экспортировать скрытые рабочие листы из файлов Excel в HTML с помощью Aspose.Cells для .NET. Обеспечьте полную видимость данных с помощью этого подробного руководства."
-"title": "Экспорт скрытых рабочих листов в HTML с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Экспорт скрытых рабочих листов в HTML с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/workbook-operations/export-hidden-worksheets-aspose-cells-html/"
 "weight": 1
 ---

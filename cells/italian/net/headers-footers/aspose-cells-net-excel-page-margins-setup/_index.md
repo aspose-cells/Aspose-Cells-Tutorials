@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come impostare i margini di pagina, centrare il contenuto e regolare intestazioni e piè di pagina in Excel con Aspose.Cells per .NET. Perfetto per creare report professionali."
-"title": "Impostare i margini di pagina in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Impostare i margini di pagina in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

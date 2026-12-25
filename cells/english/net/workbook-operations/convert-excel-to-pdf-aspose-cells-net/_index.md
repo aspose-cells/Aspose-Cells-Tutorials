@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Workbooks to PDF with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Convert Excel Workbooks to PDF with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to convert Excel workbooks to styled PDFs using Aspose.Cells for .NET. Preserve fonts and styles seamlessly in your data presentations."
 date: "2025-04-05"
 weight: 1

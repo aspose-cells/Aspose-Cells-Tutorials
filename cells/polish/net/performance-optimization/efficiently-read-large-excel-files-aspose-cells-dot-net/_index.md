@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie odczytywać duże pliki programu Excel za pomocą pakietu Aspose.Cells for .NET, optymalizując wykorzystanie pamięci i zwiększając wydajność aplikacji."
-"title": "Odczytuj duże pliki Excela efektywnie dzięki Aspose.Cells .NET&#58; Przewodnik po optymalizacji wydajności"
+"title": "Odczytuj duże pliki Excela efektywnie dzięki Aspose.Cells .NET: Przewodnik po optymalizacji wydajności"
 "url": "/pl/net/performance-optimization/efficiently-read-large-excel-files-aspose-cells-dot-net/"
 "weight": 1
 ---

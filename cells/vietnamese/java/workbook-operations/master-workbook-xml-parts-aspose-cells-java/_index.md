@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Làm chủ các phần XML của sổ làm việc bằng Aspose.Cells cho Java. Tìm hiểu cách thêm, quản lý và tìm kiếm dữ liệu XML tùy chỉnh trong sổ làm việc Excel."
-"title": "Cách quản lý các phần XML của sổ làm việc bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách quản lý các phần XML của sổ làm việc bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

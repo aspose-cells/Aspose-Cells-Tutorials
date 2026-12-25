@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u moeiteloos Excel-bestanden beheert met Aspose.Cells voor Java, inclusief het laden van werkmappen en het tellen van cellen. Perfect voor het automatiseren van data-analysetaken."
-"title": "Efficiënte Excel-bewerkingen in Java&#58; werkmappen laden en cellen tellen met Aspose.Cells"
+"title": "Efficiënte Excel-bewerkingen in Java: werkmappen laden en cellen tellen met Aspose.Cells"
 "url": "/nl/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

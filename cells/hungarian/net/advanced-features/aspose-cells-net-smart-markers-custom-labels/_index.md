@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan használható az Aspose.Cells for .NET az intelligens jelölők megvalósításához és a címkék testreszabásához Excel-jelentésekben. Egyszerűsítse a jelentéskészítést dinamikus adatkötéssel."
-"title": "Az Aspose.Cells .NET elsajátítása&#58; Intelligens jelölők és egyéni címkék megvalósítása dinamikus Excel-jelentésekhez"
+"title": "Az Aspose.Cells .NET elsajátítása: Intelligens jelölők és egyéni címkék megvalósítása dinamikus Excel-jelentésekhez"
 "url": "/hu/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

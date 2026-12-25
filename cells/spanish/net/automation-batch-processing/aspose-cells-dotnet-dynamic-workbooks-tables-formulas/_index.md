@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear libros y tablas dinámicos con Aspose.Cells para .NET. Automatice tareas de Excel con funciones avanzadas como la propagación de fórmulas."
-"title": "Libros dinámicos de Excel con Aspose.Cells .NET&#58; Guía de automatización y procesamiento por lotes"
+"title": "Libros dinámicos de Excel con Aspose.Cells .NET: Guía de automatización y procesamiento por lotes"
 "url": "/es/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

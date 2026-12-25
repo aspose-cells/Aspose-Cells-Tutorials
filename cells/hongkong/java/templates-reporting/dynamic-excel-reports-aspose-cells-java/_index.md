@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何利用 Aspose.Cells for Java 建立具有命名範圍和複雜公式的動態 Excel 報表。有效率地增強您的資料管理任務。"
-"title": "使用 Aspose.Cells Java 掌握動態 Excel 報表&#58;命名範圍和複雜公式"
+"title": "使用 Aspose.Cells Java 掌握動態 Excel 報表:命名範圍和複雜公式"
 "url": "/zh-hant/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/"
 "weight": 1
 ---

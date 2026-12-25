@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak skutecznie sortować dane w programie Excel według koloru kolumny za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje wymagania wstępne, kroki implementacji i praktyczne zastosowania."
-"title": "Jak sortować dane w programie Excel według koloru kolumny za pomocą Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Jak sortować dane w programie Excel według koloru kolumny za pomocą Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

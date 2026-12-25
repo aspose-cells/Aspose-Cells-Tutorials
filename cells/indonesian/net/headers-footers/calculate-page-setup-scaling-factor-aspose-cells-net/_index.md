@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menghitung faktor skala lembar kerja menggunakan Aspose.Cells for .NET. Ikuti panduan langkah demi langkah ini untuk memastikan konten Excel Anda pas di halaman cetak."
-"title": "Hitung Faktor Skala Penataan Halaman di Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Hitung Faktor Skala Penataan Halaman di Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

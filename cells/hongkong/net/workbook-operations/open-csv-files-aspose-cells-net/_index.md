@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地開啟和管理 CSV 檔案。本指南涵蓋設定、使用和效能最佳化。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 開啟 CSV 檔案逐步指南"
+"title": "如何使用 Aspose.Cells for .NET: 開啟 CSV 檔案逐步指南"
 "url": "/zh-hant/net/workbook-operations/open-csv-files-aspose-cells-net/"
 "weight": 1
 ---

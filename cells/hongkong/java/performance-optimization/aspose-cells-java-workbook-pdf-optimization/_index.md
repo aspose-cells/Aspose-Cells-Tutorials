@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 最佳化工作簿建立和設定 PDF 選項。立即簡化您的 Excel 文件管理。"
-"title": "使用 Aspose.Cells Java 優化 Excel 工作簿和 PDF&#58;完整指南"
+"title": "使用 Aspose.Cells Java 優化 Excel 工作簿和 PDF:完整指南"
 "url": "/zh-hant/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

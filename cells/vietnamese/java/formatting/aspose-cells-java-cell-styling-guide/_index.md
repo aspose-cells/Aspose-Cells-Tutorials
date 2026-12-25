@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách định dạng ô Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thao tác sổ làm việc, kỹ thuật định dạng ô và mẹo về hiệu suất."
-"title": "Làm chủ phong cách ô Excel với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ phong cách ô Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting/aspose-cells-java-cell-styling-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à charger, accéder et extraire efficacement du texte de classeurs Excel avec Aspose.Cells pour Java. Ce guide couvre tous les aspects, de la configuration aux fonctionnalités avancées."
-"title": "Maîtriser Aspose.Cells pour Java &#58; charger et extraire efficacement du texte à partir de classeurs Excel"
+"title": "Maîtriser Aspose.Cells pour Java: charger et extraire efficacement du texte à partir de classeurs Excel"
 "url": "/fr/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách ẩn bảng tính trong tệp Excel bằng Aspose.Cells Java với hướng dẫn toàn diện này. Làm theo hướng dẫn từng bước và tích hợp các kỹ thuật này vào dự án của bạn."
-"title": "Ẩn các trang tính Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Ẩn các trang tính Excel bằng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

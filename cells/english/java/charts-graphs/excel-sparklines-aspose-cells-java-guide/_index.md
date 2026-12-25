@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Sparklines in Java with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Mastering Excel Sparklines in Java with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to create and manage Excel sparklines using Aspose.Cells for Java. Enhance your data insights with this step-by-step guide."
 date: "2025-04-08"
 weight: 1

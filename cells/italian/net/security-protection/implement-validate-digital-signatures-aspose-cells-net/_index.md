@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come implementare e convalidare in modo sicuro le firme digitali in .NET con Aspose.Cells. Questa guida illustra la configurazione, la firma, la convalida e le best practice."
-"title": "Implementare e convalidare le firme digitali in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Implementare e convalidare le firme digitali in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/security-protection/implement-validate-digital-signatures-aspose-cells-net/"
 "weight": 1
 ---

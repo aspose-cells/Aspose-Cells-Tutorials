@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer dynamische voorwaardelijke opmaak toepassen in Excel met Aspose.Cells voor .NET. Verbeter de presentatie en analyse van gegevens met kleurenschalen, pictogrammensets en toptienregels."
-"title": "Leer voorwaardelijke opmaak in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Leer voorwaardelijke opmaak in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/formatting/mastering-aspose-cells-net-conditional-formatting/"
 "weight": 1
 ---

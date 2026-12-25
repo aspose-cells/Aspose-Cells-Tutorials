@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 .NET 和 Aspose.Cells 自動執行 Excel 任務。本指南涵蓋如何有效地開啟、編寫和保存工作簿。"
-"title": ".NET 中的 Excel 自動化&#58;使用 Aspose.Cells 開啟、編寫和儲存工作簿"
+"title": ".NET 中的 Excel 自動化:使用 Aspose.Cells 開啟、編寫和儲存工作簿"
 "url": "/zh-hant/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

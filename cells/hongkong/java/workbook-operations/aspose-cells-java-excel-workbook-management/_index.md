@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Words Java 程式碼教程"
-"title": "掌握 Aspose.Cells Java&#58; Excel 工作簿管理"
+"title": "掌握 Aspose.Cells Java: Excel 工作簿管理"
 "url": "/zh-hant/java/workbook-operations/aspose-cells-java-excel-workbook-management/"
 "weight": 1
 ---

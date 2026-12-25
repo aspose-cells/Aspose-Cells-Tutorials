@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為帶有工具提示的互動式 HTML。增強您的線上資料共享體驗。"
-"title": "使用 Aspose.Cells for .NET&#58; 將 Excel 轉換為帶有工具提示的 HTML逐步指南"
+"title": "使用 Aspose.Cells for .NET: 將 Excel 轉換為帶有工具提示的 HTML逐步指南"
 "url": "/zh-hant/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/"
 "weight": 1
 ---

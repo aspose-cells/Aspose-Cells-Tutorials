@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Sajátítsd el az Excel fájlok kezelését az Aspose.Cells for .NET segítségével. Tanuld meg, hogyan tölthetsz be, menthetsz és módosíthatsz alakzatokat Excel fájlokban könnyedén."
-"title": "Excel fájlok kezelése az Aspose.Cells .NET segítségével&#58; alakzatok betöltése, mentése és módosítása"
+"title": "Excel fájlok kezelése az Aspose.Cells .NET segítségével: alakzatok betöltése, mentése és módosítása"
 "url": "/hu/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

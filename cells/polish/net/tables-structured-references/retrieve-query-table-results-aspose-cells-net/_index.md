@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie pobierać wyniki tabeli zapytań z plików Excela przy użyciu Aspose.Cells dla platformy .NET, korzystając z tego kompleksowego przewodnika."
-"title": "Jak pobrać wyniki tabeli zapytań za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak pobrać wyniki tabeli zapytań za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables-structured-references/retrieve-query-table-results-aspose-cells-net/"
 "weight": 1
 ---

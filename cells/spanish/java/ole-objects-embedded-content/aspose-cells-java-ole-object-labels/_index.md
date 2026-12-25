@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a modificar y verificar etiquetas de objetos OLE en Excel con Aspose.Cells para Java. Esta guía abarca la configuración, ejemplos de programación y aplicaciones prácticas."
-"title": "Modificar y verificar etiquetas de objetos OLE en Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Modificar y verificar etiquetas de objetos OLE en Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

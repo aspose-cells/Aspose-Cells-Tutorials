@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Styles in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Mastering Excel Styles in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to programmatically create and apply custom styles to your Excel files using Aspose.Cells for Java. Enhance readability and integrate seamlessly into your data management workflows."
 date: "2025-04-08"
 weight: 1

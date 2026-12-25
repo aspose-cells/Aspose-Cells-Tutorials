@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tanulja meg, hogyan állíthat be és kérhet le papírméreteket, például A4, A3, A2 és Letter formátumot az Aspose.Cells for Java segítségével. Ez az útmutató mindent lefed a beállítástól a speciális konfigurációkig."
-"title": "Papírméret beállítása az Aspose.Cells Java-ban&#58; Fejlécek és láblécek egyszerű konfigurálása"
+"title": "Papírméret beállítása az Aspose.Cells Java-ban: Fejlécek és láblécek egyszerű konfigurálása"
 "url": "/hu/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

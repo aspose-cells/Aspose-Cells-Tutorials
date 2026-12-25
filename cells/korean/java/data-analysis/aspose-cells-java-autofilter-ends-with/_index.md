@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 'Ends With' 함수를 사용하여 Excel 필터링을 자동화하는 방법을 알아보세요. 데이터 분석 워크플로를 효율적으로 개선하세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 'Ends With' 자동 필터 구현하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 'Ends With' 자동 필터 구현하기: 종합 가이드"
 "url": "/ko/java/data-analysis/aspose-cells-java-autofilter-ends-with/"
 "weight": 1
 ---

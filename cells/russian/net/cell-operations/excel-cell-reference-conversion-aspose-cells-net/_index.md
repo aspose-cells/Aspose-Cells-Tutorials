@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать индексы ячеек в ссылки Excel с помощью Aspose.Cells для .NET с помощью этого подробного руководства. Улучшите свои приложения электронных таблиц сегодня!"
-"title": "Преобразование ссылок на ячейки Excel с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Преобразование ссылок на ячейки Excel с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/"
 "weight": 1
 ---

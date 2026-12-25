@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar y automatizar hipervínculos en Excel con Aspose.Cells para .NET. Esta guía explica cómo configurar, recuperar, modificar y eliminar hipervínculos de forma eficiente."
-"title": "Domine la gestión de hipervínculos en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Domine la gestión de hipervínculos en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/advanced-features/excel-hyperlink-management-aspose-cells-dotnet/"
 "weight": 1
 ---

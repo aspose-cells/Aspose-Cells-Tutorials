@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengintegrasikan file ke dalam lembar kerja Excel sebagai objek OLE dengan Aspose.Cells untuk Java. Tingkatkan tugas manipulasi data Anda secara efektif."
-"title": "Cara Menambahkan Objek OLE ke Excel menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Objek OLE ke Excel menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/ole-objects-embedded-content/aspose-cells-java-add-ole-excel/"
 "weight": 1
 ---

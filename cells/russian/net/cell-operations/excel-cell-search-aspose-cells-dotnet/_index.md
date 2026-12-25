@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно искать и извлекать данные в файлах Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и расширенные методы."
-"title": "Освоение поиска в ячейках Excel с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Освоение поиска в ячейках Excel с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

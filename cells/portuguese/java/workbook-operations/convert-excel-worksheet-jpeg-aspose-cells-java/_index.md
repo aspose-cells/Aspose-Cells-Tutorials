@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a converter uma planilha do Excel em uma imagem JPEG usando o Aspose.Cells para Java. Este guia aborda o carregamento de pastas de trabalho, a conversão de planilhas em imagens e a otimização do desempenho."
-"title": "Converter planilha do Excel para JPEG em Java usando Aspose.Cells&#58; um guia passo a passo"
+"title": "Converter planilha do Excel para JPEG em Java usando Aspose.Cells: um guia passo a passo"
 "url": "/pt/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

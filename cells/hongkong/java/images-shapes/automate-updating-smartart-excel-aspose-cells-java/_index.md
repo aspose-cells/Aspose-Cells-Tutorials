@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 自動更新 Excel 中的 SmartArt 圖形。透過本逐步教程簡化您的工作流程並提高工作效率。"
-"title": "使用 Aspose.Cells for Java 自動更新 Excel 中的 SmartArt 圖形&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 自動更新 Excel 中的 SmartArt 圖形:綜合指南"
 "url": "/zh-hant/java/images-shapes/automate-updating-smartart-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET kullanarak Excel dosya boyutlarını nasıl azaltacağınızı öğrenin. Bu kılavuz, optimize edilmiş veri yönetimi için kurulumu, sıkıştırma seviyelerini ve performans analizini kapsar."
-"title": "Excel Dosya Boyutunu Azaltma&#58; Aspose.Cells .NET Sıkıştırma Düzeyleriyle Çalışma Kitabınızı Optimize Edin"
+"title": "Excel Dosya Boyutunu Azaltma: Aspose.Cells .NET Sıkıştırma Düzeyleriyle Çalışma Kitabınızı Optimize Edin"
 "url": "/tr/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

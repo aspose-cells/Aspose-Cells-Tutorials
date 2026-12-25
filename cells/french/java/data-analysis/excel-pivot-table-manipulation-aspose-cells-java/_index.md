@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à manipuler les tableaux croisés dynamiques Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration, le chargement des classeurs et les configurations avancées comme les sous-totaux et le tri."
-"title": "Manipulation de tableaux croisés dynamiques Excel avec Aspose.Cells Java &#58; un guide complet"
+"title": "Manipulation de tableaux croisés dynamiques Excel avec Aspose.Cells Java: un guide complet"
 "url": "/fr/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/"
 "weight": 1
 ---

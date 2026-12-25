@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak dinamik çalışma kitapları ve tablolar oluşturmayı öğrenin. Formül yayılımı gibi gelişmiş özellikler ile Excel görevlerini otomatikleştirin."
-"title": "Aspose.Cells ile Dinamik Excel Çalışma Kitapları .NET&#58; Otomasyon ve Toplu İşleme Kılavuzu"
+"title": "Aspose.Cells ile Dinamik Excel Çalışma Kitapları .NET: Otomasyon ve Toplu İşleme Kılavuzu"
 "url": "/tr/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

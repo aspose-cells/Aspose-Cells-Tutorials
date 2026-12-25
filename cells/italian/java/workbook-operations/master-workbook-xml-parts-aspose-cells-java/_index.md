@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Parti XML delle cartelle di lavoro master utilizzando Aspose.Cells per Java. Scopri come aggiungere, gestire e cercare dati XML personalizzati nelle cartelle di lavoro di Excel."
-"title": "Come gestire le parti XML della cartella di lavoro con Aspose.Cells per Java&#58; una guida completa"
+"title": "Come gestire le parti XML della cartella di lavoro con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/workbook-operations/master-workbook-xml-parts-aspose-cells-java/"
 "weight": 1
 ---

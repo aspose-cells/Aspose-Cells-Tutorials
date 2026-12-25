@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a manipular tabelas dinâmicas em arquivos do Excel usando Java e Aspose.Cells. Este guia aborda o carregamento de pastas de trabalho, o acesso a planilhas, a configuração de campos de dados e a aplicação de formatos numéricos."
-"title": "Domine Tabelas Dinâmicas em Java com Aspose.Cells&#58; Um Guia Completo"
+"title": "Domine Tabelas Dinâmicas em Java com Aspose.Cells: Um Guia Completo"
 "url": "/pt/java/data-analysis/java-aspose-cells-pivot-tables-guide/"
 "weight": 1
 ---

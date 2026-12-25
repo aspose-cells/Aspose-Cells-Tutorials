@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak ukryć arkusze kalkulacyjne w plikach Excela za pomocą Aspose.Cells Java z tego kompleksowego przewodnika. Postępuj zgodnie z instrukcjami krok po kroku i zintegruj te techniki ze swoimi projektami."
-"title": "Ukryj arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells Java&#58; Przewodnik krok po kroku"
+"title": "Ukryj arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells Java: Przewodnik krok po kroku"
 "url": "/pl/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

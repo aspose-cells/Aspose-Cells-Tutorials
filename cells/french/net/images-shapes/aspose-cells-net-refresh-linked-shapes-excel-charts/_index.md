@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à actualiser les formes liées dans les graphiques Excel avec Aspose.Cells pour .NET et C#. Perfectionnez vos compétences en représentation dynamique de données."
-"title": "Aspose.Cells .NET &#58; actualisez efficacement les formes liées aux graphiques Excel avec C#"
+"title": "Aspose.Cells .NET: actualisez efficacement les formes liées aux graphiques Excel avec C#"
 "url": "/fr/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

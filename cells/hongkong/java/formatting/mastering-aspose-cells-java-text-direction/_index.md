@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 設定 Excel 儲存格中的文字方向。本指南涵蓋建立工作簿、設定儲存格值和儲存檔案。"
-"title": "使用 Aspose.Cells for Java 掌握 Excel 儲存格中的文字方向&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 掌握 Excel 儲存格中的文字方向:綜合指南"
 "url": "/zh-hant/java/formatting/mastering-aspose-cells-java-text-direction/"
 "weight": 1
 ---

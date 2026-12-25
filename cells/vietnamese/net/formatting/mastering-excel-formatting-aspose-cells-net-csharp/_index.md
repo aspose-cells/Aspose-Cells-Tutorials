@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa và cải thiện bảng tính Excel của bạn bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này bao gồm định dạng, kiểu dáng có điều kiện và mẹo về hiệu suất."
-"title": "Làm chủ trình bày dữ liệu với Aspose.Cells .NET&#58; Hướng dẫn từng bước để định dạng ô Excel trong C#"
+"title": "Làm chủ trình bày dữ liệu với Aspose.Cells .NET: Hướng dẫn từng bước để định dạng ô Excel trong C#"
 "url": "/vi/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Научитесь программно осваивать диаграммы Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается эффективная загрузка, доступ и управление диаграммами."
-"title": "Мастер диаграмм Excel в .NET&#58; Полное руководство с Aspose.Cells"
+"title": "Мастер диаграмм Excel в .NET: Полное руководство с Aspose.Cells"
 "url": "/ru/net/charts-graphs/mastering-excel-charts-net-aspose-cells/"
 "weight": 1
 ---

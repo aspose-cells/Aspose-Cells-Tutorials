@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีเพิ่มประสิทธิภาพการเรนเดอร์ Excel โดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงการจัดตำแหน่งข้อความและความแม่นยำใน PDF และรูปภาพด้วย TextCrossType"
-"title": "เพิ่มประสิทธิภาพการเรนเดอร์ Excel ด้วย Aspose.Cells .NET&#58; Master Text Alignment และ Precision"
+"title": "เพิ่มประสิทธิภาพการเรนเดอร์ Excel ด้วย Aspose.Cells .NET: Master Text Alignment และ Precision"
 "url": "/th/net/performance-optimization/optimize-excel-rendering-aspose-cells-net/"
 "weight": 1
 ---

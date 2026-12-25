@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a rellenar hojas de Excel con datos anidados de forma eficiente usando Aspose.Cells para Java. Esta guía explica cómo configurar libros de trabajo, implementar marcadores inteligentes y procesar conjuntos de datos complejos."
-"title": "Cómo rellenar Excel con datos anidados usando Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo rellenar Excel con datos anidados usando Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/"
 "weight": 1
 ---

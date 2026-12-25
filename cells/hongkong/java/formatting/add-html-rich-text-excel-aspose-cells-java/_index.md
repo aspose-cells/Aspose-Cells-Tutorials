@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 透過富 HTML 文字增強您的 Excel 電子表格。本指南提供逐步說明、實際應用和效能技巧。"
-"title": "如何使用 Aspose.Cells for Java 在 Excel 中新增 HTML 富文本&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 在 Excel 中新增 HTML 富文本:完整指南"
 "url": "/zh-hant/java/formatting/add-html-rich-text-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Excel File Versions Using Aspose.Cells for Java&#58; A Developer's Guide"
+title: "How to Retrieve Excel File Versions Using Aspose.Cells for Java: A Developer's Guide"
 description: "Learn how to programmatically retrieve Excel file versions with Aspose.Cells for Java. This guide covers all steps from setup to implementation, ensuring compatibility across different Excel formats."
 date: "2025-04-08"
 weight: 1

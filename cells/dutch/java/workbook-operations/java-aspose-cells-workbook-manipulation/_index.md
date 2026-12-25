@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je werkmapbewerking in Java onder de knie krijgt met Aspose.Cells. Leer hoe je Excel-bestanden naadloos kunt openen, wijzigen en opslaan."
-"title": "Manipulatie van Java Excel-werkmappen met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Manipulatie van Java Excel-werkmappen met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/java-aspose-cells-workbook-manipulation/"
 "weight": 1
 ---

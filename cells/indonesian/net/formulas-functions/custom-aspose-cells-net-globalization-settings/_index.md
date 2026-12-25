@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara menyesuaikan rumus sel dengan Aspose.Cells .NET, dengan fokus pada pengaturan globalisasi untuk aplikasi multibahasa. Panduan lengkap untuk pengembang."
-"title": "Menyesuaikan Rumus Sel di Aspose.Cells .NET&#58; Panduan Pengaturan Globalisasi"
+"title": "Menyesuaikan Rumus Sel di Aspose.Cells .NET: Panduan Pengaturan Globalisasi"
 "url": "/id/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

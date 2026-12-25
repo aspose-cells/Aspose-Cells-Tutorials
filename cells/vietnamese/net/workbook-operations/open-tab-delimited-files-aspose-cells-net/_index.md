@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách mở hiệu quả các tệp được phân cách bằng tab với Aspose.Cells cho .NET trong các dự án C# của bạn. Hướng dẫn này bao gồm các mẹo thiết lập, cấu hình và hiệu suất."
-"title": "Cách mở các tệp được phân cách bằng dấu tab bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách mở các tệp được phân cách bằng dấu tab bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/open-tab-delimited-files-aspose-cells-net/"
 "weight": 1
 ---

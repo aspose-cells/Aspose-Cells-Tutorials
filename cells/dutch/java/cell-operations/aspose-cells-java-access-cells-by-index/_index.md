@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je Excel-cellen programmatisch kunt openen en bewerken met Aspose.Cells voor Java. Ideaal voor het automatiseren van rapporten en het naadloos integreren van gegevens."
-"title": "Toegang tot Excel-cellen op index in Aspose.Cellen voor Java&#58; een uitgebreide handleiding"
+"title": "Toegang tot Excel-cellen op index in Aspose.Cellen voor Java: een uitgebreide handleiding"
 "url": "/nl/java/cell-operations/aspose-cells-java-access-cells-by-index/"
 "weight": 1
 ---

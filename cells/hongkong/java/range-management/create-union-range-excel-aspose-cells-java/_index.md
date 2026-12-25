@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中建立聯合範圍，增強資料呈現和可讀性。"
-"title": "使用 Aspose.Cells Java 在 Excel 中建立聯合範圍&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 在 Excel 中建立聯合範圍:綜合指南"
 "url": "/zh-hant/java/range-management/create-union-range-excel-aspose-cells-java/"
 "weight": 1
 ---

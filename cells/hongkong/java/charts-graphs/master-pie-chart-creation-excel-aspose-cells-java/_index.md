@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 中建立和自訂圓餅圖。請按照本逐步指南來增強您的資料視覺化技能。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中建立餅圖&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中建立餅圖:綜合指南"
 "url": "/zh-hant/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

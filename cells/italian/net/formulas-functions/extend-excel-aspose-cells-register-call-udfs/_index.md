@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come migliorare le cartelle di lavoro di Excel registrando e richiamando UDF utilizzando Aspose.Cells per .NET. Padroneggia le funzioni personalizzate e aumenta l'efficienza dell'elaborazione dati."
-"title": "Estendi Excel con Aspose.Cells&#58; registra e chiama le funzioni definite dall'utente (UDF) in .NET"
+"title": "Estendi Excel con Aspose.Cells: registra e chiama le funzioni definite dall'utente (UDF) in .NET"
 "url": "/it/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

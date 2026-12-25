@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u efficiënt tekst uit Excel-werkmappen kunt laden, openen en extraheren met Aspose.Cells voor Java. Deze handleiding behandelt alles, van installatie tot geavanceerde functies."
-"title": "Aspose.Cells voor Java onder de knie krijgen&#58; efficiënt tekst laden en extraheren uit Excel-werkmappen"
+"title": "Aspose.Cells voor Java onder de knie krijgen: efficiënt tekst laden en extraheren uit Excel-werkmappen"
 "url": "/nl/java/workbook-operations/mastering-aspose-cells-excel-load-extract-text/"
 "weight": 1
 ---

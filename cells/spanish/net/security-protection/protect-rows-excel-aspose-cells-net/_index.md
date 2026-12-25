@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a proteger filas en Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, las técnicas de desbloqueo y bloqueo, la protección de hojas de cálculo y aplicaciones prácticas."
-"title": "Cómo proteger filas en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo proteger filas en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

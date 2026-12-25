@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Cells Java-t XML-térképek Excel-munkafüzetekhez való hozzáadásához és XLSX-fájlként történő mentéséhez. Ez az átfogó útmutató a beállítást, a megvalósítást és a bevált gyakorlatokat ismerteti."
-"title": "Aspose.Cells Java-ban&#58; XML-térképek hozzáadása és mentés XLSX-ként (2023-as útmutató)"
+"title": "Aspose.Cells Java-ban: XML-térképek hozzáadása és mentés XLSX-ként (2023-as útmutató)"
 "url": "/hu/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

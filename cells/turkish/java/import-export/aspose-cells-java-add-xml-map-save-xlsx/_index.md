@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells Java'yı kullanarak Excel çalışma kitaplarına XML haritaları eklemeyi ve bunları XLSX dosyaları olarak kaydetmeyi öğrenin. Bu kapsamlı kılavuz, kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Cells Java&#58; XML Haritaları Nasıl Eklenir ve XLSX Olarak Nasıl Kaydedilir (2023 Kılavuzu)"
+"title": "Aspose.Cells Java: XML Haritaları Nasıl Eklenir ve XLSX Olarak Nasıl Kaydedilir (2023 Kılavuzu)"
 "url": "/tr/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

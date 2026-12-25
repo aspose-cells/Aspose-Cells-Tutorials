@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地將文字分割為列。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Cells&#58; 在 .NET 中將文字轉換為列綜合指南"
+"title": "如何使用 Aspose.Cells: 在 .NET 中將文字轉換為列綜合指南"
 "url": "/zh-hant/net/data-manipulation/aspose-cells-net-text-to-columns/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak spravovat styly a písma v souborech aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Tato příručka se zabývá nastavením sešitu, vytvářením stylů a přizpůsobením písem."
-"title": "Zvládnutí Aspose.Cells pro Javu&#58; Průvodce pokročilou správou stylů a písem v Excelu"
+"title": "Zvládnutí Aspose.Cells pro Javu: Průvodce pokročilou správou stylů a písem v Excelu"
 "url": "/cs/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

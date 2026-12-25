@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-vormen en ActiveX-besturingselementen beheert met Aspose.Cells voor Java. Automatiseer rapporten, verbeter spreadsheets en verwerk complexe bestanden efficiënt."
-"title": "Excel-manipulatie onder de knie krijgen in Java&#58; vormen en ActiveX-besturingselementen beheren met Aspose.Cells"
+"title": "Excel-manipulatie onder de knie krijgen in Java: vormen en ActiveX-besturingselementen beheren met Aspose.Cells"
 "url": "/nl/java/workbook-operations/master-excel-manipulation-java-aspose-cells/"
 "weight": 1
 ---

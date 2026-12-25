@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come creare e popolare cartelle di lavoro Excel con dati personalizzati utilizzando Aspose.Cells per Java. Semplifica il tuo flusso di lavoro in modo efficiente."
-"title": "Creare una cartella di lavoro di Excel utilizzando Aspose.Cells in Java&#58; una guida passo passo"
+"title": "Creare una cartella di lavoro di Excel utilizzando Aspose.Cells in Java: una guida passo passo"
 "url": "/it/java/getting-started/create-excel-workbook-aspose-cells-java/"
 "weight": 1
 ---

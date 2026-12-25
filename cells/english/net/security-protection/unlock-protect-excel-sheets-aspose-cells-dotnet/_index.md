@@ -1,5 +1,5 @@
 ---
-title: "Unlock & Protect Excel Sheets Using Aspose.Cells in C#&#58; A Complete Guide"
+title: "Unlock & Protect Excel Sheets Using Aspose.Cells in C#: A Complete Guide"
 description: "Learn how to unlock and protect Excel sheets with Aspose.Cells in C#. This guide covers unlocking all columns, locking specific ones, and securing your worksheets."
 date: "2025-04-06"
 weight: 1

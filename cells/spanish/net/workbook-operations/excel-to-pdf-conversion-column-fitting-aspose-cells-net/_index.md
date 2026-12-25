@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir archivos de Excel en PDF bien organizados con columnas perfectamente ajustadas usando Aspose.Cells .NET. ¡Optimice su proceso de conversión de datos hoy mismo!"
-"title": "Dominando la conversión de Excel a PDF&#58; Aspose.Cells .NET para un ajuste perfecto de columnas"
+"title": "Dominando la conversión de Excel a PDF: Aspose.Cells .NET para un ajuste perfecto de columnas"
 "url": "/es/net/workbook-operations/excel-to-pdf-conversion-column-fitting-aspose-cells-net/"
 "weight": 1
 ---

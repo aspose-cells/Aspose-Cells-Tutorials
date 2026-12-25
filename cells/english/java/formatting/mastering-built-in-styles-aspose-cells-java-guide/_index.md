@@ -1,5 +1,5 @@
 ---
-title: "Master Built-in Styles in Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Master Built-in Styles in Aspose.Cells for Java: A Comprehensive Guide"
 description: "Enhance your Excel reports' visual appeal with this guide on applying built-in styles using Aspose.Cells for Java. Perfect for developers looking to improve spreadsheet presentation."
 date: "2025-04-08"
 weight: 1

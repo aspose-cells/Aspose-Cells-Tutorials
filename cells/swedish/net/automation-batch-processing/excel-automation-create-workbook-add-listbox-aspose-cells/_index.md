@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar Excel med Aspose.Cells för .NET genom att skapa arbetsböcker, lägga till listboxar och spara filer. Perfekt för att effektivisera dina databehandlingsuppgifter."
-"title": "Excel Automation&#59; Skapa en arbetsbok och lägg till en listbox med hjälp av Aspose.Cells för .NET"
+"title": "Excel Automation: Skapa en arbetsbok och lägg till en listbox med hjälp av Aspose.Cells för .NET"
 "url": "/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

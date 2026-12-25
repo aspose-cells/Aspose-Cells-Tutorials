@@ -1,5 +1,5 @@
 ---
-title: "Effortlessly Move Excel Sheets in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Effortlessly Move Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to move, access, and manage Excel sheets seamlessly using Aspose.Cells for Java. Master workbook manipulation with our step-by-step guide."
 date: "2025-04-09"
 weight: 1

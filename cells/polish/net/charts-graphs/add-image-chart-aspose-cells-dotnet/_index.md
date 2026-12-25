@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dodawać obrazy do wykresów w .NET przy użyciu Aspose.Cells. Ulepsz swoje wizualizacje danych za pomocą instrukcji krok po kroku i przykładów kodu."
-"title": "Jak dodać obraz do wykresu za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać obraz do wykresu za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/add-image-chart-aspose-cells-dotnet/"
 "weight": 1
 ---

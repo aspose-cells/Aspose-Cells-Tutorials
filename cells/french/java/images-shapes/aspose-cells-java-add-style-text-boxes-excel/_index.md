@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à ajouter et à styliser des zones de texte dans Excel avec Aspose.Cells pour Java. Améliorez vos rapports avec des annotations personnalisées, des hyperliens et bien plus encore."
-"title": "Tutoriel Java Aspose.Cells &#58; Ajouter et mettre en forme des zones de texte dans Excel"
+"title": "Tutoriel Java Aspose.Cells: Ajouter et mettre en forme des zones de texte dans Excel"
 "url": "/fr/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 파일에서 이미지를 효율적으로 추출하는 방법을 알아보세요. 이미지 추출에 대한 자세한 가이드를 통해 워크플로를 자동화하고 시간을 절약하세요."
-"title": "Aspose.Cells for .NET을 사용하여 Excel에서 이미지 추출하기&#58; 단계별 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel에서 이미지 추출하기: 단계별 가이드"
 "url": "/ko/net/images-shapes/extract-images-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

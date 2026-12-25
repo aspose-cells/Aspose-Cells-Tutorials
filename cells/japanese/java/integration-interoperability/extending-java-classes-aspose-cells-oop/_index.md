@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "オブジェクト指向プログラミング (OOP) の原則を使用して Java のクラスを拡張し、強力なスプレッドシート機能を Aspose.Cells for Java と統合する方法を学習します。"
-"title": "Aspose.Cells による Java クラス拡張のマスター&#58; OOP とスプレッドシートの統合ガイド"
+"title": "Aspose.Cells による Java クラス拡張のマスター: OOP とスプレッドシートの統合ガイド"
 "url": "/ja/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

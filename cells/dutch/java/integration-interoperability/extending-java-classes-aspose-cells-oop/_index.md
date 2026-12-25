@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u klassen in Java kunt uitbreiden met behulp van de principes van objectgeoriënteerd programmeren (OOP), terwijl u krachtige spreadsheetfunctionaliteiten integreert met Aspose.Cells voor Java."
-"title": "Master Java Class Extension met Aspose.Cells&#58; een handleiding voor OOP- en spreadsheetintegratie"
+"title": "Master Java Class Extension met Aspose.Cells: een handleiding voor OOP- en spreadsheetintegratie"
 "url": "/nl/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

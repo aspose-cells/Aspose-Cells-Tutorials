@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a administrar recursos externos en libros de Excel con Aspose.Cells mediante proveedores de flujo personalizados. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo implementar un proveedor de flujo personalizado en Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo implementar un proveedor de flujo personalizado en Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/import-export/implement-custom-stream-provider-aspose-cells-dotnet/"
 "weight": 1
 ---

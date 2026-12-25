@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "이 자세한 Java 가이드를 통해 Aspose.Cells 라이브러리를 사용하여 Excel에서 시트 간에 이미지를 손쉽게 복사하는 방법을 알아보세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 시트 간 이미지 복사하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 시트 간 이미지 복사하기: 종합 가이드"
 "url": "/ko/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/"
 "weight": 1
 ---

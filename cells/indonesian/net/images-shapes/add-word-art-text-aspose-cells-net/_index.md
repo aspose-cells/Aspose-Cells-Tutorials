@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan Teks Word Art ke file Excel secara terprogram menggunakan Aspose.Cells untuk .NET. Sempurnakan lembar kerja Anda dengan gaya bawaan dan simpan secara efisien."
-"title": "Menambahkan Teks Seni Kata di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Teks Seni Kata di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/add-word-art-text-aspose-cells-net/"
 "weight": 1
 ---

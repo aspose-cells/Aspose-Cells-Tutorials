@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerd meg, hogyan egyszerűsítheted az Excel munkafolyamatodat az Aspose.Cells for Java használatával egyéni betöltési szűrők megvalósításával és a munkalapok kiváló minőségű képként történő exportálásával. Ideális nagy adathalmazok hatékony kezeléséhez."
-"title": "Aspose.Cells Java-ban&#58; Egyéni betöltési szűrők implementálása és Excel-táblázatok képként exportálása"
+"title": "Aspose.Cells Java-ban: Egyéni betöltési szűrők implementálása és Excel-táblázatok képként exportálása"
 "url": "/hu/java/import-export/aspose-cells-java-custom-load-filters-excel-export/"
 "weight": 1
 ---

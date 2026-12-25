@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak efektywnie eksportować widoczne wiersze z skoroszytu programu Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij obsługę danych w języku C# dzięki temu kompleksowemu przewodnikowi."
-"title": "Jak eksportować widoczne wiersze programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Jak eksportować widoczne wiersze programu Excel za pomocą Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/"
 "weight": 1
 ---

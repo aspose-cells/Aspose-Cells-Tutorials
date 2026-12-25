@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come caricare, applicare stili e formattare le tabelle pivot di Excel utilizzando Aspose.Cells in Java. Questa guida completa copre tutto, dalla configurazione dell'ambiente all'applicazione di stili avanzati."
-"title": "Padroneggiare le tabelle pivot di Excel con Aspose.Cells in Java&#58; una guida completa per l'analisi dei dati"
+"title": "Padroneggiare le tabelle pivot di Excel con Aspose.Cells in Java: una guida completa per l'analisi dei dati"
 "url": "/it/java/data-analysis/excel-pivottables-aspose-cells-java-guide/"
 "weight": 1
 ---

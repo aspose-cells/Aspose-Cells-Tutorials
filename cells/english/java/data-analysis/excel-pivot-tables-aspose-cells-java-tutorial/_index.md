@@ -1,5 +1,5 @@
 ---
-title: "Mastering Pivot Tables in Excel using Aspose.Cells for Java&#58; A Comprehensive Guide to Data Analysis"
+title: "Mastering Pivot Tables in Excel using Aspose.Cells for Java: A Comprehensive Guide to Data Analysis"
 description: "Learn how to load, modify, and save pivot tables in Excel with Aspose.Cells for Java. Ideal for data analysis, automated reporting, and BI dashboards."
 date: "2025-04-08"
 weight: 1

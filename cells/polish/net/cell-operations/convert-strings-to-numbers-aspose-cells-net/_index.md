@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować ciągi znaków na wartości liczbowe w programie Excel za pomocą Aspose.Cells .NET. Ten przewodnik zawiera instrukcje krok po kroku dotyczące płynnej konwersji danych, zapewniając dokładność i wydajność."
-"title": "Konwertuj ciągi znaków na liczby w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj ciągi znaków na liczby w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/cell-operations/convert-strings-to-numbers-aspose-cells-net/"
 "weight": 1
 ---

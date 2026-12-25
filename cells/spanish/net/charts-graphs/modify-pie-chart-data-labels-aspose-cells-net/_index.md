@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a personalizar las etiquetas de datos de gráficos circulares en Excel con Aspose.Cells para .NET. Mejore sus habilidades de visualización de datos y mejore la claridad de sus informes."
-"title": "Cómo modificar las etiquetas de datos de un gráfico circular en Excel con Aspose.Cells .NET&#58; una guía paso a paso"
+"title": "Cómo modificar las etiquetas de datos de un gráfico circular en Excel con Aspose.Cells .NET: una guía paso a paso"
 "url": "/es/net/charts-graphs/modify-pie-chart-data-labels-aspose-cells-net/"
 "weight": 1
 ---

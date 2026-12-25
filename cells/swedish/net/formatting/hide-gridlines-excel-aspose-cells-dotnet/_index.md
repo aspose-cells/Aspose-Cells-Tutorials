@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du döljer rutnät i Excel-kalkylblad med Aspose.Cells för .NET. Följ den här steg-för-steg-guiden för att förbättra din datapresentation."
-"title": "Dölj rutnät i Excel med Aspose.Cells .NET &#58; En steg-för-steg-guide"
+"title": "Dölj rutnät i Excel med Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/formatting/hide-gridlines-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

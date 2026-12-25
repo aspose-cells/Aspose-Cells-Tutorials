@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a cargar y procesar archivos de Excel eficientemente, excluyendo gráficos, con Aspose.Cells para Java. Optimice el rendimiento y administre la memoria eficazmente."
-"title": "Cómo cargar archivos de Excel sin gráficos con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo cargar archivos de Excel sin gráficos con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/efficient-excel-loading-aspose-cells-java/"
 "weight": 1
 ---

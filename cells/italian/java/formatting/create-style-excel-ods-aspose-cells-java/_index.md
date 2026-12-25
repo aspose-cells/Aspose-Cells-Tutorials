@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come creare, formattare e gestire file Excel e ODS a livello di codice utilizzando Aspose.Cells per Java. Risparmia tempo e riduci gli errori nelle attività sui fogli di calcolo."
-"title": "Crea e personalizza file Excel/ODS con Aspose.Cells per Java&#58; una guida completa"
+"title": "Crea e personalizza file Excel/ODS con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/create-style-excel-ods-aspose-cells-java/"
 "weight": 1
 ---

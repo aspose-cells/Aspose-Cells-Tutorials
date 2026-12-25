@@ -1,5 +1,5 @@
 ---
-"description": "Lär dig hur du lägger till anpassade XML-delar med ID&#58;n i en Excel-arbetsbok med Aspose.Cells för .NET i den här omfattande steg-för-steg-handledningen."
+"description": "Lär dig hur du lägger till anpassade XML-delar med ID:n i en Excel-arbetsbok med Aspose.Cells för .NET i den här omfattande steg-för-steg-handledningen."
 "linktitle": "Lägg till anpassade XML-delar med ID i arbetsboken"
 "second_title": "Aspose.Cells .NET Excel-bearbetnings-API"
 "title": "Lägg till anpassade XML-delar med ID i arbetsboken"

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Kuasai pembungkusan teks dalam sel Excel dengan Aspose.Cells untuk Java. Pelajari cara menyiapkan, menerapkan gaya pembungkusan teks, dan mengoptimalkan presentasi sel."
-"title": "Cara Membungkus Teks dalam Sel Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Membungkus Teks dalam Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/master-text-wrapping-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

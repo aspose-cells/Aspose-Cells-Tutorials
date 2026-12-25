@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Mastering Excel Workbook Connections for Data Integration and Analysis"
+title: "Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis"
 description: "Learn how to manage and analyze external connections in Excel workbooks using Aspose.Cells for Java. Streamline your data integration workflows with this comprehensive guide."
 date: "2025-04-08"
 weight: 1

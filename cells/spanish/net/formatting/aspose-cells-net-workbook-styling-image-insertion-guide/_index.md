@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar el estilo de libros de Excel y la inserción de imágenes con Aspose.Cells para .NET. Mejore sus presentaciones de datos sin esfuerzo."
-"title": "Automatizar Excel con Aspose.Cells&#58; Estilizar libros e insertar imágenes en .NET"
+"title": "Automatizar Excel con Aspose.Cells: Estilizar libros e insertar imágenes en .NET"
 "url": "/es/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

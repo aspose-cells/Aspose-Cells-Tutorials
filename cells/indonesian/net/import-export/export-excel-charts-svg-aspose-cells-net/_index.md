@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengekspor grafik Excel sebagai grafik vektor yang dapat diskalakan menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, konfigurasi, dan aplikasi praktis."
-"title": "Ekspor Bagan Excel ke SVG dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Ekspor Bagan Excel ke SVG dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/import-export/export-excel-charts-svg-aspose-cells-net/"
 "weight": 1
 ---

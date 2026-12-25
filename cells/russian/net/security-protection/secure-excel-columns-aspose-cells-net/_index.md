@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как защитить определенные столбцы в листе Excel с помощью Aspose.Cells для .NET. В этом руководстве рассматривается настройка среды, блокировка столбцов и защита листов."
-"title": "Защита столбцов Excel в .NET с помощью Aspose.Cells&#58; Пошаговое руководство"
+"title": "Защита столбцов Excel в .NET с помощью Aspose.Cells: Пошаговое руководство"
 "url": "/ru/net/security-protection/secure-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

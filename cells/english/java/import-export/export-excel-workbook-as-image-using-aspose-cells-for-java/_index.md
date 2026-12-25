@@ -1,5 +1,5 @@
 ---
-title: "Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide"
+title: "Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide"
 description: "Learn how to convert Excel workbooks into images using Aspose.Cells for Java. This guide covers installation, configuration, and image customization with practical examples."
 date: "2025-04-08"
 weight: 1

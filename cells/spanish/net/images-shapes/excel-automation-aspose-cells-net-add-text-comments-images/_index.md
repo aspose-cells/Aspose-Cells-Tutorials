@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aprenda a automatizar tareas de Excel añadiendo texto, comentarios e imágenes con Aspose.Cells para .NET. Optimice su gestión de datos."
-"title": "Automatización de Excel con Aspose.Cells&#58; Agregar texto, comentarios e imágenes en celdas"
+"title": "Automatización de Excel con Aspose.Cells: Agregar texto, comentarios e imágenes en celdas"
 "url": "/es/net/images-shapes/excel-automation-aspose-cells-net-add-text-comments-images/"
 "weight": 1
 ---

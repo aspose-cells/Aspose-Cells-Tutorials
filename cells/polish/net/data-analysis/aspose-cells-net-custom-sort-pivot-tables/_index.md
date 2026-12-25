@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zaimplementować niestandardowe sortowanie w tabelach przestawnych za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby uzyskać ulepszoną analizę danych i podejmowanie decyzji."
-"title": "Niestandardowe sortowanie w tabelach przestawnych przy użyciu Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Niestandardowe sortowanie w tabelach przestawnych przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

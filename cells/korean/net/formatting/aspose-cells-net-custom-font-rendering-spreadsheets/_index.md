@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET을 사용하여 사용자 지정 글꼴로 스프레드시트를 렌더링하는 방법을 알아보세요. 이 가이드에서는 기본 글꼴 설정, 크기 조정, 플랫폼 간 일관된 서식 유지 방법을 다룹니다."
-"title": "Aspose.Cells .NET을 사용하여 사용자 정의 글꼴로 스프레드시트 렌더링하기&#58; 완전한 가이드"
+"title": "Aspose.Cells .NET을 사용하여 사용자 정의 글꼴로 스프레드시트 렌더링하기: 완전한 가이드"
 "url": "/ko/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

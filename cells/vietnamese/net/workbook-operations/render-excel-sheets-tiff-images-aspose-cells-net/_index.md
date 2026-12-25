@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi các trang tính Excel thành hình ảnh TIFF chất lượng cao bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và kết xuất bằng nén LZW."
-"title": "Chuyển đổi bảng tính Excel sang hình ảnh TIFF bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi bảng tính Excel sang hình ảnh TIFF bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/render-excel-sheets-tiff-images-aspose-cells-net/"
 "weight": 1
 ---

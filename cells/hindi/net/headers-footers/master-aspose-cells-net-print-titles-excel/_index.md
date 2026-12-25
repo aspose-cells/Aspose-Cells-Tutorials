@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Excel में प्रिंट शीर्षकों की स्वचालित सेटिंग के लिए Aspose.Cells for .NET का उपयोग करना सीखें, जिससे यह सुनिश्चित हो सके कि प्रत्येक मुद्रित पृष्ठ पर हेडर दृश्यमान रहें।"
-"title": "मास्टर Aspose.Cells .NET&#58; Excel कार्यपुस्तिकाओं में शीर्षकों को स्वचालित रूप से प्रिंट करें"
+"title": "मास्टर Aspose.Cells .NET: Excel कार्यपुस्तिकाओं में शीर्षकों को स्वचालित रूप से प्रिंट करें"
 "url": "/hi/net/headers-footers/master-aspose-cells-net-print-titles-excel/"
 "weight": 1
 ---

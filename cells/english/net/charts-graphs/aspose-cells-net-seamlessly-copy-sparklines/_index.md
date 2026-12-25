@@ -1,5 +1,5 @@
 ---
-title: "How to Copy Sparklines in Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide for C# Developers"
+title: "How to Copy Sparklines in Excel Using Aspose.Cells .NET: A Comprehensive Guide for C# Developers"
 description: "Learn how to efficiently copy sparklines in Excel with Aspose.Cells .NET using C#. Master the process with this detailed guide, complete with code examples and best practices."
 date: "2025-04-05"
 weight: 1

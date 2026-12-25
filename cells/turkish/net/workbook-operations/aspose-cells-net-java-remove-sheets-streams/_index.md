@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net için bir kod eğitimi"
-"title": "Aspose.Cells .NET&#58;'te Ustalaşma Sayfaları Kaldırın ve Akışları Yönetin"
+"title": "Aspose.Cells .NET:'te Ustalaşma Sayfaları Kaldırın ve Akışları Yönetin"
 "url": "/tr/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

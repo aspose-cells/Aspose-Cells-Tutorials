@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menggunakan Aspose.Cells .NET untuk menampilkan rumus dalam buku kerja Excel secara efisien. Panduan ini mencakup penyiapan, manipulasi buku kerja, dan aplikasi praktis."
-"title": "Menampilkan Rumus di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap untuk Manajemen Buku Kerja yang Efisien"
+"title": "Menampilkan Rumus di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Manajemen Buku Kerja yang Efisien"
 "url": "/id/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

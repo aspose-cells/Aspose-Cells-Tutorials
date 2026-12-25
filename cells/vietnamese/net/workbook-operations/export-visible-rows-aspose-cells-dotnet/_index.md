@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất hiệu quả các hàng hiển thị từ sổ làm việc Excel bằng Aspose.Cells cho .NET. Tối ưu hóa việc xử lý dữ liệu của bạn trong C# với hướng dẫn toàn diện này."
-"title": "Cách xuất các hàng Excel có thể nhìn thấy bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách xuất các hàng Excel có thể nhìn thấy bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/"
 "weight": 1
 ---

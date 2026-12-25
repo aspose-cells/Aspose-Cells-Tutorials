@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java guna menerapkan pemformatan bersyarat dinamis di Excel. Sempurnakan lembar kerja Anda dengan tutorial dan contoh kode yang mudah diikuti."
-"title": "Menguasai Pemformatan Bersyarat di Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Menguasai Pemformatan Bersyarat di Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/formatting/aspose-cells-java-conditional-formatting-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-achtige berekeningen kunt verbeteren met aangepaste logica met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Implementatie van aangepaste berekeningen in Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Implementatie van aangepaste berekeningen in Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

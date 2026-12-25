@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje tworzenie skoroszytów, wypełnianie danych i wydajne ustawianie łączy zewnętrznych."
-"title": "Automatyzacja programu Excel z Aspose.Cells .NET&#58; Tworzenie skoroszytu i ustawianie łączy zewnętrznych"
+"title": "Automatyzacja programu Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie łączy zewnętrznych"
 "url": "/pl/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

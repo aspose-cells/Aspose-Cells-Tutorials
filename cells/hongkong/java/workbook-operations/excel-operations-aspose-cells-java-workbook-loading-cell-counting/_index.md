@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 輕鬆管理 Excel 文件，包括載入工作簿和計數儲存格。非常適合自動化數據分析任務。"
-"title": "Java 中的高效率 Excel 操作&#58;使用 Aspose.Cells 載入工作簿並計數儲存格"
+"title": "Java 中的高效率 Excel 操作:使用 Aspose.Cells 載入工作簿並計數儲存格"
 "url": "/zh-hant/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

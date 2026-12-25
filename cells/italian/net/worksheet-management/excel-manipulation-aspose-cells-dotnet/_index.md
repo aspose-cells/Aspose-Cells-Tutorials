@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come copiare e spostare in modo efficiente i fogli di lavoro all'interno e tra cartelle di lavoro utilizzando Aspose.Cells per .NET. Semplifica le tue attività di gestione dei dati con questa guida completa."
-"title": "Padroneggia la manipolazione dei fogli Excel&#58; copia e sposta fogli utilizzando Aspose.Cells .NET"
+"title": "Padroneggia la manipolazione dei fogli Excel: copia e sposta fogli utilizzando Aspose.Cells .NET"
 "url": "/it/net/worksheet-management/excel-manipulation-aspose-cells-dotnet/"
 "weight": 1
 ---

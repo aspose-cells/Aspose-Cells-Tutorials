@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak efektivně kopírovat jiskrové čáry v Excelu pomocí Aspose.Cells .NET s využitím C#. Zvládněte tento proces s tímto podrobným průvodcem, který obsahuje příklady kódu a osvědčené postupy."
-"title": "Jak kopírovat jiskrové čáry v Excelu pomocí Aspose.Cells .NET&#58; Komplexní průvodce pro vývojáře v C#"
+"title": "Jak kopírovat jiskrové čáry v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce pro vývojáře v C#"
 "url": "/cs/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

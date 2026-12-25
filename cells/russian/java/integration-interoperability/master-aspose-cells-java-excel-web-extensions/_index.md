@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как использовать Aspose.Cells для Java для простого управления веб-расширениями Excel. Следуйте этому руководству, чтобы улучшить свои навыки управления данными и автоматизации."
-"title": "Мастер Aspose.Cells Java&#58; Эффективное управление веб-расширениями Excel"
+"title": "Мастер Aspose.Cells Java: Эффективное управление веб-расширениями Excel"
 "url": "/ru/java/integration-interoperability/master-aspose-cells-java-excel-web-extensions/"
 "weight": 1
 ---

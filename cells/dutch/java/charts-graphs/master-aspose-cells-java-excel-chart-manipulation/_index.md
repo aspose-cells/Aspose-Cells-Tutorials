@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-grafiekmanipulatie kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt het efficiënt laden, wijzigen en opslaan van grafieken."
-"title": "Aspose.Cells Java onder de knie krijgen&#58; vereenvoudig de manipulatie van Excel-grafieken voor ontwikkelaars en analisten"
+"title": "Aspose.Cells Java onder de knie krijgen: vereenvoudig de manipulatie van Excel-grafieken voor ontwikkelaars en analisten"
 "url": "/nl/java/charts-graphs/master-aspose-cells-java-excel-chart-manipulation/"
 "weight": 1
 ---

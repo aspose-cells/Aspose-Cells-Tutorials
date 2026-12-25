@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel'de metin kutuları eklemeyi ve biçimlendirmeyi öğrenin. Raporlarınızı özel açıklamalar, köprüler ve daha fazlasıyla geliştirin."
-"title": "Aspose.Cells Java Eğitimi&#58; Excel'de Metin Kutuları Ekleme ve Stil Verme"
+"title": "Aspose.Cells Java Eğitimi: Excel'de Metin Kutuları Ekleme ve Stil Verme"
 "url": "/tr/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

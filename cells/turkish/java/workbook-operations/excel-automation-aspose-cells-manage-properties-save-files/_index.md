@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel dosya yönetimini nasıl otomatikleştireceğinizi öğrenin. Belge özelliklerini yönetin, dilleri ayarlayın ve dosyaları çeşitli biçimlerde kaydedin."
-"title": "Aspose.Cells Java ile Excel Otomasyonu&#58; Çalışma Kitabı Özelliklerini Yönetme ve Dosyaları Verimli Şekilde Kaydetme"
+"title": "Aspose.Cells Java ile Excel Otomasyonu: Çalışma Kitabı Özelliklerini Yönetme ve Dosyaları Verimli Şekilde Kaydetme"
 "url": "/tr/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

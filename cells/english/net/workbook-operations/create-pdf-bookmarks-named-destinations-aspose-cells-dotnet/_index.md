@@ -1,5 +1,5 @@
 ---
-title: "How to Create PDF Bookmarks with Named Destinations Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "How to Create PDF Bookmarks with Named Destinations Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your Excel reports by adding PDF bookmarks with named destinations using Aspose.Cells for .NET. This guide covers installation, setup, and practical code examples."
 date: "2025-04-05"
 weight: 1

@@ -2,7 +2,7 @@
 "description": "Acceda a hojas de cálculo de Excel por nombre en C# con guía paso a paso, utilizando Aspose.Cells para .NET para una mejor eficiencia del código."
 "linktitle": "Obtener hoja de cálculo de Excel por nombre"
 "second_title": "Referencia de la API de Aspose.Cells para .NET"
-"title": "Tutorial de C#&#58; Obtener una hoja de cálculo de Excel por nombre"
+"title": "Tutorial de C#: Obtener una hoja de cálculo de Excel por nombre"
 "url": "/es/net/excel-worksheet-csharp-tutorials/get-excel-worksheet-by-name-csharp-tutorial/"
 "weight": 50
 ---

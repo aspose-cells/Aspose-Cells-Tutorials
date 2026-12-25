@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Özel yükleme seçenekleriyle Java için Aspose.Cells'i kullanarak Excel çalışma kitaplarını nasıl verimli bir şekilde yükleyeceğinizi öğrenin. Performansı artırın ve büyük veri kümelerini etkili bir şekilde yönetin."
-"title": "Aspose.Cells'de Verimli Çalışma Kitabı Yükleme Java&#58; Master Özel Yükleme Seçenekleri"
+"title": "Aspose.Cells'de Verimli Çalışma Kitabı Yükleme Java: Master Özel Yükleme Seçenekleri"
 "url": "/tr/java/workbook-operations/aspose-cells-java-load-options-efficiency/"
 "weight": 1
 ---

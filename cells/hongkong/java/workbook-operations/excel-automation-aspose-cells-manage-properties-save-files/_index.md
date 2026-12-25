@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 自動化 Excel 檔案管理。管理文件屬性、設定語言以及以各種格式儲存文件。"
-"title": "使用 Aspose.Cells Java 實現 Excel 自動化&#58;管理工作簿屬性並有效率地保存文件"
+"title": "使用 Aspose.Cells Java 實現 Excel 自動化:管理工作簿屬性並有效率地保存文件"
 "url": "/zh-hant/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/"
 "weight": 1
 ---

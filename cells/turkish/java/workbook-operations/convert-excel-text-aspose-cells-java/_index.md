@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel sayfalarını sorunsuz bir şekilde metne nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, kurulum, yapılandırma ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel'i Metne Dönüştürme&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'i Metne Dönüştürme: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/workbook-operations/convert-excel-text-aspose-cells-java/"
 "weight": 1
 ---

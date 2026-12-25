@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan Excel dengan Aspose.Cells untuk .NET dengan membuat buku kerja, menambahkan ListBox, dan menyimpan file. Sempurna untuk menyederhanakan tugas pemrosesan data Anda."
-"title": "Excel Automation&#58; Membuat Buku Kerja dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET"
+"title": "Excel Automation: Membuat Buku Kerja dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET"
 "url": "/id/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

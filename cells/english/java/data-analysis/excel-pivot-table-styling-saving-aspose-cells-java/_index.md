@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Master the art of automating Excel pivot table styling and saving using Aspose.Cells for Java. This guide covers workbook creation, style application, and more."
 date: "2025-04-08"
 weight: 1

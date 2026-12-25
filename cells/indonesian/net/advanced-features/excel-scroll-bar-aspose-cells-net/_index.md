@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengelola visibilitas bilah gulir dalam file Excel menggunakan Aspose.Cells for .NET. Tingkatkan pengalaman pengguna dan optimalkan kinerja dengan panduan langkah demi langkah kami."
-"title": "Kontrol Bilah Gulir Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap untuk Pengembang"
+"title": "Kontrol Bilah Gulir Excel dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/advanced-features/excel-scroll-bar-aspose-cells-net/"
 "weight": 1
 ---

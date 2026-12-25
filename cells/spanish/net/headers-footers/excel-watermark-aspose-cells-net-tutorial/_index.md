@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a agregar y personalizar marcas de agua en hojas de Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la implementación y las funciones de seguridad."
-"title": "Cómo agregar marcas de agua en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Cómo agregar marcas de agua en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/headers-footers/excel-watermark-aspose-cells-net-tutorial/"
 "weight": 1
 ---

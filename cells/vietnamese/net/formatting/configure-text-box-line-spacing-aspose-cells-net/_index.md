@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cấu hình khoảng cách dòng cho hộp văn bản trong Excel bằng Aspose.Cells .NET. Hướng dẫn này bao gồm thiết lập, định dạng văn bản và lưu các thay đổi của bạn."
-"title": "Cấu hình khoảng cách dòng hộp văn bản trong Excel với Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Cấu hình khoảng cách dòng hộp văn bản trong Excel với Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/formatting/configure-text-box-line-spacing-aspose-cells-net/"
 "weight": 1
 ---

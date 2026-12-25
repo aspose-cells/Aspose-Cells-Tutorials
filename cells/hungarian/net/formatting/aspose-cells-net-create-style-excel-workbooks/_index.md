@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan hozhat létre és formázhat Excel-munkafüzeteket az Aspose.Cells for .NET használatával. Sajátítsa el az automatizált munkafüzet-generálást ezzel a lépésről lépésre szóló útmutatóval."
-"title": "Aspose.Cells .NET-ben&#58; Excel-munkafüzetek létrehozása és formázása programozottan"
+"title": "Aspose.Cells .NET-ben: Excel-munkafüzetek létrehozása és formázása programozottan"
 "url": "/hu/net/formatting/aspose-cells-net-create-style-excel-workbooks/"
 "weight": 1
 ---

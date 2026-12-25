@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 XLSX 檔案轉換為 MHT 格式。請按照本逐步指南，確保無縫資料轉換。"
-"title": "如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為 MHTML&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為 MHTML:逐步指南"
 "url": "/zh-hant/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/"
 "weight": 1
 ---

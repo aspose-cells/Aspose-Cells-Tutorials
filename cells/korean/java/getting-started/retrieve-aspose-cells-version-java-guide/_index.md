@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "이 포괄적인 가이드를 통해 Java 프로젝트에서 Aspose.Cells 버전을 확인하는 방법을 알아보세요. 호환성을 보장하고 새로운 기능을 효율적으로 활용하세요."
-"title": "Java에서 Aspose.Cells 버전을 검색하는 방법&#58; 단계별 가이드"
+"title": "Java에서 Aspose.Cells 버전을 검색하는 방법: 단계별 가이드"
 "url": "/ko/java/getting-started/retrieve-aspose-cells-version-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá načítáním sešitů a výpočtem šířky textu v buňkách."
-"title": "Automatizace Excelu s Aspose.Cells pro .NET&#58; Načtení sešitu a výpočet šířky textu"
+"title": "Automatizace Excelu s Aspose.Cells pro .NET: Načtení sešitu a výpočet šířky textu"
 "url": "/cs/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

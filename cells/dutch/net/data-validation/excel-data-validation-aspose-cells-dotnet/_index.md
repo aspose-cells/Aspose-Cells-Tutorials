@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Validatie van stamgegevens in Excel met Aspose.Cells voor .NET. Leer hoe u validaties kunt automatiseren, regels kunt configureren en de integriteit van gegevens efficiënt kunt waarborgen."
-"title": "Gegevensvalidatie in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Gegevensvalidatie in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

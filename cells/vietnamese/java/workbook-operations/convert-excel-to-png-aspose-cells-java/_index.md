@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách chuyển đổi bảng tính Excel thành hình ảnh PNG chất lượng cao bằng Aspose.Cells for Java. Làm theo hướng dẫn chi tiết của chúng tôi với các ví dụ về mã."
-"title": "Chuyển đổi Excel sang PNG bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi Excel sang PNG bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/convert-excel-to-png-aspose-cells-java/"
 "weight": 1
 ---

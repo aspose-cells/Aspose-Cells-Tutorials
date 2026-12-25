@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la configuración de impresión de Excel con Aspose.Cells para .NET. Aprenda a personalizar áreas de impresión, administrar encabezados y optimizar sus hojas de cálculo eficientemente."
-"title": "Dominio de las opciones de impresión de Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Dominio de las opciones de impresión de Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

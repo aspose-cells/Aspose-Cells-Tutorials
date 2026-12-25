@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "学习如何在.NET中使用Aspose.Cells和FileStream高效地打开和修改Excel文件。无缝地自动化您的数据处理任务。"
-"title": "掌握 Aspose.Cells .NET&#58; 基于流的 Excel 文件操作"
+"title": "掌握 Aspose.Cells .NET: 基于流的 Excel 文件操作"
 "url": "/zh/net/workbook-operations/aspose-cells-dotnet-open-modify-excel-files-stream/"
 "weight": 1
 ---

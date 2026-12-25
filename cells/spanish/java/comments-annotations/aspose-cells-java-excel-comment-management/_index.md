@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a administrar y eliminar comentarios de Excel con Aspose.Cells para Java. Automatice el procesamiento de datos con nuestra guía paso a paso sobre la gestión de comentarios."
-"title": "Domine Aspose.Cells Java&#58; gestión eficiente de comentarios en Excel"
+"title": "Domine Aspose.Cells Java: gestión eficiente de comentarios en Excel"
 "url": "/es/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

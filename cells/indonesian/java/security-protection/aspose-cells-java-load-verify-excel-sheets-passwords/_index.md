@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java untuk memuat buku kerja Excel dan memverifikasi kata sandi lembar kerja secara efisien. Kuasai keamanan data dengan panduan langkah demi langkah kami."
-"title": "Aspose.Cells Java&#58; Memuat dan Memverifikasi Kata Sandi Lembar Excel dengan Aman"
+"title": "Aspose.Cells Java: Memuat dan Memverifikasi Kata Sandi Lembar Excel dengan Aman"
 "url": "/id/java/security-protection/aspose-cells-java-load-verify-excel-sheets-passwords/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 管理 Excel 警告。實作 IWarningCallback 並增強應用程式的錯誤處理。"
-"title": "使用 Aspose.Cells Callbacks 在 .NET 中處理 Excel 警告&#58;綜合指南"
+"title": "使用 Aspose.Cells Callbacks 在 .NET 中處理 Excel 警告:綜合指南"
 "url": "/zh-hant/net/formulas-functions/excel-warning-handling-net-aspose-cells-callbacks/"
 "weight": 1
 ---

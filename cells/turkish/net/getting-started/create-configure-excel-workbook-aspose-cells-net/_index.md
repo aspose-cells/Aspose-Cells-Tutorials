@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarının nasıl oluşturulacağını, yapılandırılacağını ve yönetileceğini öğrenin. Bu kılavuz, kurulum, çalışma kitabı oluşturma, veri girişi, yazı tipi özelleştirme ve dizin yönetimini kapsar."
-"title": "Aspose.Cells .NET&#58; ile Excel Çalışma Kitapları Nasıl Oluşturulur ve Yapılandırılır Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET: ile Excel Çalışma Kitapları Nasıl Oluşturulur ve Yapılandırılır Adım Adım Kılavuz"
 "url": "/tr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/"
 "weight": 1
 ---

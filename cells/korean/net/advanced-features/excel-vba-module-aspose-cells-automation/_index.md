@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 VBA 모듈을 추가하여 Excel 작업을 자동화하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 생산성을 높이고 워크플로를 간소화하세요."
-"title": "Excel 자동화&#58; Aspose.Cells for .NET을 사용하여 Excel 통합 문서에 VBA 모듈 추가"
+"title": "Excel 자동화: Aspose.Cells for .NET을 사용하여 Excel 통합 문서에 VBA 모듈 추가"
 "url": "/ko/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

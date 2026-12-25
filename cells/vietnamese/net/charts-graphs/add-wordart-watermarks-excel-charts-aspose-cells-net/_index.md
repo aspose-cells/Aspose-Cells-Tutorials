@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tăng cường biểu đồ Excel của bạn bằng hình mờ WordArt bằng Aspose.Cells cho .NET. Bảo mật và xây dựng thương hiệu cho dữ liệu của bạn một cách hiệu quả."
-"title": "Thêm hình mờ WordArt vào biểu đồ Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm hình mờ WordArt vào biểu đồ Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

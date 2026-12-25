@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak używać pakietu Aspose.Cells for Java do tworzenia skoroszytów, dodawania arkuszy i wydajnego dostosowywania numeracji stron."
-"title": "Aspose.Cells Java&#58; Tworzenie skoroszytu i ustawianie numerów stron w arkuszach kalkulacyjnych"
+"title": "Aspose.Cells Java: Tworzenie skoroszytu i ustawianie numerów stron w arkuszach kalkulacyjnych"
 "url": "/pl/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

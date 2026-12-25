@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách điều hướng các ô Excel bằng bộ đếm sử dụng Aspose.Cells cho .NET. Nắm vững các thao tác ô, tối ưu hóa hiệu suất và xử lý các tập dữ liệu lớn một cách hiệu quả."
-"title": "Điều hướng ô Excel trong C# bằng Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Điều hướng ô Excel trong C# bằng Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/net/cell-operations/excel-cell-navigation-csharp-aspose-cells/"
 "weight": 1
 ---

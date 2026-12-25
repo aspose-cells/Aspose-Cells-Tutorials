@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menyempurnakan laporan Excel dengan warna tema khusus menggunakan Aspose.Cells untuk Java. Ikuti panduan lengkap ini untuk menerapkan skema warna yang disesuaikan secara efektif."
-"title": "Menguasai Warna Tema Kustom di Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Menguasai Warna Tema Kustom di Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

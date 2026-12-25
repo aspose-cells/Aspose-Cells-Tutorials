@@ -1,5 +1,5 @@
 ---
-title: "Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to create and configure dynamic list objects in Excel using Aspose.Cells for .NET. Follow this step-by-step guide to enhance your data analysis and reporting."
 date: "2025-04-06"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно манипулировать данными в Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается добавление строк, чисел, дат и многого другого."
-"title": "Освоение обработки данных в Excel с помощью Aspose.Cells Java&#58; Подробное руководство"
+"title": "Освоение обработки данных в Excel с помощью Aspose.Cells Java: Подробное руководство"
 "url": "/ru/java/data-manipulation/mastering-data-manipulation-excel-aspose-cells-java/"
 "weight": 1
 ---

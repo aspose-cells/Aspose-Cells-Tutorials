@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation with Aspose.Cells&#58; Load, Save, Replace Text"
+title: "Excel Automation with Aspose.Cells: Load, Save, Replace Text"
 description: "A code tutorial for Aspose.Words Java"
 date: "2025-04-07"
 weight: 1

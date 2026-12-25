@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak stylovat excelové listy a přidávat interaktivní přepínače pomocí Aspose.Cells pro Javu. Ideální pro vytváření dynamických a uživatelsky přívětivých tabulek."
-"title": "Zvládnutí Aspose.Cells&#58; Stylování excelových tabulek v Javě a přidávání přepínačů"
+"title": "Zvládnutí Aspose.Cells: Stylování excelových tabulek v Javě a přidávání přepínačů"
 "url": "/cs/java/formatting/aspose-cells-java-styling-radio-buttons-excel/"
 "weight": 1
 ---

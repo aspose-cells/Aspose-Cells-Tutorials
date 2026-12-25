@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come utilizzare Aspose.Cells per .NET per implementare indicatori intelligenti e personalizzare le etichette nei report di Excel. Semplifica la generazione di report con il data binding dinamico."
-"title": "Padroneggiare Aspose.Cells .NET&#58; implementare marcatori intelligenti ed etichette personalizzate per report Excel dinamici"
+"title": "Padroneggiare Aspose.Cells .NET: implementare marcatori intelligenti ed etichette personalizzate per report Excel dinamici"
 "url": "/it/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

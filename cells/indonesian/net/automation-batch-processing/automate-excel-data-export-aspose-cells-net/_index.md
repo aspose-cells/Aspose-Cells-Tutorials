@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan pengeksporan data dari Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup pembuatan buku kerja, mengakses rentang bernama, dan mengekspor data dengan opsi."
-"title": "Mengotomatiskan Ekspor Data Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengotomatiskan Ekspor Data Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/"
 "weight": 1
 ---

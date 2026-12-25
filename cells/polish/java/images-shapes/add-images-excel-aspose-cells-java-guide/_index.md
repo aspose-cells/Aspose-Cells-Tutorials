@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak programowo wstawiać obrazy do arkuszy kalkulacyjnych Excela za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje wszystko, od konfiguracji środowiska po wykonywanie kodu."
-"title": "Jak dodawać obrazy do programu Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Jak dodawać obrazy do programu Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-shapes/add-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

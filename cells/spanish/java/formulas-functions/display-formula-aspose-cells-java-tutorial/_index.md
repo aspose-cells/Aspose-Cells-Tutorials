@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a usar Aspose.Cells para Java para mostrar fórmulas en hojas de cálculo de Excel con este tutorial paso a paso. Ideal para desarrolladores que automatizan tareas de Excel."
-"title": "Cómo mostrar fórmulas en hojas de cálculo con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo mostrar fórmulas en hojas de cálculo con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formulas-functions/display-formula-aspose-cells-java-tutorial/"
 "weight": 1
 ---

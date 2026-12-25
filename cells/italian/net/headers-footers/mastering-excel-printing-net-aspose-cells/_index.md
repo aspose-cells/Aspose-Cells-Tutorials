@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come gestire e stampare in modo efficiente le cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare, visualizzare e stampare fogli di lavoro con impostazioni personalizzate."
-"title": "Padroneggia la stampa Excel in .NET con Aspose.Cells&#58; una guida completa"
+"title": "Padroneggia la stampa Excel in .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

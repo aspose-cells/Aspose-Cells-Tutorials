@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u voorwaardelijke opmaak toepast op afwisselende rijen met Aspose.Cells voor .NET. Verbeter uw Excel-rapporten met deze gebruiksvriendelijke handleiding."
-"title": "Master Aspose.Cells .NET&#58; Voorwaardelijke opmaak toepassen op alternatieve rijen in Excel"
+"title": "Master Aspose.Cells .NET: Voorwaardelijke opmaak toepassen op alternatieve rijen in Excel"
 "url": "/nl/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

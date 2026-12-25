@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать задачи Excel с помощью .NET и Aspose.Cells. Это руководство охватывает эффективное открытие, написание и сохранение рабочих книг."
-"title": "Автоматизация Excel в .NET&#58; открытие, запись и сохранение рабочих книг с помощью Aspose.Cells"
+"title": "Автоматизация Excel в .NET: открытие, запись и сохранение рабочих книг с помощью Aspose.Cells"
 "url": "/ru/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

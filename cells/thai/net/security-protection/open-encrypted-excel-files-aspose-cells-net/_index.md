@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีเปิดไฟล์ Excel ที่เข้ารหัสอย่างปลอดภัยด้วย Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และเคล็ดลับด้านประสิทธิภาพ"
-"title": "วิธีการเปิดไฟล์ Excel ที่เข้ารหัสโดยใช้ Aspose.Cells สำหรับ .NET&#58; คำแนะนำที่ปลอดภัย"
+"title": "วิธีการเปิดไฟล์ Excel ที่เข้ารหัสโดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำที่ปลอดภัย"
 "url": "/th/net/security-protection/open-encrypted-excel-files-aspose-cells-net/"
 "weight": 1
 ---

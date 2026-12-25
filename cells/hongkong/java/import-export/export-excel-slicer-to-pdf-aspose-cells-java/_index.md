@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 切片圖匯出為 PDF。本指南包括設定、逐步說明和實際應用。"
-"title": "使用 Aspose.Cells for Java&#58; 將 Excel 切片器匯出為 PDF綜合指南"
+"title": "使用 Aspose.Cells for Java: 將 Excel 切片器匯出為 PDF綜合指南"
 "url": "/zh-hant/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

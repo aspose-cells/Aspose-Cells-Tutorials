@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak dostosowywać formuły komórek za pomocą Aspose.Cells .NET, skupiając się na ustawieniach globalizacji dla aplikacji wielojęzycznych. Kompleksowy przewodnik dla programistów."
-"title": "Dostosowywanie formuł komórek w Aspose.Cells .NET&#58; Przewodnik po ustawieniach globalizacji"
+"title": "Dostosowywanie formuł komórek w Aspose.Cells .NET: Przewodnik po ustawieniach globalizacji"
 "url": "/pl/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

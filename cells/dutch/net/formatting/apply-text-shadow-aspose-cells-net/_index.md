@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u tekstschaduweffecten toevoegt aan Excel-rapporten met Aspose.Cells voor .NET. Deze stapsgewijze handleiding behandelt installatie, configuratie en codevoorbeelden."
-"title": "Hoe u tekstschaduw in Excel kunt toepassen met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u tekstschaduw in Excel kunt toepassen met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Modify VBA Code in Excel using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Modify VBA Code in Excel using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to automate and modify VBA macros in Excel with Aspose.Cells for .NET. This guide covers checking signatures, modifying modules, and best practices."
 date: "2025-04-05"
 weight: 1

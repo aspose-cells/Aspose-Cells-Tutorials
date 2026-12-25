@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "เรียนรู้วิธีใช้ Aspose.Cells สำหรับ Java เพื่อสร้างเวิร์กบุ๊ก เพิ่มเวิร์กชีต และปรับแต่งหมายเลขหน้าอย่างมีประสิทธิภาพ"
-"title": "Aspose.Cells Java&#58; การสร้างเวิร์กบุ๊กและการตั้งค่าหมายเลขหน้าในเวิร์กชีต"
+"title": "Aspose.Cells Java: การสร้างเวิร์กบุ๊กและการตั้งค่าหมายเลขหน้าในเวิร์กชีต"
 "url": "/th/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

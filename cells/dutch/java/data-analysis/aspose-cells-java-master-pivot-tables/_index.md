@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u draaitabellen maakt en wijzigt met Aspose.Cells voor Java. Verbeter vandaag nog uw Excel-vaardigheden in data-analyse."
-"title": "Master draaitabellen in Java met Aspose.Cells&#58; uitgebreide handleiding"
+"title": "Master draaitabellen in Java met Aspose.Cells: uitgebreide handleiding"
 "url": "/nl/java/data-analysis/aspose-cells-java-master-pivot-tables/"
 "weight": 1
 ---

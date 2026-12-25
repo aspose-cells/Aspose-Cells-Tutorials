@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thực hiện hiệu quả các phép tính trực tiếp trong Excel với Aspose.Cells cho .NET. Tự động hóa quá trình xử lý công thức và cải thiện quản lý dữ liệu."
-"title": "Công thức tính toán trực tiếp trong Excel sử dụng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Công thức tính toán trực tiếp trong Excel sử dụng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

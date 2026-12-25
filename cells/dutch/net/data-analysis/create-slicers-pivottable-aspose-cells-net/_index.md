@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u interactieve slicers in draaitabellen maakt met Aspose.Cells voor .NET, waarmee u de gegevensanalyse en besluitvorming verbetert."
-"title": "Slicers maken in draaitabellen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Slicers maken in draaitabellen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/create-slicers-pivottable-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Creating Pie Charts with Leader Lines in Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Creating Pie Charts with Leader Lines in Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to create dynamic pie charts with leader lines using Aspose.Cells for .NET. Follow this guide to enhance your data visualization skills."
 date: "2025-04-05"
 weight: 1

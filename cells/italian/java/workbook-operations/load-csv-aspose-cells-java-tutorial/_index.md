@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come caricare e manipolare in modo efficiente i file CSV utilizzando Aspose.Cells per Java. Segui questa guida passo passo per migliorare le tue capacità di gestione dei dati."
-"title": "Come caricare un file CSV utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come caricare un file CSV utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/workbook-operations/load-csv-aspose-cells-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan tölthet be hatékonyan Excel-munkafüzeteket az Aspose.Cells for Java használatával egyéni betöltési beállításokkal. Növelje a teljesítményt és kezelje hatékonyan a nagy adathalmazokat."
-"title": "Hatékony munkafüzet-betöltés az Aspose.Cells-ben Java&#58; Master egyéni betöltési beállításai"
+"title": "Hatékony munkafüzet-betöltés az Aspose.Cells-ben Java: Master egyéni betöltési beállításai"
 "url": "/hu/java/workbook-operations/aspose-cells-java-load-options-efficiency/"
 "weight": 1
 ---

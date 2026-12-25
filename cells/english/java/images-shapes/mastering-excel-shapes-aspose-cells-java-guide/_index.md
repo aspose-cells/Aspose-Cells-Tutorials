@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Shapes in Java with Aspose.Cells&#58; A Complete Guide"
+title: "Mastering Excel Shapes in Java with Aspose.Cells: A Complete Guide"
 description: "Learn how to manipulate complex Excel shapes using Aspose.Cells for Java. Perfect your skills in automating reports and enhancing visualizations."
 date: "2025-04-07"
 weight: 1

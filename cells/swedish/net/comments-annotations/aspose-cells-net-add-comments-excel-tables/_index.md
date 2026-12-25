@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du lägger till kommentarer i Excel-tabeller med Aspose.Cells .NET med den här omfattande guiden. Förbättra dina kalkylblad för bättre datahantering och samarbete."
-"title": "Lägg till kommentarer till Excel-tabeller med Aspose.Cells .NET &#58; En steg-för-steg-guide"
+"title": "Lägg till kommentarer till Excel-tabeller med Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/comments-annotations/aspose-cells-net-add-comments-excel-tables/"
 "weight": 1
 ---

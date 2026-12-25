@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à appliquer des formats numériques intégrés avec Aspose.Cells pour .NET. Ce guide couvre le formatage des dates, des pourcentages et des devises dans les fichiers Excel avec C#, garantissant une présentation précise des données."
-"title": "Maîtriser les formats numériques intégrés dans Aspose.Cells pour .NET &#58; un guide complet sur le formatage Excel avec C#"
+"title": "Maîtriser les formats numériques intégrés dans Aspose.Cells pour .NET: un guide complet sur le formatage Excel avec C#"
 "url": "/fr/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

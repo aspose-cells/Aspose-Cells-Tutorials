@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak tworzyć, zarządzać i manipulować nazwanymi zakresami za pomocą Aspose.Cells for Java. Ten samouczek przeprowadzi Cię przez konfigurację środowiska i opanuje kluczowe funkcje za pomocą przykładów kodu."
-"title": "Aspose.Cells Java&#58; Tworzenie i zarządzanie nazwanymi zakresami w plikach Excel"
+"title": "Aspose.Cells Java: Tworzenie i zarządzanie nazwanymi zakresami w plikach Excel"
 "url": "/pl/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa Excel với Aspose.Cells cho .NET bằng cách tạo sổ làm việc, thêm ListBox và lưu tệp. Hoàn hảo để hợp lý hóa các tác vụ xử lý dữ liệu của bạn."
-"title": "Tự động hóa Excel&#58; Tạo sổ làm việc và thêm hộp danh sách bằng Aspose.Cells cho .NET"
+"title": "Tự động hóa Excel: Tạo sổ làm việc và thêm hộp danh sách bằng Aspose.Cells cho .NET"
 "url": "/vi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/"
 "weight": 1
 ---

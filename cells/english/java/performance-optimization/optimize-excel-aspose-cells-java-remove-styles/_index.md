@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Files&#58; Remove Unused Styles Using Aspose.Cells Java for Better Performance"
+title: "Optimize Excel Files: Remove Unused Styles Using Aspose.Cells Java for Better Performance"
 description: "Learn how to efficiently remove unused styles from Excel files using Aspose.Cells Java, enhancing performance and reducing file size."
 date: "2025-04-08"
 weight: 1

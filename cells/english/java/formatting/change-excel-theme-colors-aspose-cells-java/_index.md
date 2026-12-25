@@ -1,5 +1,5 @@
 ---
-title: "How to Change Excel Theme Colors Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Change Excel Theme Colors Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to change theme colors in Excel files programmatically using Aspose.Cells for Java. Follow this step-by-step guide to enhance your spreadsheets' appearance and maintain brand consistency."
 date: "2025-04-08"
 weight: 1

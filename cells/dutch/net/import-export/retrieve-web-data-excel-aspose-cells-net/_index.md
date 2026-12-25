@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u webgegevens kunt integreren in uw Excel-spreadsheets met Aspose.Cells voor .NET met deze uitgebreide handleiding. Stroomlijn uw workflow door de gegevensimport te automatiseren."
-"title": "Webgegevens ophalen in Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Webgegevens ophalen in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/import-export/retrieve-web-data-excel-aspose-cells-net/"
 "weight": 1
 ---

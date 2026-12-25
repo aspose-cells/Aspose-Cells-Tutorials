@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak wydajnie wyodrębnić osadzone pliki cząsteczek (.mol) z programu Excel przy użyciu Aspose.Cells dla języka Java. Usprawnij analizę danych chemicznych dzięki temu szczegółowemu przewodnikowi krok po kroku."
-"title": "Wyodrębnij pliki .mol z programu Excel za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij pliki .mol z programu Excel za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/import-export/extract-mol-files-excel-aspose-cells-java/"
 "weight": 1
 ---

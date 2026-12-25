@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và tùy chỉnh hộp văn bản trong Excel bằng Aspose.Cells cho .NET, nâng cao tính tương tác và chức năng."
-"title": "Làm chủ hộp văn bản trong Excel với Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hộp văn bản trong Excel với Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-shapes/excel-text-boxes-aspose-cells-net/"
 "weight": 1
 ---

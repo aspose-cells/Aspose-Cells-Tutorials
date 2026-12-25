@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation&#58; Add VBA Module to Excel Workbooks Using Aspose.Cells for .NET"
+title: "Excel Automation: Add VBA Module to Excel Workbooks Using Aspose.Cells for .NET"
 description: "Learn how to automate Excel tasks by adding a VBA module using Aspose.Cells for .NET. Enhance productivity and streamline workflows with this comprehensive guide."
 date: "2025-04-05"
 weight: 1

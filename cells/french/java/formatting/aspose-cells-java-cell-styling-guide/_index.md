@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à styliser des cellules Excel avec Aspose.Cells pour Java. Ce guide couvre la manipulation des classeurs, les techniques de stylisme des cellules et des conseils de performance."
-"title": "Maîtrisez le style des cellules Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Maîtrisez le style des cellules Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/formatting/aspose-cells-java-cell-styling-guide/"
 "weight": 1
 ---

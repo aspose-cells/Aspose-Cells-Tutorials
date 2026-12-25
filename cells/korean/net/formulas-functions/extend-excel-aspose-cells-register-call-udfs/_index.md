@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 UDF를 등록하고 호출하여 Excel 통합 문서를 개선하는 방법을 알아보세요. 사용자 지정 함수를 완벽하게 익히고 데이터 처리 효율성을 높여 보세요."
-"title": "Aspose.Cells를 사용하여 Excel 확장하기&#58; .NET에서 사용자 정의 함수(UDF) 등록 및 호출"
+"title": "Aspose.Cells를 사용하여 Excel 확장하기: .NET에서 사용자 정의 함수(UDF) 등록 및 호출"
 "url": "/ko/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

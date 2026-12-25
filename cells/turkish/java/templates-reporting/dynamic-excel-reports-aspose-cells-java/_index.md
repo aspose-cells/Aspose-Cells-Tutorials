@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Adlandırılmış aralıklar ve karmaşık formüller içeren dinamik Excel raporları oluşturmak için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin. Veri yönetimi görevlerinizi verimli bir şekilde geliştirin."
-"title": "Aspose.Cells Java&#58; Adlandırılmış Aralıklar ve Karmaşık Formüller Kullanarak Dinamik Excel Raporlarında Ustalaşın"
+"title": "Aspose.Cells Java: Adlandırılmış Aralıklar ve Karmaşık Formüller Kullanarak Dinamik Excel Raporlarında Ustalaşın"
 "url": "/tr/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/"
 "weight": 1
 ---

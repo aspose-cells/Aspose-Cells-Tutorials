@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों से XML डेटा निर्यात करना सीखें। यह मार्गदर्शिका कार्यपुस्तिकाओं को लोड करना और XML मानचित्रों को कुशलतापूर्वक निर्यात करना सिखाती है।"
-"title": "जावा में Aspose.Cells का उपयोग करके Excel से XML डेटा निर्यात करें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": "जावा में Aspose.Cells का उपयोग करके Excel से XML डेटा निर्यात करें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/import-export/export-excel-xml-data-aspose-cells-java/"
 "weight": 1
 ---

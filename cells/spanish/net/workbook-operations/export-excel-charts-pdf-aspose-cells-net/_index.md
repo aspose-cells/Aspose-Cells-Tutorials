@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a exportar gráficos de Excel a PDF con Aspose.Cells para .NET. Esta guía ofrece instrucciones paso a paso, consejos para optimizar el rendimiento y aplicaciones prácticas."
-"title": "Cómo exportar gráficos de Excel a PDF con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo exportar gráficos de Excel a PDF con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/"
 "weight": 1
 ---

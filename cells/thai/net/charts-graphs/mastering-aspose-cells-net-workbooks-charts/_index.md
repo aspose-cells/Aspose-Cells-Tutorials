@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการทำงานอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการสร้างเวิร์กบุ๊กและการเพิ่มแผนภูมิเส้นที่ปรับแต่งได้พร้อมตัวอย่างโค้ดที่ครอบคลุม"
-"title": "เรียนรู้การใช้งาน Aspose.Cells .NET&#58; Workbooks & Line Charts ใน C#"
+"title": "เรียนรู้การใช้งาน Aspose.Cells .NET: Workbooks & Line Charts ใน C#"
 "url": "/th/net/charts-graphs/mastering-aspose-cells-net-workbooks-charts/"
 "weight": 1
 ---

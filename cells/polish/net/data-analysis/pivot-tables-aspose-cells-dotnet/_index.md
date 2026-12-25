@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wydajnie tworzyć, formatować i analizować dane za pomocą tabel przestawnych przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji po zaawansowane funkcje."
-"title": "Jak tworzyć i formatować tabele przestawne za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak tworzyć i formatować tabele przestawne za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

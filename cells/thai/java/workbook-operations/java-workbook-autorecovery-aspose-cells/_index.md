@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีจัดการการกู้คืนเวิร์กบุ๊ก Excel โดยอัตโนมัติใน Java โดยใช้ Aspose.Cells เพิ่มความปลอดภัยของข้อมูลและปรับปรุงเวิร์กโฟลว์ของคุณ"
-"title": "การกู้คืนอัตโนมัติของ Java Workbook&#58; การจัดการไฟล์ Excel ด้วย Aspose.Cells"
+"title": "การกู้คืนอัตโนมัติของ Java Workbook: การจัดการไฟล์ Excel ด้วย Aspose.Cells"
 "url": "/th/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

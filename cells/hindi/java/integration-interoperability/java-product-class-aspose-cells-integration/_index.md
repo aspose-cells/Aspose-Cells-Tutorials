@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा उत्पाद वर्ग को लागू करने और उन्नत Excel संचालन के लिए इसे Aspose.Cells के साथ एकीकृत करने का तरीका जानें। अपने इन्वेंट्री प्रबंधन या ई-कॉमर्स प्लेटफ़ॉर्म को बेहतर बनाएँ।"
-"title": "Excel संचालन के लिए Java&#58; उत्पाद वर्ग कार्यान्वयन में Aspose.Cells को एकीकृत करें"
+"title": "Excel संचालन के लिए Java: उत्पाद वर्ग कार्यान्वयन में Aspose.Cells को एकीकृत करें"
 "url": "/hi/java/integration-interoperability/java-product-class-aspose-cells-integration/"
 "weight": 1
 ---

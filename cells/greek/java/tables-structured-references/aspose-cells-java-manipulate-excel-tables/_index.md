@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Μάθετε πώς να χειρίζεστε πίνακες του Excel χρησιμοποιώντας το Aspose.Cells για Java. Αυτός ο οδηγός καλύπτει την αποτελεσματική ρύθμιση, πρόσβαση, τροποποίηση και αποθήκευση δεδομένων πίνακα."
-"title": "Aspose.Cells Java&#58; Εξοικείωση με τον χειρισμό πινάκων Excel μέσω κελιών"
+"title": "Aspose.Cells Java: Εξοικείωση με τον χειρισμό πινάκων Excel μέσω κελιών"
 "url": "/el/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

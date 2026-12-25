@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Walidacja danych głównych w programie Excel z Aspose.Cells dla .NET. Naucz się automatyzować walidacje, konfigurować reguły i skutecznie zapewniać integralność danych."
-"title": "Walidacja danych w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Walidacja danych w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

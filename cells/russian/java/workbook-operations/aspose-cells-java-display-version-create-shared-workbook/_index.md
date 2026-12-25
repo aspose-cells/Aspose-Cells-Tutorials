@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Учебник по коду для Aspose.Words Java"
-"title": "Aspose.Cells Java&#58; Отображение версии и создание общей рабочей книги"
+"title": "Aspose.Cells Java: Отображение версии и создание общей рабочей книги"
 "url": "/ru/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

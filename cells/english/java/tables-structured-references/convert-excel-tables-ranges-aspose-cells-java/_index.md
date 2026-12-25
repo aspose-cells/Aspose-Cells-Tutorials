@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide"
+title: "Convert Excel Tables to Ranges Using Aspose.Cells Java: A Step-by-Step Guide"
 description: "Learn how to automate the conversion of Excel tables to ranges using Aspose.Cells for Java. Follow this comprehensive guide for efficient data management."
 date: "2025-04-08"
 weight: 1

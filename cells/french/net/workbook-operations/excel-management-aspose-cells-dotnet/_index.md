@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer facilement vos fichiers Excel dans vos applications .NET grâce à Aspose.Cells. Ce guide couvre la configuration, l'ouverture de classeurs et la modification de feuilles de calcul."
-"title": "Maîtriser la gestion des fichiers Excel dans .NET avec Aspose.Cells &#58; un guide complet"
+"title": "Maîtriser la gestion des fichiers Excel dans .NET avec Aspose.Cells: un guide complet"
 "url": "/fr/net/workbook-operations/excel-management-aspose-cells-dotnet/"
 "weight": 1
 ---

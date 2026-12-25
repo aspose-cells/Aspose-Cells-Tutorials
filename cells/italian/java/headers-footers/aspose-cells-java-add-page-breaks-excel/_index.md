@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come aggiungere interruzioni di pagina in Excel utilizzando Aspose.Cells per Java, migliorando la presentazione dei dati con una formattazione efficiente."
-"title": "Aggiungere interruzioni di pagina in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Aggiungere interruzioni di pagina in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

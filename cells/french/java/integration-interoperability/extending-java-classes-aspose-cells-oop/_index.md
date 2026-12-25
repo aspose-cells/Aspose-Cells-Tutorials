@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à étendre les classes en Java à l'aide des principes de programmation orientée objet (POO) tout en intégrant de puissantes fonctionnalités de feuille de calcul avec Aspose.Cells pour Java."
-"title": "Maîtriser l'extension de classe Java avec Aspose.Cells &#58; un guide sur l'intégration de la programmation orientée objet et des feuilles de calcul"
+"title": "Maîtriser l'extension de classe Java avec Aspose.Cells: un guide sur l'intégration de la programmation orientée objet et des feuilles de calcul"
 "url": "/fr/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

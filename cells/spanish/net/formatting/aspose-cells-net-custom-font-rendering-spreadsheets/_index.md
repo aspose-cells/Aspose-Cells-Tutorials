@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a renderizar hojas de cálculo con fuentes personalizadas usando Aspose.Cells .NET. Esta guía explica cómo configurar fuentes predeterminadas, ajustar las dimensiones y garantizar un formato uniforme en todas las plataformas."
-"title": "Renderizar hojas de cálculo con fuentes personalizadas usando Aspose.Cells .NET&#58; una guía completa"
+"title": "Renderizar hojas de cálculo con fuentes personalizadas usando Aspose.Cells .NET: una guía completa"
 "url": "/es/net/formatting/aspose-cells-net-custom-font-rendering-spreadsheets/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel에서 하이퍼링크를 관리하고 자동화하는 방법을 알아보세요. 이 가이드에서는 하이퍼링크를 효율적으로 설정, 검색, 수정 및 삭제하는 방법을 다룹니다."
-"title": "Aspose.Cells for .NET을 활용한 Excel 하이퍼링크 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 활용한 Excel 하이퍼링크 관리 마스터하기: 종합 가이드"
 "url": "/ko/net/advanced-features/excel-hyperlink-management-aspose-cells-dotnet/"
 "weight": 1
 ---

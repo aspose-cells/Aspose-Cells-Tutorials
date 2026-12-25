@@ -1,5 +1,5 @@
 ---
-title: "Mastering Excel Management with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Mastering Excel Management with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to effortlessly manage Excel files using Aspose.Cells for Java. This comprehensive guide covers instantiating, manipulating, and saving workbooks with ease."
 date: "2025-04-07"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 檔案呈現有限的頁面，包括設定和最佳化技巧。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中渲染特定頁面&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中渲染特定頁面:綜合指南"
 "url": "/zh-hant/java/headers-footers/render-limited-pages-aspose-cells-java/"
 "weight": 1
 ---

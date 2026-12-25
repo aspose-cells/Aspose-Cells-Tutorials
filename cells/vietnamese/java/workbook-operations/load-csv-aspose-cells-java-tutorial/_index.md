@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tải và thao tác hiệu quả các tệp CSV bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn từng bước này để nâng cao khả năng xử lý dữ liệu của bạn."
-"title": "Cách tải tệp CSV bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tải tệp CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/load-csv-aspose-cells-java-tutorial/"
 "weight": 1
 ---

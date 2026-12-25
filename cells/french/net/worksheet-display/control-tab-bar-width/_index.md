@@ -1,5 +1,5 @@
 ---
-"description": "Découvrez comment contrôler la largeur de la barre d’onglets dans les feuilles de calcul Excel à l’aide d’Aspose.Cells pour .NET &#58; guide étape par étape rempli d’exemples utiles."
+"description": "Découvrez comment contrôler la largeur de la barre d’onglets dans les feuilles de calcul Excel à l’aide d’Aspose.Cells pour .NET: guide étape par étape rempli d’exemples utiles."
 "linktitle": "Contrôler la largeur de la barre d'onglets dans une feuille de calcul à l'aide d'Aspose.Cells"
 "second_title": "API de traitement Excel Aspose.Cells .NET"
 "title": "Contrôler la largeur de la barre d'onglets dans une feuille de calcul à l'aide d'Aspose.Cells"

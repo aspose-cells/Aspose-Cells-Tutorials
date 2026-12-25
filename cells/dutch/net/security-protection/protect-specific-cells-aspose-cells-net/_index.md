@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u specifieke cellen in Excel kunt beveiligen met Aspose.Cells voor .NET. Deze handleiding behandelt het instellen, vergrendelen van cellen en het beveiligen van werkbladen met een wachtwoord."
-"title": "Specifieke cellen in Excel beveiligen met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Specifieke cellen in Excel beveiligen met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/security-protection/protect-specific-cells-aspose-cells-net/"
 "weight": 1
 ---

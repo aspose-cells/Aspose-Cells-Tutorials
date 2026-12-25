@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel görevlerinin nasıl otomatikleştirileceğini öğrenin. Bu kılavuz, çalışma kitaplarının yüklenmesini ve hücrelerdeki metin genişliğinin hesaplanmasını kapsar."
-"title": ".NET için Aspose.Cells ile Excel Otomasyonu&#58; Çalışma Kitabını Yükle ve Metin Genişliğini Hesapla"
+"title": ".NET için Aspose.Cells ile Excel Otomasyonu: Çalışma Kitabını Yükle ve Metin Genişliğini Hesapla"
 "url": "/tr/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

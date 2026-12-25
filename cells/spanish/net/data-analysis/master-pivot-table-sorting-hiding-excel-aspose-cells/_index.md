@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a ordenar y ocultar filas de tablas dinámicas con Aspose.Cells para .NET. Mejore sus habilidades de análisis de datos con esta guía paso a paso."
-"title": "Domine la ordenación y ocultación de tablas dinámicas en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Domine la ordenación y ocultación de tablas dinámicas en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

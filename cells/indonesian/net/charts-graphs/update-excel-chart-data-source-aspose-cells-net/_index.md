@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara memperbarui sumber data bagan Excel Anda menggunakan Aspose.Cells for .NET dengan panduan terperinci ini. Sempurna untuk mengotomatiskan kumpulan data dinamis."
-"title": "Mengubah Sumber Data Bagan Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Mengubah Sumber Data Bagan Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/update-excel-chart-data-source-aspose-cells-net/"
 "weight": 1
 ---

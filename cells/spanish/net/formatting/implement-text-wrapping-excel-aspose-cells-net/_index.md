@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a implementar el ajuste de texto en celdas de Excel con Aspose.Cells para .NET. Esta guía abarca la instalación, configuración y aplicaciones prácticas para una mejor presentación de datos."
-"title": "Implementar el ajuste de texto en celdas de Excel con Aspose.Cells para .NET&#58; guía completa"
+"title": "Implementar el ajuste de texto en celdas de Excel con Aspose.Cells para .NET: guía completa"
 "url": "/es/net/formatting/implement-text-wrapping-excel-aspose-cells-net/"
 "weight": 1
 ---

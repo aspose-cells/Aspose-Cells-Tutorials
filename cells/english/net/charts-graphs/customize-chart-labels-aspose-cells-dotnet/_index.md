@@ -1,5 +1,5 @@
 ---
-title: "Customize Excel Chart Labels with Aspose.Cells for .NET&#58; A Complete Guide"
+title: "Customize Excel Chart Labels with Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to customize chart labels in Excel using Aspose.Cells for .NET. Enhance your data presentations by tailoring charts to different cultural contexts."
 date: "2025-04-05"
 weight: 1

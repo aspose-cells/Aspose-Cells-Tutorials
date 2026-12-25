@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do tworzenia niestandardowych stylów skoroszytu i wydajnego przesyłania strumieniowego dużych zestawów danych za pomocą LightCellsDataProvider. Udoskonal swoje umiejętności obsługi plików Excel już dziś."
-"title": "Opanuj style skoroszytu Aspose.Cells Java&#58; i wydajne przesyłanie strumieniowe danych w programie Excel"
+"title": "Opanuj style skoroszytu Aspose.Cells Java: i wydajne przesyłanie strumieniowe danych w programie Excel"
 "url": "/pl/java/formatting/aspose-cells-java-workbook-styles-streaming/"
 "weight": 1
 ---

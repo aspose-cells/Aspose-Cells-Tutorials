@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Rich Text-cellen en lettertype-instellingen effectief kunt bijwerken met Aspose.Cells voor Java. Verbeter uw Excel-bestandsbeheer met nauwkeurige opmaaktechnieken."
-"title": "Aspose.Cells Java&#58; Rich Text- en lettertype-instellingen bijwerken in Excel-cellen"
+"title": "Aspose.Cells Java: Rich Text- en lettertype-instellingen bijwerken in Excel-cellen"
 "url": "/nl/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

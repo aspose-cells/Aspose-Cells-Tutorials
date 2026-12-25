@@ -1,5 +1,5 @@
 ---
-title: "Optimize Excel Operations in .NET with Aspose.Cells&#58; Mastering Shared Formulas"
+title: "Optimize Excel Operations in .NET with Aspose.Cells: Mastering Shared Formulas"
 description: "Learn how to efficiently set shared formulas across multiple rows using Aspose.Cells for .NET. Boost performance and maintainability of your Excel operations."
 date: "2025-04-05"
 weight: 1

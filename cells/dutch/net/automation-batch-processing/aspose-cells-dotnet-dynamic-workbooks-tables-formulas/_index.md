@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dynamische werkmappen en tabellen maakt met Aspose.Cells voor .NET. Automatiseer Excel-taken met geavanceerde functies zoals formulepropagatie."
-"title": "Dynamische Excel-werkmappen met Aspose.Cells .NET&#58; handleiding voor automatisering en batchverwerking"
+"title": "Dynamische Excel-werkmappen met Aspose.Cells .NET: handleiding voor automatisering en batchverwerking"
 "url": "/nl/net/automation-batch-processing/aspose-cells-dotnet-dynamic-workbooks-tables-formulas/"
 "weight": 1
 ---

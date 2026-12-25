@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 高效處理 ODS 圖表。本指南介紹如何在 .NET 應用程式中載入、存取和檢索圖表字幕。"
-"title": "使用 Aspose.Cells for .NET 掌握 ODS 圖表處理&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 掌握 ODS 圖表處理:綜合指南"
 "url": "/zh-hant/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

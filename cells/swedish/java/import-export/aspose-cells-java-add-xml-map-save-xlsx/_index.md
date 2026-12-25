@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lär dig hur du använder Aspose.Cells Java för att lägga till XML-mappningar i Excel-arbetsböcker och spara dem som XLSX-filer. Den här omfattande guiden täcker installation, implementering och bästa praxis."
-"title": "Aspose.Cells Java&#53; Hur man lägger till XML-mappningar och sparar som XLSX (2023 års guide)"
+"title": "Aspose.Cells Java: Hur man lägger till XML-mappningar och sparar som XLSX (2023 års guide)"
 "url": "/sv/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

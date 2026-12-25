@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net 代码教程"
-"title": "掌握 Aspose.Cells .NET&#58; 删除工作表和处理流"
+"title": "掌握 Aspose.Cells .NET: 删除工作表和处理流"
 "url": "/zh/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

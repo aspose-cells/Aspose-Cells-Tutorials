@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel za pomocą Aspose.Cells dla .NET. Twórz skoroszyty, stosuj formuły takie jak IFNA i VLOOKUP oraz usprawniaj procesy przetwarzania danych."
-"title": "Automatyzacja programu Excel z Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations"
+"title": "Automatyzacja programu Excel z Aspose.Cells .NET: Mastering Workbook & Formula Calculations"
 "url": "/pl/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à utiliser Aspose.Cells Java pour ajouter des cartes XML à des classeurs Excel et les enregistrer au format XLSX. Ce guide complet couvre la configuration, la mise en œuvre et les bonnes pratiques."
-"title": "Aspose.Cells Java &#58; Comment ajouter des cartes XML et les enregistrer au format XLSX (Guide 2023)"
+"title": "Aspose.Cells Java: Comment ajouter des cartes XML et les enregistrer au format XLSX (Guide 2023)"
 "url": "/fr/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

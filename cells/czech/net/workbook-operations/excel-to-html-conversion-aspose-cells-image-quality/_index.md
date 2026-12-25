@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Výukový program pro Aspose.Cells.Net"
-"title": "Konverze z Excelu do HTML&#58; Optimalizace kvality obrazu pomocí Aspose.Cells"
+"title": "Konverze z Excelu do HTML: Optimalizace kvality obrazu pomocí Aspose.Cells"
 "url": "/cs/net/workbook-operations/excel-to-html-conversion-aspose-cells-image-quality/"
 "weight": 1
 ---

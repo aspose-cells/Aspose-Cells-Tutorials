@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何將 Aspose.Cells for .NET 整合到您的專案中以建立工作簿和工作表的列印預覽，從而提高應用程式中的簡報品質。"
-"title": "Aspose.Cells .NET&#58;實作 Excel 工作簿和工作表的列印預覽"
+"title": "Aspose.Cells .NET:實作 Excel 工作簿和工作表的列印預覽"
 "url": "/zh-hant/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

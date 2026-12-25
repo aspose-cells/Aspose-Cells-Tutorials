@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作簿匯出為基於 XML 的 SpreadsheetML 格式。透過本詳細指南簡化您的資料管理工作流程。"
-"title": "使用 Aspose.Cells for .NET 將 Excel 工作簿匯出到 SpreadsheetML&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 將 Excel 工作簿匯出到 SpreadsheetML:綜合指南"
 "url": "/zh-hant/net/workbook-operations/export-excel-workbook-spreadsheetml-aspose-cells-net/"
 "weight": 1
 ---

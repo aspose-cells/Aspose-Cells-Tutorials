@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 在 Excel 表中新增和自訂線條。使用專業的線條樣式增強您的報告並有效地保存修改後的文件。"
-"title": "使用 Aspose.Cells Java 在 Excel 中加入線條&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 在 Excel 中加入線條:綜合指南"
 "url": "/zh-hant/java/images-shapes/aspose-cells-java-add-lines-excel/"
 "weight": 1
 ---

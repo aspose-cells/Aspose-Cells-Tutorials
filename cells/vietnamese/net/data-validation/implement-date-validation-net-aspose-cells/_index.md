@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách triển khai xác thực ngày trong Excel bằng .NET và Aspose.Cells để đảm bảo tính toàn vẹn của dữ liệu. Làm theo hướng dẫn từng bước này."
-"title": "Cách triển khai xác thực ngày trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Cách triển khai xác thực ngày trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/data-validation/implement-date-validation-net-aspose-cells/"
 "weight": 1
 ---

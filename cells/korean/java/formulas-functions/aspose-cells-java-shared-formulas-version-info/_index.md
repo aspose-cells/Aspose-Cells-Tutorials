@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 통합 문서에서 공유 수식을 효율적으로 관리하는 방법, 버전 정보 표시 및 행 제한 설정 등을 알아보세요."
-"title": "Java용 Aspose.Cells 마스터하기&#58; 공유 수식 및 버전 정보 관리"
+"title": "Java용 Aspose.Cells 마스터하기: 공유 수식 및 버전 정보 관리"
 "url": "/ko/java/formulas-functions/aspose-cells-java-shared-formulas-version-info/"
 "weight": 1
 ---

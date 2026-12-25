@@ -1,5 +1,5 @@
 ---
-title: "Excel Workbook Automation with Aspose.Cells .NET&#58; Mastering Excel Workbooks in C#"
+title: "Excel Workbook Automation with Aspose.Cells .NET: Mastering Excel Workbooks in C#"
 description: "Learn how to automate and manipulate Excel workbooks using Aspose.Cells for .NET. This guide covers workbook creation, custom cell formatting, formula application, and more."
 date: "2025-04-05"
 weight: 1

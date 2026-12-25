@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 合併並設定 Excel 中的儲存格樣式。本指南涵蓋合併、樣式、自動調整行和實際應用。"
-"title": "如何使用 Aspose.Cells for Java 合併並設定 Excel 中的儲存格樣式&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 合併並設定 Excel 中的儲存格樣式:完整指南"
 "url": "/zh-hant/java/formatting/master-merging-styling-cells-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u aangepaste lettertypen in Excel-tekstvakken instelt met Aspose.Cells voor .NET. Beheers de stijl van lettertypen en verbeter de visuele aantrekkingskracht van uw Excel-rapporten."
-"title": "Aangepaste lettertypen gebruiken in Excel-tekstvakken met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Aangepaste lettertypen gebruiken in Excel-tekstvakken met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

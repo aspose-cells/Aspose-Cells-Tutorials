@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java를 사용하여 Excel 파일을 변환할 때 발생하는 글꼴 대체 경고를 관리하고 문서 무결성과 레이아웃 일관성을 보장하는 방법을 알아보세요."
-"title": "Aspose.Cells for Java에서 글꼴 대체 경고 관리하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for Java에서 글꼴 대체 경고 관리하기: 완벽한 가이드"
 "url": "/ko/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

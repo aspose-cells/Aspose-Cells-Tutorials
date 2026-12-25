@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire i grafici a torta di Excel in file immagine utilizzando Aspose.Cells per .NET. Questa guida include istruzioni dettagliate, esempi di codice e best practice."
-"title": "Convertire un grafico a torta di Excel in un'immagine utilizzando Aspose.Cells .NET&#58; una guida passo passo"
+"title": "Convertire un grafico a torta di Excel in un'immagine utilizzando Aspose.Cells .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Bemästra hantering av Excel-filer med Aspose.Cells för .NET. Lär dig att enkelt ladda, spara och ändra former i Excel-filer."
-"title": "Excel-filmanipulation med Aspose.Cells .NET &#58; Läs in, spara och ändra former"
+"title": "Excel-filmanipulation med Aspose.Cells .NET: Läs in, spara och ändra former"
 "url": "/sv/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

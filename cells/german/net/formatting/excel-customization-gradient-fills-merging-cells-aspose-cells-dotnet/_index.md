@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Berichte mit Verlaufsfüllungen verbessern und die Datenpräsentation durch das Zusammenführen von Zellen mit Aspose.Cells für .NET optimieren. Eine Schritt-für-Schritt-Anleitung."
-"title": "Excel-Anpassung&#58; Anwenden von Farbverlaufsfüllungen und Zusammenführen von Zellen mit Aspose.Cells für .NET"
+"title": "Excel-Anpassung: Anwenden von Farbverlaufsfüllungen und Zusammenführen von Zellen mit Aspose.Cells für .NET"
 "url": "/de/net/formatting/excel-customization-gradient-fills-merging-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

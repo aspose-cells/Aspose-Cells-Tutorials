@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zarządzać wersjami skoroszytu programu Excel i ładować opcje za pomocą Aspose.Cells for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zwiększyć swoje możliwości obsługi danych za pomocą praktycznych przykładów."
-"title": "Zarządzanie wersjami skoroszytu i opcjami ładowania w Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Zarządzanie wersjami skoroszytu i opcjami ładowania w Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak obliczyć współczynnik skalowania arkusza kalkulacyjnego za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby upewnić się, że zawartość programu Excel idealnie pasuje do wydrukowanych stron."
-"title": "Oblicz współczynnik skalowania ustawień strony w Aspose.Cells .NET&#58; Kompletny przewodnik"
+"title": "Oblicz współczynnik skalowania ustawień strony w Aspose.Cells .NET: Kompletny przewodnik"
 "url": "/pl/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

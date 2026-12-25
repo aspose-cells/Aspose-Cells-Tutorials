@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du använder anpassad mönsterformatering med Aspose.Cells för .NET. Den här guiden behandlar praktiska exempel och tekniker för finansiell rapportering och automatiserad rapportgenerering."
-"title": "Bemästra anpassad mönsterformatering i Aspose.Cells för .NET &#5; Förbättra Excel-rapporter"
+"title": "Bemästra anpassad mönsterformatering i Aspose.Cells för .NET: Förbättra Excel-rapporter"
 "url": "/sv/net/formatting/master-custom-pattern-formatting-aspose-cells-net/"
 "weight": 1
 ---

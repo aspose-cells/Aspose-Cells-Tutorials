@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells Java&#58; Instantiating Workbooks & Leveraging Smart Markers for Data Manipulation"
+title: "Master Aspose.Cells Java: Instantiating Workbooks & Leveraging Smart Markers for Data Manipulation"
 description: "Learn to configure and use Aspose.Cells Java for efficient Excel data processing with smart markers. Enhance your Java applications by mastering dynamic data insertion techniques."
 date: "2025-04-09"
 weight: 1

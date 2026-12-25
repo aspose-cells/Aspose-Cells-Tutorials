@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a posicionar gráficos con precisión en archivos de Excel con Aspose.Cells para Java. Esta guía explica la configuración, la manipulación de gráficos y cómo guardar cambios eficazmente."
-"title": "Reposicionar gráficos de Excel con Aspose.Cells Java&#58; una guía completa"
+"title": "Reposicionar gráficos de Excel con Aspose.Cells Java: una guía completa"
 "url": "/es/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

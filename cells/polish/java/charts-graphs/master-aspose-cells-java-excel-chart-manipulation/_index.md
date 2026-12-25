@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak zautomatyzować manipulację wykresami w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje efektywne ładowanie, modyfikowanie i zapisywanie wykresów."
-"title": "Opanowanie Aspose.Cells Java&#58; Uproszczenie manipulacji wykresami Excel dla programistów i analityków"
+"title": "Opanowanie Aspose.Cells Java: Uproszczenie manipulacji wykresami Excel dla programistów i analityków"
 "url": "/pl/java/charts-graphs/master-aspose-cells-java-excel-chart-manipulation/"
 "weight": 1
 ---

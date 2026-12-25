@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Làm chủ quản lý dữ liệu Excel bằng Aspose.Cells cho .NET. Học cách tải, truy cập và xác thực các tệp ODS hiệu quả trong các ứng dụng .NET của bạn."
-"title": "Quản lý dữ liệu Excel hiệu quả với Aspose.Cells .NET&#58; Tải, truy cập và xác thực dữ liệu trong tệp ODS"
+"title": "Quản lý dữ liệu Excel hiệu quả với Aspose.Cells .NET: Tải, truy cập và xác thực dữ liệu trong tệp ODS"
 "url": "/vi/net/data-manipulation/excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

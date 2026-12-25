@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-tagvervanging kunt automatiseren en werkmappen kunt exporteren als hoogwaardige PDF's met Aspose.Cells voor .NET. Stroomlijn uw documentworkflows efficiënt."
-"title": "Vervanging van Excel-tags en PDF-export met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Vervanging van Excel-tags en PDF-export met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

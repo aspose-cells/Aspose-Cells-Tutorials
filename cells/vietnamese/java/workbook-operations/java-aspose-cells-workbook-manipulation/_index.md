@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Làm chủ thao tác bảng tính trong Java với Aspose.Cells. Học cách truy cập, sửa đổi và lưu tệp Excel một cách liền mạch."
-"title": "Thao tác sổ làm việc Java Excel bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Thao tác sổ làm việc Java Excel bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/java-aspose-cells-workbook-manipulation/"
 "weight": 1
 ---

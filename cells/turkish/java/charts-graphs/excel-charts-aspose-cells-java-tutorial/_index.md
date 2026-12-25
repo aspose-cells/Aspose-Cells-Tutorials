@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel'de grafiklerin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu kılavuz kurulum, veri girişi, grafik özelleştirme ve çalışma kitabınızı kaydetme konularını kapsar."
-"title": "Aspose.Cells for Java ile Excel Grafikleri Oluşturma ve Özelleştirme&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java ile Excel Grafikleri Oluşturma ve Özelleştirme: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/charts-graphs/excel-charts-aspose-cells-java-tutorial/"
 "weight": 1
 ---

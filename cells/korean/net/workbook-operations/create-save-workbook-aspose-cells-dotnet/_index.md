@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 프로그래밍 방식으로 만들고, 사용자 지정하고, 저장하는 방법을 알아보세요. 이 가이드에서는 통합 문서 설정부터 저장까지 모든 것을 다룹니다."
-"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 만들기 및 저장하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 Excel 통합 문서 만들기 및 저장하기: 완벽한 가이드"
 "url": "/ko/net/workbook-operations/create-save-workbook-aspose-cells-dotnet/"
 "weight": 1
 ---

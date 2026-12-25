@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Maîtrisez les paramètres d'impression d'Excel avec Aspose.Cells pour .NET. Apprenez à personnaliser les zones d'impression, à gérer les en-têtes et à optimiser efficacement vos feuilles de calcul."
-"title": "Maîtrise des options d'impression Excel avec Aspose.Cells .NET &#58; un guide complet"
+"title": "Maîtrise des options d'impression Excel avec Aspose.Cells .NET: un guide complet"
 "url": "/fr/net/headers-footers/excel-print-options-aspose-cells-dotnet/"
 "weight": 1
 ---

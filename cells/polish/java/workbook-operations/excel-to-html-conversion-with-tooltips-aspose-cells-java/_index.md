@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak konwertować arkusze kalkulacyjne programu Excel na interaktywne strony HTML z podpowiedziami przy użyciu Aspose.Cells dla języka Java. Popraw dostępność danych i prezentację w sieci."
-"title": "Konwertuj Excela do HTML z etykietami narzędziowymi za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Konwertuj Excela do HTML z etykietami narzędziowymi za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/"
 "weight": 1
 ---

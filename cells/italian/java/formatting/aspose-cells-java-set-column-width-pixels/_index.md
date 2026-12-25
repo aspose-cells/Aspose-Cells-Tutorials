@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come impostare la larghezza delle colonne in pixel con Aspose.Cells per Java. Questa guida include installazione, esempi di codice e applicazioni pratiche."
-"title": "Imposta la larghezza delle colonne in pixel usando Aspose.Cells per Java&#58; una guida completa"
+"title": "Imposta la larghezza delle colonne in pixel usando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

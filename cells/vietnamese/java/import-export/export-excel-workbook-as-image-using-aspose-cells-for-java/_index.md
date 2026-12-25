@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách chuyển đổi sổ làm việc Excel thành hình ảnh bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cài đặt, cấu hình và tùy chỉnh hình ảnh với các ví dụ thực tế."
-"title": "Xuất sổ làm việc Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Xuất sổ làm việc Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/"
 "weight": 1
 ---

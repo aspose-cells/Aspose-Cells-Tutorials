@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Poznaj optymalizację wykresów programu Excel przy użyciu Aspose.Cells .NET, aby zmieniać rozmiar etykiet danych, usprawnić zarządzanie skoroszytami i wzbogacić prezentacje."
-"title": "Optymalizacja wykresów programu Excel za pomocą Aspose.Cells .NET&#58; Kompletny przewodnik"
+"title": "Optymalizacja wykresów programu Excel za pomocą Aspose.Cells .NET: Kompletny przewodnik"
 "url": "/pl/net/charts-graphs/excel-chart-optimization-aspose-cells-net-guide/"
 "weight": 1
 ---

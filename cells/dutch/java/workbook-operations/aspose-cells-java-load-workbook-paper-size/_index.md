@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u Aspose.Cells voor Java kunt gebruiken om Excel-werkmappen te beheren door bestanden te laden, toegang te krijgen tot werkbladen en de instellingen voor het papierformaat te controleren."
-"title": "Beheer werkmappen in Java&#58; laad en controleer Excel-papierformaat met Aspose.Cells"
+"title": "Beheer werkmappen in Java: laad en controleer Excel-papierformaat met Aspose.Cells"
 "url": "/nl/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

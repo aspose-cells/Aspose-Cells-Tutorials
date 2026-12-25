@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách thiết lập và quản lý nhà cung cấp luồng tùy chỉnh với Aspose.Cells cho Java. Nâng cao khả năng quản lý đường dẫn đầu ra tệp của bạn trong các ứng dụng Java."
-"title": "Aspose.Cells Java&#58; Cách khởi tạo nhà cung cấp luồng tùy chỉnh để quản lý tệp hiệu quả"
+"title": "Aspose.Cells Java: Cách khởi tạo nhà cung cấp luồng tùy chỉnh để quản lý tệp hiệu quả"
 "url": "/vi/java/import-export/aspose-cells-java-stream-provider-initialization/"
 "weight": 1
 ---

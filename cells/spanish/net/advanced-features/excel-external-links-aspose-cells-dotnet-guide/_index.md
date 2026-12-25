@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a administrar y mostrar enlaces externos en libros de Excel con Aspose.Cells para .NET. Esta guía abarca la configuración, la carga de libros y la iteración de enlaces."
-"title": "Dominar los enlaces externos de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Dominar los enlaces externos de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

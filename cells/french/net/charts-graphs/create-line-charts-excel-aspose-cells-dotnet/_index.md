@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à créer des graphiques en courbes dynamiques dans Excel avec Aspose.Cells pour .NET. Ce guide étape par étape couvre la configuration, le remplissage des données, la personnalisation des graphiques et l'enregistrement de votre travail."
-"title": "Créer des graphiques linéaires dynamiques dans Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Créer des graphiques linéaires dynamiques dans Excel à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

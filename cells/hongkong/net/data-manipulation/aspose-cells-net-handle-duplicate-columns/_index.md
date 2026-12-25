@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 處理 Excel 中的重複列。自動建立工作簿、管理資料並無縫匯出。"
-"title": "Aspose.Cells .NET&#58;有效管理 Excel 工作簿中的重複列"
+"title": "Aspose.Cells .NET:有效管理 Excel 工作簿中的重複列"
 "url": "/zh-hant/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

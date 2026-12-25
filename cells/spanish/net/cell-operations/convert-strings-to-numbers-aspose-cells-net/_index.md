@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir cadenas a valores numéricos en Excel con Aspose.Cells .NET. Esta guía proporciona instrucciones paso a paso para una conversión de datos fluida, garantizando precisión y eficiencia."
-"title": "Convertir cadenas en números en Excel con Aspose.Cells .NET&#58; una guía completa"
+"title": "Convertir cadenas en números en Excel con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/cell-operations/convert-strings-to-numbers-aspose-cells-net/"
 "weight": 1
 ---

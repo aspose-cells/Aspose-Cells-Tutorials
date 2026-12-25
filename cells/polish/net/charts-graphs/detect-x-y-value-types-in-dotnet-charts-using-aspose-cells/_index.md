@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak identyfikować typy wartości X i Y na wykresach programu Excel za pomocą Aspose.Cells dla .NET. Udoskonal swoje umiejętności analizy danych dzięki temu przewodnikowi krok po kroku."
-"title": "Wykrywanie typów wartości X i Y na wykresach .NET przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Wykrywanie typów wartości X i Y na wykresach .NET przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/detect-x-y-value-types-in-dotnet-charts-using-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать диаграммы Excel в высококачественные PDF-файлы с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Конвертируйте диаграммы Excel в PDF с помощью Aspose.Cells for .NET&#58; Полное руководство"
+"title": "Конвертируйте диаграммы Excel в PDF с помощью Aspose.Cells for .NET: Полное руководство"
 "url": "/ru/net/workbook-operations/convert-excel-charts-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar y manipular libros de Excel con Aspose.Cells para .NET. Esta guía abarca la creación de libros, el formato de celdas personalizado, la aplicación de fórmulas y mucho más."
-"title": "Automatización de libros de Excel con Aspose.Cells .NET&#58; Dominio de libros de Excel en C#"
+"title": "Automatización de libros de Excel con Aspose.Cells .NET: Dominio de libros de Excel en C#"
 "url": "/es/net/automation-batch-processing/excel-workbook-automation-aspose-cells-net/"
 "weight": 1
 ---

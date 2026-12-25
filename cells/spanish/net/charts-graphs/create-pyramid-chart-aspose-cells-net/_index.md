@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a crear gráficos piramidales dinámicos en Excel con Aspose.Cells para .NET. Siga esta guía paso a paso para mejorar sus habilidades de visualización de datos y automatizar la creación de gráficos."
-"title": "Cree un gráfico piramidal en Excel con Aspose.Cells para .NET&#58; una guía paso a paso"
+"title": "Cree un gráfico piramidal en Excel con Aspose.Cells para .NET: una guía paso a paso"
 "url": "/es/net/charts-graphs/create-pyramid-chart-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i zarządzać tabelami przestawnymi w plikach OpenDocument Spreadsheet (ODS) przy użyciu Aspose.Cells dla .NET. Ten przewodnik zawiera samouczek krok po kroku z przykładami kodu."
-"title": "Tworzenie tabel przestawnych w plikach ODS przy użyciu Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie tabel przestawnych w plikach ODS przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/data-analysis/create-pivot-tables-ods-aspose-cells-dotnet/"
 "weight": 1
 ---

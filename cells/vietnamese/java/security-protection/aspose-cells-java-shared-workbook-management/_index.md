@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tạo và quản lý sổ làm việc được chia sẻ hiệu quả bằng Aspose.Cells for Java. Tăng cường cộng tác, duy trì nhật ký sửa đổi và hợp lý hóa quy trình quản lý Excel của bạn."
-"title": "Làm chủ sổ làm việc được chia sẻ trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện về bảo mật và bảo vệ"
+"title": "Làm chủ sổ làm việc được chia sẻ trong Java với Aspose.Cells: Hướng dẫn toàn diện về bảo mật và bảo vệ"
 "url": "/vi/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

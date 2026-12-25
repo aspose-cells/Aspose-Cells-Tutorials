@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách nén hiệu quả các tệp XLSB bằng Java bằng Aspose.Cells. Nắm vững các mức nén và tối ưu hóa hiệu suất cho các tập dữ liệu Excel lớn."
-"title": "Tối ưu hóa nén XLSB trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa nén XLSB trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/performance-optimization/master-xlsb-compression-java-aspose-cells/"
 "weight": 1
 ---

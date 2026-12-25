@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a extraer el texto de fórmulas de celdas de Excel usando Aspose.Cells con Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo implementar FormulaText en Aspose.Cells para Java&#58; guía paso a paso"
+"title": "Cómo implementar FormulaText en Aspose.Cells para Java: guía paso a paso"
 "url": "/es/java/formulas-functions/implementing-formula-text-aspose-cells-java-guide/"
 "weight": 1
 ---

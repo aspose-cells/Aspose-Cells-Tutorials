@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tích hợp Aspose.Cells cho .NET vào dự án của bạn để tạo bản xem trước khi in của sổ làm việc và bảng tính, nâng cao chất lượng trình bày trong ứng dụng của bạn."
-"title": "Aspose.Cells .NET&#58; Triển khai tính năng Xem trước khi in cho Sổ làm việc và Bảng tính Excel"
+"title": "Aspose.Cells .NET: Triển khai tính năng Xem trước khi in cho Sổ làm việc và Bảng tính Excel"
 "url": "/vi/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

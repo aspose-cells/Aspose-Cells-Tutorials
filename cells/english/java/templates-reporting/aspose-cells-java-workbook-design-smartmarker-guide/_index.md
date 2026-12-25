@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java Guide&#58; Master Workbook Design & SmartMarker Automation"
+title: "Aspose.Cells Java Guide: Master Workbook Design & SmartMarker Automation"
 description: "Learn how to automate Excel tasks with Aspose.Cells for Java. Streamline your data-driven reports using SmartMarkers and optimize performance."
 date: "2025-04-08"
 weight: 1

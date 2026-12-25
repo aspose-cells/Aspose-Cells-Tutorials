@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du enkelt formaterar Excel-celler med Aspose.Cells för .NET. Den här guiden beskriver hur du skapar och tillämpar format i C#, perfekt för att automatisera dina Excel-rapporter."
-"title": "Stilisera Excel-celler enkelt med Aspose.Cells .NET&#5; En komplett guide för C#-utvecklare"
+"title": "Stilisera Excel-celler enkelt med Aspose.Cells .NET: En komplett guide för C#-utvecklare"
 "url": "/sv/net/formatting/aspose-cells-net-style-excel-cells/"
 "weight": 1
 ---

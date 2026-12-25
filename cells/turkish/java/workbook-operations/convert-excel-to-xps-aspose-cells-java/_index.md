@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel dosyalarını sabit düzen XPS biçimine nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, yüklemeyi, yapılandırmayı ve kolayca işlemeyi kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel'i XPS Formatına Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel'i XPS Formatına Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/"
 "weight": 1
 ---

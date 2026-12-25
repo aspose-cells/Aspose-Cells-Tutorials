@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile aralıklarda formül ayarlamayı otomatikleştirmeyi öğrenin. C# kullanarak Excel iş akışlarınızı verimli bir şekilde kolaylaştırın."
-"title": "Aspose.Cells .NET&#58; Kullanarak Excel Görevlerini Otomatikleştirin Formülleri Aralıklara Ayarlayın"
+"title": "Aspose.Cells .NET: Kullanarak Excel Görevlerini Otomatikleştirin Formülleri Aralıklara Ayarlayın"
 "url": "/tr/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

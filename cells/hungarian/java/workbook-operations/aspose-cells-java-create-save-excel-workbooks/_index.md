@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-munkafüzetek létrehozását és kezelését az Aspose.Cells for Java használatával. Ez az útmutató a példányosítást, a mentést és az oldalbeállítási tulajdonságok beállítását ismerteti."
-"title": "Aspose.Cells Java&#58; Excel-munkafüzetek létrehozása és mentése – lépésről lépésre útmutató"
+"title": "Aspose.Cells Java: Excel-munkafüzetek létrehozása és mentése – lépésről lépésre útmutató"
 "url": "/hu/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/"
 "weight": 1
 ---

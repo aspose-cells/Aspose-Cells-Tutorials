@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Освойте копирование строк в Excel с помощью Aspose.Cells для .NET. Узнайте, как автоматизировать задачи, сохранять форматирование и улучшать рабочие процессы с помощью C#."
-"title": "Автоматизация копирования строк Excel с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Автоматизация копирования строк Excel с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/automation-batch-processing/excel-row-manipulation-aspose-cells-net-guide/"
 "weight": 1
 ---

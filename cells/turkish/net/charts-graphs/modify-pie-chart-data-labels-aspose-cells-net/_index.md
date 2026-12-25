@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel'de pasta grafiği veri etiketlerini nasıl özelleştireceğinizi öğrenin. Veri görselleştirme becerilerinizi geliştirin ve rapor netliğini artırın."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de Pasta Grafiği Veri Etiketlerini Nasıl Değiştirirsiniz Adım Adım Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de Pasta Grafiği Veri Etiketlerini Nasıl Değiştirirsiniz Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/modify-pie-chart-data-labels-aspose-cells-net/"
 "weight": 1
 ---

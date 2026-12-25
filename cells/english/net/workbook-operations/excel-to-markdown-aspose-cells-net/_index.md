@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to Markdown with Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "Convert Excel to Markdown with Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to efficiently convert Excel spreadsheets into markdown format using Aspose.Cells for .NET, ensuring data integrity and optimizing performance."
 date: "2025-04-05"
 weight: 1

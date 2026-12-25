@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a copiar minigráficos de forma eficiente en Excel con Aspose.Cells .NET y C#. Domine el proceso con esta guía detallada, con ejemplos de código y prácticas recomendadas."
-"title": "Cómo copiar minigráficos en Excel con Aspose.Cells .NET&#58; una guía completa para desarrolladores de C#"
+"title": "Cómo copiar minigráficos en Excel con Aspose.Cells .NET: una guía completa para desarrolladores de C#"
 "url": "/es/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как применять эффекты тени к формам Excel с помощью Aspose.Cells для Java. Улучшите свои электронные таблицы с помощью профессионального визуального стиля."
-"title": "Как применить эффекты тени в Java с помощью Aspose.Cells&#58; Полное руководство"
+"title": "Как применить эффекты тени в Java с помощью Aspose.Cells: Полное руководство"
 "url": "/ru/java/formatting/mastering-shadow-effects-java-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u een Excel-werkblad naar een afbeelding converteert met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, renderingopties en praktische toepassingen."
-"title": "Converteer Excel-werkblad naar afbeelding met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Converteer Excel-werkblad naar afbeelding met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

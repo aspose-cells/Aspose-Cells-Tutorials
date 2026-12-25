@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak chronić poufne dane w plikach Excela, korzystając z silnego szyfrowania za pomocą Aspose.Cells dla .NET. Skutecznie zabezpieczaj swoje dokumenty."
-"title": "Zabezpieczanie plików Excela za pomocą silnego szyfrowania przy użyciu Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zabezpieczanie plików Excela za pomocą silnego szyfrowania przy użyciu Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/security-protection/secure-excel-files-aspose-cells-net-encryption/"
 "weight": 1
 ---

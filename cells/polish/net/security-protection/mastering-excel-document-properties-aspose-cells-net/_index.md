@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zarządzać i dostosowywać właściwości dokumentów w plikach Excela przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji po zaawansowane użytkowanie."
-"title": "Opanowanie właściwości dokumentów programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie właściwości dokumentów programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

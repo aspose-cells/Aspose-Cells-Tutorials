@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 有效地管理和提取嵌入在 Excel 檔案中的 OLE 物件。請按照本逐步指南實現無縫整合。"
-"title": "使用 Aspose.Cells Java 從 Excel 中提取並保存 OLE 物件&#58;完整指南"
+"title": "使用 Aspose.Cells Java 從 Excel 中提取並保存 OLE 物件:完整指南"
 "url": "/zh-hant/java/ole-objects-embedded-content/aspose-cells-java-extract-save-ole-objects/"
 "weight": 1
 ---

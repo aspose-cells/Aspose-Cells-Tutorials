@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u CSV-bestanden efficiënt kunt laden en bewerken met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw gegevensverwerkingsmogelijkheden te verbeteren."
-"title": "Een CSV-bestand laden met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Een CSV-bestand laden met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/load-csv-aspose-cells-java-tutorial/"
 "weight": 1
 ---

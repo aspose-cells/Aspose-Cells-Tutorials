@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tạo, lưu và tùy chỉnh thiết lập trang trong sổ làm việc Excel bằng Aspose.Cells for Java. Hoàn hảo để tự động hóa báo cáo và xử lý dữ liệu."
-"title": "Làm chủ Aspose.Cells Java&#58; Khởi tạo và cấu hình sổ làm việc Excel để thiết lập trang hiệu quả"
+"title": "Làm chủ Aspose.Cells Java: Khởi tạo và cấu hình sổ làm việc Excel để thiết lập trang hiệu quả"
 "url": "/vi/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

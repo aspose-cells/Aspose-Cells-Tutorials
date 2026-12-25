@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a gestionar fácilmente archivos de Excel con Aspose.Cells para Java, incluyendo la carga de libros y el recuento de celdas. Ideal para automatizar tareas de análisis de datos."
-"title": "Operaciones eficientes de Excel en Java&#58; Carga de libros y conteo de celdas con Aspose.Cells"
+"title": "Operaciones eficientes de Excel en Java: Carga de libros y conteo de celdas con Aspose.Cells"
 "url": "/es/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/"
 "weight": 1
 ---

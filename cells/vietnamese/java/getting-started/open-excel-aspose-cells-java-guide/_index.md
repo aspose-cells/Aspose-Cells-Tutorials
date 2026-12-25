@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách mở và thao tác các tệp Excel một cách liền mạch trong các ứng dụng Java của bạn bằng Aspose.Cells. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách mở tệp Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách mở tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/getting-started/open-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

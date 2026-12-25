@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Excel çalışma kitaplarında web sorgularını yönetmek için Aspose.Cells for Java'yı nasıl kullanacağınızı öğrenin. Bu ayrıntılı eğitimle veri işlemenizi geliştirin."
-"title": "Excel'de Web Sorguları için Aspose.Cells Java'yı Ustalaştırın&#58; Kapsamlı Bir Kılavuz"
+"title": "Excel'de Web Sorguları için Aspose.Cells Java'yı Ustalaştırın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

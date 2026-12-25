@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Aspose.Cells Java kunt gebruiken om XML-toewijzingen toe te voegen aan Excel-werkmappen en deze op te slaan als XLSX-bestanden. Deze uitgebreide handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Aspose.Cells Java&#58; XML-kaarten toevoegen en opslaan als XLSX (handleiding 2023)"
+"title": "Aspose.Cells Java: XML-kaarten toevoegen en opslaan als XLSX (handleiding 2023)"
 "url": "/nl/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

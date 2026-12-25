@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "学习如何使用 Aspose.Cells for Java 自动执行 Excel 任务。创建、修改工作簿并高效控制列/行的可见性。"
-"title": "使用 Aspose.Cells Java 实现 Excel 自动化&#58; 主工作簿创建和列/行可见性"
+"title": "使用 Aspose.Cells Java 实现 Excel 自动化: 主工作簿创建和列/行可见性"
 "url": "/zh/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/"
 "weight": 1
 ---

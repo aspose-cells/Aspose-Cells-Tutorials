@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно копировать данные между диапазонами в Excel с помощью Aspose.Cells для .NET. Освойте манипуляции с данными, не изменяя исходное форматирование."
-"title": "Копирование данных в Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство"
+"title": "Копирование данных в Excel с помощью Aspose.Cells для .NET: Пошаговое руководство"
 "url": "/ru/net/range-management/excel-aspose-cells-dotnet-copy-range-data/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно вставлять столбцы в файлы Excel с помощью Aspose.Cells для .NET с помощью этого пошагового руководства. Улучшите свои навыки управления электронными таблицами сегодня."
-"title": "Как вставить столбец в Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Как вставить столбец в Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/worksheet-management/insert-column-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách bảo mật sổ làm việc Excel bằng Aspose.Cells for Java. Triển khai bảo vệ bằng mật khẩu và mã hóa mạnh để bảo vệ dữ liệu nhạy cảm."
-"title": "Bảo mật sổ làm việc Excel với Aspose.Cells cho Java&#58; Bảo vệ bằng mật khẩu & Mã hóa"
+"title": "Bảo mật sổ làm việc Excel với Aspose.Cells cho Java: Bảo vệ bằng mật khẩu & Mã hóa"
 "url": "/vi/java/security-protection/aspose-cells-java-secure-excel-workbooks/"
 "weight": 1
 ---

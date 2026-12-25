@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tạo kiểu sổ làm việc tùy chỉnh và truyền phát hiệu quả các tập dữ liệu lớn với LightCellsDataProvider. Nâng cao kỹ năng xử lý tệp Excel của bạn ngay hôm nay."
-"title": "Làm chủ Aspose.Cells Java&#58; Workbook Styles & Truyền dữ liệu hiệu quả trong Excel"
+"title": "Làm chủ Aspose.Cells Java: Workbook Styles & Truyền dữ liệu hiệu quả trong Excel"
 "url": "/vi/java/formatting/aspose-cells-java-workbook-styles-streaming/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a otimizar tabelas dinâmicas em arquivos do Excel usando o Aspose.Cells para Java. Este guia aborda tudo, desde a configuração do seu ambiente até a modificação e atualização de campos de dados."
-"title": "Otimize tabelas dinâmicas em Java usando Aspose.Cells&#58; um guia completo"
+"title": "Otimize tabelas dinâmicas em Java usando Aspose.Cells: um guia completo"
 "url": "/pt/java/data-analysis/optimize-pivot-tables-java-aspose-cells/"
 "weight": 1
 ---

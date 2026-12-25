@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tanuld meg az Excel-megjegyzések kezelését és eltávolítását az Aspose.Cells for Java segítségével. Automatizáld az adatfeldolgozást a megjegyzéskezelésről szóló lépésenkénti útmutatónkkal."
-"title": "Aspose.Cells Java mesterképzés&#58; Hatékony Excel kommentkezelés"
+"title": "Aspose.Cells Java mesterképzés: Hatékony Excel kommentkezelés"
 "url": "/hu/java/comments-annotations/aspose-cells-java-excel-comment-management/"
 "weight": 1
 ---

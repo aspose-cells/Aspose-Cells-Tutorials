@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 应用条件格式来设置隔行。本指南简单易懂，助您优化 Excel 报表。"
-"title": "掌握 Aspose.Cells .NET&#58; 在 Excel 中将条件格式应用于交替行"
+"title": "掌握 Aspose.Cells .NET: 在 Excel 中将条件格式应用于交替行"
 "url": "/zh/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

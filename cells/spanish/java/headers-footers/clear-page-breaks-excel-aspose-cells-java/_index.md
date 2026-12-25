@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a eliminar saltos de página horizontales y verticales en Excel con Aspose.Cells para Java. Agilice la preparación de sus documentos con esta guía detallada."
-"title": "Borrar saltos de página en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Borrar saltos de página en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

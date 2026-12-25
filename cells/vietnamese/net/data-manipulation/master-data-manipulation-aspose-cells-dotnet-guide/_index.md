@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ dựa trên dữ liệu bằng Aspose.Cells cho .NET. Master DataTables, Smart Markers và tạo báo cáo liền mạch."
-"title": "Hướng dẫn toàn diện&#58; Xử lý dữ liệu với Aspose.Cells .NET"
+"title": "Hướng dẫn toàn diện: Xử lý dữ liệu với Aspose.Cells .NET"
 "url": "/vi/net/data-manipulation/master-data-manipulation-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

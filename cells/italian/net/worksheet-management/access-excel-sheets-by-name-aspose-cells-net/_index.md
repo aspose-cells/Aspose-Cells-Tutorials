@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come gestire e accedere ai fogli di lavoro Excel per nome con Aspose.Cells per .NET. Semplifica le tue applicazioni .NET con questa guida dettagliata sulla gestione efficiente dei fogli di lavoro."
-"title": "Accedi ai fogli Excel per nome in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Accedi ai fogli Excel per nome in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/worksheet-management/access-excel-sheets-by-name-aspose-cells-net/"
 "weight": 1
 ---

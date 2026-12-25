@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "เรียนรู้วิธีจัดการตัวเลือกการตรวจสอบข้อผิดพลาดใน Excel ด้วย Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงการสร้างเวิร์กบุ๊ก การเข้าถึงเวิร์กชีต และการบันทึกการเปลี่ยนแปลงอย่างมีประสิทธิภาพ"
-"title": "การตรวจสอบข้อผิดพลาดอย่างมืออาชีพใน Excel โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "การตรวจสอบข้อผิดพลาดอย่างมืออาชีพใน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

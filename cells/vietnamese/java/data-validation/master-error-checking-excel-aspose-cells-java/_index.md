@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách quản lý các tùy chọn kiểm tra lỗi trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tạo sổ làm việc, truy cập bảng tính và lưu các thay đổi một cách hiệu quả."
-"title": "Kiểm tra lỗi chính trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Kiểm tra lỗi chính trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

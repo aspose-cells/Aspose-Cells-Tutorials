@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a mejorar sus informes de Excel añadiendo formas de arco con rellenos degradados con Aspose.Cells para Java. Siga esta guía completa para crear documentos visualmente atractivos."
-"title": "Mejore sus informes de Excel&#58; Agregue formas de arco con degradados mediante Aspose.Cells para Java"
+"title": "Mejore sus informes de Excel: Agregue formas de arco con degradados mediante Aspose.Cells para Java"
 "url": "/es/java/images-shapes/aspose-cells-java-arc-shapes-gradients-excel/"
 "weight": 1
 ---

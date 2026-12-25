@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a eliminar varias filas de un archivo de Excel de forma eficiente con Aspose.Cells .NET. Esta guía abarca la instalación, la implementación y las prácticas recomendadas."
-"title": "Eliminar varias filas en Excel con Aspose.Cells .NET&#58; una guía completa para la manipulación de datos"
+"title": "Eliminar varias filas en Excel con Aspose.Cells .NET: una guía completa para la manipulación de datos"
 "url": "/es/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

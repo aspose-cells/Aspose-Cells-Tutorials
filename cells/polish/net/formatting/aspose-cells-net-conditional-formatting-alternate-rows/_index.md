@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak stosować formatowanie warunkowe dla wierszy alternatywnych za pomocą Aspose.Cells dla .NET. Ulepsz swoje raporty Excela dzięki temu łatwemu w użyciu przewodnikowi."
-"title": "Master Aspose.Cells .NET&#58; Zastosuj formatowanie warunkowe do naprzemiennych wierszy w programie Excel"
+"title": "Master Aspose.Cells .NET: Zastosuj formatowanie warunkowe do naprzemiennych wierszy w programie Excel"
 "url": "/pl/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

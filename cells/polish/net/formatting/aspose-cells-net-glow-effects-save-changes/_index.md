@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć pliki Excela, stosując efekty świecenia za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów, modyfikowanie kształtów i zapisywanie zmian."
-"title": "Opanowanie efektów świecenia w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku dotyczący formatowania i zapisywania zmian"
+"title": "Opanowanie efektów świecenia w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku dotyczący formatowania i zapisywania zmian"
 "url": "/pl/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

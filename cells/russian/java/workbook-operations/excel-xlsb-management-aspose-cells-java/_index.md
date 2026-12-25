@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как управлять файлами Excel XLSB с помощью Aspose.Cells для Java. В этом руководстве рассматривается загрузка, изменение подключений к базе данных и эффективное сохранение изменений."
-"title": "Мастер управления файлами Excel XLSB в Java с помощью Aspose.Cells&#58; Загрузка и изменение подключений к БД"
+"title": "Мастер управления файлами Excel XLSB в Java с помощью Aspose.Cells: Загрузка и изменение подключений к БД"
 "url": "/ru/java/workbook-operations/excel-xlsb-management-aspose-cells-java/"
 "weight": 1
 ---

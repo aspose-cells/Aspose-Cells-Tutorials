@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak spravovat a upravovat vlastnosti dokumentů v souborech aplikace Excel pomocí nástroje Aspose.Cells pro .NET. Tato příručka pokrývá vše od nastavení až po pokročilé použití."
-"title": "Zvládnutí vlastností dokumentů Excelu pomocí Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí vlastností dokumentů Excelu pomocí Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

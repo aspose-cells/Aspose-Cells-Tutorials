@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come eliminare colonne da una cartella di lavoro di Excel utilizzando Aspose.Cells per Java. Questa guida completa illustra come caricare, modificare e salvare le cartelle di lavoro con esempi di codice dettagliati."
-"title": "Come eliminare colonne in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come eliminare colonne in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

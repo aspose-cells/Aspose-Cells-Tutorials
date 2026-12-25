@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जानें कि जावा के लिए Aspose.Cells का उपयोग करके Apple Numbers स्प्रेडशीट को PDF में कैसे परिवर्तित किया जाए। यह गाइड सेटअप, कार्यान्वयन और सर्वोत्तम प्रथाओं को कवर करती है।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Apple Numbers को PDF में बदलें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Apple Numbers को PDF में बदलें: एक व्यापक गाइड"
 "url": "/hi/java/workbook-operations/convert-apple-numbers-pdf-aspose-cells-java/"
 "weight": 1
 ---

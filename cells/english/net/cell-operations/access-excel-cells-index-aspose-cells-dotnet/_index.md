@@ -1,5 +1,5 @@
 ---
-title: "Accessing Excel Cells by Index Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Accessing Excel Cells by Index Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently access and manipulate Excel cells by index using Aspose.Cells for .NET, with step-by-step code examples."
 date: "2025-04-05"
 weight: 1

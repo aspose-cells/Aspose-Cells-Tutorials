@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak programowo tworzyć, stylizować i zarządzać plikami Excel i ODS przy użyciu Aspose.Cells for Java. Oszczędzaj czas i zmniejszaj liczbę błędów w zadaniach arkusza kalkulacyjnego."
-"title": "Tworzenie i stylizowanie plików Excel/ODS za pomocą Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i stylizowanie plików Excel/ODS za pomocą Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/formatting/create-style-excel-ods-aspose-cells-java/"
 "weight": 1
 ---

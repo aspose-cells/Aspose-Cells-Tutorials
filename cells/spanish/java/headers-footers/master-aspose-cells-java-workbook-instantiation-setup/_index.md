@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a crear, guardar y personalizar configuraciones de página en libros de Excel con Aspose.Cells para Java. Ideal para automatizar informes y el procesamiento de datos."
-"title": "Domine Aspose.Cells Java&#58; creación de instancias y configuración de libros de Excel para una configuración de página eficaz"
+"title": "Domine Aspose.Cells Java: creación de instancias y configuración de libros de Excel para una configuración de página eficaz"
 "url": "/es/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

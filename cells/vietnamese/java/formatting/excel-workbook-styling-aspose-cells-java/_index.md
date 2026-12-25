@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sắp xếp hợp lý kiểu dáng sổ làm việc Excel và thao tác dữ liệu bằng Aspose.Cells Java. Hướng dẫn này bao gồm khởi tạo, kỹ thuật tạo kiểu và xử lý dữ liệu hiệu quả."
-"title": "Làm chủ kiểu dáng sổ làm việc trong Excel với Aspose.Cells Java&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Làm chủ kiểu dáng sổ làm việc trong Excel với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/java/formatting/excel-workbook-styling-aspose-cells-java/"
 "weight": 1
 ---

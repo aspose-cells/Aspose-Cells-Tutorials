@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как скрыть линии сетки в таблицах Excel с помощью Aspose.Cells для .NET. Следуйте этому пошаговому руководству, чтобы улучшить представление данных."
-"title": "Скройте линии сетки в Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Скройте линии сетки в Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/formatting/hide-gridlines-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

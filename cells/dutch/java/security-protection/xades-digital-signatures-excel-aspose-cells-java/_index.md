@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u uw Excel-documenten kunt beveiligen met XAdES digitale handtekeningen met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Implementeer XAdES digitale handtekeningen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Implementeer XAdES digitale handtekeningen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/security-protection/xades-digital-signatures-excel-aspose-cells-java/"
 "weight": 1
 ---

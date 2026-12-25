@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak tworzyć i stylizować nazwane zakresy w programie Excel przy użyciu Aspose.Cells dla Java. Ulepsz zarządzanie danymi dzięki temu przewodnikowi krok po kroku."
-"title": "Tworzenie i stylizowanie zakresów nazwanych w programie Excel przy użyciu Aspose.Cells dla języka Java&#58; Kompletny przewodnik"
+"title": "Tworzenie i stylizowanie zakresów nazwanych w programie Excel przy użyciu Aspose.Cells dla języka Java: Kompletny przewodnik"
 "url": "/pl/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

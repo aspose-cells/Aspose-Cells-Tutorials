@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a redimensionar y reposicionar gráficos de Excel de forma eficiente con Aspose.Cells para Java. Esta guía completa explica cómo cargar, redimensionar y optimizar las dimensiones de los gráficos en sus archivos de Excel."
-"title": "Cambiar el tamaño y la posición de gráficos de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cambiar el tamaño y la posición de gráficos de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/charts-graphs/resize-reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells Java&#58; Implement Smart Markers & Formulas for Excel Automation"
+title: "Mastering Aspose.Cells Java: Implement Smart Markers & Formulas for Excel Automation"
 description: "Learn how to implement smart markers and formulas in Aspose.Cells for Java, enhancing Excel automation with robust spreadsheet functionalities."
 date: "2025-04-08"
 weight: 1

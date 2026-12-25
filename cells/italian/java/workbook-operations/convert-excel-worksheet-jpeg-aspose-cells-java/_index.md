@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come convertire un foglio di lavoro Excel in un'immagine JPEG utilizzando Aspose.Cells per Java. Questa guida illustra come caricare cartelle di lavoro, convertire fogli in immagini e ottimizzare le prestazioni."
-"title": "Convertire un foglio di lavoro Excel in JPEG in Java utilizzando Aspose.Cells&#58; una guida passo passo"
+"title": "Convertire un foglio di lavoro Excel in JPEG in Java utilizzando Aspose.Cells: una guida passo passo"
 "url": "/it/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/"
 "weight": 1
 ---

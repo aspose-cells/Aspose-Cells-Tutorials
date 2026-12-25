@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Validación de datos maestros en Excel con Aspose.Cells para .NET. Aprenda a automatizar validaciones, configurar reglas y garantizar la integridad de los datos de forma eficiente."
-"title": "Validación de datos en Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Validación de datos en Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

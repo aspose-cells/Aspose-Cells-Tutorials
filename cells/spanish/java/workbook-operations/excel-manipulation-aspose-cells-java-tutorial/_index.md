@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a crear, manipular y aplicar estilos a libros de Excel mediante programación con Aspose.Cells para Java. Este completo tutorial abarca la creación de instancias de libros, el acceso a hojas de cálculo y el estilo de celdas."
-"title": "Domine la manipulación de Excel con Aspose.Cells para Java&#58; Tutorial de operaciones de libros y estilos de celdas"
+"title": "Domine la manipulación de Excel con Aspose.Cells para Java: Tutorial de operaciones de libros y estilos de celdas"
 "url": "/es/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/"
 "weight": 1
 ---

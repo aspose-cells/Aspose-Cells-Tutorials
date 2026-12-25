@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a usar la biblioteca Aspose.Cells en Java para procesar y manipular hojas de cálculo de OpenDocument (ODS). Esta guía abarca la configuración, la carga de hojas de cálculo, la extracción de la configuración de fondo y el guardado de imágenes."
-"title": "Domine Aspose.Cells Java para archivos ODS&#58; una guía completa para las operaciones en libros de trabajo"
+"title": "Domine Aspose.Cells Java para archivos ODS: una guía completa para las operaciones en libros de trabajo"
 "url": "/es/java/workbook-operations/aspose-cells-java-ods-files-manipulation/"
 "weight": 1
 ---

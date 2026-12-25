@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ trong các ứng dụng .NET bằng Aspose.Cells. Hướng dẫn từng bước này bao gồm mọi thứ từ thiết lập đến tùy chỉnh để trực quan hóa dữ liệu."
-"title": "Tạo Biểu đồ trong .NET với Aspose.Cells&#58; Hướng dẫn từng bước"
+"title": "Tạo Biểu đồ trong .NET với Aspose.Cells: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/create-charts-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

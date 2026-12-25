@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan automatizálhatod az Excel-fájlok generálását az Aspose.Cells for Java segítségével intelligens jelölőkkel. Egyszerűsítsd az adatkezelést és optimalizáld a munkafolyamatodat még ma!"
-"title": "Aspose.Cells Java elsajátítása&#58; Intelligens jelölők használata dinamikus adatokhoz a munkalapokon"
+"title": "Aspose.Cells Java elsajátítása: Intelligens jelölők használata dinamikus adatokhoz a munkalapokon"
 "url": "/hu/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/"
 "weight": 1
 ---

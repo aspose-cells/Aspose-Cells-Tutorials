@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Un tutoriel de code pour Aspose.Words Java"
-"title": "Guide &#58; Licence Java Aspose.Cells et tâches Excel"
+"title": "Guide: Licence Java Aspose.Cells et tâches Excel"
 "url": "/fr/java/getting-started/aspose-cells-java-license-excel-operations-guide/"
 "weight": 1
 ---

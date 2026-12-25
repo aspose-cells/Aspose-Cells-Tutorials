@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thêm hình ảnh vào biểu đồ trong .NET bằng Aspose.Cells. Nâng cao khả năng trực quan hóa dữ liệu của bạn bằng hướng dẫn từng bước và ví dụ về mã."
-"title": "Cách Thêm Hình Ảnh Vào Biểu Đồ Với Aspose.Cells Cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Hình Ảnh Vào Biểu Đồ Với Aspose.Cells Cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/charts-graphs/add-image-chart-aspose-cells-dotnet/"
 "weight": 1
 ---

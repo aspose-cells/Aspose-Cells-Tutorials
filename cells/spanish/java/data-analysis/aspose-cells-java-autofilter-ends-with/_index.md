@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a automatizar el filtrado de Excel con la función \"Termina con\" usando Aspose.Cells para Java. Optimice sus flujos de trabajo de análisis de datos."
-"title": "Implementar el autofiltro \"Termina con\" en Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Implementar el autofiltro \"Termina con\" en Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-analysis/aspose-cells-java-autofilter-ends-with/"
 "weight": 1
 ---

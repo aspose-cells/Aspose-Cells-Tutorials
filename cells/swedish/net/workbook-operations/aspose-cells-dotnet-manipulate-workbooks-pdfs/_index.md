@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "En kodhandledning för Aspose.Cells Net"
-"title": "Aspose.Cells .NET &#5; Manipulera arbetsböcker och PDF-filer"
+"title": "Aspose.Cells .NET: Manipulera arbetsböcker och PDF-filer"
 "url": "/sv/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à automatiser la conversion de tableaux Excel en plages avec Aspose.Cells pour Java. Suivez ce guide complet pour une gestion efficace des données."
-"title": "Convertir des tableaux Excel en plages à l'aide d'Aspose.Cells Java &#58; guide étape par étape"
+"title": "Convertir des tableaux Excel en plages à l'aide d'Aspose.Cells Java: guide étape par étape"
 "url": "/fr/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/"
 "weight": 1
 ---

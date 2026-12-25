@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать создание промежуточных итогов в Excel с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, реализация и передовые методы."
-"title": "Создание промежуточных итогов в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Создание промежуточных итогов в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/data-analysis/create-subtotals-excel-aspose-cells-java/"
 "weight": 1
 ---

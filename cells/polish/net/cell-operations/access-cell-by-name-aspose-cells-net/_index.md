@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak uzyskać dostęp i manipulować komórkami w programie Excel według nazwy, używając Aspose.Cells dla .NET. Ten przewodnik przedstawia podejście krok po kroku z przykładami kodu."
-"title": "Jak uzyskać dostęp do komórki Excela według nazwy za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak uzyskać dostęp do komórki Excela według nazwy za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/cell-operations/access-cell-by-name-aspose-cells-net/"
 "weight": 1
 ---

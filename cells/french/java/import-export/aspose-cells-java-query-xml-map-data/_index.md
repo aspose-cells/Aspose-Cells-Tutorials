@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à interroger efficacement des données cartographiques XML liées à des fichiers Excel avec Aspose.Cells pour Java. Améliorez vos compétences en gestion de données grâce à notre guide complet."
-"title": "Maîtriser Aspose.Cells Java &#58; interroger et manipuler des données cartographiques XML dans Excel"
+"title": "Maîtriser Aspose.Cells Java: interroger et manipuler des données cartographiques XML dans Excel"
 "url": "/fr/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

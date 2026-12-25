@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a proteger y desproteger libros de trabajo, administrar propiedades y garantizar la integridad de los datos utilizando Aspose.Cells para .NET en sus aplicaciones .NET."
-"title": "Cómo proteger libros de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo proteger libros de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/security-protection/secure-excel-workbooks-aspose-cells-dotnet/"
 "weight": 1
 ---

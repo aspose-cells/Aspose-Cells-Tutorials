@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Geliştirilmiş performans ve azaltılmış bellek kullanımı için Aspose.Cells ile Java'da Excel çalışma kitaplarını optimize etmeyi öğrenin. Bu kılavuz çalışma kitabı yapılandırmasını, çalışma sayfası yönetimini, hücre birleştirmeyi, köprü metinlerini ve etkili kaydetme tekniklerini kapsar."
-"title": "Aspose.Cells&#58;i Kullanarak Java'da Excel Çalışma Kitaplarını Optimize Edin&#58; Bir Performans Kılavuzu"
+"title": "Aspose.Cells:i Kullanarak Java'da Excel Çalışma Kitaplarını Optimize Edin: Bir Performans Kılavuzu"
 "url": "/tr/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách trích xuất thông tin chi tiết OData bằng Aspose.Cells cho .NET bằng C#. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách trích xuất chi tiết OData bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách trích xuất chi tiết OData bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/import-export/extract-odata-details-aspose-cells-dotnet/"
 "weight": 1
 ---

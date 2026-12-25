@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách quản lý bảng tính Excel hiệu quả bằng Aspose.Cells cho .NET. Làm chủ việc mở, truy cập, di chuyển và lưu các tệp Excel trong ứng dụng của bạn."
-"title": "Quản lý bảng tính Excel trong .NET với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Quản lý bảng tính Excel trong .NET với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/excel-worksheet-management-aspose-cells-net/"
 "weight": 1
 ---

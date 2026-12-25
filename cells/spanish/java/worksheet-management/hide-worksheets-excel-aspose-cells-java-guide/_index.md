@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a ocultar hojas de cálculo en archivos de Excel usando Aspose.Cells Java con esta guía completa. Siga las instrucciones paso a paso e integre estas técnicas en sus proyectos."
-"title": "Ocultar hojas de cálculo de Excel con Aspose.Cells Java&#58; guía paso a paso"
+"title": "Ocultar hojas de cálculo de Excel con Aspose.Cells Java: guía paso a paso"
 "url": "/es/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

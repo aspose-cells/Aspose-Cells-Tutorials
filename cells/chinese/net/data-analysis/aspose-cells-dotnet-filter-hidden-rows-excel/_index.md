@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net 代码教程"
-"title": "Aspose.Cells .NET&#58; 过滤 Excel 中的隐藏行"
+"title": "Aspose.Cells .NET: 过滤 Excel 中的隐藏行"
 "url": "/zh/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

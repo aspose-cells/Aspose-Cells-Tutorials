@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET ile Excel belgelerini yazdırmak için sayfa sırasının nasıl ayarlanacağını öğrenin. Çalışma kitabınızın yazdırma düzeni üzerinde hassas kontrol için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel'de Sayfa Sırasını Yapılandırma Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel'de Sayfa Sırasını Yapılandırma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

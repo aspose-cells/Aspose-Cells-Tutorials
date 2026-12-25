@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать и манипулировать текстовыми полями в Excel с помощью Aspose.Cells для Java. Улучшите свои навыки в динамической генерации отчетов и автоматизированном вводе данных."
-"title": "Мастер редактирования текстовых полей в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Мастер редактирования текстовых полей в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

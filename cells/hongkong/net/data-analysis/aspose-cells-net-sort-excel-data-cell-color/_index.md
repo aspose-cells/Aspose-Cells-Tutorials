@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 依照儲存格顏色對 Excel 中的資料進行排序。本指南涵蓋安裝、實施和實際應用。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 以儲存格顏色對 Excel 資料進行排序綜合指南"
+"title": "如何使用 Aspose.Cells for .NET: 以儲存格顏色對 Excel 資料進行排序綜合指南"
 "url": "/zh-hant/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

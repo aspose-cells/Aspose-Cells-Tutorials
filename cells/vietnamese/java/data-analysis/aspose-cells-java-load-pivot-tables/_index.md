@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tải sổ làm việc Excel, truy cập bảng trục và lấy thông tin làm mới. Hợp lý hóa phân tích dữ liệu của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "Làm chủ Aspose.Cells for Java&#58; Tải và truy cập hiệu quả các bảng Pivot trong Excel"
+"title": "Làm chủ Aspose.Cells for Java: Tải và truy cập hiệu quả các bảng Pivot trong Excel"
 "url": "/vi/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

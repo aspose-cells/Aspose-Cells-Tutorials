@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 有效地取消 Excel 檔案中行和列的分組。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Cells Java 取消 Excel 中的行和列的組合&#58;逐步指南"
+"title": "如何使用 Aspose.Cells Java 取消 Excel 中的行和列的組合:逐步指南"
 "url": "/zh-hant/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

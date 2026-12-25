@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie benannte Bereiche mit Aspose.Cells für Java erstellen, verwalten und bearbeiten. Dieses Tutorial führt Sie durch die Einrichtung Ihrer Umgebung und zeigt Ihnen anhand von Codebeispielen die wichtigsten Funktionen."
-"title": "Aspose.Cells Java&#58; Erstellen und Verwalten benannter Bereiche in Excel-Dateien"
+"title": "Aspose.Cells Java: Erstellen und Verwalten benannter Bereiche in Excel-Dateien"
 "url": "/de/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

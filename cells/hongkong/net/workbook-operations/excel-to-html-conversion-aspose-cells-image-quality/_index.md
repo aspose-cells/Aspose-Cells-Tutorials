@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net 代碼教程"
-"title": "Excel 到 HTML 轉換&#58;使用 Aspose.Cells 優化圖片質量"
+"title": "Excel 到 HTML 轉換:使用 Aspose.Cells 優化圖片質量"
 "url": "/zh-hant/net/workbook-operations/excel-to-html-conversion-aspose-cells-image-quality/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memanipulasi data secara efisien di Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penambahan string, angka, tanggal, dan banyak lagi."
-"title": "Menguasai Manipulasi Data di Excel dengan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Menguasai Manipulasi Data di Excel dengan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/data-manipulation/mastering-data-manipulation-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u pagina-instellingen in Excel-werkmappen kunt maken, opslaan en aanpassen met Aspose.Cells voor Java. Ideaal voor het automatiseren van rapporten en gegevensverwerking."
-"title": "Master Aspose.Cells Java&#58; Excel-werkmappen instantiëren en configureren voor effectieve pagina-instelling"
+"title": "Master Aspose.Cells Java: Excel-werkmappen instantiëren en configureren voor effectieve pagina-instelling"
 "url": "/nl/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

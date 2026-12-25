@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Μάθετε πώς να κλειδώνετε κελιά σε βιβλία εργασίας του Excel με το Aspose.Cells για Java. Ασφαλίστε τα δεδομένα σας με οδηγίες βήμα προς βήμα και βέλτιστες πρακτικές."
-"title": "Κλείδωμα κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για Java&#58; Ένας πλήρης οδηγός"
+"title": "Κλείδωμα κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

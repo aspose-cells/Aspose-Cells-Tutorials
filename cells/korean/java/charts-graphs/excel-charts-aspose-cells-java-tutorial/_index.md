@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 차트를 만들고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 데이터 입력, 차트 사용자 지정 및 통합 문서 저장 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용한 Excel 차트 만들기 및 사용자 지정&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용한 Excel 차트 만들기 및 사용자 지정: 종합 가이드"
 "url": "/ko/java/charts-graphs/excel-charts-aspose-cells-java-tutorial/"
 "weight": 1
 ---

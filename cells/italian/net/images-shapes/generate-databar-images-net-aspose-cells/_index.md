@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come generare barre dati dinamiche con Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche per una visualizzazione avanzata dei dati."
-"title": "Genera barre dati in .NET utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Genera barre dati in .NET utilizzando Aspose.Cells: una guida completa"
 "url": "/it/net/images-shapes/generate-databar-images-net-aspose-cells/"
 "weight": 1
 ---

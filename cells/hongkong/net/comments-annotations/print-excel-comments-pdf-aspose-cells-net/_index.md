@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 PDF 中列印 Excel 註解。本指南涵蓋設定、配置和轉換過程。"
-"title": "使用 Aspose.Cells for .NET&#58; 在 PDF 中列印 Excel 註解綜合指南"
+"title": "使用 Aspose.Cells for .NET: 在 PDF 中列印 Excel 註解綜合指南"
 "url": "/zh-hant/net/comments-annotations/print-excel-comments-pdf-aspose-cells-net/"
 "weight": 1
 ---

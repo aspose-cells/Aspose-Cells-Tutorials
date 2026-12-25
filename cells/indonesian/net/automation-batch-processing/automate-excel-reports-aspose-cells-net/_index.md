@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengotomatiskan pembuatan laporan Excel yang dinamis menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup instalasi, pemrosesan templat, dan aplikasi praktis."
-"title": "Mengotomatiskan Laporan Excel dengan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengotomatiskan Laporan Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/automation-batch-processing/automate-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tải hiệu quả các trang tính hiển thị trong Excel bằng Aspose.Cells cho .NET, nâng cao hiệu suất và tối ưu hóa các ứng dụng .NET của bạn."
-"title": "Chỉ tải các trang tính có thể nhìn thấy trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chỉ tải các trang tính có thể nhìn thấy trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/load-visible-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

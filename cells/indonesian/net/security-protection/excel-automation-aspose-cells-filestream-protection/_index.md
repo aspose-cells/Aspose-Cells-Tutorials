@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengotomatiskan tugas Excel dengan Aspose.Cells di .NET dengan membuat aliran file dan menerapkan proteksi lembar kerja. Sempurna bagi pengembang yang mencari solusi manajemen data yang efisien."
-"title": "Otomatisasi Excel di .NET&#58; Menggunakan Aspose.Cells untuk Pembuatan FileStream dan Proteksi Lembar Kerja"
+"title": "Otomatisasi Excel di .NET: Menggunakan Aspose.Cells untuk Pembuatan FileStream dan Proteksi Lembar Kerja"
 "url": "/id/net/security-protection/excel-automation-aspose-cells-filestream-protection/"
 "weight": 1
 ---

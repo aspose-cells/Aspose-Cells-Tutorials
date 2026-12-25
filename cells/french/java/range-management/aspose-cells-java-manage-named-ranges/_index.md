@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Apprenez à créer, gérer et manipuler des plages nommées avec Aspose.Cells pour Java. Ce tutoriel vous guide dans la configuration de votre environnement et la maîtrise des fonctionnalités clés grâce à des exemples de code."
-"title": "Aspose.Cells Java &#58; créer et gérer des plages nommées dans des fichiers Excel"
+"title": "Aspose.Cells Java: créer et gérer des plages nommées dans des fichiers Excel"
 "url": "/fr/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

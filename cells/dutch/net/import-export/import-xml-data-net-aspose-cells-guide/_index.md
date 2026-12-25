@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u naadloos XML-gegevens importeert in Excel met Aspose.Cells voor .NET. Deze stapsgewijze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "XML-gegevens importeren in Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "XML-gegevens importeren in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/import-export/import-xml-data-net-aspose-cells-guide/"
 "weight": 1
 ---

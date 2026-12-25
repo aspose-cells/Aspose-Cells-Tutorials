@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-scenario's programmatisch kunt beheren met Aspose.Cells voor .NET, waarmee u uw vaardigheden op het gebied van gegevensanalyse en automatisering kunt verbeteren."
-"title": "Beheers Excel-scenariobeheer met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheers Excel-scenariobeheer met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

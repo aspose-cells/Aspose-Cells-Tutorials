@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Query Table Management Using Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide"
 description: "Learn how to effectively manage Excel query tables with Aspose.Cells for Java, including reading, modifying, and saving data. Streamline your data workflows."
 date: "2025-04-08"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master Pivot Tables in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Master Pivot Tables in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to create and configure pivot tables with Aspose.Cells for .NET. Follow this practical guide to analyze data efficiently."
 date: "2025-04-05"
 weight: 1

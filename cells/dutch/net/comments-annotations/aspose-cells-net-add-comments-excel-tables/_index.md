@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u opmerkingen toevoegt aan Excel-tabellen met Aspose.Cells .NET met deze uitgebreide handleiding. Verbeter uw spreadsheets voor beter gegevensbeheer en betere samenwerking."
-"title": "Opmerkingen toevoegen aan Excel-tabellen met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Opmerkingen toevoegen aan Excel-tabellen met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/comments-annotations/aspose-cells-net-add-comments-excel-tables/"
 "weight": 1
 ---

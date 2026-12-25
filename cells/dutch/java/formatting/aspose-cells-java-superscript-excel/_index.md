@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u superscript-opmaak toepast op Excel-cellen met Aspose.Cells voor Java. Volg deze stapsgewijze handleiding om uw Excel-documenten te verbeteren met wetenschappelijke notaties en meer."
-"title": "Hoe u superscript in Excel-cellen instelt met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Hoe u superscript in Excel-cellen instelt met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/aspose-cells-java-superscript-excel/"
 "weight": 1
 ---

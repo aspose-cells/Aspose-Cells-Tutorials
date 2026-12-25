@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Μάθετε πώς να διαχειρίζεστε τις επιλογές ελέγχου σφαλμάτων στο Excel με το Aspose.Cells για Java. Αυτός ο οδηγός καλύπτει τη δημιουργία βιβλίου εργασίας, την πρόσβαση σε φύλλο εργασίας και την αποτελεσματική αποθήκευση αλλαγών."
-"title": "Έλεγχος σφαλμάτων Master στο Excel χρησιμοποιώντας Aspose.Cells Java&#58; Ένας πλήρης οδηγός"
+"title": "Έλεγχος σφαλμάτων Master στο Excel χρησιμοποιώντας Aspose.Cells Java: Ένας πλήρης οδηγός"
 "url": "/el/java/data-validation/master-error-checking-excel-aspose-cells-java/"
 "weight": 1
 ---

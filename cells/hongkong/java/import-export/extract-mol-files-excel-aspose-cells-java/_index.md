@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 從 Excel 中高效提取嵌入分子 (.mol) 檔案。透過這份詳細的逐步指南簡化您的化學數據分析。"
-"title": "使用 Aspose.Cells Java 從 Excel 中提取 .mol 檔案&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 從 Excel 中提取 .mol 檔案:綜合指南"
 "url": "/zh-hant/java/import-export/extract-mol-files-excel-aspose-cells-java/"
 "weight": 1
 ---

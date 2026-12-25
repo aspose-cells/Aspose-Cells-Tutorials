@@ -1,5 +1,5 @@
 ---
-title: "Excel Workbook Creation and Styling with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Excel Workbook Creation and Styling with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Master Excel workbook creation and styling using Aspose.Cells for Java. Learn to automate Excel tasks, apply WordArt styles, and optimize large datasets efficiently."
 date: "2025-04-08"
 weight: 1

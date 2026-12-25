@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aprenda a administrar enlaces externos en Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar, modificar y actualizar fuentes de datos de forma eficiente."
-"title": "Dominar los enlaces externos en Excel con Aspose.Cells .NET&#58; una guía completa para desarrolladores"
+"title": "Dominar los enlaces externos en Excel con Aspose.Cells .NET: una guía completa para desarrolladores"
 "url": "/es/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

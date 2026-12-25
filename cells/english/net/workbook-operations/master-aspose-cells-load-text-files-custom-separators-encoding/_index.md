@@ -1,5 +1,5 @@
 ---
-title: "Load Text Files with Custom Separators using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Load Text Files with Custom Separators using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn to efficiently load text files with custom separators and encoding in .NET using Aspose.Cells. Perfect for handling CSVs and other delimited formats."
 date: "2025-04-05"
 weight: 1

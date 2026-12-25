@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a crear y modificar libros de Excel de forma eficiente con Aspose.Cells para Java. Esta guía abarca la configuración, la creación de libros, la modificación de celdas, la asignación de fórmulas y mucho más."
-"title": "Dominar las operaciones de libros de Excel con Aspose.Cells para Java&#58; una guía completa"
+"title": "Dominar las operaciones de libros de Excel con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/excel-workbook-creation-modification-aspose-cells-java/"
 "weight": 1
 ---

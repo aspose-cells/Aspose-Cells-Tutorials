@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Μάθετε πώς να επεκτείνετε τη μηχανή υπολογισμών με το Aspose.Cells για Java, προσαρμόζοντας τη συνάρτηση SUM του Excel προσθέτοντας μια σταθερή τιμή. Ιδανικό για μοναδικούς επιχειρηματικούς υπολογισμούς."
-"title": "Προσαρμοσμένη συνάρτηση SUM στο Excel χρησιμοποιώντας το Aspose.Cells Java&#58; Βελτιώστε τους υπολογισμούς σας"
+"title": "Προσαρμοσμένη συνάρτηση SUM στο Excel χρησιμοποιώντας το Aspose.Cells Java: Βελτιώστε τους υπολογισμούς σας"
 "url": "/el/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/"
 "weight": 1
 ---

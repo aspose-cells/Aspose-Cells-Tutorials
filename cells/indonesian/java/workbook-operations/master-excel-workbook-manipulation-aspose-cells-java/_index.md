@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara memanipulasi buku kerja Excel di Java menggunakan Aspose.Cells. Panduan ini mencakup pembuatan, penggantian nama lembar kerja, dan penyimpanan perubahan secara efisien."
-"title": "Kuasai Manipulasi Buku Kerja Excel di Java dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi Buku Kerja Excel di Java dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/workbook-operations/master-excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

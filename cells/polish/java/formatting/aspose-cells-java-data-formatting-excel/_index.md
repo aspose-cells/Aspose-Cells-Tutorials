@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak stosować formaty liczbowe i niestandardowe style dat za pomocą pakietu Aspose.Cells for Java, ulepszając prezentację danych w arkuszach kalkulacyjnych programu Excel."
-"title": "Opanowanie prezentacji danych w programie Excel&#58; formatowanie liczb i dat niestandardowych za pomocą Aspose.Cells dla języka Java"
+"title": "Opanowanie prezentacji danych w programie Excel: formatowanie liczb i dat niestandardowych za pomocą Aspose.Cells dla języka Java"
 "url": "/pl/java/formatting/aspose-cells-java-data-formatting-excel/"
 "weight": 1
 ---

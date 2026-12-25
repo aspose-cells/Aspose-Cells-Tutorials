@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách lưu tệp Excel dưới dạng XLSB với Aspose.Cells cho .NET. Hướng dẫn này bao gồm cài đặt, ví dụ mã và ứng dụng thực tế."
-"title": "Lưu tệp Excel dưới dạng XLSB bằng Aspose.Cells .NET&#58; Hướng dẫn đầy đủ"
+"title": "Lưu tệp Excel dưới dạng XLSB bằng Aspose.Cells .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/workbook-operations/save-excel-files-as-xlsb-with-aspose-cells-net/"
 "weight": 1
 ---

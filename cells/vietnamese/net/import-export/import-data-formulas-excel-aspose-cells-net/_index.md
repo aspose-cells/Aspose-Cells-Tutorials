@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách nhập dữ liệu hiệu quả với các công thức vào bảng tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, các đối tượng tùy chỉnh trong C# và tích hợp công thức."
-"title": "Nhập dữ liệu với công thức vào Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Nhập dữ liệu với công thức vào Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Workbook Optimization with Aspose.Cells Java&#58; Performance and VBA Enhancements"
+title: "Master Excel Workbook Optimization with Aspose.Cells Java: Performance and VBA Enhancements"
 description: "Learn how to optimize Excel workbooks using Aspose.Cells for Java. This guide covers performance enhancements, VBA project integration, and adding registered references."
 date: "2025-04-08"
 weight: 1

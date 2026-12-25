@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как точно позиционировать диаграммы в файлах Excel с помощью Aspose.Cells для Java. Это руководство охватывает настройку, манипуляцию диаграммами и эффективное сохранение изменений."
-"title": "Изменение положения диаграмм Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Изменение положения диаграмм Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

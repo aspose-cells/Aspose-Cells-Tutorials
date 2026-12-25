@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Découvrez comment automatiser la conversion de classeurs Excel en PDF avec Aspose.Cells pour .NET, y compris la création de classeurs et la gestion des interruptions."
-"title": "Convertir Excel en PDF avec Aspose.Cells .NET &#58; guide étape par étape"
+"title": "Convertir Excel en PDF avec Aspose.Cells .NET: guide étape par étape"
 "url": "/fr/net/workbook-operations/excel-to-pdf-aspose-cells-net-guide/"
 "weight": 1
 ---

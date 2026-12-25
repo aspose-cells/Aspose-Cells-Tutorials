@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "透過本綜合指南了解如何檢查 Java 專案中 Aspose.Cells 的版本。確保相容性並有效利用新功能。"
-"title": "如何在 Java 中擷取 Aspose.Cells 版本&#58;逐步指南"
+"title": "如何在 Java 中擷取 Aspose.Cells 版本:逐步指南"
 "url": "/zh-hant/java/getting-started/retrieve-aspose-cells-version-java-guide/"
 "weight": 1
 ---

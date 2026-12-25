@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Samouczek dotyczący kodu dla Aspose.Words Java"
-"title": "Aspose.Cells Java&#58; Wyświetlanie wersji i tworzenie udostępnionego skoroszytu"
+"title": "Aspose.Cells Java: Wyświetlanie wersji i tworzenie udostępnionego skoroszytu"
 "url": "/pl/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

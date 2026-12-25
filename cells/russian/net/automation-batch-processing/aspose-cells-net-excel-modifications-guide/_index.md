@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать изменения файлов Excel с помощью Aspose.Cells для .NET. Это руководство охватывает загрузку, вставку столбцов и эффективное сохранение электронных таблиц."
-"title": "Автоматизируйте изменения Excel с помощью Aspose.Cells в .NET&#58; Подробное руководство"
+"title": "Автоматизируйте изменения Excel с помощью Aspose.Cells в .NET: Подробное руководство"
 "url": "/ru/net/automation-batch-processing/aspose-cells-net-excel-modifications-guide/"
 "weight": 1
 ---

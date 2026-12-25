@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak skutecznie sortować duże zestawy danych w plikach Excel według koloru komórki, używając Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie, sortowanie i zapisywanie danych z łatwością."
-"title": "Jak sortować pliki Excela według koloru komórki za pomocą Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Jak sortować pliki Excela według koloru komórki za pomocą Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/data-analysis/excel-file-sorting-aspose-cells-java/"
 "weight": 1
 ---

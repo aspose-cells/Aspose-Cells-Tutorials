@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Un tutorial sul codice per Aspose.Cells Net"
-"title": "Creare un grafico a torta in .NET con Aspose.Cells&#58; una guida completa"
+"title": "Creare un grafico a torta in .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

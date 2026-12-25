@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Pie Chart to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to convert Excel pie charts into image files using Aspose.Cells for .NET. This guide includes step-by-step instructions, code examples, and best practices."
 date: "2025-04-05"
 weight: 1

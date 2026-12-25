@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo, quản lý và thao tác sổ làm việc Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm quản lý thư mục, thao tác sổ làm việc và kỹ thuật tạo kiểu."
-"title": "Quản lý sổ làm việc Excel chuyên nghiệp với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý sổ làm việc Excel chuyên nghiệp với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/excel-workbook-management-aspose-cells-net/"
 "weight": 1
 ---

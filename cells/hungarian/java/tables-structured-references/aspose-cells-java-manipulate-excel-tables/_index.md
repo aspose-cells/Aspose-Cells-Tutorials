@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan kezelheted az Excel-táblázatokat az Aspose.Cells for Java segítségével. Ez az útmutató a táblázatadatok beállítását, elérését, módosítását és hatékony mentését ismerteti."
-"title": "Aspose.Cells Java-ban&#58; Excel táblázatkezelés elsajátítása cellákon keresztül"
+"title": "Aspose.Cells Java-ban: Excel táblázatkezelés elsajátítása cellákon keresztül"
 "url": "/hu/java/tables-structured-references/aspose-cells-java-manipulate-excel-tables/"
 "weight": 1
 ---

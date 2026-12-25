@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation in .NET&#58; Open, Write, and Save Workbooks with Aspose.Cells"
+title: "Excel Automation in .NET: Open, Write, and Save Workbooks with Aspose.Cells"
 description: "Learn how to automate Excel tasks using .NET and Aspose.Cells. This guide covers opening, writing, and saving workbooks efficiently."
 date: "2025-04-05"
 weight: 1

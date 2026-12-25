@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách ẩn giá trị bằng 0 trong Excel bằng Aspose.Cells for Java, giúp tăng cường độ rõ ràng và khả năng trình bày dữ liệu trong bảng tính của bạn."
-"title": "Ẩn giá trị bằng 0 trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Ẩn giá trị bằng 0 trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/hide-zero-values-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u shape connection points in Excel kunt extraheren met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Vormverbindingspunten extraheren met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Vormverbindingspunten extraheren met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-shapes/extract-shape-connection-points-aspose-cells-dotnet/"
 "weight": 1
 ---

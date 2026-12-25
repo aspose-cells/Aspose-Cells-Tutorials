@@ -1,5 +1,5 @@
 ---
-title: "Load and Save Excel as PDF Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Load and Save Excel as PDF Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to efficiently load and save Excel workbooks as single-page-per-sheet PDFs using Aspose.Cells for Java. This guide covers loading without charts, saving options, and performance tips."
 date: "2025-04-08"
 weight: 1

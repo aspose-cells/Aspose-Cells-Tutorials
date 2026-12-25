@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a exportar datos XML desde archivos de Excel con Aspose.Cells para Java. Esta guía explica cómo cargar libros de trabajo y exportar mapas XML de forma eficiente."
-"title": "Exportar datos XML desde Excel usando Aspose.Cells en Java&#58; Guía paso a paso"
+"title": "Exportar datos XML desde Excel usando Aspose.Cells en Java: Guía paso a paso"
 "url": "/es/java/import-export/export-excel-xml-data-aspose-cells-java/"
 "weight": 1
 ---

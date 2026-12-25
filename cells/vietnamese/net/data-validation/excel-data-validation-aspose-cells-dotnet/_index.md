@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Làm chủ xác thực dữ liệu trong Excel với Aspose.Cells cho .NET. Học cách tự động hóa xác thực, cấu hình quy tắc và đảm bảo tính toàn vẹn của dữ liệu một cách hiệu quả."
-"title": "Xác thực dữ liệu trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xác thực dữ liệu trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-validation/excel-data-validation-aspose-cells-dotnet/"
 "weight": 1
 ---

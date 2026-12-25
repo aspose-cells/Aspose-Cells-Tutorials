@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách phát hiện trục biểu đồ bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, xác định trục chính và trục phụ trong C# và các phương pháp hay nhất."
-"title": "Phát hiện trục biểu đồ chính bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Phát hiện trục biểu đồ chính bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/master-chart-axis-detection-aspose-cells-net/"
 "weight": 1
 ---

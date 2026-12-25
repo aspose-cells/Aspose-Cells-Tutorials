@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come impostare font personalizzati nelle caselle di testo di Excel utilizzando Aspose.Cells per .NET. Padroneggia lo stile dei font e migliora l'aspetto visivo dei tuoi report Excel."
-"title": "Utilizzo di caratteri personalizzati nelle caselle di testo di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Utilizzo di caratteri personalizzati nelle caselle di testo di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/formatting/custom-fonts-excel-text-box-aspose-cells-net/"
 "weight": 1
 ---

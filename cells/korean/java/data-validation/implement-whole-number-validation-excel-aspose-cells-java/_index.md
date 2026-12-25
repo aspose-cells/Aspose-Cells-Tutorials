@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 정수 데이터 유효성 검사를 구현하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 정수 데이터 유효성 검사 구현하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 정수 데이터 유효성 검사 구현하기: 종합 가이드"
 "url": "/ko/java/data-validation/implement-whole-number-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

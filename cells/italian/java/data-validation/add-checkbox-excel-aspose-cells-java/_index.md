@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare l'aggiunta di caselle di controllo in Excel con Aspose.Cells per Java. Segui questa guida passo passo per aumentare la produttività e semplificare le attività di convalida dei dati."
-"title": "Come aggiungere una casella di controllo in Excel utilizzando Aspose.Cells per Java&#58; guida passo passo"
+"title": "Come aggiungere una casella di controllo in Excel utilizzando Aspose.Cells per Java: guida passo passo"
 "url": "/it/java/data-validation/add-checkbox-excel-aspose-cells-java/"
 "weight": 1
 ---

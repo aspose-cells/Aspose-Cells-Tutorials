@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo biểu đồ đường động trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, điền dữ liệu, tùy chỉnh biểu đồ và lưu công việc của bạn."
-"title": "Tạo biểu đồ đường động trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo biểu đồ đường động trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

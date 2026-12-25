@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách sao chép hiệu quả các bảng tính giữa các sổ làm việc Excel bằng Aspose.Cells cho .NET. Tối ưu hóa việc quản lý dữ liệu của bạn với hướng dẫn chi tiết này."
-"title": "Sao chép bảng tính Excel giữa các sổ làm việc bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Sao chép bảng tính Excel giữa các sổ làm việc bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/worksheet-management/copy-excel-worksheets-aspose-cells-net/"
 "weight": 1
 ---

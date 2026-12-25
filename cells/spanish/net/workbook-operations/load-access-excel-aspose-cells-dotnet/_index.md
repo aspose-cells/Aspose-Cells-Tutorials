@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a cargar y acceder eficientemente a libros de Excel con Aspose.Cells para .NET. Esta guía proporciona instrucciones paso a paso, ejemplos de código y prácticas recomendadas."
-"title": "Cómo cargar y acceder a libros de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo cargar y acceder a libros de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/workbook-operations/load-access-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

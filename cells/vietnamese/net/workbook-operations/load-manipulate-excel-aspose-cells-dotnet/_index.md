@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách tải, truy cập và thao tác các tệp Excel bằng Aspose.Cells cho .NET. Hợp lý hóa quy trình làm việc của bạn với các thao tác sổ làm việc hiệu quả."
-"title": "Quản lý tập tin Excel chuyên nghiệp&#58; Tải và thao tác với Aspose.Cells cho .NET"
+"title": "Quản lý tập tin Excel chuyên nghiệp: Tải và thao tác với Aspose.Cells cho .NET"
 "url": "/vi/net/workbook-operations/load-manipulate-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u strings naar numerieke waarden converteert in Excel met Aspose.Cells .NET. Deze handleiding biedt stapsgewijze instructies voor naadloze gegevensconversie, waardoor nauwkeurigheid en efficiëntie worden gegarandeerd."
-"title": "Strings naar getallen converteren in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Strings naar getallen converteren in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/cell-operations/convert-strings-to-numbers-aspose-cells-net/"
 "weight": 1
 ---

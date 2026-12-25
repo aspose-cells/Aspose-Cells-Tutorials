@@ -1,5 +1,5 @@
 ---
-title: "Master Image Rendering in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to convert Excel sheets into high-quality images with precise pixel control using Aspose.Cells for .NET. This guide covers setup, configuration, and rendering techniques."
 date: "2025-04-05"
 weight: 1

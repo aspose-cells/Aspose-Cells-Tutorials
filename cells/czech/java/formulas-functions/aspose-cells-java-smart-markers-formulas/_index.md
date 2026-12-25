@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak implementovat inteligentní značky a vzorce v Aspose.Cells pro Javu a vylepšit automatizaci Excelu o robustní funkce tabulkového procesoru."
-"title": "Zvládnutí Aspose.Cells v Javě&#58; Implementace inteligentních značek a vzorců pro automatizaci Excelu"
+"title": "Zvládnutí Aspose.Cells v Javě: Implementace inteligentních značek a vzorců pro automatizaci Excelu"
 "url": "/cs/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

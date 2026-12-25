@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come convertire fogli Excel in immagini utilizzando Aspose.Cells per .NET. Questa guida illustra come caricare cartelle di lavoro, visualizzare i fogli in formato JPEG o PNG e salvarli in modo efficiente."
-"title": "Convertire fogli Excel in immagini utilizzando Aspose.Cells .NET&#58; una guida completa"
+"title": "Convertire fogli Excel in immagini utilizzando Aspose.Cells .NET: una guida completa"
 "url": "/it/net/images-shapes/convert-excel-sheets-to-images-aspose-cells-net/"
 "weight": 1
 ---

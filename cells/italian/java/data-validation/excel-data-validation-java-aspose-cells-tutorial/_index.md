@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare la convalida dei dati in Excel utilizzando Aspose.Cells con Java. Questa guida illustra la creazione di cartelle di lavoro, la configurazione della convalida dei dati e le best practice per garantire l'integrità dei dati."
-"title": "Padroneggia la convalida dei dati Excel in Java usando Aspose.Cells&#58; una guida completa"
+"title": "Padroneggia la convalida dei dati Excel in Java usando Aspose.Cells: una guida completa"
 "url": "/it/java/data-validation/excel-data-validation-java-aspose-cells-tutorial/"
 "weight": 1
 ---

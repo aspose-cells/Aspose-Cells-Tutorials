@@ -1,5 +1,5 @@
 ---
-title: "How to Add an Image to a Chart with Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to add images to charts in .NET using Aspose.Cells. Enhance your data visualizations with step-by-step instructions and code examples."
 date: "2025-04-05"
 weight: 1

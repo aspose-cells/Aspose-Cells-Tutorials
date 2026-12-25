@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak zefektivnit stylování a manipulaci s daty v sešitu Excelu pomocí Aspose.Cells v Javě. Tato příručka se zabývá inicializací, technikami stylování a efektivním zpracováním dat."
-"title": "Stylování hlavního sešitu v Excelu s Aspose.Cells v Javě&#58; Komplexní průvodce pro vývojáře"
+"title": "Stylování hlavního sešitu v Excelu s Aspose.Cells v Javě: Komplexní průvodce pro vývojáře"
 "url": "/cs/java/formatting/excel-workbook-styling-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sao chép sparkline hiệu quả trong Excel với Aspose.Cells .NET sử dụng C#. Làm chủ quy trình với hướng dẫn chi tiết này, bao gồm các ví dụ về mã và các phương pháp hay nhất."
-"title": "Cách sao chép Sparklines trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện cho nhà phát triển C#"
+"title": "Cách sao chép Sparklines trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện cho nhà phát triển C#"
 "url": "/vi/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

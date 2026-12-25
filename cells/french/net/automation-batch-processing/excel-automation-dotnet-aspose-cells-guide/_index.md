@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à automatiser efficacement les tâches Excel avec Aspose.Cells pour .NET. Ce guide couvre les opérations sur les fichiers, la manipulation des feuilles de calcul et les bonnes pratiques."
-"title": "Maîtriser l'automatisation Excel dans .NET avec Aspose.Cells &#58; un guide complet pour un traitement par lots efficace"
+"title": "Maîtriser l'automatisation Excel dans .NET avec Aspose.Cells: un guide complet pour un traitement par lots efficace"
 "url": "/fr/net/automation-batch-processing/excel-automation-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

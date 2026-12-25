@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將 Excel 工作簿轉換為相容的 PDF，確保符合 PDF/A 等業界標準。完善您的資料轉換技能。"
-"title": "使用 Java 中的 Aspose.Cells 將 Excel 轉換為相容 PDF&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 將 Excel 轉換為相容 PDF:綜合指南"
 "url": "/zh-hant/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/"
 "weight": 1
 ---

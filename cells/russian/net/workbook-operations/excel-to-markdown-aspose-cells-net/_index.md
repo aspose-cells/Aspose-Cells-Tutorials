@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно преобразовывать электронные таблицы Excel в формат Markdown с помощью Aspose.Cells для .NET, обеспечивая целостность данных и оптимизируя производительность."
-"title": "Конвертируйте Excel в Markdown с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Конвертируйте Excel в Markdown с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/workbook-operations/excel-to-markdown-aspose-cells-net/"
 "weight": 1
 ---

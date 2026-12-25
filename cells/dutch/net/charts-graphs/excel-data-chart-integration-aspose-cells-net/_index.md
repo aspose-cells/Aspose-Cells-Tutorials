@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevensbeheer en het maken van grafieken in Excel kunt stroomlijnen met Aspose.Cells voor .NET. Deze handleiding biedt stapsgewijze instructies voor het efficiënt integreren van gegevens en grafieken."
-"title": "Integratie van stamgegevens en grafieken in Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Integratie van stamgegevens en grafieken in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

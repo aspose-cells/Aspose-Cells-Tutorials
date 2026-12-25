@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u de opmaak van Excel-werkmappen en het invoegen van afbeeldingen kunt automatiseren met Aspose.Cells voor .NET. Verbeter uw gegevenspresentaties moeiteloos."
-"title": "Automatiseer Excel met Aspose.Cells&#58; werkmappen stylen en afbeeldingen invoegen in .NET"
+"title": "Automatiseer Excel met Aspose.Cells: werkmappen stylen en afbeeldingen invoegen in .NET"
 "url": "/nl/net/formatting/aspose-cells-net-workbook-styling-image-insertion-guide/"
 "weight": 1
 ---

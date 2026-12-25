@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben mit Aspose.Cells für .NET automatisieren. Diese Anleitung behandelt die Erstellung von Arbeitsmappen, die Formatierung und Speicherung von Daten und steigert so Ihre Produktivität."
-"title": "Excel-Automatisierung mit Aspose.Cells .NET&#58; Arbeitsmappen effizient erstellen, formatieren und speichern"
+"title": "Excel-Automatisierung mit Aspose.Cells .NET: Arbeitsmappen effizient erstellen, formatieren und speichern"
 "url": "/de/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

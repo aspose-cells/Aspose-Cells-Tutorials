@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Учебник по коду для Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Управление рабочими книгами и PDF-файлами"
+"title": "Aspose.Cells .NET: Управление рабочими книгами и PDF-файлами"
 "url": "/ru/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

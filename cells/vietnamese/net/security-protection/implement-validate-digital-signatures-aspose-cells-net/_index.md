@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách triển khai và xác thực chữ ký số an toàn trong .NET với Aspose.Cells. Hướng dẫn này bao gồm thiết lập, ký, xác thực và các biện pháp thực hành tốt nhất."
-"title": "Triển khai và xác thực chữ ký số trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Triển khai và xác thực chữ ký số trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/implement-validate-digital-signatures-aspose-cells-net/"
 "weight": 1
 ---

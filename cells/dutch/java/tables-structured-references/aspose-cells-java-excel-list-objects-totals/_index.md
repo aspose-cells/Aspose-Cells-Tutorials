@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-lijstobjecten kunt automatiseren met Aspose.Cells voor Java, waardoor totalenrijen en berekeningen naadloos mogelijk worden. Perfect voor datarapportage en voorraadbeheer."
-"title": "Master Aspose.Cells Java&#58; automatiseer Excel-lijstobjecten en totalen voor verbeterd gegevensbeheer"
+"title": "Master Aspose.Cells Java: automatiseer Excel-lijstobjecten en totalen voor verbeterd gegevensbeheer"
 "url": "/nl/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

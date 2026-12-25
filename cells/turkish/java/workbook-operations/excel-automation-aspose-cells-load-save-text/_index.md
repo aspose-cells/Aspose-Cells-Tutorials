@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Words Java için bir kod eğitimi"
-"title": "Aspose.Cells&#58; ile Excel Otomasyonu; Metni Yükle, Kaydet, Değiştir"
+"title": "Aspose.Cells: ile Excel Otomasyonu; Metni Yükle, Kaydet, Değiştir"
 "url": "/tr/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

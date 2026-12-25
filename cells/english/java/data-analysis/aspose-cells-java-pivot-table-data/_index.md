@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Cells for Java&#58; Access Pivot Table Data in Excel Files"
+title: "Mastering Aspose.Cells for Java: Access Pivot Table Data in Excel Files"
 description: "Learn how to access and manipulate pivot table data in Excel files using Aspose.Cells with Java. This guide covers setup, loading workbooks, accessing worksheets, and more."
 date: "2025-04-08"
 weight: 1

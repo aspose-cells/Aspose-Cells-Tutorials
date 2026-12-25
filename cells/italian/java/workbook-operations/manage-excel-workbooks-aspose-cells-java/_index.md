@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come automatizzare la gestione delle cartelle di lavoro in Java utilizzando Aspose.Cells. Questa guida illustra come caricare file, accedere ai fogli di lavoro, rimuovere gli slicer e salvare le modifiche."
-"title": "Gestire cartelle di lavoro e slicer di Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Gestire cartelle di lavoro e slicer di Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

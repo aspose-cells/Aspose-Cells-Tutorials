@@ -1,5 +1,5 @@
 ---
-title: "Automate Excel Data Sorting in Java with Aspose.Cells&#58; A Comprehensive Guide"
+title: "Automate Excel Data Sorting in Java with Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to automate data sorting in Excel using Aspose.Cells for Java. This comprehensive guide covers setup, implementation, and advanced sorting options."
 date: "2025-04-08"
 weight: 1

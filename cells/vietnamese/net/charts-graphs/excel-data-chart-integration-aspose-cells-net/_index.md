@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách hợp lý hóa việc quản lý dữ liệu và tạo biểu đồ trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước về cách tích hợp dữ liệu và biểu đồ hiệu quả."
-"title": "Tích hợp dữ liệu chính và biểu đồ trong Excel với Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tích hợp dữ liệu chính và biểu đồ trong Excel với Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

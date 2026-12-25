@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "掌握使用 Aspose.Cells for Java 在 Excel 中繪製物件事件的處理。學習操作形狀並將工作簿轉換為 PDF。"
-"title": "使用 Java 中的 Aspose.Cells 處理 Excel 繪製物件事件&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Cells 處理 Excel 繪製物件事件:綜合指南"
 "url": "/zh-hant/java/images-shapes/mastering-draw-object-event-handling-excel-aspose-cells-java/"
 "weight": 1
 ---

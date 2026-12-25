@@ -1,5 +1,5 @@
 ---
-title: "How to Save XLSX Files Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Save XLSX Files Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to programmatically save Excel files using Aspose.Cells for .NET. This comprehensive guide covers setup, code examples, and best practices."
 date: "2025-04-05"
 weight: 1

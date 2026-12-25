@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách dễ dàng làm nổi bật các phạm vi giao nhau trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm cài đặt, triển khai mã và ứng dụng thực tế."
-"title": "Làm nổi bật các phạm vi giao nhau trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm nổi bật các phạm vi giao nhau trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

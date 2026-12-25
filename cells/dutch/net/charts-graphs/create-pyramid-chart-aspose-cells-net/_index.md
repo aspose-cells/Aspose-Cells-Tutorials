@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dynamische piramidediagrammen maakt in Excel met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding om uw datavisualisatievaardigheden te verbeteren en het maken van diagrammen te automatiseren."
-"title": "Een piramidediagram maken in Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een piramidediagram maken in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/create-pyramid-chart-aspose-cells-net/"
 "weight": 1
 ---

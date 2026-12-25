@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách xuất dữ liệu từ các tệp Excel bằng Aspose.Cells .NET với hướng dẫn toàn diện này. Làm chủ việc khởi tạo sổ làm việc, truy cập bảng tính và trích xuất dữ liệu có thể tùy chỉnh."
-"title": "Xuất dữ liệu Excel bằng Aspose.Cells .NET&#58; Hướng dẫn đầy đủ để xuất dữ liệu liền mạch"
+"title": "Xuất dữ liệu Excel bằng Aspose.Cells .NET: Hướng dẫn đầy đủ để xuất dữ liệu liền mạch"
 "url": "/vi/net/import-export/export-excel-data-aspose-cells-net-guide/"
 "weight": 1
 ---

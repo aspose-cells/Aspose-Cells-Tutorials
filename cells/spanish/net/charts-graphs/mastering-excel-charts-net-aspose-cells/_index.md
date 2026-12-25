@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a dominar la programación de gráficos de Excel con Aspose.Cells para .NET. Esta guía explica cómo cargar, acceder y manipular gráficos eficientemente."
-"title": "Domine los gráficos de Excel en .NET&#58; una guía completa con Aspose.Cells"
+"title": "Domine los gráficos de Excel en .NET: una guía completa con Aspose.Cells"
 "url": "/es/net/charts-graphs/mastering-excel-charts-net-aspose-cells/"
 "weight": 1
 ---

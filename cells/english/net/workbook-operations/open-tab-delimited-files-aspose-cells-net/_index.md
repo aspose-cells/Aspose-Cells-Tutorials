@@ -1,5 +1,5 @@
 ---
-title: "How to Open Tab-Delimited Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Open Tab-Delimited Files Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently open tab-delimited files with Aspose.Cells for .NET in your C# projects. This guide covers setup, configurations, and performance tips."
 date: "2025-04-05"
 weight: 1

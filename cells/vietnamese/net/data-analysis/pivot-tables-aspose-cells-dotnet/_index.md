@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo, định dạng và phân tích dữ liệu hiệu quả với PivotTables bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến các tính năng nâng cao."
-"title": "Cách tạo và định dạng PivotTable bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và định dạng PivotTable bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/data-analysis/pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

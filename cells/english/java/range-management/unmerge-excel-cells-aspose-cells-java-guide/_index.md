@@ -1,5 +1,5 @@
 ---
-title: "Unmerge Excel Cells in Java Using Aspose.Cells&#58; A Step-by-Step Guide"
+title: "Unmerge Excel Cells in Java Using Aspose.Cells: A Step-by-Step Guide"
 description: "Learn how to efficiently unmerge cells in Excel files using Aspose.Cells for Java. This guide covers setup, detection, and unmerging of merged cells with code examples."
 date: "2025-04-08"
 weight: 1

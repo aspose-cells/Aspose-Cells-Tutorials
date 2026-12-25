@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat diagram garis dinamis di Excel menggunakan Aspose.Cells for .NET. Panduan langkah demi langkah ini mencakup penyiapan, pengisian data, penyesuaian diagram, dan penyimpanan pekerjaan Anda."
-"title": "Membuat Bagan Garis Dinamis di Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Bagan Garis Dinamis di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

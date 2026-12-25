@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come automatizzare e semplificare la manipolazione dei file Excel utilizzando Aspose.Cells per .NET. Questa guida illustra come leggere, aprire e aggiungere fogli di lavoro in modo efficiente."
-"title": "Padroneggiare la manipolazione di Excel in .NET con Aspose.Cells&#58; una guida completa"
+"title": "Padroneggiare la manipolazione di Excel in .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/data-manipulation/excel-manipulation-dotnet-aspose-cells-tutorial/"
 "weight": 1
 ---

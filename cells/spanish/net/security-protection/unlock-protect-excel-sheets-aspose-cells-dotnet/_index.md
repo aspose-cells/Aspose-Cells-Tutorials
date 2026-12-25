@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a desbloquear y proteger hojas de Excel con Aspose.Cells en C#. Esta guía explica cómo desbloquear todas las columnas, bloquear algunas específicas y proteger sus hojas de cálculo."
-"title": "Cómo desbloquear y proteger hojas de Excel con Aspose.Cells en C#&#58; una guía completa"
+"title": "Cómo desbloquear y proteger hojas de Excel con Aspose.Cells en C#: una guía completa"
 "url": "/es/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

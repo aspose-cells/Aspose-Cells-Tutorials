@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u celindices kunt omzetten naar Excel-verwijzingen met Aspose.Cells voor .NET met deze gedetailleerde tutorial. Verbeter uw spreadsheettoepassingen vandaag nog!"
-"title": "Excel-celreferentieconversie met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Excel-celreferentieconversie met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/"
 "weight": 1
 ---

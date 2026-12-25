@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à copier efficacement des données entre des plages dans Excel avec Aspose.Cells pour .NET. Maîtrisez la manipulation des données sans modifier la mise en forme du code source."
-"title": "Copier des données dans Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Copier des données dans Excel à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/range-management/excel-aspose-cells-dotnet-copy-range-data/"
 "weight": 1
 ---

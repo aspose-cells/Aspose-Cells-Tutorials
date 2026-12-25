@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment automatiser la conversion de feuilles Excel en fichiers PDF individuels avec Aspose.Cells pour .NET. Ce guide couvre toutes les étapes, de la configuration à l'exécution."
-"title": "Convertir des feuilles Excel en PDF à l'aide d'Aspose.Cells pour .NET &#58; un guide étape par étape"
+"title": "Convertir des feuilles Excel en PDF à l'aide d'Aspose.Cells pour .NET: un guide étape par étape"
 "url": "/fr/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/"
 "weight": 1
 ---

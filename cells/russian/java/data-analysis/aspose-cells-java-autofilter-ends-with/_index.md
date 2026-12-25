@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как автоматизировать фильтрацию Excel с помощью функции «Ends With» с помощью Aspose.Cells для Java. Эффективно улучшите свои рабочие процессы анализа данных."
-"title": "Реализуйте автофильтр «Заканчивается на» в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Реализуйте автофильтр «Заканчивается на» в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/data-analysis/aspose-cells-java-autofilter-ends-with/"
 "weight": 1
 ---

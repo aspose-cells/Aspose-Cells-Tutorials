@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u een Excel-slicerdiagram naar een PDF exporteert met Aspose.Cells voor Java. Deze handleiding bevat installatie, stapsgewijze instructies en praktische toepassingen."
-"title": "Exporteer Excel Slicer naar PDF met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Exporteer Excel Slicer naar PDF met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

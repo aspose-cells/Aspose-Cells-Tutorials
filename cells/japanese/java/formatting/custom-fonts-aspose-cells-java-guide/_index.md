@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Javaを使用して、カスタムフォントを使用したExcelブックのレンダリングの一貫性を確保する方法を学びます。このガイドでは、セットアップ、構成、そして実践的な応用例について説明します。"
-"title": "Aspose.Cells for Java でのカスタム フォントの実装&#58; 一貫したワークブック レンダリングのための包括的なガイド"
+"title": "Aspose.Cells for Java でのカスタム フォントの実装: 一貫したワークブック レンダリングのための包括的なガイド"
 "url": "/ja/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

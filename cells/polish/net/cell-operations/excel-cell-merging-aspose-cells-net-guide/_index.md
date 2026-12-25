@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak scalać komórki w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki skutecznej prezentacji danych."
-"title": "Jak połączyć komórki programu Excel z Aspose.Cells .NET&#58; Podręcznik programisty"
+"title": "Jak połączyć komórki programu Excel z Aspose.Cells .NET: Podręcznik programisty"
 "url": "/pl/net/cell-operations/excel-cell-merging-aspose-cells-net-guide/"
 "weight": 1
 ---

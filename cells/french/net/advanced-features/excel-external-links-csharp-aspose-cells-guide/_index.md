@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à gérer les liens externes dans Excel avec C# grâce à Aspose.Cells. Ce guide couvre la configuration, la récupération des plages liées et l'optimisation des performances."
-"title": "Maîtriser les liens externes Excel avec C# et Aspose.Cells &#58; un guide complet pour les développeurs .NET"
+"title": "Maîtriser les liens externes Excel avec C# et Aspose.Cells: un guide complet pour les développeurs .NET"
 "url": "/fr/net/advanced-features/excel-external-links-csharp-aspose-cells-guide/"
 "weight": 1
 ---

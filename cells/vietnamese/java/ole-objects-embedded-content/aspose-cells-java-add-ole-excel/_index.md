@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tích hợp liền mạch các tệp vào bảng tính Excel dưới dạng đối tượng OLE với Aspose.Cells for Java. Nâng cao hiệu quả các tác vụ xử lý dữ liệu của bạn."
-"title": "Cách thêm đối tượng OLE vào Excel bằng Aspose.Cells Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm đối tượng OLE vào Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện"
 "url": "/vi/java/ole-objects-embedded-content/aspose-cells-java-add-ole-excel/"
 "weight": 1
 ---

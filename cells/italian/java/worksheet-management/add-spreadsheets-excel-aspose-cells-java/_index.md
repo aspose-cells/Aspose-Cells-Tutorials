@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come aggiungere fogli di lavoro a un file Excel tramite programmazione utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come aggiungere fogli di lavoro in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Come aggiungere fogli di lavoro in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/"
 "weight": 1
 ---

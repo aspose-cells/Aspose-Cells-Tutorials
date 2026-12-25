@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak dodawać i dostosowywać linie w arkuszach Excela za pomocą Aspose.Cells for Java. Ulepsz swoje raporty za pomocą profesjonalnych stylów linii i wydajnie zapisuj zmodyfikowane pliki."
-"title": "Dodawanie wierszy w programie Excel przy użyciu Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Dodawanie wierszy w programie Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-shapes/aspose-cells-java-add-lines-excel/"
 "weight": 1
 ---

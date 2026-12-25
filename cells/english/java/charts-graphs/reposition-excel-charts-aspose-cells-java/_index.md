@@ -1,5 +1,5 @@
 ---
-title: "Reposition Excel Charts Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Reposition Excel Charts Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to precisely position charts in Excel files using Aspose.Cells for Java. This guide covers setup, chart manipulation, and saving changes effectively."
 date: "2025-04-07"
 weight: 1

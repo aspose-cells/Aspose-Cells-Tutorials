@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak zarządzać połączeniami zewnętrznymi w plikach XLSB za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje efektywne odczytywanie, modyfikowanie i zapisywanie połączeń z bazą danych."
-"title": "Zarządzanie połączeniami zewnętrznymi w plikach XLSB za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Zarządzanie połączeniami zewnętrznymi w plikach XLSB za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

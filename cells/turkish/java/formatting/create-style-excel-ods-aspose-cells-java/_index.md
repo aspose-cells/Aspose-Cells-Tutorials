@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel ve ODS dosyalarını programatik olarak nasıl oluşturacağınızı, biçimlendireceğinizi ve yöneteceğinizi öğrenin. Zamandan tasarruf edin ve elektronik tablo görevlerinizdeki hataları azaltın."
-"title": "Aspose.Cells for Java ile Excel/ODS Dosyaları Oluşturun ve Biçimlendirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java ile Excel/ODS Dosyaları Oluşturun ve Biçimlendirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formatting/create-style-excel-ods-aspose-cells-java/"
 "weight": 1
 ---

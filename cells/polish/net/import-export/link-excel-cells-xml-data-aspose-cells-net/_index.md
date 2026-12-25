@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bezproblemowo integrować dynamiczne dane XML z programem Excel przy użyciu Aspose.Cells dla .NET. Ten samouczek obejmuje konfigurację, techniki łączenia i praktyczne zastosowania."
-"title": "Łączenie komórek programu Excel z danymi XML za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Łączenie komórek programu Excel z danymi XML za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

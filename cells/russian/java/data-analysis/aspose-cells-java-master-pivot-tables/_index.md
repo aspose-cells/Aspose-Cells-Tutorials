@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как создавать и изменять сводные таблицы с помощью Aspose.Cells для Java. Повысьте свои навыки анализа данных Excel сегодня."
-"title": "Мастер сводных таблиц в Java с Aspose.Cells&#58; Полное руководство"
+"title": "Мастер сводных таблиц в Java с Aspose.Cells: Полное руководство"
 "url": "/ru/java/data-analysis/aspose-cells-java-master-pivot-tables/"
 "weight": 1
 ---

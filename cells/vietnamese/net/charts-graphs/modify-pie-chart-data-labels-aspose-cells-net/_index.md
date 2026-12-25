@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tùy chỉnh nhãn dữ liệu biểu đồ hình tròn trong Excel bằng Aspose.Cells cho .NET. Nâng cao kỹ năng trực quan hóa dữ liệu và cải thiện độ rõ ràng của báo cáo."
-"title": "Cách sửa đổi nhãn dữ liệu biểu đồ hình tròn trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Cách sửa đổi nhãn dữ liệu biểu đồ hình tròn trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/modify-pie-chart-data-labels-aspose-cells-net/"
 "weight": 1
 ---

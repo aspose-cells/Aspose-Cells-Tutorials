@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan pengurutan kustom di PivotTable dengan Aspose.Cells untuk .NET. Ikuti panduan lengkap ini untuk analisis data dan pengambilan keputusan yang lebih baik."
-"title": "Penyortiran Kustom dalam PivotTable menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Penyortiran Kustom dalam PivotTable menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

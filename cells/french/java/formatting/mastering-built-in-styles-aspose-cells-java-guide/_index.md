@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Améliorez l'aspect visuel de vos rapports Excel grâce à ce guide sur l'application de styles intégrés avec Aspose.Cells pour Java. Idéal pour les développeurs souhaitant améliorer la présentation de leurs feuilles de calcul."
-"title": "Maîtriser les styles intégrés dans Aspose.Cells pour Java &#58; un guide complet"
+"title": "Maîtriser les styles intégrés dans Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/formatting/mastering-built-in-styles-aspose-cells-java-guide/"
 "weight": 1
 ---

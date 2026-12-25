@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để tạo sổ làm việc, thêm bảng tính và tùy chỉnh số trang hiệu quả."
-"title": "Aspose.Cells Java&#58; Tạo một Workbook và Thiết lập Số trang trong Worksheets"
+"title": "Aspose.Cells Java: Tạo một Workbook và Thiết lập Số trang trong Worksheets"
 "url": "/vi/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

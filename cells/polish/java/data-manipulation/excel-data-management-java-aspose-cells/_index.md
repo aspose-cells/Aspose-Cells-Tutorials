@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak skutecznie zarządzać danymi w programie Excel i manipulować nimi za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje ładowanie skoroszytów, dostęp do komórek i iterowanie zestawów danych."
-"title": "Opanuj zarządzanie danymi w programie Excel w języku Java za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanuj zarządzanie danymi w programie Excel w języku Java za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-manipulation/excel-data-management-java-aspose-cells/"
 "weight": 1
 ---

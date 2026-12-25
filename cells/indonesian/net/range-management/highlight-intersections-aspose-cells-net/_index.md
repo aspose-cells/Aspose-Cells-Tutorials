@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mudah menyorot rentang yang berpotongan di Excel dengan Aspose.Cells for .NET. Panduan ini mencakup instalasi, implementasi kode, dan aplikasi praktis."
-"title": "Menyorot Rentang yang Berpotongan di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Menyorot Rentang yang Berpotongan di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/range-management/highlight-intersections-aspose-cells-net/"
 "weight": 1
 ---

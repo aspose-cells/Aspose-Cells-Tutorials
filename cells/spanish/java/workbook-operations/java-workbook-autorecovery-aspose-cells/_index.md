@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a gestionar la recuperación automática de libros de Excel en Java con Aspose.Cells. Mejore la seguridad de sus datos y agilice su flujo de trabajo."
-"title": "Recuperación automática de libros de Java&#58; gestión de archivos de Excel con Aspose.Cells"
+"title": "Recuperación automática de libros de Java: gestión de archivos de Excel con Aspose.Cells"
 "url": "/es/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

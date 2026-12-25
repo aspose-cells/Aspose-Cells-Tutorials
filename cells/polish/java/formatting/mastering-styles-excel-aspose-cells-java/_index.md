@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak programowo tworzyć i stosować niestandardowe style do plików Excela za pomocą Aspose.Cells for Java. Zwiększ czytelność i bezproblemowo zintegruj się z przepływami pracy zarządzania danymi."
-"title": "Opanowanie stylów Excela w Javie z Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanowanie stylów Excela w Javie z Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/formatting/mastering-styles-excel-aspose-cells-java/"
 "weight": 1
 ---

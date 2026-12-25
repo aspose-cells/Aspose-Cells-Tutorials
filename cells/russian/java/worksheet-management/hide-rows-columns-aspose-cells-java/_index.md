@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно скрыть строки и столбцы в таблицах Excel с помощью Aspose.Cells с Java. Улучшите свои навыки управления данными сегодня!"
-"title": "Скрытие строк и столбцов в Excel с помощью Aspose.Cells для Java&#58; Подробное руководство"
+"title": "Скрытие строк и столбцов в Excel с помощью Aspose.Cells для Java: Подробное руководство"
 "url": "/ru/java/worksheet-management/hide-rows-columns-aspose-cells-java/"
 "weight": 1
 ---

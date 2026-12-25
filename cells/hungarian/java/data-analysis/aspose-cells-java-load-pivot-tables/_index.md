@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan használható az Aspose.Cells Java-ban Excel-munkafüzetek betöltésére, pivot-táblázatok elérésére és frissítési információk lekérésére. Egyszerűsítse adatelemzését lépésről lépésre bemutató útmutatónkkal."
-"title": "Aspose.Cells Java-hoz&#58; Hatékonyan töltheti be és érheti el a kimutatástáblákat Excelben"
+"title": "Aspose.Cells Java-hoz: Hatékonyan töltheti be és érheti el a kimutatástáblákat Excelben"
 "url": "/hu/java/data-analysis/aspose-cells-java-load-pivot-tables/"
 "weight": 1
 ---

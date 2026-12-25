@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Java के लिए Aspose.Cells का उपयोग करके कस्टम संसाधन प्रबंधन के साथ Excel फ़ाइलों को PDF में कनवर्ट करना सीखें। अपने दस्तावेज़ वर्कफ़्लो को कुशलतापूर्वक सुव्यवस्थित करें।"
-"title": "व्यापक गाइड&#58; जावा में Aspose.Cells का उपयोग करके Excel से PDF रूपांतरण"
+"title": "व्यापक गाइड: जावा में Aspose.Cells का उपयोग करके Excel से PDF रूपांतरण"
 "url": "/hi/java/workbook-operations/excel-to-pdf-conversion-aspose-cells-java/"
 "weight": 1
 ---

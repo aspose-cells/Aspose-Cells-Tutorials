@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells Java&#58; Automate Excel List Objects and Totals for Enhanced Data Management"
+title: "Master Aspose.Cells Java: Automate Excel List Objects and Totals for Enhanced Data Management"
 description: "Learn how to automate Excel list objects using Aspose.Cells for Java, enabling totals rows and calculations seamlessly. Perfect for data reporting and inventory management."
 date: "2025-04-08"
 weight: 1

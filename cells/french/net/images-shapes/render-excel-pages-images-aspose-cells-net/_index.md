@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment convertir des feuilles Excel en images avec Aspose.Cells pour .NET grâce à notre guide étape par étape. Améliorez la présentation et l'accessibilité des données."
-"title": "Convertir des pages Excel en images avec Aspose.Cells pour .NET &#58; Guide complet"
+"title": "Convertir des pages Excel en images avec Aspose.Cells pour .NET: Guide complet"
 "url": "/fr/net/images-shapes/render-excel-pages-images-aspose-cells-net/"
 "weight": 1
 ---

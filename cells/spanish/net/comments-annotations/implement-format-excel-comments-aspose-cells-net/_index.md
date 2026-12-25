@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la adición y el formato de comentarios en archivos de Excel con Aspose.Cells para .NET. Siga nuestra guía completa para optimizar sus hojas de cálculo mediante programación."
-"title": "Cómo implementar y dar formato a comentarios de Excel con Aspose.Cells para .NET&#58; guía paso a paso"
+"title": "Cómo implementar y dar formato a comentarios de Excel con Aspose.Cells para .NET: guía paso a paso"
 "url": "/es/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/"
 "weight": 1
 ---

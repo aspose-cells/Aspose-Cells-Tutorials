@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블을 로드, 수정 및 저장하는 방법을 알아보세요. 데이터 분석, 자동 보고 및 BI 대시보드에 이상적입니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 마스터하기&#58; 데이터 분석을 위한 포괄적인 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 마스터하기: 데이터 분석을 위한 포괄적인 가이드"
 "url": "/ko/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/"
 "weight": 1
 ---

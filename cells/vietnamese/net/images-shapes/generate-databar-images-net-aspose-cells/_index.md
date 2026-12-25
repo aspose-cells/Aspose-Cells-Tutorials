@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo thanh dữ liệu động với Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế để nâng cao khả năng trực quan hóa dữ liệu."
-"title": "Tạo thanh dữ liệu trong .NET bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Tạo thanh dữ liệu trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/net/images-shapes/generate-databar-images-net-aspose-cells/"
 "weight": 1
 ---

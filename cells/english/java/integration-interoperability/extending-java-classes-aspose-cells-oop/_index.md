@@ -1,5 +1,5 @@
 ---
-title: "Master Java Class Extension with Aspose.Cells&#58; A Guide to OOP and Spreadsheet Integration"
+title: "Master Java Class Extension with Aspose.Cells: A Guide to OOP and Spreadsheet Integration"
 description: "Learn how to extend classes in Java using Object-Oriented Programming (OOP) principles while integrating powerful spreadsheet functionalities with Aspose.Cells for Java."
 date: "2025-04-09"
 weight: 1

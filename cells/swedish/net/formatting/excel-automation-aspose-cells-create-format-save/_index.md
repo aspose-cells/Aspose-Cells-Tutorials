@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig automatisera Excel-uppgifter med Aspose.Cells för .NET. Den här guiden behandlar skapande av arbetsböcker, dataformatering och sparande, vilket ökar din produktivitet."
-"title": "Excel-automation med Aspose.Cells .NET&#5; Skapa, formatera och spara arbetsböcker effektivt"
+"title": "Excel-automation med Aspose.Cells .NET: Skapa, formatera och spara arbetsböcker effektivt"
 "url": "/sv/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

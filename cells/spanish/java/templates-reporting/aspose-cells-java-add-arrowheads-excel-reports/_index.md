@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a mejorar sus informes de Excel con puntas de flecha usando Aspose.Cells para Java. Ideal para visualización de datos y representaciones diagramáticas."
-"title": "Dominar los informes de Excel&#58; Cómo añadir puntas de flecha en Aspose.Cells para Java"
+"title": "Dominar los informes de Excel: Cómo añadir puntas de flecha en Aspose.Cells para Java"
 "url": "/es/java/templates-reporting/aspose-cells-java-add-arrowheads-excel-reports/"
 "weight": 1
 ---

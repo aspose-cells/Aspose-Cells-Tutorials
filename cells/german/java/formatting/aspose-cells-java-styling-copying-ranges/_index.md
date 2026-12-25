@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Bereiche mit Aspose.Cells Java formatieren und kopieren, um die Excel-Datenpräsentation zu verbessern. Perfekt für Finanzberichte und wissenschaftliche Datensätze."
-"title": "Stammdatenpräsentation&#58; Formatieren und Kopieren von Bereichen in Aspose.Cells Java"
+"title": "Stammdatenpräsentation: Formatieren und Kopieren von Bereichen in Aspose.Cells Java"
 "url": "/de/java/formatting/aspose-cells-java-styling-copying-ranges/"
 "weight": 1
 ---

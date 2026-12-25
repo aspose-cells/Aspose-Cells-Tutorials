@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a automatizar tareas de Excel con .NET y Aspose.Cells. Esta guía explica cómo abrir, escribir y guardar libros de trabajo de forma eficiente."
-"title": "Automatización de Excel en .NET&#58; Abra, escriba y guarde libros con Aspose.Cells"
+"title": "Automatización de Excel en .NET: Abra, escriba y guarde libros con Aspose.Cells"
 "url": "/es/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

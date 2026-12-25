@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zarządzać ustawieniami automatycznego odzyskiwania w programie Excel za pomocą Aspose.Cells for .NET, zapewniając integralność danych i optymalizację wydajności w aplikacjach C#."
-"title": "Optymalizacja ustawień automatycznego odzyskiwania programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Zwiększenie integralności danych i wydajności"
+"title": "Optymalizacja ustawień automatycznego odzyskiwania programu Excel za pomocą Aspose.Cells dla platformy .NET: Zwiększenie integralności danych i wydajności"
 "url": "/pl/net/performance-optimization/optimize-excel-autorecovery-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ismerje meg, hogyan szabhatja testre az Excel betűtípusokat az Aspose.Cells for Java használatával. Ez az útmutató a betűtípus-beállítások elérését, módosítását és frissítését ismerteti bizonyos cellarészleteken belül."
-"title": "Excel betűtípus testreszabása Aspose.Cells használatával Java&#58; Hozzáférés és cellarészek frissítése"
+"title": "Excel betűtípus testreszabása Aspose.Cells használatával Java: Hozzáférés és cellarészek frissítése"
 "url": "/hu/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

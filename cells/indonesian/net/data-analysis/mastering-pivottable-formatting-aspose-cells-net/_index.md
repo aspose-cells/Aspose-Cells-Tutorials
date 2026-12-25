@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara memformat tabel pivot secara efektif di Excel menggunakan Aspose.Cells untuk .NET. Temukan fitur utama, contoh praktis, dan kiat pengoptimalan."
-"title": "Menguasai Pemformatan PivotTable dengan Aspose.Cells .NET&#58; Panduan Lengkap untuk Analis Data"
+"title": "Menguasai Pemformatan PivotTable dengan Aspose.Cells .NET: Panduan Lengkap untuk Analis Data"
 "url": "/id/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

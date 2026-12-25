@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak programowo ustawić nagłówki i stopki w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje instalację, konfigurację i praktyczne zastosowania."
-"title": "Ustawianie nagłówków i stopek w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Ustawianie nagłówków i stopek w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/headers-footers/set-headers-footers-excel-aspose-cells-net/"
 "weight": 1
 ---

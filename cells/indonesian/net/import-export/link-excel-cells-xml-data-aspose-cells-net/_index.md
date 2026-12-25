@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengintegrasikan data XML dinamis ke Excel dengan mudah menggunakan Aspose.Cells untuk .NET. Tutorial ini mencakup penyiapan, teknik penautan, dan aplikasi praktis."
-"title": "Menghubungkan Sel Excel ke Data XML Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Menghubungkan Sel Excel ke Data XML Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "เรียนรู้วิธีการอ่านความคิดเห็นแบบเธรดจากไฟล์ Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET เพื่อเสริมทักษะการจัดการข้อมูลและการทำงานร่วมกันของคุณ"
-"title": "อ่านความคิดเห็นแบบเธรดใน Excel โดยใช้ Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "อ่านความคิดเห็นแบบเธรดใน Excel โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

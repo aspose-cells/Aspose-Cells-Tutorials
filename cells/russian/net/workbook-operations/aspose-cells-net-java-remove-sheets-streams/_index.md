@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Учебник по коду для Aspose.Cells Net"
-"title": "Освоение Aspose.Cells .NET&#58; Удаление листов и обработка потоков"
+"title": "Освоение Aspose.Cells .NET: Удаление листов и обработка потоков"
 "url": "/ru/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

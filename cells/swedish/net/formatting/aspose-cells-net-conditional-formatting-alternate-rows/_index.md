@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du använder villkorsstyrd formatering för alternerande rader med Aspose.Cells för .NET. Förbättra dina Excel-rapporter med den här lättförståeliga guiden."
-"title": "Behärska Aspose.Cells .NET &#58; Använd villkorsstyrd formatering på alternerande rader i Excel"
+"title": "Behärska Aspose.Cells .NET: Använd villkorsstyrd formatering på alternerande rader i Excel"
 "url": "/sv/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/"
 "weight": 1
 ---

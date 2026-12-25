@@ -1,5 +1,5 @@
 ---
-title: "How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to programmatically add slicers to pivot tables using Aspose.Cells for Java. This guide covers setup, loading workbooks, and enhancing data interactivity with detailed code examples."
 date: "2025-04-08"
 weight: 1

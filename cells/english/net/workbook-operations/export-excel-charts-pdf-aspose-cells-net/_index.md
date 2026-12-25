@@ -1,5 +1,5 @@
 ---
-title: "How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to export Excel charts to PDF with Aspose.Cells for .NET. This guide provides step-by-step instructions, tips on performance optimization, and practical applications."
 date: "2025-04-05"
 weight: 1

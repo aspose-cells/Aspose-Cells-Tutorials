@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách trích xuất văn bản công thức từ các ô Excel bằng Aspose.Cells với Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách triển khai FormulaText trong Aspose.Cells cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai FormulaText trong Aspose.Cells cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/formulas-functions/implementing-formula-text-aspose-cells-java-guide/"
 "weight": 1
 ---

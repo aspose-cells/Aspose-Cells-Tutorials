@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการเพิ่มการอ้างอิงที่ลงทะเบียนไว้ลงในโปรเจ็กต์ Excel VBA ของคุณอย่างราบรื่นโดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงงานอัตโนมัติของคุณด้วยคู่มือโดยละเอียดนี้"
-"title": "เพิ่มการอ้างอิงในโครงการ VBA โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เพิ่มการอ้างอิงในโครงการ VBA โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

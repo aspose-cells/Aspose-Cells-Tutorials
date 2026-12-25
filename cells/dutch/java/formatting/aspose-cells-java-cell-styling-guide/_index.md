@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-cellen kunt stylen met Aspose.Cells voor Java. Deze handleiding behandelt het bewerken van werkmappen, technieken voor celstyling en prestatietips."
-"title": "Beheers Excel-celstyling met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers Excel-celstyling met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting/aspose-cells-java-cell-styling-guide/"
 "weight": 1
 ---

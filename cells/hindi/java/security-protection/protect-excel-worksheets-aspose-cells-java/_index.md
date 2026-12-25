@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जानें कि Aspose.Cells for Java का उपयोग करके अपने Excel वर्कशीट को ग्रैन्युलर नियंत्रण के साथ कैसे सुरक्षित करें। डेटा की सुरक्षा के लिए सुरक्षा और अनुमतियाँ लागू करें।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल वर्कशीट को कैसे सुरक्षित करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल वर्कशीट को कैसे सुरक्षित करें: एक व्यापक गाइड"
 "url": "/hi/java/security-protection/protect-excel-worksheets-aspose-cells-java/"
 "weight": 1
 ---

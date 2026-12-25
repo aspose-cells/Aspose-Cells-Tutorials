@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak zarządzać walidacją danych w programie Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, manipulację skoroszytem i efektywne zapisywanie zmian."
-"title": "Walidacja danych w programie Excel w języku Java przy użyciu Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Walidacja danych w programie Excel w języku Java przy użyciu Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-validation/excel-validations-aspose-cells-java/"
 "weight": 1
 ---

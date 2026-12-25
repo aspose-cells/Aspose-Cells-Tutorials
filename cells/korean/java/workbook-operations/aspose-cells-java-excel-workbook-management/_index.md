@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Words Java에 대한 코드 튜토리얼"
-"title": "Aspose.Cells Java&#58; Excel 통합 문서 관리 마스터하기"
+"title": "Aspose.Cells Java: Excel 통합 문서 관리 마스터하기"
 "url": "/ko/java/workbook-operations/aspose-cells-java-excel-workbook-management/"
 "weight": 1
 ---

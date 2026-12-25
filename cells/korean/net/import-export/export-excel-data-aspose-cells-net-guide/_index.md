@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET을 사용하여 Excel 파일에서 데이터를 내보내는 방법을 이 포괄적인 가이드를 통해 알아보세요. 통합 문서 초기화, 워크시트 액세스, 사용자 지정 가능한 데이터 추출 방법을 마스터하세요."
-"title": "Aspose.Cells .NET을 사용하여 Excel 데이터 내보내기&#58; 원활한 데이터 내보내기를 위한 완벽한 가이드"
+"title": "Aspose.Cells .NET을 사용하여 Excel 데이터 내보내기: 원활한 데이터 내보내기를 위한 완벽한 가이드"
 "url": "/ko/net/import-export/export-excel-data-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u nulwaarden in Excel kunt verbergen met Aspose.Cells voor Java. Hiermee verbetert u de helderheid en presentatie van gegevens in uw spreadsheets."
-"title": "Nulwaarden verbergen in Excel met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Nulwaarden verbergen in Excel met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/hide-zero-values-excel-aspose-cells-java/"
 "weight": 1
 ---

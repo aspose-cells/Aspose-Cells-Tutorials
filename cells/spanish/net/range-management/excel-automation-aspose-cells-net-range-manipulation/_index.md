@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la manipulación de rangos de Excel con Aspose.Cells para .NET. Esta guía explica cómo crear, acceder y administrar rangos eficientemente."
-"title": "Automatización de Excel&#58; Aspose.Cells .NET para una manipulación eficiente de rangos en libros de Excel"
+"title": "Automatización de Excel: Aspose.Cells .NET para una manipulación eficiente de rangos en libros de Excel"
 "url": "/es/net/range-management/excel-automation-aspose-cells-net-range-manipulation/"
 "weight": 1
 ---

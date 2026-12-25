@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować ustawianie formuł w zakresach za pomocą Aspose.Cells dla .NET. Usprawnij swoje przepływy pracy w programie Excel, korzystając z języka C#."
-"title": "Automatyzacja zadań programu Excel za pomocą Aspose.Cells .NET&#58; Ustaw formuły w zakresach"
+"title": "Automatyzacja zadań programu Excel za pomocą Aspose.Cells .NET: Ustaw formuły w zakresach"
 "url": "/pl/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Built-In Number Formats in Aspose.Cells for .NET&#58; A Comprehensive Guide to Excel Formatting with C#"
+title: "Mastering Built-In Number Formats in Aspose.Cells for .NET: A Comprehensive Guide to Excel Formatting with C#"
 description: "Learn how to apply built-in number formats using Aspose.Cells for .NET. This guide covers date, percentage, and currency formatting in Excel files with C#, ensuring precise data presentation."
 date: "2025-04-05"
 weight: 1

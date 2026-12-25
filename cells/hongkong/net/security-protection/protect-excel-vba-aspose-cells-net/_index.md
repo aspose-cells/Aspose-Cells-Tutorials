@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 保護和管理 Excel 工作簿的 VBA 專案。有效確保資料的完整性和安全性。"
-"title": "使用 Aspose.Cells for .NET&#58; 保護 Excel VBA 專案綜合指南"
+"title": "使用 Aspose.Cells for .NET: 保護 Excel VBA 專案綜合指南"
 "url": "/zh-hant/net/security-protection/protect-excel-vba-aspose-cells-net/"
 "weight": 1
 ---

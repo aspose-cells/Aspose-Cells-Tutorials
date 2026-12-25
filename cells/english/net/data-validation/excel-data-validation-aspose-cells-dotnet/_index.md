@@ -1,5 +1,5 @@
 ---
-title: "Data Validation in Excel using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Data Validation in Excel using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Master data validation in Excel with Aspose.Cells for .NET. Learn to automate validations, configure rules, and ensure data integrity efficiently."
 date: "2025-04-05"
 weight: 1

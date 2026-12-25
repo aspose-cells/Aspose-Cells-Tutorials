@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 Excel 工作表轉換為具有精確像素控制的高品質影像。本指南涵蓋設定、配置和渲染技術。"
-"title": "使用 Aspose.Cells for .NET 掌握 Excel 中的影像渲染&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 掌握 Excel 中的影像渲染:綜合指南"
 "url": "/zh-hant/net/images-shapes/master-image-rendering-excel-aspose-cells-net/"
 "weight": 1
 ---

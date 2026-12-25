@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u Excel-werkmappen efficiënt naar PDF kunt converteren met Aspose.Cells voor Java. Deze handleiding behandelt de installatie, formuleberekeningen en conversiestappen."
-"title": "Aspose.Cells Java&#58; uitgebreide handleiding voor het converteren van Excel-werkmappen naar PDF"
+"title": "Aspose.Cells Java: uitgebreide handleiding voor het converteren van Excel-werkmappen naar PDF"
 "url": "/nl/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/"
 "weight": 1
 ---

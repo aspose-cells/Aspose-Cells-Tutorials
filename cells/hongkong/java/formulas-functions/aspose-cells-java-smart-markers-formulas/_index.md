@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何在 Aspose.Cells for Java 中實現智慧標記和公式，並透過強大的電子表格功能增強 Excel 自動化。"
-"title": "掌握 Aspose.Cells Java&#58;實現 Excel 自動化的智慧標記與公式"
+"title": "掌握 Aspose.Cells Java:實現 Excel 自動化的智慧標記與公式"
 "url": "/zh-hant/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 刪除 Excel 中的水平和垂直分頁符號。這份詳細的指南可簡化您的文件準備。"
-"title": "使用 Aspose.Cells for Java 清除 Excel 中的分頁符號&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 清除 Excel 中的分頁符號:綜合指南"
 "url": "/zh-hant/java/headers-footers/clear-page-breaks-excel-aspose-cells-java/"
 "weight": 1
 ---

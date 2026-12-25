@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как автоматизировать и управлять рабочими книгами Excel с помощью Aspose.Cells for .NET. Это руководство охватывает создание рабочих книг, пользовательское форматирование ячеек, применение формул и многое другое."
-"title": "Автоматизация книг Excel с помощью Aspose.Cells .NET&#58; Освоение книг Excel на языке C#"
+"title": "Автоматизация книг Excel с помощью Aspose.Cells .NET: Освоение книг Excel на языке C#"
 "url": "/ru/net/automation-batch-processing/excel-workbook-automation-aspose-cells-net/"
 "weight": 1
 ---

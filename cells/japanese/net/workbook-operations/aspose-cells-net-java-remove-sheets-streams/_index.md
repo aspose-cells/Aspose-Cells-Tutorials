@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells Net のコードチュートリアル"
-"title": "Aspose.Cells .NET をマスターする&#58; シートの削除とストリームの処理"
+"title": "Aspose.Cells .NET をマスターする: シートの削除とストリームの処理"
 "url": "/ja/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

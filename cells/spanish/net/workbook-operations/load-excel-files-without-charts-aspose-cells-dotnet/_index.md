@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a cargar archivos de Excel sin datos de gráficos utilizando Aspose.Cells para .NET, mejorando el rendimiento y ahorrando recursos."
-"title": "Manejo eficiente de archivos de Excel&#58; Carga de archivos sin gráficos mediante Aspose.Cells .NET"
+"title": "Manejo eficiente de archivos de Excel: Carga de archivos sin gráficos mediante Aspose.Cells .NET"
 "url": "/es/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

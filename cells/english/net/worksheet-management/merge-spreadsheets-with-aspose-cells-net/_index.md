@@ -1,5 +1,5 @@
 ---
-title: "How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to merge multiple worksheets into one using Aspose.Cells for .NET, streamlining data management and automating Excel tasks efficiently."
 date: "2025-04-05"
 weight: 1

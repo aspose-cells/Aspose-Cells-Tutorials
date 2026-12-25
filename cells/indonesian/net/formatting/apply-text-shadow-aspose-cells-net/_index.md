@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menambahkan efek bayangan teks dalam laporan Excel menggunakan Aspose.Cells for .NET. Panduan langkah demi langkah ini mencakup penyiapan, konfigurasi, dan contoh kode."
-"title": "Cara Menerapkan Bayangan Teks di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan Bayangan Teks di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/formatting/apply-text-shadow-aspose-cells-net/"
 "weight": 1
 ---

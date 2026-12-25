@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar Excel-uppgifter med Aspose.Cells för .NET. Den här guiden beskriver hur du skapar arbetsböcker, fyller i data och effektivt ställer in externa länkar."
-"title": "Excel-automation med Aspose.Cells .NET&#5; Skapa arbetsbok och ange externa länkar"
+"title": "Excel-automation med Aspose.Cells .NET: Skapa arbetsbok och ange externa länkar"
 "url": "/sv/net/automation-batch-processing/excel-automation-aspose-cells-net/"
 "weight": 1
 ---

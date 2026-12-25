@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan efek refleksi pada bentuk di Excel menggunakan Aspose.Cells for .NET. Ikuti panduan ini untuk menyempurnakan presentasi Excel Anda dengan visual yang dinamis."
-"title": "Meningkatkan Visual Excel&#58; Menerapkan Efek Refleksi ke Bentuk Menggunakan Aspose.Cells untuk .NET"
+"title": "Meningkatkan Visual Excel: Menerapkan Efek Refleksi ke Bentuk Menggunakan Aspose.Cells untuk .NET"
 "url": "/id/net/images-shapes/apply-reflection-effects-excel-shapes-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java ile Excel'de veri senaryolarını otomatikleştirmeyi ve yönetmeyi öğrenin. Bu kılavuz, Excel senaryolarını programatik olarak oluşturma, yönetme ve kaydetme konusunda adım adım talimatlar sağlar."
-"title": "Java için Aspose.Cells Kullanarak Excel Senaryoları Oluşturun&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Cells Kullanarak Excel Senaryoları Oluşturun: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-analysis/aspose-cells-java-excel-scenarios-guide/"
 "weight": 1
 ---

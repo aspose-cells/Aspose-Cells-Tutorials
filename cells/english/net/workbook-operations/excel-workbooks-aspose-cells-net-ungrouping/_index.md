@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Workbooks in .NET&#58; Open and Ungroup Rows & Columns with Aspose.Cells"
+title: "Master Excel Workbooks in .NET: Open and Ungroup Rows & Columns with Aspose.Cells"
 description: "Learn how to efficiently manage Excel workbooks using Aspose.Cells for .NET. This tutorial covers opening files, ungrouping rows/columns, and optimizing your environment."
 date: "2025-04-05"
 weight: 1

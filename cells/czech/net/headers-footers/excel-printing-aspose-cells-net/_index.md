@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Zvládněte pokročilé funkce tisku v Excelu pomocí Aspose.Cells .NET. Povolte mřížku, tisk nadpisů a další funkce pro vylepšení prezentace dat."
-"title": "Tisk z Excelu s Aspose.Cells .NET&#58; Vylepšení záhlaví a zápatí pro lepší prezentaci dat"
+"title": "Tisk z Excelu s Aspose.Cells .NET: Vylepšení záhlaví a zápatí pro lepší prezentaci dat"
 "url": "/cs/net/headers-footers/excel-printing-aspose-cells-net/"
 "weight": 1
 ---

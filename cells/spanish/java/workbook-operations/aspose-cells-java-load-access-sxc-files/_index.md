@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a cargar y manipular archivos SXC heredados sin problemas con Aspose.Cells para Java. Esta guía abarca todo, desde la configuración hasta el acceso a hojas de cálculo y celdas."
-"title": "Cómo cargar y acceder a archivos SXC con Aspose.Cells en Java&#58; una guía completa"
+"title": "Cómo cargar y acceder a archivos SXC con Aspose.Cells en Java: una guía completa"
 "url": "/es/java/workbook-operations/aspose-cells-java-load-access-sxc-files/"
 "weight": 1
 ---

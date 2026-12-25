@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách cắt giảm hiệu quả các khoảng trắng thừa khỏi dữ liệu HTML bằng Aspose.Cells cho .NET, nâng cao kỹ năng nhập và xử lý dữ liệu Excel của bạn."
-"title": "Cắt khoảng trắng thừa từ HTML bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cắt khoảng trắng thừa từ HTML bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

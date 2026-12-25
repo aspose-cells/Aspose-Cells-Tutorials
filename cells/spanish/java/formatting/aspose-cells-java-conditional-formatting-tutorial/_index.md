@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a aplicar formato condicional utilizando Aspose.Cells para Java para mejorar la visualización de datos y crear informes profesionales de Excel."
-"title": "Dominar el formato condicional en Aspose.Cells Java&#58; una guía completa"
+"title": "Dominar el formato condicional en Aspose.Cells Java: una guía completa"
 "url": "/es/java/formatting/aspose-cells-java-conditional-formatting-tutorial/"
 "weight": 1
 ---

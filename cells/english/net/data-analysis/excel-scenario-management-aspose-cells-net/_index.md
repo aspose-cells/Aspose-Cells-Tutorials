@@ -1,5 +1,5 @@
 ---
-title: "Master Excel Scenario Management with Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Master Excel Scenario Management with Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to manage Excel scenarios programmatically using Aspose.Cells for .NET, enhancing your data analysis and automation skills."
 date: "2025-04-05"
 weight: 1

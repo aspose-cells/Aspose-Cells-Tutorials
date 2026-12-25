@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการโหลดเวิร์กบุ๊กที่เข้ารหัสและตรวจสอบรหัสผ่านโดยใช้ Aspose.Cells ใน .NET เพื่อเพิ่มการปกป้องข้อมูลได้อย่างง่ายดาย"
-"title": "การรักษาความปลอดภัยไฟล์ Excel&#58; โหลดและตรวจสอบรหัสผ่านด้วย Aspose.Cells สำหรับ .NET"
+"title": "การรักษาความปลอดภัยไฟล์ Excel: โหลดและตรวจสอบรหัสผ่านด้วย Aspose.Cells สำหรับ .NET"
 "url": "/th/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

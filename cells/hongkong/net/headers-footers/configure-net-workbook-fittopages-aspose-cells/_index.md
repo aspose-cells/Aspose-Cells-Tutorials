@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells 配置 .NET 工作簿以獲得最佳頁面佈局，確保您的電子表格可以列印。非常適合報告產生和數據管理。"
-"title": "如何使用 Aspose.Cells&#58; 配置和保存 .NET 工作簿以供列印FitToPages 指南"
+"title": "如何使用 Aspose.Cells: 配置和保存 .NET 工作簿以供列印FitToPages 指南"
 "url": "/zh-hant/net/headers-footers/configure-net-workbook-fittopages-aspose-cells/"
 "weight": 1
 ---

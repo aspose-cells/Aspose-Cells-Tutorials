@@ -1,5 +1,5 @@
 ---
-title: "Render Specific Pages in Excel with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Render Specific Pages in Excel with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to render limited pages from an Excel file using Aspose.Cells for Java, including setup and optimization tips."
 date: "2025-04-08"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้การดำเนินการ Excel อัตโนมัติด้วย Aspose.Cells สำหรับ .NET ครอบคลุมการจัดการเวิร์กบุ๊ก การตั้งค่าสากล และการคำนวณแบบไดนามิก"
-"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET&#58; สมุดงานหลัก การดำเนินการและโลกาภิวัตน์"
+"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: สมุดงานหลัก การดำเนินการและโลกาภิวัตน์"
 "url": "/th/net/automation-batch-processing/excel-automation-aspose-cells-net-workbook-globalization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 透過「Ends With」功能自動執行 Excel 過濾。有效增強您的數據分析工作流程。"
-"title": "使用 Aspose.Cells for Java 在 Excel 中實作「以...結尾」自動過濾器&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 在 Excel 中實作「以...結尾」自動過濾器:綜合指南"
 "url": "/zh-hant/java/data-analysis/aspose-cells-java-autofilter-ends-with/"
 "weight": 1
 ---

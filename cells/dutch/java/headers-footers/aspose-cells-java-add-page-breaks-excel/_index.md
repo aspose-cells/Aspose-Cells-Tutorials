@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u pagina-einden toevoegt in Excel met Aspose.Cells voor Java, waarmee u uw gegevenspresentatie verbetert met efficiënte opmaak."
-"title": "Pagina-einden toevoegen in Excel met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Pagina-einden toevoegen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

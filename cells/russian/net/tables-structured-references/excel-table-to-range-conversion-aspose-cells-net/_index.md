@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как эффективно преобразовывать таблицы Excel в диапазоны с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, методы преобразования и практические приложения."
-"title": "Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/tables-structured-references/excel-table-to-range-conversion-aspose-cells-net/"
 "weight": 1
 ---

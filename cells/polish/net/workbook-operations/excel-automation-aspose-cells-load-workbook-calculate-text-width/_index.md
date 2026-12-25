@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować zadania programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów i obliczanie szerokości tekstu w komórkach."
-"title": "Automatyzacja programu Excel z Aspose.Cells dla platformy .NET&#58; Załaduj skoroszyt i oblicz szerokość tekstu"
+"title": "Automatyzacja programu Excel z Aspose.Cells dla platformy .NET: Załaduj skoroszyt i oblicz szerokość tekstu"
 "url": "/pl/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

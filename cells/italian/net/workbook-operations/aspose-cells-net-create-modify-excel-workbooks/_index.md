@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Impara a creare e modificare cartelle di lavoro Excel con Aspose.Cells .NET. Questa guida illustra la creazione di cartelle di lavoro, la manipolazione delle celle, gli effetti di testo come l'apice e il salvataggio efficiente."
-"title": "Tutorial Aspose.Cells .NET&#58; come creare e modificare facilmente cartelle di lavoro di Excel"
+"title": "Tutorial Aspose.Cells .NET: come creare e modificare facilmente cartelle di lavoro di Excel"
 "url": "/it/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/"
 "weight": 1
 ---

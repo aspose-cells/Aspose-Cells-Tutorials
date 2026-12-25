@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come caricare in modo efficiente cartelle di lavoro, accedere alle celle e tracciare i precedenti delle celle utilizzando Aspose.Cells per .NET. Migliora le tue competenze di manipolazione dei dati con la nostra guida completa."
-"title": "Operazioni della cartella di lavoro principale in Aspose.Cells .NET&#58; carica file Excel e traccia i precedenti delle celle in modo efficace"
+"title": "Operazioni della cartella di lavoro principale in Aspose.Cells .NET: carica file Excel e traccia i precedenti delle celle in modo efficace"
 "url": "/it/net/workbook-operations/aspose-cells-net-master-workbook-operations/"
 "weight": 1
 ---

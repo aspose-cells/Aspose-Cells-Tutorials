@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Een codetutorial voor Aspose.Cells Net"
-"title": "Maak een cirkeldiagram in .NET met Aspose.Cells&#58; een complete handleiding"
+"title": "Maak een cirkeldiagram in .NET met Aspose.Cells: een complete handleiding"
 "url": "/nl/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

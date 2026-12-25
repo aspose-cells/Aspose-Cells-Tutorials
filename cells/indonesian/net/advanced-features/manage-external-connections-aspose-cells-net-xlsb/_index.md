@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Pelajari cara mengelola koneksi eksternal dalam file XLSB menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup cara membaca, memodifikasi, dan menyimpan koneksi basis data secara efisien."
-"title": "Mengelola Koneksi Eksternal dalam File XLSB dengan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Mengelola Koneksi Eksternal dalam File XLSB dengan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/advanced-features/manage-external-connections-aspose-cells-net-xlsb/"
 "weight": 1
 ---

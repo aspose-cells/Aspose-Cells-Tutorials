@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengubah warna font secara efisien di file Excel dengan Aspose.Cells untuk Java. Tutorial langkah demi langkah ini mencakup semuanya mulai dari pengaturan hingga penerapan."
-"title": "Cara Mengubah Warna Font di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengubah Warna Font di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/change-font-color-aspose-cells-java-tutorial/"
 "weight": 1
 ---

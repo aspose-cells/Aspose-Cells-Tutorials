@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie kopiować nazwane zakresy w plikach Excela za pomocą Aspose.Cells dla .NET dzięki temu kompleksowemu przewodnikowi. Opanuj zarządzanie zakresami i zwiększ swoje umiejętności manipulowania danymi."
-"title": "Kopiowanie nazwanych zakresów w C# przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Kopiowanie nazwanych zakresów w C# przy użyciu Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/net/range-management/copy-named-ranges-csharp-aspose-cells-guide/"
 "weight": 1
 ---

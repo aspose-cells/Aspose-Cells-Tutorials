@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Узнайте, как эффективно разъединять ячейки в Excel с помощью Aspose.Cells для Java с помощью этого всеобъемлющего руководства. Идеально подходит для подготовки данных и создания отчетов."
-"title": "Как разъединить ячейки в Excel с помощью Aspose.Cells для Java&#58; Пошаговое руководство"
+"title": "Как разъединить ячейки в Excel с помощью Aspose.Cells для Java: Пошаговое руководство"
 "url": "/ru/java/range-management/aspose-cells-java-unmerging-excel-cells-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a gestionar columnas duplicadas en Excel con Aspose.Cells para .NET. Automatice la creación de libros, administre datos y exporte sin problemas."
-"title": "Aspose.Cells .NET&#58; Administra eficientemente columnas duplicadas en libros de Excel"
+"title": "Aspose.Cells .NET: Administra eficientemente columnas duplicadas en libros de Excel"
 "url": "/es/net/data-manipulation/aspose-cells-net-handle-duplicate-columns/"
 "weight": 1
 ---

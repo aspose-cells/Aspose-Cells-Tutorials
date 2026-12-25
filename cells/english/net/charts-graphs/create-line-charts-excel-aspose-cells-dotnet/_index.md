@@ -1,5 +1,5 @@
 ---
-title: "Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to create dynamic line charts in Excel using Aspose.Cells for .NET. This step-by-step guide covers setup, data population, chart customization, and saving your work."
 date: "2025-04-05"
 weight: 1

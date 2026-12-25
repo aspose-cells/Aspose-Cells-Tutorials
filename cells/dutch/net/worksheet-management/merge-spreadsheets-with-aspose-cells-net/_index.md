@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u meerdere werkbladen samenvoegt tot één werkblad met Aspose.Cells voor .NET, waarmee u gegevensbeheer stroomlijnt en Excel-taken efficiënt automatiseert."
-"title": "Werkbladen samenvoegen in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Werkbladen samenvoegen in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/"
 "weight": 1
 ---

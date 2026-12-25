@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการสร้างและปรับแต่งแผนภูมิ Excel โดยใช้ Aspose.Cells สำหรับ .NET พัฒนาทักษะการแสดงภาพข้อมูลของคุณด้วยบทช่วยสอนทีละขั้นตอนนี้"
-"title": "สร้างแผนภูมิ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "สร้างแผนภูมิ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/charts-graphs/excel-charts-aspose-cells-net-tutorial/"
 "weight": 1
 ---

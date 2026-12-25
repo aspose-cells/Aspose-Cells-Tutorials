@@ -1,5 +1,5 @@
 ---
-title: "How to Protect Excel Worksheets Using Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "How to Protect Excel Worksheets Using Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to secure your Excel worksheets with granular control using Aspose.Cells for Java. Implement protection and permissions to safeguard data."
 date: "2025-04-09"
 weight: 1

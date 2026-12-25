@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du skapar, sparar och anpassar sidinställningar i Excel-arbetsböcker med Aspose.Cells för Java. Perfekt för att automatisera rapporter och databehandling."
-"title": "Bemästra Aspose.Cells Java&#50; Instansiera och konfigurera Excel-arbetsböcker för effektiv sidlayout"
+"title": "Bemästra Aspose.Cells Java: Instansiera och konfigurera Excel-arbetsböcker för effektiv sidlayout"
 "url": "/sv/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

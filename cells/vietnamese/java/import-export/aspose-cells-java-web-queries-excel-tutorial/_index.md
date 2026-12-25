@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để quản lý truy vấn web trong sổ làm việc Excel. Nâng cao khả năng xử lý dữ liệu của bạn với hướng dẫn chi tiết này."
-"title": "Làm chủ Aspose.Cells Java cho truy vấn web trong Excel&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Aspose.Cells Java cho truy vấn web trong Excel: Hướng dẫn toàn diện"
 "url": "/vi/java/import-export/aspose-cells-java-web-queries-excel-tutorial/"
 "weight": 1
 ---

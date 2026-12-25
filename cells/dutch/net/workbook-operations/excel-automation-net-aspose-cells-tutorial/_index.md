@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-taken kunt automatiseren met .NET en Aspose.Cells. Deze handleiding behandelt het efficiënt openen, schrijven en opslaan van werkmappen."
-"title": "Excel-automatisering in .NET&#58; werkmappen openen, schrijven en opslaan met Aspose.Cells"
+"title": "Excel-automatisering in .NET: werkmappen openen, schrijven en opslaan met Aspose.Cells"
 "url": "/nl/net/workbook-operations/excel-automation-net-aspose-cells-tutorial/"
 "weight": 1
 ---

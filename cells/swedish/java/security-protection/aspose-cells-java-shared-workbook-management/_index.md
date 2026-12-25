@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du effektivt skapar och hanterar delade arbetsböcker med Aspose.Cells för Java. Förbättra samarbete, underhåll revisionsloggar och effektivisera dina Excel-hanteringsprocesser."
-"title": "Bemästra delade arbetsböcker i Java med Aspose.Cells&#5; En omfattande guide till säkerhet och skydd"
+"title": "Bemästra delade arbetsböcker i Java med Aspose.Cells: En omfattande guide till säkerhet och skydd"
 "url": "/sv/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

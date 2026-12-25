@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel 파일에서 쿼리 테이블 결과를 효율적으로 검색하는 방법을 알아보세요."
-"title": "Aspose.Cells for .NET을 사용하여 쿼리 테이블 결과를 검색하는 방법&#58; 종합 가이드"
+"title": "Aspose.Cells for .NET을 사용하여 쿼리 테이블 결과를 검색하는 방법: 종합 가이드"
 "url": "/ko/net/tables-structured-references/retrieve-query-table-results-aspose-cells-net/"
 "weight": 1
 ---

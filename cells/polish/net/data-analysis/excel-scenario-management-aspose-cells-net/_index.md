@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak programowo zarządzać scenariuszami programu Excel za pomocą narzędzia Aspose.Cells for .NET, co pozwoli Ci rozwinąć umiejętności analizy danych i automatyzacji."
-"title": "Opanuj zarządzanie scenariuszami w programie Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj zarządzanie scenariuszami w programie Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

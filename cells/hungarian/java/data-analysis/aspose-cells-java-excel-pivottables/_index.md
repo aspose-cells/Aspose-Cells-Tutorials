@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tanuld meg, hogyan hozhatsz létre és kezelhetsz Excel-munkafüzeteket és kimutatástáblákat az Aspose.Cells for Java segítségével. Egyszerűsítsd az adatelemzési feladataidat könnyedén."
-"title": "Az Aspose.Cells Java-ban való elsajátítása&#58; Excel-munkafüzetek és kimutatástáblák hatékony létrehozása"
+"title": "Az Aspose.Cells Java-ban való elsajátítása: Excel-munkafüzetek és kimutatástáblák hatékony létrehozása"
 "url": "/hu/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

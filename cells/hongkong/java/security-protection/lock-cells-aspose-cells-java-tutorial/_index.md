@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 鎖定 Excel 工作簿中的儲存格。透過逐步說明和最佳實踐來保護您的資料。"
-"title": "使用 Aspose.Cells for Java 鎖定 Excel 中的儲存格&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 鎖定 Excel 中的儲存格:綜合指南"
 "url": "/zh-hant/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

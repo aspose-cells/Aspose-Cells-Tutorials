@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a cargar y guardar eficientemente libros de Excel como archivos PDF de una sola página por hoja con Aspose.Cells para Java. Esta guía explica cómo cargar sin gráficos, las opciones de guardado y ofrece consejos de rendimiento."
-"title": "Cargar y guardar Excel como PDF con Aspose.Cells Java&#58; una guía completa"
+"title": "Cargar y guardar Excel como PDF con Aspose.Cells Java: una guía completa"
 "url": "/es/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/"
 "weight": 1
 ---

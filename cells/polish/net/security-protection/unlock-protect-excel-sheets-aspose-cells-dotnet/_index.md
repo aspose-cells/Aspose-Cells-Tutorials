@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak odblokować i zabezpieczyć arkusze Excela za pomocą Aspose.Cells w C#. Ten przewodnik obejmuje odblokowywanie wszystkich kolumn, blokowanie określonych kolumn i zabezpieczanie arkuszy kalkulacyjnych."
-"title": "Odblokuj i chroń arkusze Excela za pomocą Aspose.Cells w C#&#58; Kompletny przewodnik"
+"title": "Odblokuj i chroń arkusze Excela za pomocą Aspose.Cells w C#: Kompletny przewodnik"
 "url": "/pl/net/security-protection/unlock-protect-excel-sheets-aspose-cells-dotnet/"
 "weight": 1
 ---

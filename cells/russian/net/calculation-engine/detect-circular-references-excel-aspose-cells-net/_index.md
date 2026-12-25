@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как обнаружить циклические ссылки в файлах Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Обнаружение циклических ссылок в Excel с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Обнаружение циклических ссылок в Excel с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/calculation-engine/detect-circular-references-excel-aspose-cells-net/"
 "weight": 1
 ---

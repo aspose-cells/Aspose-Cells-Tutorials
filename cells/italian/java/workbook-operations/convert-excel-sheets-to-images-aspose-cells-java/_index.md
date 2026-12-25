@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come convertire facilmente fogli Excel in immagini di alta qualità utilizzando Aspose.Cells per Java. Perfetto per presentazioni, report e integrazioni web."
-"title": "Convertire fogli Excel in immagini con Aspose.Cells in Java&#58; una guida completa"
+"title": "Convertire fogli Excel in immagini con Aspose.Cells in Java: una guida completa"
 "url": "/it/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/"
 "weight": 1
 ---

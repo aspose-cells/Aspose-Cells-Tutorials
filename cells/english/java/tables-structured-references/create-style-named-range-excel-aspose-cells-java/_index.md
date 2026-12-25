@@ -1,5 +1,5 @@
 ---
-title: "Create & Style Named Ranges in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "Create & Style Named Ranges in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to create and style named ranges in Excel using Aspose.Cells for Java. Enhance your data management with this step-by-step guide."
 date: "2025-04-07"
 weight: 1

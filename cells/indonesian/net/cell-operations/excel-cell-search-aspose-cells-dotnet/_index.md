@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mencari dan mengekstrak data secara efisien dalam file Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan teknik lanjutan."
-"title": "Menguasai Pencarian Sel Excel dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Pencarian Sel Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

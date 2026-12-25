@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come creare e implementare funzioni personalizzate in Excel utilizzando Aspose.Cells per .NET. Migliora i tuoi fogli di calcolo con calcoli personalizzati."
-"title": "Come implementare funzioni personalizzate in Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Come implementare funzioni personalizzate in Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/formulas-functions/implement-custom-functions-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как интегрировать .NET DataTables и Aspose.Cells Smart Markers для динамических отчетов Excel. Следуйте этому пошаговому руководству, чтобы легко автоматизировать задачи электронных таблиц в ваших приложениях .NET."
-"title": "Интеграция .NET DataTable с Aspose.Cells Smart Markers&#58; пошаговое руководство"
+"title": "Интеграция .NET DataTable с Aspose.Cells Smart Markers: пошаговое руководство"
 "url": "/ru/net/import-export/net-data-table-aspose-cells-smart-markers-integration-guide/"
 "weight": 1
 ---

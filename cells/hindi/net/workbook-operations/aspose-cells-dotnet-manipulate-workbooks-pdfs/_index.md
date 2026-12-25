@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aspose.Cells Net के लिए एक कोड ट्यूटोरियल"
-"title": "Aspose.Cells .NET&#58; कार्यपुस्तिकाओं और PDFs में हेरफेर करें"
+"title": "Aspose.Cells .NET: कार्यपुस्तिकाओं और PDFs में हेरफेर करें"
 "url": "/hi/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

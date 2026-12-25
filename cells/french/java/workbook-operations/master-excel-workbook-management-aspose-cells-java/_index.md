@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Maîtrisez la gestion des classeurs Excel en Java avec ce guide complet sur l'utilisation d'Aspose.Cells pour créer, styliser et automatiser efficacement les tâches Excel."
-"title": "Gestion des classeurs Excel en Java &#58; guide complet avec Aspose.Cells"
+"title": "Gestion des classeurs Excel en Java: guide complet avec Aspose.Cells"
 "url": "/fr/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как интегрировать Aspose.Cells для .NET в свой проект, чтобы создавать предварительные просмотры рабочих книг и листов, повышая качество представления в ваших приложениях."
-"title": "Aspose.Cells .NET&#58; Реализует предварительный просмотр печати для рабочих книг и листов Excel"
+"title": "Aspose.Cells .NET: Реализует предварительный просмотр печати для рабочих книг и листов Excel"
 "url": "/ru/net/headers-footers/aspose-cells-net-print-preview-workbooks-worksheets/"
 "weight": 1
 ---

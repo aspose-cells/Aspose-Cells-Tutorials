@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Ein Code-Tutorial für Aspose.Words Java"
-"title": "Excel-Automatisierung mit Aspose.Cells&#58; Text laden, speichern, ersetzen"
+"title": "Excel-Automatisierung mit Aspose.Cells: Text laden, speichern, ersetzen"
 "url": "/de/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

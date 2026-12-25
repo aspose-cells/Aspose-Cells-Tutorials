@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak ustawić marginesy strony, wyśrodkować zawartość i dostosować nagłówki/stopki w programie Excel za pomocą Aspose.Cells dla .NET. Idealne do tworzenia profesjonalnych raportów."
-"title": "Ustawianie marginesów strony w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Ustawianie marginesów strony w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

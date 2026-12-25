@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menangani grafik ODS secara efisien menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup cara memuat, mengakses, dan mengambil subjudul grafik di aplikasi .NET Anda."
-"title": "Penanganan Bagan ODS Master dengan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Penanganan Bagan ODS Master dengan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/mastering-ods-chart-handling-aspose-cells-net/"
 "weight": 1
 ---

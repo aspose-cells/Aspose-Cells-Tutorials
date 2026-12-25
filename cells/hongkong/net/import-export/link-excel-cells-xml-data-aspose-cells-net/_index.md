@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將動態 XML 資料無縫整合到 Excel 中。本教程涵蓋設定、連結技術和實際應用。"
-"title": "使用 Aspose.Cells .NET&#58; 將 Excel 儲存格連結到 XML 資料綜合指南"
+"title": "使用 Aspose.Cells .NET: 將 Excel 儲存格連結到 XML 資料綜合指南"
 "url": "/zh-hant/net/import-export/link-excel-cells-xml-data-aspose-cells-net/"
 "weight": 1
 ---

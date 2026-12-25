@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Kuasai manipulasi buku kerja di Java dengan Aspose.Cells. Pelajari cara mengakses, memodifikasi, dan menyimpan file Excel dengan mudah."
-"title": "Manipulasi Buku Kerja Java Excel menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Manipulasi Buku Kerja Java Excel menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/java/workbook-operations/java-aspose-cells-workbook-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Meistern Sie die Sicherheit von Excel-Dateien, indem Sie lernen, wie Sie verschlüsselte Arbeitsmappen laden und Passwörter mit Aspose.Cells in .NET validieren. Verbessern Sie mühelos den Datenschutz."
-"title": "Excel-Dateisicherheit&#58; Laden und Validieren von Passwörtern mit Aspose.Cells für .NET"
+"title": "Excel-Dateisicherheit: Laden und Validieren von Passwörtern mit Aspose.Cells für .NET"
 "url": "/de/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

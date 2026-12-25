@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells for .NET 有效率地讀取 Excel 檔案中的執行緒註釋，從而增強您的資料管理和協作技能。"
-"title": "使用 Aspose.Cells .NET&#58; 讀取 Excel 中的執行緒註解綜合指南"
+"title": "使用 Aspose.Cells .NET: 讀取 Excel 中的執行緒註解綜合指南"
 "url": "/zh-hant/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

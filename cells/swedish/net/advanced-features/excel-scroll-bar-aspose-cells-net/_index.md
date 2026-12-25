@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Lär dig hur du hanterar synligheten av rullningslister i Excel-filer med Aspose.Cells för .NET. Förbättra användarupplevelsen och optimera prestandan med vår steg-för-steg-guide."
-"title": "Styr Excel-rullningslister med Aspose.Cells .NET&#58; En omfattande guide för utvecklare"
+"title": "Styr Excel-rullningslister med Aspose.Cells .NET: En omfattande guide för utvecklare"
 "url": "/sv/net/advanced-features/excel-scroll-bar-aspose-cells-net/"
 "weight": 1
 ---

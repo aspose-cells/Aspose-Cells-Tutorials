@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menggabungkan sel dan menerapkan gaya menggunakan Aspose.Cells untuk .NET. Tingkatkan otomatisasi Excel Anda dengan font, warna, dan fungsi sel gabungan yang disesuaikan."
-"title": "Aspose.Cells untuk .NET&#58; Menguasai Penggabungan dan Penataan Sel di Buku Kerja Excel"
+"title": "Aspose.Cells untuk .NET: Menguasai Penggabungan dan Penataan Sel di Buku Kerja Excel"
 "url": "/id/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้การจัดการไฟล์ Excel อย่างเชี่ยวชาญโดยใช้ Aspose.Cells สำหรับ .NET เรียนรู้การโหลด บันทึก และปรับเปลี่ยนรูปร่างในไฟล์ Excel ได้อย่างง่ายดาย"
-"title": "การจัดการไฟล์ Excel ด้วย Aspose.Cells .NET&#58; โหลด บันทึก และปรับเปลี่ยนรูปร่าง"
+"title": "การจัดการไฟล์ Excel ด้วย Aspose.Cells .NET: โหลด บันทึก และปรับเปลี่ยนรูปร่าง"
 "url": "/th/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

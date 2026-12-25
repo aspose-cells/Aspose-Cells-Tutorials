@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động xác thực dữ liệu trong Excel bằng Aspose.Cells với Java. Hướng dẫn này bao gồm việc tạo sổ làm việc, thiết lập xác thực dữ liệu và các biện pháp tốt nhất để đảm bảo tính toàn vẹn của dữ liệu."
-"title": "Làm chủ xác thực dữ liệu Excel trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ xác thực dữ liệu Excel trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-validation/excel-data-validation-java-aspose-cells-tutorial/"
 "weight": 1
 ---

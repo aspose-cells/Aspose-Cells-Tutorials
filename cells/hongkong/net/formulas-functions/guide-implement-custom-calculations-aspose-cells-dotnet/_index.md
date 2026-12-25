@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 透過自訂邏輯增強類似 Excel 的計算。本指南涵蓋設定、實施和實際應用。"
-"title": "在 Aspose.Cells for .NET 中實作自訂計算&#58;綜合指南"
+"title": "在 Aspose.Cells for .NET 中實作自訂計算:綜合指南"
 "url": "/zh-hant/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

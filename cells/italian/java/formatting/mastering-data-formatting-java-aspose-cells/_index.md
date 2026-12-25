@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come padroneggiare la formattazione dei dati in Java con Aspose.Cells. Questa guida tratta la configurazione, gli stili personalizzati, la formattazione condizionale e altro ancora."
-"title": "Formattazione dei dati master in Java utilizzando Aspose.Cells&#58; una guida completa"
+"title": "Formattazione dei dati master in Java utilizzando Aspose.Cells: una guida completa"
 "url": "/it/java/formatting/mastering-data-formatting-java-aspose-cells/"
 "weight": 1
 ---

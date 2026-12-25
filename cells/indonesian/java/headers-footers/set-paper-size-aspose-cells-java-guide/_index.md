@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara mengatur dan mengambil ukuran kertas seperti A4, A3, A2, dan Letter menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semuanya mulai dari pengaturan hingga konfigurasi lanjutan."
-"title": "Pengaturan Ukuran Kertas Utama di Aspose.Cells Java&#58; Konfigurasikan Header & Footer dengan Mudah"
+"title": "Pengaturan Ukuran Kertas Utama di Aspose.Cells Java: Konfigurasikan Header & Footer dengan Mudah"
 "url": "/id/java/headers-footers/set-paper-size-aspose-cells-java-guide/"
 "weight": 1
 ---

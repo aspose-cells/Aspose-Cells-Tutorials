@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Ismerje meg, hogyan ellenőrizheti az Aspose.Cells Java verzióját, és hogyan tölthet be beágyazott XML-térképeket tartalmazó Excel-fájlokat. Ez az útmutató lépésről lépésre bemutatja a zökkenőmentes adatkezelést."
-"title": "Aspose.Cells Java-ban&#58; Verzió ellenőrzése és XML-térképek betöltése Excel fájlokban"
+"title": "Aspose.Cells Java-ban: Verzió ellenőrzése és XML-térképek betöltése Excel fájlokban"
 "url": "/hu/java/import-export/aspose-cells-java-version-xml-map-loading/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a convertir sin problemas libros de Excel en archivos SVG escalables con esta guía paso a paso sobre el uso de Aspose.Cells para Java, perfecto para aplicaciones web y presentaciones."
-"title": "Convertir hojas de Excel a SVG con Aspose.Cells Java&#58; una guía completa"
+"title": "Convertir hojas de Excel a SVG con Aspose.Cells Java: una guía completa"
 "url": "/es/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-taken kunt automatiseren met Aspose.Cells voor Java. Deze handleiding behandelt het efficiënt laden van werkmappen en het vinden van gegevens."
-"title": "Excel-automatisering met Aspose.Cells Java&#58; gegevens laden en zoeken in werkmappen"
+"title": "Excel-automatisering met Aspose.Cells Java: gegevens laden en zoeken in werkmappen"
 "url": "/nl/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

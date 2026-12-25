@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Pelajari cara mengotomatiskan tugas Excel dengan menambahkan teks, komentar, dan gambar menggunakan Aspose.Cells untuk .NET. Sederhanakan proses pengelolaan data Anda secara efisien."
-"title": "Otomatisasi Excel dengan Aspose.Cells&#58; Menambahkan Teks, Komentar, dan Gambar di Sel"
+"title": "Otomatisasi Excel dengan Aspose.Cells: Menambahkan Teks, Komentar, dan Gambar di Sel"
 "url": "/id/net/images-shapes/excel-automation-aspose-cells-net-add-text-comments-images/"
 "weight": 1
 ---

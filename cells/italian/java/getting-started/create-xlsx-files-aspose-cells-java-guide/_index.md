@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come creare e gestire file XLSX in Java con Aspose.Cells. Questa guida completa illustra la configurazione, l'implementazione e la risoluzione dei problemi."
-"title": "Creare file XLSX utilizzando Aspose.Cells Java&#58; una guida completa per gli sviluppatori"
+"title": "Creare file XLSX utilizzando Aspose.Cells Java: una guida completa per gli sviluppatori"
 "url": "/it/java/getting-started/create-xlsx-files-aspose-cells-java-guide/"
 "weight": 1
 ---

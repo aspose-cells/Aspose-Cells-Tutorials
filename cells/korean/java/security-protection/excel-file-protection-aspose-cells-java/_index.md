@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Java에서 Aspose.Cells를 사용하여 Excel 파일을 보호하는 방법을 알아보세요. 이 가이드에서는 워크시트를 안전하게 로드하고, 액세스하고, 보호하고, 저장하는 방법을 다룹니다."
-"title": "Java로 Excel 파일 보호하기&#58; Aspose.Cells를 사용하여 워크시트 보호하기 가이드"
+"title": "Java로 Excel 파일 보호하기: Aspose.Cells를 사용하여 워크시트 보호하기 가이드"
 "url": "/ko/java/security-protection/excel-file-protection-aspose-cells-java/"
 "weight": 1
 ---

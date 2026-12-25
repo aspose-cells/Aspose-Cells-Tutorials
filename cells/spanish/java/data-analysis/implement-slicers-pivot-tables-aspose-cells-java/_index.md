@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a agregar segmentaciones de datos a tablas dinámicas mediante programación con Aspose.Cells para Java. Esta guía abarca la configuración, la carga de libros de trabajo y la mejora de la interactividad de los datos con ejemplos de código detallados."
-"title": "Cómo implementar segmentaciones de datos en tablas dinámicas con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo implementar segmentaciones de datos en tablas dinámicas con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/"
 "weight": 1
 ---

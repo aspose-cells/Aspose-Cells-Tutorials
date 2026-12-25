@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a administrar las advertencias de sustitución de fuentes al convertir archivos Excel con Aspose.Cells para Java, garantizando la integridad del documento y la consistencia del diseño."
-"title": "Gestión de advertencias de sustitución de fuentes en Aspose.Cells para Java&#58; una guía completa"
+"title": "Gestión de advertencias de sustitución de fuentes en Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

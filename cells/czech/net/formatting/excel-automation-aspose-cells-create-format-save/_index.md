@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se automatizovat úlohy v Excelu pomocí Aspose.Cells pro .NET. Tato příručka se zabývá vytvářením sešitů, formátováním a ukládáním dat a zvyšuje tak vaši produktivitu."
-"title": "Automatizace Excelu s Aspose.Cells .NET&#58; Efektivní vytváření, formátování a ukládání sešitů"
+"title": "Automatizace Excelu s Aspose.Cells .NET: Efektivní vytváření, formátování a ukládání sešitů"
 "url": "/cs/net/formatting/excel-automation-aspose-cells-create-format-save/"
 "weight": 1
 ---

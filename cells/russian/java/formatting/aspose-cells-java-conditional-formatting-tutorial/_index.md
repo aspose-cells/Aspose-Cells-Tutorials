@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как применять условное форматирование с помощью Aspose.Cells для Java для улучшения визуализации данных и создания профессиональных отчетов Excel."
-"title": "Освоение условного форматирования в Aspose.Cells Java&#58; Полное руководство"
+"title": "Освоение условного форматирования в Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/formatting/aspose-cells-java-conditional-formatting-tutorial/"
 "weight": 1
 ---

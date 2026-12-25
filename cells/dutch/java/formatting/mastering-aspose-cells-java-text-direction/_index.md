@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u de tekstrichting in Excel-cellen instelt met Aspose.Cells voor Java. Deze handleiding behandelt het maken van werkmappen, het instellen van celwaarden en het opslaan van bestanden."
-"title": "Tekstrichting in Excel-cellen beheersen met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Tekstrichting in Excel-cellen beheersen met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting/mastering-aspose-cells-java-text-direction/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak skonfigurować plik Excel dla rozmiaru papieru A4 za pomocą Aspose.Cells Java. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Ustawianie rozmiaru papieru A4 w programie Excel za pomocą Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Ustawianie rozmiaru papieru A4 w programie Excel za pomocą Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

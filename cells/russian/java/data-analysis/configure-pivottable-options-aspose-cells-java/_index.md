@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как настроить параметры PivotTable с помощью Aspose.Cells в Java, включая отображение значений NULL и сохранение изменений. Улучшите свои навыки анализа данных сегодня."
-"title": "Настройка параметров сводной таблицы в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Настройка параметров сводной таблицы в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/data-analysis/configure-pivottable-options-aspose-cells-java/"
 "weight": 1
 ---

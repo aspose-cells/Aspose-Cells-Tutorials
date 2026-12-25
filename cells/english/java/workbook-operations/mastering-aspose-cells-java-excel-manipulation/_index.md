@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells for Java&#58; Comprehensive Guide to Excel Workbook Manipulation"
+title: "Aspose.Cells for Java: Comprehensive Guide to Excel Workbook Manipulation"
 description: "Master Aspose.Cells for Java with this step-by-step tutorial on manipulating Excel workbooks. Learn how to apply licenses, create, and modify workbooks efficiently."
 date: "2025-04-07"
 weight: 1

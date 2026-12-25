@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara mengotomatiskan tugas Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pembuatan buku kerja, manajemen proyek VBA, dan penambahan referensi."
-"title": "Menguasai Aspose.Cells Java&#58; Membuat dan Mengelola Buku Kerja Excel Secara Efisien"
+"title": "Menguasai Aspose.Cells Java: Membuat dan Mengelola Buku Kerja Excel Secara Efisien"
 "url": "/id/java/workbook-operations/master-aspose-cells-java-create-excel-workbooks/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment améliorer vos fichiers Excel en appliquant des effets de brillance avec Aspose.Cells pour .NET. Ce guide explique comment charger des classeurs, modifier des formes et enregistrer les modifications."
-"title": "Maîtriser les effets de brillance Excel avec Aspose.Cells .NET &#58; Guide étape par étape pour la mise en forme et l'enregistrement des modifications"
+"title": "Maîtriser les effets de brillance Excel avec Aspose.Cells .NET: Guide étape par étape pour la mise en forme et l'enregistrement des modifications"
 "url": "/fr/net/formatting/aspose-cells-net-glow-effects-save-changes/"
 "weight": 1
 ---

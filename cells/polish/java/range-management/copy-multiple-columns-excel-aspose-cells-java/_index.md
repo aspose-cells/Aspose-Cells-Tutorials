@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zautomatyzować kopiowanie wielu kolumn w arkuszu kalkulacyjnym programu Excel za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje konfigurację, implementację i rozwiązywanie problemów."
-"title": "Jak kopiować wiele kolumn w programie Excel za pomocą Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Jak kopiować wiele kolumn w programie Excel za pomocą Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

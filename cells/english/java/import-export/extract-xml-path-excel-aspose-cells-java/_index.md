@@ -1,5 +1,5 @@
 ---
-title: "Extract XML Path from Excel Using Aspose.Cells Java&#58; A Step-by-Step Guide"
+title: "Extract XML Path from Excel Using Aspose.Cells Java: A Step-by-Step Guide"
 description: "Learn how to extract XML paths from Excel tables using Aspose.Cells for Java. This guide covers setup, code examples, and practical applications for seamless data integration."
 date: "2025-04-09"
 weight: 1

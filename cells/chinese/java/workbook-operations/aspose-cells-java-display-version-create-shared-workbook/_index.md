@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Words Java 代码教程"
-"title": "Aspose.Cells Java&#58;显示版本并创建共享工作簿"
+"title": "Aspose.Cells Java:显示版本并创建共享工作簿"
 "url": "/zh/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/"
 "weight": 1
 ---

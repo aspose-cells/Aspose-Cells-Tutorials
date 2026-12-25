@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 將文件作為 OLE 物件無縫整合到 Excel 電子表格中。有效增強您的資料處理任務。"
-"title": "如何使用 Aspose.Cells Java 為 Excel 新增 OLE 物件&#58;綜合指南"
+"title": "如何使用 Aspose.Cells Java 為 Excel 新增 OLE 物件:綜合指南"
 "url": "/zh-hant/java/ole-objects-embedded-content/aspose-cells-java-add-ole-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "เรียนรู้วิธีการแยกและบันทึกภาพพื้นหลัง ODS โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือที่ครอบคลุมนี้"
-"title": "แยกภาพพื้นหลัง ODS โดยใช้ Aspose.Cells สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "แยกภาพพื้นหลัง ODS โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

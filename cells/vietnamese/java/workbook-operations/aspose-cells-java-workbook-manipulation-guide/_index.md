@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Học cách tự động hóa thao tác sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm cách tạo, sửa đổi và lưu sổ làm việc hiệu quả."
-"title": "Làm chủ thao tác sổ làm việc với Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác sổ làm việc với Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/aspose-cells-java-workbook-manipulation-guide/"
 "weight": 1
 ---

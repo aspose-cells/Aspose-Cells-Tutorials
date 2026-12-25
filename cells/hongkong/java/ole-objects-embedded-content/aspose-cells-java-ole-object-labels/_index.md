@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 修改和驗證 Excel 中的 OLE 物件標籤。本指南涵蓋設定、編碼範例和實際應用。"
-"title": "使用 Aspose.Cells Java 修改和驗證 Excel 中的 OLE 物件標籤&#58;綜合指南"
+"title": "使用 Aspose.Cells Java 修改和驗證 Excel 中的 OLE 物件標籤:綜合指南"
 "url": "/zh-hant/java/ole-objects-embedded-content/aspose-cells-java-ole-object-labels/"
 "weight": 1
 ---

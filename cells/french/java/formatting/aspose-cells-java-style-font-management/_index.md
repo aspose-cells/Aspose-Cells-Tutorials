@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à gérer les styles et les polices dans les fichiers Excel avec Aspose.Cells pour Java. Ce guide couvre la configuration du classeur, la création de styles et la personnalisation des polices."
-"title": "Maîtriser Aspose.Cells pour Java &#58; Guide avancé de gestion des styles et des polices Excel"
+"title": "Maîtriser Aspose.Cells pour Java: Guide avancé de gestion des styles et des polices Excel"
 "url": "/fr/java/formatting/aspose-cells-java-style-font-management/"
 "weight": 1
 ---

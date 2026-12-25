@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć, zarządzać i manipulować skoroszytami programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje zarządzanie katalogami, operacje skoroszytu i techniki stylizacji."
-"title": "Opanuj zarządzanie skoroszytami programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj zarządzanie skoroszytami programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/excel-workbook-management-aspose-cells-net/"
 "weight": 1
 ---

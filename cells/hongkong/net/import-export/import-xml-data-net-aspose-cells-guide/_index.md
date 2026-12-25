@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 將 XML 資料無縫地匯入 Excel。本逐步指南涵蓋設定、程式碼範例和最佳實務。"
-"title": "如何使用 Aspose.Cells for .NET 將 XML 資料匯入 Excel&#58;逐步指南"
+"title": "如何使用 Aspose.Cells for .NET 將 XML 資料匯入 Excel:逐步指南"
 "url": "/zh-hant/net/import-export/import-xml-data-net-aspose-cells-guide/"
 "weight": 1
 ---

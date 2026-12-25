@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengonversi string menjadi nilai numerik di Excel dengan Aspose.Cells .NET. Panduan ini menyediakan petunjuk langkah demi langkah untuk konversi data yang lancar, memastikan keakuratan dan efisiensi."
-"title": "Mengubah String Menjadi Angka di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Mengubah String Menjadi Angka di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/cell-operations/convert-strings-to-numbers-aspose-cells-net/"
 "weight": 1
 ---

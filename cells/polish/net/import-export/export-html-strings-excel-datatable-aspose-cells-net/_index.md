@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak eksportować ciągi HTML z komórek Excela do DataTable przy użyciu Aspose.Cells dla .NET. Ten kompleksowy przewodnik obejmuje instalację, konfigurację i implementację."
-"title": "Eksportowanie ciągów HTML z programu Excel do tabeli DataTable przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Eksportowanie ciągów HTML z programu Excel do tabeli DataTable przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du använder Aspose.Cells för Java för att skapa arbetsböcker, lägga till kalkylblad och anpassa sidnummer effektivt."
-"title": "Aspose.Cells Java&#58; Skapa en arbetsbok och ange sidnummer i kalkylblad"
+"title": "Aspose.Cells Java: Skapa en arbetsbok och ange sidnummer i kalkylblad"
 "url": "/sv/java/headers-footers/aspose-cells-java-workbook-page-setup/"
 "weight": 1
 ---

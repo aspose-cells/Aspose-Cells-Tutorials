@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как управлять предупреждениями о замене шрифтов при конвертации файлов Excel с помощью Aspose.Cells для Java, обеспечивая целостность документа и согласованность макета."
-"title": "Управление предупреждениями о замене шрифтов в Aspose.Cells для Java&#58; Полное руководство"
+"title": "Управление предупреждениями о замене шрифтов в Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

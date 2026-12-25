@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come importare dati JSON in Excel in modo efficiente utilizzando Aspose.Cells per Java. Questa guida illustra la configurazione, l'analisi e l'esportazione dei dati in modo semplice e intuitivo."
-"title": "Importare in modo efficiente JSON in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Importare in modo efficiente JSON in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/import-export/import-json-to-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Làm chủ Aspose.Cells for Java với hướng dẫn từng bước này về cách thao tác sổ làm việc Excel. Tìm hiểu cách áp dụng giấy phép, tạo và sửa đổi sổ làm việc hiệu quả."
-"title": "Aspose.Cells for Java&#58; Hướng dẫn toàn diện về thao tác bảng tính Excel"
+"title": "Aspose.Cells for Java: Hướng dẫn toàn diện về thao tác bảng tính Excel"
 "url": "/vi/java/workbook-operations/mastering-aspose-cells-java-excel-manipulation/"
 "weight": 1
 ---

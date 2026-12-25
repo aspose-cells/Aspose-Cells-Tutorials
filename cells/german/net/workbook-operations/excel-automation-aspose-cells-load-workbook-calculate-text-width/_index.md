@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben mit Aspose.Cells für .NET automatisieren. Diese Anleitung behandelt das Laden von Arbeitsmappen und die Berechnung der Textbreite in Zellen."
-"title": "Excel-Automatisierung mit Aspose.Cells für .NET&#58; Arbeitsmappe laden und Textbreite berechnen"
+"title": "Excel-Automatisierung mit Aspose.Cells für .NET: Arbeitsmappe laden und Textbreite berechnen"
 "url": "/de/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

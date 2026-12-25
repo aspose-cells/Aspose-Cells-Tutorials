@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 有效地管理 Excel 工作簿。本教學涵蓋開啟檔案、取消分組行/列以及最佳化您的環境。"
-"title": "掌握 .NET 中的 Excel 工作簿&#58;使用 Aspose.Cells 開啟和取消分組行和列"
+"title": "掌握 .NET 中的 Excel 工作簿:使用 Aspose.Cells 開啟和取消分組行和列"
 "url": "/zh-hant/net/workbook-operations/excel-workbooks-aspose-cells-net-ungrouping/"
 "weight": 1
 ---

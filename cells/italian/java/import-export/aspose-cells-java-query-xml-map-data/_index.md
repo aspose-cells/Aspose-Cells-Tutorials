@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come interrogare in modo efficiente i dati XML delle mappe collegate ai file Excel utilizzando Aspose.Cells per Java. Migliora le tue competenze di gestione dei dati con la nostra guida completa."
-"title": "Padroneggiare Aspose.Cells Java&#58; interrogazione e manipolazione dei dati di mappe XML in Excel"
+"title": "Padroneggiare Aspose.Cells Java: interrogazione e manipolazione dei dati di mappe XML in Excel"
 "url": "/it/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

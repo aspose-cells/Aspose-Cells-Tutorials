@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "XLSB dosyalarını Aspose.Cells for Java kullanarak makro etkin XLSM çalışma kitaplarına nasıl dönüştüreceğinizi öğrenin. Kod örnekleri ve en iyi uygulamalar içeren bu kapsamlı kılavuzu izleyin."
-"title": "Java için Aspose.Cells Kullanarak XLSB'yi XLSM'ye Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.Cells Kullanarak XLSB'yi XLSM'ye Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/java/workbook-operations/convert-xlsb-to-xlsm-aspose-cells-java/"
 "weight": 1
 ---

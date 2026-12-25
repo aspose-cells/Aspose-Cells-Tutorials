@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come creare e gestire in modo efficiente le tabelle pivot in Java utilizzando Aspose.Cells. Questa guida passo passo copre tutto, dalla configurazione alle tecniche avanzate di analisi dei dati."
-"title": "Padroneggia le tabelle pivot in Java con Aspose.Cells&#58; una guida completa per l'analisi dei dati"
+"title": "Padroneggia le tabelle pivot in Java con Aspose.Cells: una guida completa per l'analisi dei dati"
 "url": "/it/java/data-analysis/master-pivot-tables-java-aspose-cells-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel'de stil tabanlı hücre aramalarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, kurulumu, stile göre aramayı ve hücreleri programatik olarak değiştirmeyi kapsar."
-"title": "Java için Aspose.Cells'i uygulayın&#58; Excel'de Stil Tabanlı Hücre Aramasında Ustalaşma"
+"title": "Java için Aspose.Cells'i uygulayın: Excel'de Stil Tabanlı Hücre Aramasında Ustalaşma"
 "url": "/tr/java/formatting/implement-aspose-cells-java-style-cell-search/"
 "weight": 1
 ---

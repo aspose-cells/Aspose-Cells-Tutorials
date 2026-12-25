@@ -1,5 +1,5 @@
 ---
-title: "Mastering Text Direction in Excel Cells with Aspose.Cells for Java&#58; A Comprehensive Guide"
+title: "Mastering Text Direction in Excel Cells with Aspose.Cells for Java: A Comprehensive Guide"
 description: "Learn how to set text direction in Excel cells using Aspose.Cells for Java. This guide covers creating workbooks, setting cell values, and saving files."
 date: "2025-04-07"
 weight: 1

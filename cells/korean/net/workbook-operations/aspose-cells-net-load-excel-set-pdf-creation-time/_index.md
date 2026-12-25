@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET에서 Aspose.Cells를 사용하여 Excel 파일을 로드하고 PDF 생성 시간을 사용자 지정하는 방법을 알아보세요. 문서 관리 워크플로를 효율적으로 개선하세요."
-"title": "Aspose.Cells 마스터하기&#58; .NET에서 Excel 파일 로드 및 PDF 생성 시간 설정"
+"title": "Aspose.Cells 마스터하기: .NET에서 Excel 파일 로드 및 PDF 생성 시간 설정"
 "url": "/ko/net/workbook-operations/aspose-cells-net-load-excel-set-pdf-creation-time/"
 "weight": 1
 ---

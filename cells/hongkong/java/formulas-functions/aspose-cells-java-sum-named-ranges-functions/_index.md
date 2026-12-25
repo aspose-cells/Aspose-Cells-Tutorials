@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用命名範圍和 Aspose.Cells for Java 自動計算多個 Excel 表的總和。掌握高效率的資料處理工作流程。"
-"title": "在 Aspose.Cells Java 中使用命名範圍求和值&#58;完整指南"
+"title": "在 Aspose.Cells Java 中使用命名範圍求和值:完整指南"
 "url": "/zh-hant/java/formulas-functions/aspose-cells-java-sum-named-ranges-functions/"
 "weight": 1
 ---

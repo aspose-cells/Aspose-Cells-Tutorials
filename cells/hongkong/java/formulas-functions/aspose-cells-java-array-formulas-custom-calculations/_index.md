@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "學習使用 Aspose.Cells for Java 設定陣列公式、應用數字樣式、自訂計算以及高效保存工作簿。"
-"title": "使用 Aspose.Cells Java 掌握 Excel 陣列公式&#58;簡化計算與格式化"
+"title": "使用 Aspose.Cells Java 掌握 Excel 陣列公式:簡化計算與格式化"
 "url": "/zh-hant/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/"
 "weight": 1
 ---

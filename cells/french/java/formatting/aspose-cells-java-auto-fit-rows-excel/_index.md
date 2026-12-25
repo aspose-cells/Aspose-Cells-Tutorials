@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à utiliser Aspose.Cells pour Java pour ajuster automatiquement la hauteur des lignes dans les classeurs Excel, garantissant ainsi une présentation des données soignée et lisible."
-"title": "Ajuster automatiquement les lignes dans Excel à l'aide d'Aspose.Cells pour Java &#58; un guide complet"
+"title": "Ajuster automatiquement les lignes dans Excel à l'aide d'Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/formatting/aspose-cells-java-auto-fit-rows-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Cells for Java-t képek és képletek Excel-munkafüzetekhez való hozzáadásához, ezáltal fejlesztve a táblázatok testreszabási készségeidet."
-"title": "Aspose.Cells Java elsajátítása&#58; Képek és képletek hozzáadása Excel munkafüzetekben"
+"title": "Aspose.Cells Java elsajátítása: Képek és képletek hozzáadása Excel munkafüzetekben"
 "url": "/hu/java/formulas-functions/aspose-cells-java-images-formulas-excel/"
 "weight": 1
 ---

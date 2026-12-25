@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menggunakan Aspose.Cells for .NET untuk mengimplementasikan Smart Markers dan menyesuaikan label dalam laporan Excel. Sederhanakan pembuatan laporan dengan pengikatan data dinamis."
-"title": "Menguasai Aspose.Cells .NET&#58; Menerapkan Penanda Cerdas dan Label Kustom untuk Laporan Excel Dinamis"
+"title": "Menguasai Aspose.Cells .NET: Menerapkan Penanda Cerdas dan Label Kustom untuk Laporan Excel Dinamis"
 "url": "/id/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "Convert Excel Sheets to PDFs Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to automate the conversion of Excel sheets into individual PDF files using Aspose.Cells for .NET. This guide covers all steps from setup to execution."
 date: "2025-04-05"
 weight: 1

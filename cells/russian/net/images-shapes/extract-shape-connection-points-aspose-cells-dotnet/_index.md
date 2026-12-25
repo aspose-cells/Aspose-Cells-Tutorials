@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как извлекать точки соединения фигур в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, реализацию кода и практические приложения."
-"title": "Извлечение точек соединения фигур с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Извлечение точек соединения фигур с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/images-shapes/extract-shape-connection-points-aspose-cells-dotnet/"
 "weight": 1
 ---

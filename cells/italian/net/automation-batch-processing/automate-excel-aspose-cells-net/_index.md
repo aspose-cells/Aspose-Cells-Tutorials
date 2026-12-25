@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Scopri come automatizzare e manipolare le attività di Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la manipolazione delle cartelle di lavoro, le origini dati personalizzate e le best practice."
-"title": "Automatizza le attività di Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Automatizza le attività di Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/automation-batch-processing/automate-excel-aspose-cells-net/"
 "weight": 1
 ---

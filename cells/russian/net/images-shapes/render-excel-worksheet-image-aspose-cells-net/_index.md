@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать лист Excel в изображение с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются настройка, параметры рендеринга и практические приложения."
-"title": "Преобразование листа Excel в изображение с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Преобразование листа Excel в изображение с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

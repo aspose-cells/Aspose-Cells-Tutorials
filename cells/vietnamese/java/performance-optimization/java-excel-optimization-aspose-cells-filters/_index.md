@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách nâng cao hiệu suất và quản lý tài nguyên hiệu quả bằng cách tối ưu hóa việc tải Java Excel bằng Aspose.Cells. Khám phá cách bộ lọc bảng tính tùy chỉnh có thể hợp lý hóa quá trình xử lý dữ liệu của bạn."
-"title": "Tối ưu hóa việc tải Java Excel với Aspose.Cells&#58; Triển khai bộ lọc bảng tính tùy chỉnh để nâng cao hiệu suất"
+"title": "Tối ưu hóa việc tải Java Excel với Aspose.Cells: Triển khai bộ lọc bảng tính tùy chỉnh để nâng cao hiệu suất"
 "url": "/vi/java/performance-optimization/java-excel-optimization-aspose-cells-filters/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách cấu hình Aspose.Cells for Java để bỏ qua các bảng tính ẩn trong quá trình xuất, đảm bảo dữ liệu đầu ra sạch và súc tích."
-"title": "Cách ngăn chặn việc xuất các bảng tính ẩn trong Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách ngăn chặn việc xuất các bảng tính ẩn trong Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

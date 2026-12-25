@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách định dạng hiệu quả các bảng trục trong Excel bằng Aspose.Cells cho .NET. Khám phá các tính năng chính, ví dụ thực tế và mẹo tối ưu hóa."
-"title": "Định dạng PivotTable chuyên nghiệp với Aspose.Cells .NET&#58; Hướng dẫn toàn diện cho các nhà phân tích dữ liệu"
+"title": "Định dạng PivotTable chuyên nghiệp với Aspose.Cells .NET: Hướng dẫn toàn diện cho các nhà phân tích dữ liệu"
 "url": "/vi/net/data-analysis/mastering-pivottable-formatting-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Cells for Java függvényt reguláris kifejezésmintákat tartalmazó cellák kereséséhez Excelben. Fejleszd adatkezelési készségeidet ezzel az átfogó útmutatóval."
-"title": "Aspose.Cells Java elsajátítása&#58; Cellák keresése reguláris kifejezések használatával Excelben"
+"title": "Aspose.Cells Java elsajátítása: Cellák keresése reguláris kifejezések használatával Excelben"
 "url": "/hu/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

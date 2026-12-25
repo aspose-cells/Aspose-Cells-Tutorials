@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie łączyć i stylizować zakresy w programie Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Unia zakresów w programie Excel z Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Unia zakresów w programie Excel z Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

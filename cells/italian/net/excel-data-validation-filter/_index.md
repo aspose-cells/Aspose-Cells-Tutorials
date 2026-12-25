@@ -1,5 +1,5 @@
 ---
-"description": "Scopri i tutorial di Aspose.Cells per .NET sulla convalida dei dati e sui filtri di Excel&#58; guide semplici per migliorare la tua produttività."
+"description": "Scopri i tutorial di Aspose.Cells per .NET sulla convalida dei dati e sui filtri di Excel: guide semplici per migliorare la tua produttività."
 "linktitle": "Convalida e filtro dei dati Excel"
 "second_title": "API di elaborazione Excel .NET Aspose.Cells"
 "title": "Convalida e filtro dei dati Excel"

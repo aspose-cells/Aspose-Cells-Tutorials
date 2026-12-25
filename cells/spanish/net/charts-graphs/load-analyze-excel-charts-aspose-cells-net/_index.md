@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a cargar, acceder y analizar gráficos de Excel de forma eficiente con Aspose.Cells para .NET. Mejore sus capacidades de visualización de datos con esta guía detallada."
-"title": "Cargar y analizar gráficos de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cargar y analizar gráficos de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/charts-graphs/load-analyze-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

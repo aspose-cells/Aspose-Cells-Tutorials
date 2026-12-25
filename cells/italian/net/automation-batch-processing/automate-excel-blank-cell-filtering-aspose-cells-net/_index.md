@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come automatizzare il filtraggio delle celle vuote in Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Automatizza il filtraggio delle celle vuote di Excel con Aspose.Cells per .NET&#58; una guida passo passo"
+"title": "Automatizza il filtraggio delle celle vuote di Excel con Aspose.Cells per .NET: una guida passo passo"
 "url": "/it/net/automation-batch-processing/automate-excel-blank-cell-filtering-aspose-cells-net/"
 "weight": 1
 ---

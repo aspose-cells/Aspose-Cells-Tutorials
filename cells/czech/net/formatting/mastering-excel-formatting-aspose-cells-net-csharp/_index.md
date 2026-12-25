@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat a vylepšovat tabulky v Excelu pomocí Aspose.Cells pro .NET. Tato podrobná příručka zahrnuje formátování, podmíněné stylování a tipy pro zvýšení výkonu."
-"title": "Zvládnutí prezentace dat s Aspose.Cells .NET&#58; Podrobný návod k formátování buněk Excelu v C#"
+"title": "Zvládnutí prezentace dat s Aspose.Cells .NET: Podrobný návod k formátování buněk Excelu v C#"
 "url": "/cs/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

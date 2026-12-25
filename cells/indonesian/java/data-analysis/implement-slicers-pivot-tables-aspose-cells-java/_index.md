@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menambahkan pemotong ke tabel pivot secara terprogram menggunakan Aspose.Cells untuk Java. Panduan ini mencakup penyiapan, pemuatan buku kerja, dan peningkatan interaktivitas data dengan contoh kode terperinci."
-"title": "Cara Menerapkan Slicer di Pivot Table Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menerapkan Slicer di Pivot Table Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/"
 "weight": 1
 ---

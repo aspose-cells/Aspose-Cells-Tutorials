@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để duy trì độ chính xác với số lượng lớn trong tệp Excel. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Duy trì độ chính xác cho số lượng lớn bằng cách sử dụng Aspose.Cells trong Java&#58; Hướng dẫn toàn diện"
+"title": "Duy trì độ chính xác cho số lượng lớn bằng cách sử dụng Aspose.Cells trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formulas-functions/aspose-cells-java-large-numbers-precision/"
 "weight": 1
 ---

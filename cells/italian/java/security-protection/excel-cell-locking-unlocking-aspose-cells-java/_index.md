@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Scopri come proteggere le tue cartelle di lavoro Excel bloccando o sbloccando le celle utilizzando Aspose.Cells per Java. Questa guida illustra come creare, modificare e proteggere i fogli di lavoro con facilità."
-"title": "Sblocca e blocca le celle di Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Sblocca e blocca le celle di Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

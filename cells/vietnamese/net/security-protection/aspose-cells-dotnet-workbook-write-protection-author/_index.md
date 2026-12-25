@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bảo vệ sổ làm việc Excel của bạn bằng tính năng bảo vệ chống ghi và ghi nhận tác giả bằng Aspose.Cells cho .NET. Tăng cường bảo mật dữ liệu trong khi vẫn duy trì trách nhiệm giải trình."
-"title": "Bảo mật sổ làm việc Excel trong .NET&#58; Triển khai bảo vệ ghi và ghi nhận tác giả bằng Aspose.Cells"
+"title": "Bảo mật sổ làm việc Excel trong .NET: Triển khai bảo vệ ghi và ghi nhận tác giả bằng Aspose.Cells"
 "url": "/vi/net/security-protection/aspose-cells-dotnet-workbook-write-protection-author/"
 "weight": 1
 ---

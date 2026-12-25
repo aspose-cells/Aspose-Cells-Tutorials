@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come modificare la destinazione dei collegamenti ipertestuali nei file Excel esportati in HTML utilizzando Aspose.Cells per Java. Migliora la SEO e l'esperienza utente."
-"title": "Modificare i target dei link HTML utilizzando Aspose.Cells in Java&#58; una guida completa"
+"title": "Modificare i target dei link HTML utilizzando Aspose.Cells in Java: una guida completa"
 "url": "/it/java/import-export/change-html-link-targets-aspose-cells-java/"
 "weight": 1
 ---

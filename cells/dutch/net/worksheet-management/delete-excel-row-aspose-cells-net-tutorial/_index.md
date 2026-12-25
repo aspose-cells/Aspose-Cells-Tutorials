@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u rijen in Excel-bestanden verwijdert met Aspose.Cells voor .NET. Deze stapsgewijze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Een Excel-rij verwijderen met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Een Excel-rij verwijderen met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/"
 "weight": 1
 ---

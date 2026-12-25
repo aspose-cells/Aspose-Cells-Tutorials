@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells .NET kullanarak Excel dosyalarını PDF'lere nasıl verimli bir şekilde dönüştüreceğinizi öğrenin. Bu eğitim, kod örnekleriyle kurulum, yükleme ve dönüştürme süreçlerini kapsar."
-"title": "Kapsamlı Kılavuz&#58; Aspose.Cells .NET Kullanarak Excel'i PDF'ye Dönüştürme"
+"title": "Kapsamlı Kılavuz: Aspose.Cells .NET Kullanarak Excel'i PDF'ye Dönüştürme"
 "url": "/tr/net/workbook-operations/convert-excel-pdf-aspose-cells-net/"
 "weight": 1
 ---

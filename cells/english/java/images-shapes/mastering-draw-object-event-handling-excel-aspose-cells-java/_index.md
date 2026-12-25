@@ -1,5 +1,5 @@
 ---
-title: "Excel Draw Object Event Handling with Aspose.Cells in Java&#58; A Comprehensive Guide"
+title: "Excel Draw Object Event Handling with Aspose.Cells in Java: A Comprehensive Guide"
 description: "Master draw object event handling in Excel using Aspose.Cells for Java. Learn to manipulate shapes and convert workbooks to PDF."
 date: "2025-04-08"
 weight: 1

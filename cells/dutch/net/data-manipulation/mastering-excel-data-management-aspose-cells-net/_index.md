@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-gegevens efficiënt kunt beheren en analyseren met Aspose.Cells voor .NET. Deze handleiding behandelt het laden van werkmappen, het openen van werkbladen en het tellen van cellen."
-"title": "Excel-gegevensbeheer onder de knie krijgen met Aspose.Cells .NET&#58; een uitgebreide handleiding voor ontwikkelaars en analisten"
+"title": "Excel-gegevensbeheer onder de knie krijgen met Aspose.Cells .NET: een uitgebreide handleiding voor ontwikkelaars en analisten"
 "url": "/nl/net/data-manipulation/mastering-excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını XLS, XLSX, PDF ve daha fazlasına nasıl kaydedeceğinizi öğrenin. Veri iş akışlarınızı verimli bir şekilde optimize edin."
-"title": "Aspose.Cells .NET&#58; ile Excel Çalışma Kitaplarını Çoklu Biçimlerde Kaydedin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: ile Excel Çalışma Kitaplarını Çoklu Biçimlerde Kaydedin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

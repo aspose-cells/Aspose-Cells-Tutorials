@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du automatiserar inställningen av formler i intervall med Aspose.Cells för .NET. Effektivisera dina Excel-arbetsflöden med C#."
-"title": "Automatisera Excel-uppgifter med Aspose.Cells .NET &#58; Ange formler i intervall"
+"title": "Automatisera Excel-uppgifter med Aspose.Cells .NET: Ange formler i intervall"
 "url": "/sv/net/formulas-functions/aspose-cells-net-set-formulas-ranges/"
 "weight": 1
 ---

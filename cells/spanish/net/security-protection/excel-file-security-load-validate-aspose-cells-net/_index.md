@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domine la seguridad de archivos de Excel aprendiendo a cargar libros cifrados y validar contraseñas con Aspose.Cells en .NET. Mejore la protección de datos sin esfuerzo."
-"title": "Seguridad de archivos de Excel&#58; Cargar y validar contraseñas con Aspose.Cells para .NET"
+"title": "Seguridad de archivos de Excel: Cargar y validar contraseñas con Aspose.Cells para .NET"
 "url": "/es/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

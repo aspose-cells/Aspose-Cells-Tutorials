@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自動執行 Excel 任務。本指南介紹如何載入工作簿並有效地應用共享公式。"
-"title": "Java 中的 Excel 自動化&#58;使用 Aspose.Cells 載入工作簿並套用共用公式"
+"title": "Java 中的 Excel 自動化:使用 Aspose.Cells 載入工作簿並套用共用公式"
 "url": "/zh-hant/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

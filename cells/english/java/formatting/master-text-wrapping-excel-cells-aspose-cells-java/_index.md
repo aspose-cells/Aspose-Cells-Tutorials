@@ -1,5 +1,5 @@
 ---
-title: "How to Wrap Text in Excel Cells Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Wrap Text in Excel Cells Using Aspose.Cells for Java: A Complete Guide"
 description: "Master text wrapping in Excel cells with Aspose.Cells for Java. Learn how to set up, implement text wrap styles, and optimize cell presentation."
 date: "2025-04-09"
 weight: 1

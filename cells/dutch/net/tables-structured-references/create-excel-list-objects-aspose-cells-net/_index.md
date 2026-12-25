@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u dynamische lijstobjecten in Excel kunt maken en configureren met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding om uw gegevensanalyse en -rapportage te verbeteren."
-"title": "Maak Excel-lijstobjecten met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Maak Excel-lijstobjecten met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel'de doğrudan hesaplamaları nasıl verimli bir şekilde gerçekleştireceğinizi öğrenin. Formül işlemelerinizi otomatikleştirin ve veri yönetimini iyileştirin."
-"title": "Aspose.Cells for .NET&#58; kullanarak Excel'de Doğrudan Hesaplama Formülleri Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for .NET: kullanarak Excel'de Doğrudan Hesaplama Formülleri Kapsamlı Bir Kılavuz"
 "url": "/tr/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/"
 "weight": 1
 ---

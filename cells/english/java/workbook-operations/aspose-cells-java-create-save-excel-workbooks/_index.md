@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; Create and Save Excel Workbooks - A Step-by-Step Guide"
+title: "Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide"
 description: "Learn how to automate the creation and management of Excel workbooks using Aspose.Cells for Java. This guide covers instantiating, saving, and setting page setup properties."
 date: "2025-04-09"
 weight: 1

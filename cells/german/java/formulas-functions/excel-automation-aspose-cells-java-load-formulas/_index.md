@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Excel-Aufgaben mit Aspose.Cells für Java automatisieren. Diese Anleitung beschreibt das effiziente Laden von Arbeitsmappen und Anwenden gemeinsamer Formeln."
-"title": "Excel-Automatisierung in Java&#58; Arbeitsmappen laden und gemeinsame Formeln anwenden mit Aspose.Cells"
+"title": "Excel-Automatisierung in Java: Arbeitsmappen laden und gemeinsame Formeln anwenden mit Aspose.Cells"
 "url": "/de/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

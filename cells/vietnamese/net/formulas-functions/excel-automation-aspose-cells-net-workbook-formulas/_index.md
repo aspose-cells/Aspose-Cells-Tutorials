@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa các tác vụ Excel bằng Aspose.Cells cho .NET. Tạo sổ làm việc, áp dụng các công thức như IFNA và VLOOKUP và hợp lý hóa quy trình dữ liệu của bạn một cách hiệu quả."
-"title": "Tự động hóa Excel với Aspose.Cells .NET&#58; Làm chủ sổ làm việc & tính toán công thức"
+"title": "Tự động hóa Excel với Aspose.Cells .NET: Làm chủ sổ làm việc & tính toán công thức"
 "url": "/vi/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/"
 "weight": 1
 ---

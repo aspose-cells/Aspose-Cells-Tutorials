@@ -1,5 +1,5 @@
 ---
-title: "Excel Automation&#58; Aspose.Cells .NET for Formulas"
+title: "Excel Automation: Aspose.Cells .NET for Formulas"
 description: "A code tutorial for Aspose.Cells Net"
 date: "2025-04-05"
 weight: 1

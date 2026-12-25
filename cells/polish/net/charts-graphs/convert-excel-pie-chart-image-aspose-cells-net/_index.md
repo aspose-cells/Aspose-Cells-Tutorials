@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować wykresy kołowe programu Excel na pliki obrazów przy użyciu Aspose.Cells dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, przykłady kodu i najlepsze praktyki."
-"title": "Konwersja wykresu kołowego programu Excel na obraz za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Konwersja wykresu kołowego programu Excel na obraz za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

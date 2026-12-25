@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Μάθετε πώς να μετατρέπετε βιβλία εργασίας του Excel σε συμβατά PDF με το Aspose.Cells για Java, διασφαλίζοντας την τήρηση των βιομηχανικών προτύπων όπως το PDF/A. Τελειοποιήστε τις δεξιότητές σας στη μετατροπή δεδομένων."
-"title": "Μετατροπή Excel σε συμβατό PDF χρησιμοποιώντας Aspose.Cells σε Java&#58; Ένας πλήρης οδηγός"
+"title": "Μετατροπή Excel σε συμβατό PDF χρησιμοποιώντας Aspose.Cells σε Java: Ένας πλήρης οδηγός"
 "url": "/el/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/"
 "weight": 1
 ---

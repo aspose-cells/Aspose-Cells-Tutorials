@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak usprawnić zarządzanie danymi i tworzenie wykresów w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik zawiera instrukcje krok po kroku dotyczące wydajnej integracji danych i wykresów."
-"title": "Integracja danych głównych i wykresów w programie Excel z Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Integracja danych głównych i wykresów w programie Excel z Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/excel-data-chart-integration-aspose-cells-net/"
 "weight": 1
 ---

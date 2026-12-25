@@ -1,5 +1,5 @@
 ---
-title: "How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to programmatically add worksheets to an Excel file using Aspose.Cells for Java. This guide covers setup, implementation, and practical applications."
 date: "2025-04-09"
 weight: 1

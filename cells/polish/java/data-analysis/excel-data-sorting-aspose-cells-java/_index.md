@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zautomatyzować sortowanie danych w programie Excel za pomocą Aspose.Cells for Java. Ten kompleksowy przewodnik obejmuje konfigurację, implementację i zaawansowane opcje sortowania."
-"title": "Zautomatyzuj sortowanie danych w programie Excel w Javie za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Zautomatyzuj sortowanie danych w programie Excel w Javie za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/data-analysis/excel-data-sorting-aspose-cells-java/"
 "weight": 1
 ---

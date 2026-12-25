@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come gestire le risorse in modo efficiente in .NET utilizzando Aspose.Cells, illustrando tecniche di eliminazione manuale e automatica per prestazioni ottimali delle applicazioni."
-"title": "Ottimizza la gestione delle risorse .NET con Aspose.Cells&#58; una guida completa"
+"title": "Ottimizza la gestione delle risorse .NET con Aspose.Cells: una guida completa"
 "url": "/it/net/performance-optimization/mastering-resource-management-aspose-cells-dotnet/"
 "weight": 1
 ---

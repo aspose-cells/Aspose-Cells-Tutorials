@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a cargar e iterar de manera eficiente sobre filas en un archivo Excel usando Aspose.Cells para Java, perfecto para tareas de análisis y automatización de datos."
-"title": "Cargar e iterar filas de Excel con Aspose.Cells en Java&#58; una guía completa"
+"title": "Cargar e iterar filas de Excel con Aspose.Cells en Java: una guía completa"
 "url": "/es/java/workbook-operations/excel-manipulation-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีโหลดไฟล์ HTML ลงในเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET เพื่อให้แน่ใจว่าข้อมูลมีความแม่นยำและถูกต้องในการแปลงของคุณ"
-"title": "วิธีการโหลด HTML ลงใน Excel ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือความแม่นยำ"
+"title": "วิธีการโหลด HTML ลงใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือความแม่นยำ"
 "url": "/th/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/"
 "weight": 1
 ---

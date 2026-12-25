@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je de tekstkleur in Excel-bestanden efficiënt kunt wijzigen met Aspose.Cells voor Java. Deze stapsgewijze tutorial behandelt alles van installatie tot implementatie."
-"title": "Hoe u de kleur van het lettertype in Excel kunt wijzigen met Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Hoe u de kleur van het lettertype in Excel kunt wijzigen met Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/formatting/change-font-color-aspose-cells-java-tutorial/"
 "weight": 1
 ---

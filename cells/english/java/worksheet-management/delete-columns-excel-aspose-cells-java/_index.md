@@ -1,5 +1,5 @@
 ---
-title: "How to Delete Columns in Excel Using Aspose.Cells for Java&#58; A Complete Guide"
+title: "How to Delete Columns in Excel Using Aspose.Cells for Java: A Complete Guide"
 description: "Learn how to delete columns from an Excel workbook using Aspose.Cells for Java. This comprehensive guide covers loading, modifying, and saving workbooks with detailed code examples."
 date: "2025-04-08"
 weight: 1

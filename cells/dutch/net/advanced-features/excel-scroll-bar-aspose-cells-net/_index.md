@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u de zichtbaarheid van de schuifbalk in Excel-bestanden kunt beheren met Aspose.Cells voor .NET. Verbeter de gebruikerservaring en optimaliseer de prestaties met onze stapsgewijze handleiding."
-"title": "Beheer Excel-schuifbalken met Aspose.Cells .NET&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Beheer Excel-schuifbalken met Aspose.Cells .NET: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/advanced-features/excel-scroll-bar-aspose-cells-net/"
 "weight": 1
 ---

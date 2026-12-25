@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý và tùy chỉnh thuộc tính tài liệu trong tệp Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến cách sử dụng nâng cao."
-"title": "Làm chủ các thuộc tính của tài liệu Excel với Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các thuộc tính của tài liệu Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/mastering-excel-document-properties-aspose-cells-net/"
 "weight": 1
 ---

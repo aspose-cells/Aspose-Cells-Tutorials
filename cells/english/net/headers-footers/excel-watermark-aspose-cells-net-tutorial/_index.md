@@ -1,5 +1,5 @@
 ---
-title: "How to Add Watermarks in Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide"
+title: "How to Add Watermarks in Excel Using Aspose.Cells .NET: A Comprehensive Guide"
 description: "Learn how to add and customize watermarks in Excel sheets using Aspose.Cells for .NET. This guide covers setup, implementation, and security features."
 date: "2025-04-05"
 weight: 1

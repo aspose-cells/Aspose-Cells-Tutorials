@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java guna memuat buku kerja Excel dan mengekstrak informasi fon. Kuasai operasi buku kerja untuk konsistensi desain dan analisis dokumen."
-"title": "Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как использовать Aspose.Cells для Java для загрузки книг Excel и извлечения информации о шрифтах. Освойте операции с книгами для обеспечения согласованности дизайна и анализа документов."
-"title": "Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/workbook-operations/aspose-cells-java-load-extract-fonts/"
 "weight": 1
 ---

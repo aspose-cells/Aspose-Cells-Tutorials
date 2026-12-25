@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a cargar, aplicar estilos y formatear tablas dinámicas de Excel con Aspose.Cells en Java. Esta guía completa abarca todo, desde la configuración del entorno hasta la aplicación de estilos avanzados."
-"title": "Dominar las tablas dinámicas de Excel con Aspose.Cells en Java&#58; una guía completa para el análisis de datos"
+"title": "Dominar las tablas dinámicas de Excel con Aspose.Cells en Java: una guía completa para el análisis de datos"
 "url": "/es/java/data-analysis/excel-pivottables-aspose-cells-java-guide/"
 "weight": 1
 ---

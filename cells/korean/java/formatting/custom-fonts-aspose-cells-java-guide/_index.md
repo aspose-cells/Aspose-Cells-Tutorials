@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 사용자 지정 글꼴을 적용한 Excel 통합 문서 렌더링의 일관성을 보장하는 방법을 알아보세요. 이 가이드에서는 설정, 구성 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Cells for Java에서 사용자 정의 글꼴 구현하기&#58; 일관된 통합 문서 렌더링을 위한 포괄적인 가이드"
+"title": "Aspose.Cells for Java에서 사용자 정의 글꼴 구현하기: 일관된 통합 문서 렌더링을 위한 포괄적인 가이드"
 "url": "/ko/java/formatting/custom-fonts-aspose-cells-java-guide/"
 "weight": 1
 ---

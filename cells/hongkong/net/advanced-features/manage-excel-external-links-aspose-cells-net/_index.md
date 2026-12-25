@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "了解如何使用 Aspose.Cells for .NET 管理 Excel 中的外部連結。本指南涵蓋如何有效地載入、修改和更新資料來源。"
-"title": "使用 Aspose.Cells .NET 掌握 Excel 中的外部連結&#58;開發人員綜合指南"
+"title": "使用 Aspose.Cells .NET 掌握 Excel 中的外部連結:開發人員綜合指南"
 "url": "/zh-hant/net/advanced-features/manage-excel-external-links-aspose-cells-net/"
 "weight": 1
 ---

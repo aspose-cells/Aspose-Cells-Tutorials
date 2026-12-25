@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à vérifier la version Java d'Aspose.Cells et à déterminer le nombre maximal de lignes/colonnes aux formats XLS/XLSX. Maîtrisez les opérations du classeur avec la configuration Maven/Gradle."
-"title": "Aspose.Cells pour Java &#58; Vérifier la version et les limites Excel (XLS/XLSX)"
+"title": "Aspose.Cells pour Java: Vérifier la version et les limites Excel (XLS/XLSX)"
 "url": "/fr/java/workbook-operations/aspose-cells-java-version-max-rows-columns/"
 "weight": 1
 ---

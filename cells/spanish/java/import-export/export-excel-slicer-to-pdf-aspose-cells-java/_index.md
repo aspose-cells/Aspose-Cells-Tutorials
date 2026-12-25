@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a exportar un gráfico de segmentación de datos de Excel a PDF con Aspose.Cells para Java. Esta guía incluye configuración, instrucciones paso a paso y aplicaciones prácticas."
-"title": "Exportar una segmentación de datos de Excel a PDF con Aspose.Cells para Java&#58; una guía completa"
+"title": "Exportar una segmentación de datos de Excel a PDF con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

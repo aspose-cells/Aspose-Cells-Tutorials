@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel çalışma kitaplarınızı özel yay şekilleriyle nasıl geliştireceğinizi öğrenin. Kolay uygulama için kapsamlı kılavuzumuzu takip edin."
-"title": "Aspose.Cells for .NET kullanarak Excel'de Yay Şekilleri Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET kullanarak Excel'de Yay Şekilleri Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/images-shapes/add-arc-shapes-excel-aspose-cells/"
 "weight": 1
 ---

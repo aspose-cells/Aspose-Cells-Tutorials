@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak przekształcić dane Excela w wysokiej jakości obrazy za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje wszystkie kroki od konfiguracji do renderowania, zapewniając bezproblemową wizualizację danych."
-"title": "Jak renderować arkusze Excela jako obrazy za pomocą Aspose.Cells dla Java&#58; Kompleksowy przewodnik"
+"title": "Jak renderować arkusze Excela jako obrazy za pomocą Aspose.Cells dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-shapes/aspose-cells-java-render-excel-sheets-images/"
 "weight": 1
 ---

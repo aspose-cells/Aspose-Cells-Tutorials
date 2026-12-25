@@ -1,5 +1,5 @@
 ---
-title: "Clear Page Breaks in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Clear Page Breaks in Excel Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to clear page breaks in Excel worksheets using Aspose.Cells for .NET with this step-by-step guide. Perfect for ensuring seamless document layouts."
 date: "2025-04-06"
 weight: 1

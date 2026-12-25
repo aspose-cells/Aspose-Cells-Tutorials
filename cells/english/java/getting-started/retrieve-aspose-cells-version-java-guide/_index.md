@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Aspose.Cells Version in Java&#58; A Step-by-Step Guide"
+title: "How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide"
 description: "Learn how to check the version of Aspose.Cells in your Java projects with this comprehensive guide. Ensure compatibility and leverage new features efficiently."
 date: "2025-04-08"
 weight: 1

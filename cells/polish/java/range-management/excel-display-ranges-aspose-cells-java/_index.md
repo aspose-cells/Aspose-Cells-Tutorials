@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak zarządzać zakresami wyświetlania w programie Excel i je optymalizować za pomocą Aspose.Cells for Java. Ulepsz możliwości wizualizacji danych w swojej aplikacji."
-"title": "Opanuj zakresy wyświetlania w programie Excel w Javie za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Opanuj zakresy wyświetlania w programie Excel w Javie za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/java/range-management/excel-display-ranges-aspose-cells-java/"
 "weight": 1
 ---

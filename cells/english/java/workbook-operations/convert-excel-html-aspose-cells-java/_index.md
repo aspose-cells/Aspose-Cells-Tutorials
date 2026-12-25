@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to HTML in Java Using Aspose.Cells&#58; A Step-by-Step Guide"
+title: "Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide"
 description: "Learn how to convert Excel files to HTML using Aspose.Cells for Java with this comprehensive guide. Follow step-by-step instructions and tips for seamless integration."
 date: "2025-04-07"
 weight: 1

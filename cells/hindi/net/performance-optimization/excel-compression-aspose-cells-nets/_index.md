@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aspose.Cells .NET का उपयोग करके Excel फ़ाइल आकार को कम करने का तरीका जानें। यह गाइड अनुकूलित डेटा प्रबंधन के लिए सेटअप, संपीड़न स्तर और प्रदर्शन विश्लेषण को कवर करता है।"
-"title": "Excel फ़ाइल आकार में कमी&#58; Aspose.Cells .NET संपीड़न स्तरों के साथ अपनी कार्यपुस्तिका को अनुकूलित करें"
+"title": "Excel फ़ाइल आकार में कमी: Aspose.Cells .NET संपीड़न स्तरों के साथ अपनी कार्यपुस्तिका को अनुकूलित करें"
 "url": "/hi/net/performance-optimization/excel-compression-aspose-cells-nets/"
 "weight": 1
 ---

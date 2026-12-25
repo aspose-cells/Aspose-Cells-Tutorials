@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как легко управлять файлами Excel в ваших приложениях .NET с помощью Aspose.Cells. Это руководство охватывает настройку, открытие рабочих книг и изменение рабочих листов."
-"title": "Освоение управления файлами Excel в .NET с помощью Aspose.Cells&#58; Подробное руководство"
+"title": "Освоение управления файлами Excel в .NET с помощью Aspose.Cells: Подробное руководство"
 "url": "/ru/net/workbook-operations/excel-management-aspose-cells-dotnet/"
 "weight": 1
 ---

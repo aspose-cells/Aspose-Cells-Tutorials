@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-feladatokat az Aspose.Cells for Java használatával. Ez az útmutató a munkafüzetek betöltését és az adatok hatékony keresését ismerteti."
-"title": "Excel automatizálás Aspose.Cells segítségével Java-ban&#58; Adatok betöltése és keresése munkafüzetekben"
+"title": "Excel automatizálás Aspose.Cells segítségével Java-ban: Adatok betöltése és keresése munkafüzetekben"
 "url": "/hu/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

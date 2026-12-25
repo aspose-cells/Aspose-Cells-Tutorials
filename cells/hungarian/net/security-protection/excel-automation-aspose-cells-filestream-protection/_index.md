@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Ismerje meg, hogyan automatizálhatja az Excel-feladatokat az Aspose.Cells segítségével .NET-ben fájlfolyamok létrehozásával és munkalapvédelem alkalmazásával. Tökéletes választás a hatékony adatkezelési megoldásokat kereső fejlesztők számára."
-"title": "Excel automatizálás .NET-ben&#5; Aspose.Cells használatával FileStream létrehozásához és munkalapvédelemhez"
+"title": "Excel automatizálás .NET-ben: Aspose.Cells használatával FileStream létrehozásához és munkalapvédelemhez"
 "url": "/hu/net/security-protection/excel-automation-aspose-cells-filestream-protection/"
 "weight": 1
 ---

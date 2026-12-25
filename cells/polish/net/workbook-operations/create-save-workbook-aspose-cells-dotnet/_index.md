@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak programowo tworzyć, dostosowywać i zapisywać skoroszyty programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji po zapisywanie skoroszytu."
-"title": "Tworzenie i zapisywanie skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompletny przewodnik"
+"title": "Tworzenie i zapisywanie skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompletny przewodnik"
 "url": "/pl/net/workbook-operations/create-save-workbook-aspose-cells-dotnet/"
 "weight": 1
 ---

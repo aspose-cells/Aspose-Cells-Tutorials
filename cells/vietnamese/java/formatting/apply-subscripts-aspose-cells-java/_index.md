@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách áp dụng chỉ số dưới và chỉ số trên trong Excel bằng Aspose.Cells for Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Áp dụng chỉ số dưới trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Áp dụng chỉ số dưới trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

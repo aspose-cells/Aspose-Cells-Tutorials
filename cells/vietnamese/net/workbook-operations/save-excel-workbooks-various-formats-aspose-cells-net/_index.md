@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách lưu sổ làm việc Excel dưới dạng XLS, XLSX, PDF và nhiều định dạng khác bằng Aspose.Cells cho .NET. Tối ưu hóa quy trình làm việc dữ liệu của bạn một cách hiệu quả."
-"title": "Lưu sổ làm việc Excel ở nhiều định dạng với Aspose.Cells .NET&#58; Hướng dẫn toàn diện"
+"title": "Lưu sổ làm việc Excel ở nhiều định dạng với Aspose.Cells .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/workbook-operations/save-excel-workbooks-various-formats-aspose-cells-net/"
 "weight": 1
 ---

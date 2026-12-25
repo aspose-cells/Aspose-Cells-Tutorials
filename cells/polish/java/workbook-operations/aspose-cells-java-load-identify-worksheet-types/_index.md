@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do ładowania skoroszytów programu Excel i identyfikowania typów arkuszy kalkulacyjnych. Opanuj operacje skoroszytu dzięki temu kompleksowemu przewodnikowi."
-"title": "Aspose.Cells Java&#58; Ładowanie i identyfikacja typów arkuszy kalkulacyjnych programu Excel w celu efektywnego zarządzania skoroszytami"
+"title": "Aspose.Cells Java: Ładowanie i identyfikacja typów arkuszy kalkulacyjnych programu Excel w celu efektywnego zarządzania skoroszytami"
 "url": "/pl/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

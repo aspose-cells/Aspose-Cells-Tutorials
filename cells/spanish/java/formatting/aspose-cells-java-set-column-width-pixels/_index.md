@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a configurar el ancho de columna en píxeles con Aspose.Cells para Java. Esta guía abarca la instalación, ejemplos de código y aplicaciones prácticas."
-"title": "Establecer el ancho de columna en píxeles con Aspose.Cells para Java&#58; una guía completa"
+"title": "Establecer el ancho de columna en píxeles con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/formatting/aspose-cells-java-set-column-width-pixels/"
 "weight": 1
 ---

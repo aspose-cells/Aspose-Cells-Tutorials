@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как преобразовать сложные файлы Excel в удобные для веб-сайтов HTML-форматы с помощью Aspose.Cells для .NET. В этом руководстве рассматривается скрытие наложенного контента с помощью HtmlSaveOptions, что обеспечивает визуально привлекательные и функциональные выходные данные."
-"title": "Как преобразовать файлы Excel в HTML с помощью Aspose.Cells для .NET&#58; Скрытие наложенного содержимого"
+"title": "Как преобразовать файлы Excel в HTML с помощью Aspose.Cells для .NET: Скрытие наложенного содержимого"
 "url": "/ru/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

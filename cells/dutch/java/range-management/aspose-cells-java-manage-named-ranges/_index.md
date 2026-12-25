@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je benoemde bereiken kunt maken, beheren en bewerken met Aspose.Cells voor Java. Deze tutorial begeleidt je door het opzetten van je omgeving en het leren beheersen van de belangrijkste functies met codevoorbeelden."
-"title": "Aspose.Cells Java&#58; benoemde bereiken in Excel-bestanden maken en beheren"
+"title": "Aspose.Cells Java: benoemde bereiken in Excel-bestanden maken en beheren"
 "url": "/nl/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

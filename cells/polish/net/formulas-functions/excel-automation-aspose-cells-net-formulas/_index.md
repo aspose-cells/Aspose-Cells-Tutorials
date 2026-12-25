@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Samouczek dotyczący kodu dla Aspose.Cells Net"
-"title": "Automatyzacja programu Excel&#58; Aspose.Cells .NET dla formuł"
+"title": "Automatyzacja programu Excel: Aspose.Cells .NET dla formuł"
 "url": "/pl/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

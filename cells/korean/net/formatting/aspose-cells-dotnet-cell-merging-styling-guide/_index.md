@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET을 사용하여 셀을 병합하고 스타일을 적용하는 방법을 알아보세요. 사용자 지정 글꼴, 색상 및 병합된 셀 기능으로 Excel 자동화를 강화하세요."
-"title": "Aspose.Cells for .NET&#58; Excel 통합 문서에서 셀 병합 및 스타일 지정 마스터하기"
+"title": "Aspose.Cells for .NET: Excel 통합 문서에서 셀 병합 및 스타일 지정 마스터하기"
 "url": "/ko/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

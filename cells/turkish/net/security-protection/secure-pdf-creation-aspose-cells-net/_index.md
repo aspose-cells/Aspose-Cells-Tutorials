@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Güvenli, parola korumalı PDF belgeleri oluşturmak için Aspose.Cells for .NET'i nasıl kullanacağınızı öğrenin. Belge güvenliğini zahmetsizce artırın."
-"title": "Aspose.Cells for .NET ile Güvenli PDF'ler Oluşturun&#58; Parola Koruması ve Güvenlik Özellikleri"
+"title": "Aspose.Cells for .NET ile Güvenli PDF'ler Oluşturun: Parola Koruması ve Güvenlik Özellikleri"
 "url": "/tr/net/security-protection/secure-pdf-creation-aspose-cells-net/"
 "weight": 1
 ---

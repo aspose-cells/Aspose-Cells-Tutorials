@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tối ưu hóa việc tạo sổ làm việc và cấu hình tùy chọn PDF bằng Aspose.Cells for Java. Tối ưu hóa việc quản lý tệp Excel của bạn ngay hôm nay."
-"title": "Tối ưu hóa sổ làm việc Excel & PDF bằng Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Tối ưu hóa sổ làm việc Excel & PDF bằng Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/performance-optimization/aspose-cells-java-workbook-pdf-optimization/"
 "weight": 1
 ---

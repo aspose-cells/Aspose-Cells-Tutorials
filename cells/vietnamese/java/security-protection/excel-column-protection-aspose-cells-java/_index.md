@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách quản lý bảo vệ cột Excel bằng Aspose.Cells for Java. Mở khóa và khóa cột, bảo vệ bảng tính và đảm bảo an toàn dữ liệu."
-"title": "Làm chủ bảo vệ cột Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ bảo vệ cột Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/security-protection/excel-column-protection-aspose-cells-java/"
 "weight": 1
 ---

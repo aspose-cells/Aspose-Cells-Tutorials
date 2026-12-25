@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как улучшить рабочие книги Excel, регистрируя и вызывая UDF с помощью Aspose.Cells для .NET. Освойте пользовательские функции и повысьте эффективность обработки данных."
-"title": "Расширьте Excel с помощью Aspose.Cells&#58; Регистрация и вызов пользовательских функций (UDF) в .NET"
+"title": "Расширьте Excel с помощью Aspose.Cells: Регистрация и вызов пользовательских функций (UDF) в .NET"
 "url": "/ru/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

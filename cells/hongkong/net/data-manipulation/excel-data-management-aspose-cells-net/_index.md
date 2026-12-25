@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "掌握使用 Aspose.Cells for .NET 進行 Excel 資料管理。學習在 .NET 應用程式中有效地載入、存取和驗證 ODS 檔案。"
-"title": "使用 Aspose.Cells .NET&#58; 實現高效的 Excel 資料管理載入、存取和驗證 ODS 檔案中的數據"
+"title": "使用 Aspose.Cells .NET: 實現高效的 Excel 資料管理載入、存取和驗證 ODS 檔案中的數據"
 "url": "/zh-hant/net/data-manipulation/excel-data-management-aspose-cells-net/"
 "weight": 1
 ---

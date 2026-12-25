@@ -1,5 +1,5 @@
 ---
-title: "How to Apply Text Shadow in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to add text shadow effects in Excel reports using Aspose.Cells for .NET. This step-by-step guide covers setup, configuration, and code examples."
 date: "2025-04-05"
 weight: 1

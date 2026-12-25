@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NETでAspose.Cellsを使用して暗号化されたブックを読み込み、パスワードを検証する方法を学び、Excelファイルのセキュリティをマスターしましょう。データ保護を簡単に強化できます。"
-"title": "Excel ファイル セキュリティ&#58; Aspose.Cells for .NET でパスワードを読み込み、検証する"
+"title": "Excel ファイル セキュリティ: Aspose.Cells for .NET でパスワードを読み込み、検証する"
 "url": "/ja/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

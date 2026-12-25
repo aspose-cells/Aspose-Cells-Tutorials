@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak vytvářet, ukládat a upravovat nastavení stránek v sešitech aplikace Excel pomocí nástroje Aspose.Cells pro Javu. Ideální pro automatizaci sestav a zpracování dat."
-"title": "Zvládněte Aspose.Cells v Javě&#58; Vytváření instancí a konfigurace sešitů Excelu pro efektivní nastavení stránky"
+"title": "Zvládněte Aspose.Cells v Javě: Vytváření instancí a konfigurace sešitů Excelu pro efektivní nastavení stránky"
 "url": "/cs/java/headers-footers/master-aspose-cells-java-workbook-instantiation-setup/"
 "weight": 1
 ---

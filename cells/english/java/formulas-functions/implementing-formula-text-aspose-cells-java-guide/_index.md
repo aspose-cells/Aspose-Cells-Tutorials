@@ -1,5 +1,5 @@
 ---
-title: "How to Implement FormulaText in Aspose.Cells for Java&#58; A Step-by-Step Guide"
+title: "How to Implement FormulaText in Aspose.Cells for Java: A Step-by-Step Guide"
 description: "Learn how to extract formula text from Excel cells using Aspose.Cells with Java. This guide covers setup, implementation, and practical applications."
 date: "2025-04-09"
 weight: 1

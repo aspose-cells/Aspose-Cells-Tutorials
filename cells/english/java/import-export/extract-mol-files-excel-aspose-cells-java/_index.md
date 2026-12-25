@@ -1,5 +1,5 @@
 ---
-title: "Extract .mol Files from Excel Using Aspose.Cells Java&#58; A Comprehensive Guide"
+title: "Extract .mol Files from Excel Using Aspose.Cells Java: A Comprehensive Guide"
 description: "Learn how to efficiently extract embedded molecule (.mol) files from Excel using Aspose.Cells for Java. Streamline your chemical data analysis with this detailed step-by-step guide."
 date: "2025-04-09"
 weight: 1

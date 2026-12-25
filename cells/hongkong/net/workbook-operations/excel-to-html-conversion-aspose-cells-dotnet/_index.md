@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用帶有自訂選項的 Aspose.Cells for .NET 將 Excel 檔案轉換為 HTML。增強應用程式中的資料共享。"
-"title": "使用 Aspose.Cells .NET&#58; 將 Excel 轉換為 HTML綜合指南"
+"title": "使用 Aspose.Cells .NET: 將 Excel 轉換為 HTML綜合指南"
 "url": "/zh-hant/net/workbook-operations/excel-to-html-conversion-aspose-cells-dotnet/"
 "weight": 1
 ---

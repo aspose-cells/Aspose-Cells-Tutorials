@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells .NET để hiển thị công thức trong sổ làm việc Excel một cách hiệu quả. Hướng dẫn này bao gồm thiết lập, thao tác sổ làm việc và các ứng dụng thực tế."
-"title": "Hiển thị công thức trong Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện để quản lý sổ làm việc hiệu quả"
+"title": "Hiển thị công thức trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện để quản lý sổ làm việc hiệu quả"
 "url": "/vi/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

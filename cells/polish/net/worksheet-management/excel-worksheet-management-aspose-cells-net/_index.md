@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak efektywnie zarządzać arkuszami kalkulacyjnymi programu Excel przy użyciu Aspose.Cells dla .NET. Opanuj otwieranie, uzyskiwanie dostępu, przenoszenie i zapisywanie plików programu Excel w swoich aplikacjach."
-"title": "Zarządzanie arkuszami kalkulacyjnymi programu Excel w środowisku .NET za pomocą Aspose.Cells&#58; Kompleksowy przewodnik"
+"title": "Zarządzanie arkuszami kalkulacyjnymi programu Excel w środowisku .NET za pomocą Aspose.Cells: Kompleksowy przewodnik"
 "url": "/pl/net/worksheet-management/excel-worksheet-management-aspose-cells-net/"
 "weight": 1
 ---

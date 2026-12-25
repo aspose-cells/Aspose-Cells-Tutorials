@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการแปลงไฟล์ Excel ที่ซับซ้อนเป็นรูปแบบ HTML ที่เป็นมิตรต่อเว็บโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการซ่อนเนื้อหาที่ซ้อนทับด้วย HtmlSaveOptions เพื่อให้แน่ใจว่าผลลัพธ์จะดูน่าสนใจและใช้งานได้จริง"
-"title": "วิธีการแปลงไฟล์ Excel เป็น HTML โดยใช้ Aspose.Cells สำหรับ .NET&#58; การซ่อนเนื้อหาที่ซ้อนทับ"
+"title": "วิธีการแปลงไฟล์ Excel เป็น HTML โดยใช้ Aspose.Cells สำหรับ .NET: การซ่อนเนื้อหาที่ซ้อนทับ"
 "url": "/th/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

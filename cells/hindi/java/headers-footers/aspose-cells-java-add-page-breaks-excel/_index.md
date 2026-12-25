@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पृष्ठ विराम जोड़ना सीखें, कुशल स्वरूपण के साथ अपने डेटा प्रस्तुति को बेहतर बनाएं।"
-"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पेज ब्रेक जोड़ें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Cells का उपयोग करके Excel में पेज ब्रेक जोड़ें: एक व्यापक गाइड"
 "url": "/hi/java/headers-footers/aspose-cells-java-add-page-breaks-excel/"
 "weight": 1
 ---

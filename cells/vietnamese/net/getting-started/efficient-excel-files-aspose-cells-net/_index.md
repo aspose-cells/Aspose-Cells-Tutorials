@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tạo nhiều tệp Excel hiệu quả với Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và tối ưu hóa để có hiệu suất cao."
-"title": "Tạo tệp Excel hiệu quả bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Tạo tệp Excel hiệu quả bằng Aspose.Cells .NET: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/getting-started/efficient-excel-files-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tích hợp dữ liệu web vào bảng tính Excel của bạn bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này. Hợp lý hóa quy trình làm việc của bạn bằng cách tự động nhập dữ liệu."
-"title": "Truy xuất dữ liệu web trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Truy xuất dữ liệu web trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/import-export/retrieve-web-data-excel-aspose-cells-net/"
 "weight": 1
 ---

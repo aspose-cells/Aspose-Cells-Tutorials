@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách thiết lập lề trang, căn giữa nội dung và điều chỉnh tiêu đề/chân trang trong Excel bằng Aspose.Cells cho .NET. Hoàn hảo để tạo báo cáo chuyên nghiệp."
-"title": "Thiết lập lề trang trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thiết lập lề trang trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/headers-footers/aspose-cells-net-excel-page-margins-setup/"
 "weight": 1
 ---

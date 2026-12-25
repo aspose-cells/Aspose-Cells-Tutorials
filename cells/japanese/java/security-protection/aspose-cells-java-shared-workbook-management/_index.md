@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java を使用して、共有ワークブックを効率的に作成および管理する方法を学びましょう。共同作業を強化し、リビジョンログを維持し、Excel 管理プロセスを効率化します。"
-"title": "Aspose.Cells を使用した Java での共有ワークブックのマスター&#58; セキュリティと保護の包括的なガイド"
+"title": "Aspose.Cells を使用した Java での共有ワークブックのマスター: セキュリティと保護の包括的なガイド"
 "url": "/ja/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

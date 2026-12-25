@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": ".NET에서 Aspose.Cells를 사용하여 암호화된 통합 문서를 로드하고 비밀번호를 확인하는 방법을 배우고 Excel 파일 보안을 마스터하세요. 손쉽게 데이터 보호를 강화하세요."
-"title": "Excel 파일 보안&#58; Aspose.Cells for .NET을 사용하여 비밀번호 로드 및 유효성 검사"
+"title": "Excel 파일 보안: Aspose.Cells for .NET을 사용하여 비밀번호 로드 및 유효성 검사"
 "url": "/ko/net/security-protection/excel-file-security-load-validate-aspose-cells-net/"
 "weight": 1
 ---

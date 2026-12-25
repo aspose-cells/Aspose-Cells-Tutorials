@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Een codetutorial voor Aspose.Words Java"
-"title": "Excel-automatisering met Aspose.Cellen&#58; tekst laden, opslaan en vervangen"
+"title": "Excel-automatisering met Aspose.Cellen: tekst laden, opslaan en vervangen"
 "url": "/nl/java/workbook-operations/excel-automation-aspose-cells-load-save-text/"
 "weight": 1
 ---

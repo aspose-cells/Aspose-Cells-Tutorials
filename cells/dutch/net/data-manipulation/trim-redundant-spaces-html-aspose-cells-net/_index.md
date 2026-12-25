@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u op efficiënte wijze overbodige spaties uit HTML-gegevens kunt verwijderen met Aspose.Cells voor .NET. Zo verbetert u uw vaardigheden op het gebied van het importeren en bewerken van Excel-gegevens."
-"title": "Overbodige spaties uit HTML verwijderen met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "Overbodige spaties uit HTML verwijderen met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/data-manipulation/trim-redundant-spaces-html-aspose-cells-net/"
 "weight": 1
 ---

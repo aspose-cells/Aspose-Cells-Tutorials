@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à créer et gérer efficacement des tableaux croisés dynamiques en Java avec Aspose.Cells. Ce guide étape par étape couvre tous les aspects, de la configuration aux techniques avancées d'analyse de données."
-"title": "Maîtrisez les tableaux croisés dynamiques en Java avec Aspose.Cells &#58; un guide complet pour l'analyse des données"
+"title": "Maîtrisez les tableaux croisés dynamiques en Java avec Aspose.Cells: un guide complet pour l'analyse des données"
 "url": "/fr/java/data-analysis/master-pivot-tables-java-aspose-cells-tutorial/"
 "weight": 1
 ---

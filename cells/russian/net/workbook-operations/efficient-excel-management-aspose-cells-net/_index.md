@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Освойте эффективное управление Excel с помощью Aspose.Cells для .NET. Изучите операции с книгами, манипуляции с ячейками и многое другое в этом подробном руководстве."
-"title": "Эффективное управление Excel с помощью Aspose.Cells .NET&#58; Полное руководство по работе с рабочими книгами"
+"title": "Эффективное управление Excel с помощью Aspose.Cells .NET: Полное руководство по работе с рабочими книгами"
 "url": "/ru/net/workbook-operations/efficient-excel-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a crear, modificar y guardar libros de Excel de forma eficiente con Aspose.Cells para Java. Ideal para automatizar informes y el procesamiento de datos."
-"title": "Dominando Aspose.Cells para Java&#58; Técnicas eficientes de manipulación de libros de Excel"
+"title": "Dominando Aspose.Cells para Java: Técnicas eficientes de manipulación de libros de Excel"
 "url": "/es/java/workbook-operations/master-aspose-cells-java-excel-manipulation/"
 "weight": 1
 ---

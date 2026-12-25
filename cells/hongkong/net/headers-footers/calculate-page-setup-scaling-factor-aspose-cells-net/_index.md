@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 計算工作表的縮放因子。請按照本逐步指南，確保您的 Excel 內容完美適合列印頁面。"
-"title": "在 Aspose.Cells .NET&#58; 中計算頁面設定縮放因子完整指南"
+"title": "在 Aspose.Cells .NET: 中計算頁面設定縮放因子完整指南"
 "url": "/zh-hant/net/headers-footers/calculate-page-setup-scaling-factor-aspose-cells-net/"
 "weight": 1
 ---

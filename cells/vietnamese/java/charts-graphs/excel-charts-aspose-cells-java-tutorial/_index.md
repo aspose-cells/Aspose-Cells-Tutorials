@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ trong Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, nhập dữ liệu, tùy chỉnh biểu đồ và lưu sổ làm việc của bạn."
-"title": "Tạo và tùy chỉnh biểu đồ Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo và tùy chỉnh biểu đồ Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/excel-charts-aspose-cells-java-tutorial/"
 "weight": 1
 ---

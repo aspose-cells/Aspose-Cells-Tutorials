@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Maîtrisez l'exportation de feuilles Excel au format HTML avec Aspose.Cells pour .NET. Apprenez à configurer des licences, à optimiser les performances et à gérer les hyperliens de manière transparente."
-"title": "Exporter Excel vers HTML dans .NET avec Aspose.Cells &#58; un guide étape par étape"
+"title": "Exporter Excel vers HTML dans .NET avec Aspose.Cells: un guide étape par étape"
 "url": "/fr/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/"
 "weight": 1
 ---

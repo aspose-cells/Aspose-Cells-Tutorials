@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak wydajnie tworzyć wiele plików Excela za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, implementację i optymalizację w celu uzyskania wysokiej wydajności."
-"title": "Efektywne tworzenie plików Excela przy użyciu Aspose.Cells .NET&#58; Kompleksowy przewodnik dla programistów"
+"title": "Efektywne tworzenie plików Excela przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/getting-started/efficient-excel-files-aspose-cells-net/"
 "weight": 1
 ---

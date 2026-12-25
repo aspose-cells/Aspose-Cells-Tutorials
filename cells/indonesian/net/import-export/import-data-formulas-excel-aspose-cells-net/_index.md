@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengimpor data dengan rumus ke dalam lembar kerja Excel secara efisien menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, objek kustom dalam C#, dan integrasi rumus."
-"title": "Mengimpor Data dengan Rumus ke Excel menggunakan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Mengimpor Data dengan Rumus ke Excel menggunakan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

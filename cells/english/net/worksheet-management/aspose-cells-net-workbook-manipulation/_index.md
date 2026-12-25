@@ -1,5 +1,5 @@
 ---
-title: "Master Workbook Manipulation with Aspose.Cells for .NET&#58; A Comprehensive Guide to Worksheet Management"
+title: "Master Workbook Manipulation with Aspose.Cells for .NET: A Comprehensive Guide to Worksheet Management"
 description: "Learn how to efficiently manage Excel workbooks and worksheets using Aspose.Cells for .NET. This tutorial covers workbook instantiation, cell merging, text wrapping, and more."
 date: "2025-04-05"
 weight: 1

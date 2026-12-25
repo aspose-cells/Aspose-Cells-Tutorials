@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как удалять строки в файлах Excel с помощью Aspose.Cells для .NET. Это пошаговое руководство охватывает настройку, реализацию кода и практические приложения."
-"title": "Как удалить строку Excel с помощью Aspose.Cells .NET&#58; Подробное руководство"
+"title": "Как удалить строку Excel с помощью Aspose.Cells .NET: Подробное руководство"
 "url": "/ru/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/"
 "weight": 1
 ---

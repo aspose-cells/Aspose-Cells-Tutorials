@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Naučte se, jak používat Aspose.Cells v Javě k implementaci SmartMarkerů a automatizaci dynamického reportování dat pomocí třídy Person. Podrobný návod pro zefektivnění automatizace v Excelu."
-"title": "Výukový program Aspose.Cells v Javě&#58; Implementace SmartMarkerů s třídou Person pro dynamické sestavy v Excelu"
+"title": "Výukový program Aspose.Cells v Javě: Implementace SmartMarkerů s třídou Person pro dynamické sestavy v Excelu"
 "url": "/cs/java/templates-reporting/aspose-cells-java-smartmarkers-person-class/"
 "weight": 1
 ---

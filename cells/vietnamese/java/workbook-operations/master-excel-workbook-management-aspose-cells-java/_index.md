@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Nắm vững cách quản lý sổ làm việc Excel bằng Java với hướng dẫn toàn diện về cách sử dụng Aspose.Cells để tạo, định dạng và tự động hóa các tác vụ Excel một cách hiệu quả."
-"title": "Quản lý sổ làm việc Excel trong Java&#58; Hướng dẫn đầy đủ sử dụng Aspose.Cells"
+"title": "Quản lý sổ làm việc Excel trong Java: Hướng dẫn đầy đủ sử dụng Aspose.Cells"
 "url": "/vi/java/workbook-operations/master-excel-workbook-management-aspose-cells-java/"
 "weight": 1
 ---

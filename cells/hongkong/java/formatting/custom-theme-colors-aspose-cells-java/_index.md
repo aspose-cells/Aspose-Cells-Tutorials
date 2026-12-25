@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 透過自訂主題顏色增強 Excel 報表。依照本綜合指南可以有效地應用客製化的配色方案。"
-"title": "掌握 Aspose.Cells Java 中的自訂主題顏色&#58;完整指南"
+"title": "掌握 Aspose.Cells Java 中的自訂主題顏色:完整指南"
 "url": "/zh-hant/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

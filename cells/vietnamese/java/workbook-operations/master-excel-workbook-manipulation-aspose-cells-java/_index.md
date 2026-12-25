@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách thao tác sổ làm việc Excel trong Java bằng Aspose.Cells. Hướng dẫn này bao gồm cách tạo, đổi tên bảng tính và lưu các thay đổi một cách hiệu quả."
-"title": "Làm chủ thao tác bảng tính Excel trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác bảng tính Excel trong Java với Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/workbook-operations/master-excel-workbook-manipulation-aspose-cells-java/"
 "weight": 1
 ---

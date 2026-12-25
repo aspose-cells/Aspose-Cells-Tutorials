@@ -1,5 +1,5 @@
 ---
-title: "Set Page Margins in Excel using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Set Page Margins in Excel using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to set page margins, center content, and adjust headers/footers in Excel with Aspose.Cells for .NET. Perfect for creating professional reports."
 date: "2025-04-06"
 weight: 1

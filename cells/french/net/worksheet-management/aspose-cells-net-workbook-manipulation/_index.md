@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer efficacement vos classeurs et feuilles de calcul Excel avec Aspose.Cells pour .NET. Ce tutoriel aborde l'instanciation de classeurs, la fusion de cellules, le retour à la ligne du texte, et bien plus encore."
-"title": "Maîtriser la manipulation des classeurs avec Aspose.Cells pour .NET &#58; un guide complet sur la gestion des feuilles de calcul"
+"title": "Maîtriser la manipulation des classeurs avec Aspose.Cells pour .NET: un guide complet sur la gestion des feuilles de calcul"
 "url": "/fr/net/worksheet-management/aspose-cells-net-workbook-manipulation/"
 "weight": 1
 ---

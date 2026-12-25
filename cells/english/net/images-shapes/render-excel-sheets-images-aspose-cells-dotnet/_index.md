@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Sheets to Images Using Aspose.Cells for .NET&#58; A Comprehensive Guide"
+title: "Convert Excel Sheets to Images Using Aspose.Cells for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly render Excel sheets as images with Aspose.Cells for .NET. This guide covers setup, configuration, and implementation for visually appealing presentations."
 date: "2025-04-05"
 weight: 1

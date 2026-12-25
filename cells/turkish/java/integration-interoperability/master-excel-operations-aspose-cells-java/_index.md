@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Çalışma kitaplarını yükleme, küreselleştirme seçeneklerini ayarlama, ara toplamlar ekleme, formülleri hesaplama ve sütunları otomatik olarak sığdırma dahil olmak üzere Aspose.Cells for Java ile Excel görevlerini otomatikleştirmeyi öğrenin."
-"title": "Aspose.Cells&#58;i Kullanarak Java'da Excel Otomasyonunda Ustalaşın Tam Bir Kılavuz"
+"title": "Aspose.Cells:i Kullanarak Java'da Excel Otomasyonunda Ustalaşın Tam Bir Kılavuz"
 "url": "/tr/java/integration-interoperability/master-excel-operations-aspose-cells-java/"
 "weight": 1
 ---

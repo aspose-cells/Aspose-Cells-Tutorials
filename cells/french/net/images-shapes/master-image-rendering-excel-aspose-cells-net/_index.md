@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment convertir des feuilles Excel en images de haute qualité avec un contrôle précis des pixels grâce à Aspose.Cells pour .NET. Ce guide couvre les techniques d'installation, de configuration et de rendu."
-"title": "Maîtriser le rendu d'images dans Excel à l'aide d'Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Maîtriser le rendu d'images dans Excel à l'aide d'Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/images-shapes/master-image-rendering-excel-aspose-cells-net/"
 "weight": 1
 ---

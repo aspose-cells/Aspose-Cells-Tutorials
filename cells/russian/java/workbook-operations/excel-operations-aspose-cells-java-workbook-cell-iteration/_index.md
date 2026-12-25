@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Освойте итерацию рабочей книги Excel и ячеек с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, методы кодирования и практические приложения."
-"title": "Итерация рабочей книги Excel и ячеек с помощью Aspose.Cells Java&#58; Руководство разработчика"
+"title": "Итерация рабочей книги Excel и ячеек с помощью Aspose.Cells Java: Руководство разработчика"
 "url": "/ru/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/"
 "weight": 1
 ---

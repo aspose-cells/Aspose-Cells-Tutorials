@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come importare oggetti personalizzati in Excel con Aspose.Cells per .NET. Semplifica la gestione dei dati e migliora le tue applicazioni."
-"title": "Importazione di dati master in Excel tramite Aspose.Cells per .NET&#58; una guida completa"
+"title": "Importazione di dati master in Excel tramite Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

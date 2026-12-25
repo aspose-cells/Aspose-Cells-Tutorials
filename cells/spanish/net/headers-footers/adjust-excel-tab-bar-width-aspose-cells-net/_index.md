@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a controlar la apariencia de los archivos de Excel ajustando el ancho de la barra de pestañas con Aspose.Cells para .NET. Esta guía abarca la configuración, la codificación y las aplicaciones prácticas."
-"title": "Cómo ajustar el ancho de la barra de pestañas de Excel con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo ajustar el ancho de la barra de pestañas de Excel con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/headers-footers/adjust-excel-tab-bar-width-aspose-cells-net/"
 "weight": 1
 ---

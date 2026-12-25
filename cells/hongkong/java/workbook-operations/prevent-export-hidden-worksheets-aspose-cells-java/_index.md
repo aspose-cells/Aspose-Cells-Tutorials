@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何設定 Aspose.Cells for Java 以在匯出期間跳過隱藏的工作表，確保乾淨簡潔的資料輸出。"
-"title": "如何防止在 Aspose.Cells Java 中匯出隱藏的工作表&#58;完整指南"
+"title": "如何防止在 Aspose.Cells Java 中匯出隱藏的工作表:完整指南"
 "url": "/zh-hant/java/workbook-operations/prevent-export-hidden-worksheets-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come creare e gestire segnalibri PDF utilizzando Aspose.Cells per Java. Questa guida illustra il caricamento di cartelle di lavoro, la configurazione dei segnalibri e l'esportazione in PDF."
-"title": "Come creare segnalibri PDF in Java con Aspose.Cells&#58; una guida completa"
+"title": "Come creare segnalibri PDF in Java con Aspose.Cells: una guida completa"
 "url": "/it/java/workbook-operations/guide-create-pdf-bookmarks-java-aspose-cells/"
 "weight": 1
 ---

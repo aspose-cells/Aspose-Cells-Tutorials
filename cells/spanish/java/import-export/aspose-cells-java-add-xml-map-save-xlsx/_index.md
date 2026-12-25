@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a usar Aspose.Cells Java para agregar mapas XML a libros de Excel y guardarlos como archivos XLSX. Esta guía completa abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Aspose.Cells Java&#58; Cómo agregar mapas XML y guardarlos como XLSX (Guía 2023)"
+"title": "Aspose.Cells Java: Cómo agregar mapas XML y guardarlos como XLSX (Guía 2023)"
 "url": "/es/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/"
 "weight": 1
 ---

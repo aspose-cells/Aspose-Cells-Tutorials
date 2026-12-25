@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak ulepszyć pliki Excela za pomocą niestandardowych motywów przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, dostosowywanie motywów i praktyczne zastosowania."
-"title": "Dostosuj motywy programu Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik dla programistów"
+"title": "Dostosuj motywy programu Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/formatting/customize-excel-themes-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du effektivt ställer in delade formler över flera rader med Aspose.Cells för .NET. Öka prestandan och underhållbarheten för dina Excel-operationer."
-"title": "Optimera Excel-operationer i .NET med Aspose.Cells&#50; Bemästra delade formler"
+"title": "Optimera Excel-operationer i .NET med Aspose.Cells: Bemästra delade formler"
 "url": "/sv/net/performance-optimization/optimize-aspose-cells-net-shared-formulas/"
 "weight": 1
 ---

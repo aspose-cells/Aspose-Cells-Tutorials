@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как эффективно удалять пустые столбцы из файлов Excel с помощью Aspose.Cells для Java, улучшая управление данными и автоматизируя рабочие процессы."
-"title": "Как удалить пустые столбцы в Excel с помощью Aspose.Cells Java&#58; Подробное руководство"
+"title": "Как удалить пустые столбцы в Excel с помощью Aspose.Cells Java: Подробное руководство"
 "url": "/ru/java/worksheet-management/delete-blank-columns-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีนำการเรียงลำดับแบบกำหนดเองมาใช้ใน PivotTables ด้วย Aspose.Cells สำหรับ .NET ปฏิบัติตามคู่มือที่ครอบคลุมนี้เพื่อการวิเคราะห์ข้อมูลและการตัดสินใจที่ดีขึ้น"
-"title": "การเรียงลำดับแบบกำหนดเองใน PivotTables โดยใช้ Aspose.Cells สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "การเรียงลำดับแบบกำหนดเองใน PivotTables โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/data-analysis/aspose-cells-net-custom-sort-pivot-tables/"
 "weight": 1
 ---

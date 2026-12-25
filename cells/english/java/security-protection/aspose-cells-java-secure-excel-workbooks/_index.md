@@ -1,5 +1,5 @@
 ---
-title: "Secure Excel Workbooks with Aspose.Cells for Java&#58; Password Protection & Encryption"
+title: "Secure Excel Workbooks with Aspose.Cells for Java: Password Protection & Encryption"
 description: "Learn how to secure Excel workbooks using Aspose.Cells for Java. Implement password protection and strong encryption to safeguard sensitive data."
 date: "2025-04-08"
 weight: 1

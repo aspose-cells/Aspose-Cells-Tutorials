@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Erfahren Sie, wie Sie mit Aspose.Cells für Java Textfelder in Excel hinzufügen und formatieren. Optimieren Sie Ihre Berichte mit benutzerdefinierten Anmerkungen, Hyperlinks und mehr."
-"title": "Aspose.Cells Java-Tutorial&#58; Textfelder in Excel hinzufügen und formatieren"
+"title": "Aspose.Cells Java-Tutorial: Textfelder in Excel hinzufügen und formatieren"
 "url": "/de/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

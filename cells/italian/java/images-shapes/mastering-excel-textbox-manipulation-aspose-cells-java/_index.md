@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare e manipolare le caselle di testo in Excel utilizzando Aspose.Cells per Java. Migliora le tue competenze nella generazione di report dinamici e nell'inserimento automatico dei dati."
-"title": "Padroneggia la modifica delle caselle di testo in Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Padroneggia la modifica delle caselle di testo in Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

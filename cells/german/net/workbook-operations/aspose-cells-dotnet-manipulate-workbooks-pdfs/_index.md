@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Ein Code-Tutorial für Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Arbeitsmappen und PDFs bearbeiten"
+"title": "Aspose.Cells .NET: Arbeitsmappen und PDFs bearbeiten"
 "url": "/de/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

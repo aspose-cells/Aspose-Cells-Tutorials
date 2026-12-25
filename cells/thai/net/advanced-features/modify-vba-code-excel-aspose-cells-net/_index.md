@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการสร้างและปรับเปลี่ยนแมโคร VBA อัตโนมัติใน Excel ด้วย Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตรวจสอบลายเซ็น การปรับเปลี่ยนโมดูล และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "ปรับเปลี่ยนโค้ด VBA ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ปรับเปลี่ยนโค้ด VBA ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/advanced-features/modify-vba-code-excel-aspose-cells-net/"
 "weight": 1
 ---

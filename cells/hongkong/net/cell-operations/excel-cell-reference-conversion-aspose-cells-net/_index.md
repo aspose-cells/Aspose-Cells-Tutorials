@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "透過本詳細教學了解如何使用 Aspose.Cells for .NET 將儲存格索引轉換為 Excel 參考。立即增強您的電子表格應用程式！"
-"title": "使用 Aspose.Cells .NET&#58; 進行 Excel 儲存格參考轉換綜合指南"
+"title": "使用 Aspose.Cells .NET: 進行 Excel 儲存格參考轉換綜合指南"
 "url": "/zh-hant/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/"
 "weight": 1
 ---

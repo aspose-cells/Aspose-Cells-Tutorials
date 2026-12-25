@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net 代码教程"
-"title": "Excel Automation&#58; Aspose.Cells .NET 公式"
+"title": "Excel Automation: Aspose.Cells .NET 公式"
 "url": "/zh/net/formulas-functions/excel-automation-aspose-cells-net-formulas/"
 "weight": 1
 ---

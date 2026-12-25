@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengekstrak gambar dari file Excel secara efisien menggunakan Aspose.Cells for .NET. Otomatiskan alur kerja Anda dengan panduan terperinci tentang ekstraksi gambar ini dan hemat waktu."
-"title": "Ekstrak Gambar dari Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Ekstrak Gambar dari Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-shapes/extract-images-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak poruszać się po komórkach programu Excel za pomocą enumeratorów przy użyciu Aspose.Cells dla .NET. Opanuj operacje na komórkach, zoptymalizuj wydajność i skutecznie obsługuj duże zestawy danych."
-"title": "Nawigacja w komórkach programu Excel w języku C# przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku"
+"title": "Nawigacja w komórkach programu Excel w języku C# przy użyciu Aspose.Cells: Przewodnik krok po kroku"
 "url": "/pl/net/cell-operations/excel-cell-navigation-csharp-aspose-cells/"
 "weight": 1
 ---

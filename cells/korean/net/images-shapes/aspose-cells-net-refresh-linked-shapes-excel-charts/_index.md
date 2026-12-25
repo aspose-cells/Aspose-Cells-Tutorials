@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET 및 C#을 사용하여 Excel 차트에서 연결된 도형을 새로 고치는 방법을 알아보세요. 동적 데이터 표현 기술을 더욱 발전시켜 보세요."
-"title": "Aspose.Cells .NET&#58; C#을 사용하여 Excel 차트와 연결된 모양을 효율적으로 새로 고침"
+"title": "Aspose.Cells .NET: C#을 사용하여 Excel 차트와 연결된 모양을 효율적으로 새로 고침"
 "url": "/ko/net/images-shapes/aspose-cells-net-refresh-linked-shapes-excel-charts/"
 "weight": 1
 ---

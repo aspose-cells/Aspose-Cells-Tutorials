@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a criar e gerenciar pastas de trabalho compartilhadas com eficiência usando o Aspose.Cells para Java. Aprimore a colaboração, mantenha registros de revisão e simplifique seus processos de gerenciamento do Excel."
-"title": "Dominando pastas de trabalho compartilhadas em Java com Aspose.Cells&#58; um guia completo sobre segurança e proteção"
+"title": "Dominando pastas de trabalho compartilhadas em Java com Aspose.Cells: um guia completo sobre segurança e proteção"
 "url": "/pt/java/security-protection/aspose-cells-java-shared-workbook-management/"
 "weight": 1
 ---

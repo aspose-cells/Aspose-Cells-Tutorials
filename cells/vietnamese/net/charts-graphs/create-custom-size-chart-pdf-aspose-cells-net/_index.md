@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells cho .NET để tạo biểu đồ PDF với kích thước trang tùy chỉnh. Thực hiện theo hướng dẫn từng bước này để nâng cao việc chuẩn bị và báo cáo tài liệu của bạn."
-"title": "Tạo biểu đồ kích thước tùy chỉnh PDF với Aspose.Cells .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo biểu đồ kích thước tùy chỉnh PDF với Aspose.Cells .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/"
 "weight": 1
 ---

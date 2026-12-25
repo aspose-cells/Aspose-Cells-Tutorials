@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak skutecznie kopiować wykresy sparkline w programie Excel za pomocą Aspose.Cells .NET przy użyciu języka C#. Opanuj ten proces dzięki temu szczegółowemu przewodnikowi, uzupełnionemu o przykłady kodu i najlepsze praktyki."
-"title": "Jak kopiować wykresy Sparkline w programie Excel za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik dla programistów C#"
+"title": "Jak kopiować wykresy Sparkline w programie Excel za pomocą Aspose.Cells .NET: Kompleksowy przewodnik dla programistów C#"
 "url": "/pl/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

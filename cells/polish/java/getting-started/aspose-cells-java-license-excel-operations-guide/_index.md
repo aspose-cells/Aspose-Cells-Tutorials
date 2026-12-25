@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Samouczek dotyczący kodu dla Aspose.Words Java"
-"title": "Przewodnik&#58; Aspose.Cells Licencja Java i zadania programu Excel"
+"title": "Przewodnik: Aspose.Cells Licencja Java i zadania programu Excel"
 "url": "/pl/java/getting-started/aspose-cells-java-license-excel-operations-guide/"
 "weight": 1
 ---

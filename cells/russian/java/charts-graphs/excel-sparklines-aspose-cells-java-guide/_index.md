@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как создавать и управлять спарклайнами Excel с помощью Aspose.Cells для Java. Улучшите свои знания данных с помощью этого пошагового руководства."
-"title": "Освоение Excel Sparklines в Java с помощью Aspose.Cells for Java&#58; Полное руководство"
+"title": "Освоение Excel Sparklines в Java с помощью Aspose.Cells for Java: Полное руководство"
 "url": "/ru/java/charts-graphs/excel-sparklines-aspose-cells-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u draaitabelwijzigingen in Excel-werkmappen kunt automatiseren met Aspose.Cells voor .NET. Deze handleiding behandelt het efficiënt laden, configureren en opslaan van wijzigingen."
-"title": "Automatiseer draaitabellen in Excel met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer draaitabellen in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-analysis/automate-pivot-tables-aspose-cells-dotnet/"
 "weight": 1
 ---

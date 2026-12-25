@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Nesne Yönelimli Programlama (OOP) prensiplerini kullanarak Java'da sınıfları nasıl genişleteceğinizi ve Aspose.Cells for Java ile güçlü elektronik tablo işlevlerini nasıl entegre edeceğinizi öğrenin."
-"title": "Aspose.Cells ile Java Sınıf Uzantısında Ustalaşın&#58; OOP ve E-Tablo Entegrasyonuna Bir Kılavuz"
+"title": "Aspose.Cells ile Java Sınıf Uzantısında Ustalaşın: OOP ve E-Tablo Entegrasyonuna Bir Kılavuz"
 "url": "/tr/java/integration-interoperability/extending-java-classes-aspose-cells-oop/"
 "weight": 1
 ---

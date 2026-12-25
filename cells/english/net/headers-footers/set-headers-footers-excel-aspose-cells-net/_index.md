@@ -1,5 +1,5 @@
 ---
-title: "Set Headers & Footers in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Set Headers & Footers in Excel Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to programmatically set headers and footers in Excel using Aspose.Cells for .NET. This guide covers installation, configuration, and practical applications."
 date: "2025-04-06"
 weight: 1

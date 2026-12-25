@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u automatisch kolommen in Excel kunt aanpassen met Aspose.Cells voor .NET. Deze handleiding behandelt de installatie, code-implementatie in C# en praktische toepassingen."
-"title": "AutoFit Excel-kolommen met Aspose.Cells voor .NET&#58; een complete handleiding"
+"title": "AutoFit Excel-kolommen met Aspose.Cells voor .NET: een complete handleiding"
 "url": "/nl/net/range-management/autofit-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

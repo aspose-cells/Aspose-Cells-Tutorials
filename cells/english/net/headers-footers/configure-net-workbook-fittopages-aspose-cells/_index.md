@@ -1,5 +1,5 @@
 ---
-title: "How to Configure and Save a .NET Workbook for Print Using Aspose.Cells&#58; FitToPages Guide"
+title: "How to Configure and Save a .NET Workbook for Print Using Aspose.Cells: FitToPages Guide"
 description: "Learn how to configure .NET workbooks with Aspose.Cells for optimal page layout, ensuring your spreadsheets are print-ready. Perfect for report generation and data management."
 date: "2025-04-06"
 weight: 1

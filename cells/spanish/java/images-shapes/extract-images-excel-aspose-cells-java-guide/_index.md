@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aprenda a extraer imágenes de archivos de Excel usando Aspose.Cells en Java con esta guía detallada para desarrolladores. Incluye configuración, ejemplos de código y consejos de optimización."
-"title": "Cómo extraer imágenes de Excel con Aspose.Cells Java&#58; una guía completa para desarrolladores"
+"title": "Cómo extraer imágenes de Excel con Aspose.Cells Java: una guía completa para desarrolladores"
 "url": "/es/java/images-shapes/extract-images-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

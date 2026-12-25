@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak konwertować skoroszyty programu Excel na stylizowane pliki PDF przy użyciu Aspose.Cells dla .NET. Bezproblemowo zachowaj czcionki i style w prezentacjach danych."
-"title": "Konwertuj skoroszyty programu Excel do formatu PDF za pomocą Aspose.Cells .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj skoroszyty programu Excel do formatu PDF za pomocą Aspose.Cells .NET: Kompleksowy przewodnik"
 "url": "/pl/net/workbook-operations/convert-excel-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

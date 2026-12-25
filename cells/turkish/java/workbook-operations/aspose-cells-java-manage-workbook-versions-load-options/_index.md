@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak Excel çalışma kitabı sürümlerini ve yükleme seçeneklerini nasıl yöneteceğinizi öğrenin. Pratik örneklerle veri işleme yeteneklerinizi geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Java için Aspose.Cells'de Çalışma Kitabı Sürümlerini Yönetin ve Seçenekleri Yükleyin&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Cells'de Çalışma Kitabı Sürümlerini Yönetin ve Seçenekleri Yükleyin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/workbook-operations/aspose-cells-java-manage-workbook-versions-load-options/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat pemotong interaktif dalam tabel pivot dengan Aspose.Cells untuk .NET, yang meningkatkan analisis data dan pengambilan keputusan."
-"title": "Membuat Slicer di PivotTable menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Slicer di PivotTable menggunakan Aspose.Cells untuk .NET: Panduan Lengkap"
 "url": "/id/net/data-analysis/create-slicers-pivottable-aspose-cells-net/"
 "weight": 1
 ---

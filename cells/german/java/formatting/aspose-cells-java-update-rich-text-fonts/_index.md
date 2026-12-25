@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Erfahren Sie, wie Sie Rich-Text-Zellen und Schrifteinstellungen mit Aspose.Cells für Java effektiv aktualisieren. Verbessern Sie Ihre Excel-Dateiverwaltung mit präzisen Formatierungstechniken."
-"title": "Aspose.Cells Java&#58; Rich-Text- und Schriftarteinstellungen in Excel-Zellen aktualisieren"
+"title": "Aspose.Cells Java: Rich-Text- und Schriftarteinstellungen in Excel-Zellen aktualisieren"
 "url": "/de/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

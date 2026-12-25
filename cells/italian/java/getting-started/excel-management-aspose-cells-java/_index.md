@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come gestire senza problemi i file Excel utilizzando Aspose.Cells per Java. Questa guida completa illustra come creare istanze, manipolare e salvare cartelle di lavoro con facilità."
-"title": "Padroneggiare la gestione di Excel con Aspose.Cells per Java&#58; una guida completa"
+"title": "Padroneggiare la gestione di Excel con Aspose.Cells per Java: una guida completa"
 "url": "/it/java/getting-started/excel-management-aspose-cells-java/"
 "weight": 1
 ---

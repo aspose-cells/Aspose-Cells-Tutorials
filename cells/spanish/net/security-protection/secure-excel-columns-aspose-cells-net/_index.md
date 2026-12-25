@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a proteger columnas específicas en una hoja de cálculo de Excel con Aspose.Cells para .NET. Esta guía explica cómo configurar su entorno, bloquear columnas y proteger hojas de cálculo."
-"title": "Cómo proteger columnas de Excel en .NET con Aspose.Cells&#58; guía paso a paso"
+"title": "Cómo proteger columnas de Excel en .NET con Aspose.Cells: guía paso a paso"
 "url": "/es/net/security-protection/secure-excel-columns-aspose-cells-net/"
 "weight": 1
 ---

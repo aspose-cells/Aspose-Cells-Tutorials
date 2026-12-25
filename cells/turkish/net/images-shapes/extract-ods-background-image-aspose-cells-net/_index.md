@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Bu kapsamlı kılavuzla Aspose.Cells for .NET kullanarak bir ODS arka plan görüntüsünün nasıl çıkarılacağını ve kaydedileceğini öğrenin."
-"title": "Aspose.Cells for .NET Kullanarak ODS Arkaplan Görüntüsünü Çıkarma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET Kullanarak ODS Arkaplan Görüntüsünü Çıkarma: Adım Adım Kılavuz"
 "url": "/tr/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

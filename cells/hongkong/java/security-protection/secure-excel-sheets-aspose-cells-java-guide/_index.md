@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "了解如何使用 Aspose.Cells for Java 保護您的 Excel 工作表，確保資料完整性同時允許必要的操作。從我們的綜合指南開始。"
-"title": "如何使用 Aspose.Cells for Java 保護 Excel 工作表&#58;完整指南"
+"title": "如何使用 Aspose.Cells for Java 保護 Excel 工作表:完整指南"
 "url": "/zh-hant/java/security-protection/secure-excel-sheets-aspose-cells-java-guide/"
 "weight": 1
 ---

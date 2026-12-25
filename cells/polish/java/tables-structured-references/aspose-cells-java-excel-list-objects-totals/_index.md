@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak zautomatyzować obiekty listy Excela za pomocą Aspose.Cells for Java, umożliwiając bezproblemowe wiersze sum i obliczenia. Idealne do raportowania danych i zarządzania zapasami."
-"title": "Master Aspose.Cells Java&#58; Automatyzacja obiektów listy i sum w programie Excel w celu udoskonalonego zarządzania danymi"
+"title": "Master Aspose.Cells Java: Automatyzacja obiektów listy i sum w programie Excel w celu udoskonalonego zarządzania danymi"
 "url": "/pl/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

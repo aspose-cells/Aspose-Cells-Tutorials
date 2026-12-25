@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak vylepšit výpočty podobné Excelu pomocí vlastní logiky pomocí Aspose.Cells pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Implementace vlastních výpočtů v Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Implementace vlastních výpočtů v Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/formulas-functions/guide-implement-custom-calculations-aspose-cells-dotnet/"
 "weight": 1
 ---

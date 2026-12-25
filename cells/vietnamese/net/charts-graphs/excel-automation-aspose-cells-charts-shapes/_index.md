@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động hóa sổ làm việc Excel bằng Aspose.Cells cho .NET. Thêm biểu đồ và hình dạng tương tác dễ dàng."
-"title": "Tự động hóa Excel với Aspose.Cells&#58; Tạo biểu đồ và hình dạng trong .NET"
+"title": "Tự động hóa Excel với Aspose.Cells: Tạo biểu đồ và hình dạng trong .NET"
 "url": "/vi/net/charts-graphs/excel-automation-aspose-cells-charts-shapes/"
 "weight": 1
 ---

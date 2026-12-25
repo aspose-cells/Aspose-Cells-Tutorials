@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak Excel'de şekil parıltı efektlerini nasıl okuyacağınızı öğrenin. Bu ayrıntılı C# eğitimiyle görsel özellikleri programatik olarak düzenleme sanatında ustalaşın."
-"title": "Aspose.Cells .NET&#58; ile Excel'de Şekil Parıltı Efektleri Nasıl Okunur Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET: ile Excel'de Şekil Parıltı Efektleri Nasıl Okunur Kapsamlı Bir Kılavuz"
 "url": "/tr/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

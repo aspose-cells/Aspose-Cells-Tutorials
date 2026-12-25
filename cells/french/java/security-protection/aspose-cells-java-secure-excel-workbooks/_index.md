@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Découvrez comment sécuriser vos classeurs Excel avec Aspose.Cells pour Java. Mettez en œuvre une protection par mot de passe et un chiffrement renforcé pour protéger vos données sensibles."
-"title": "Classeurs Excel sécurisés avec Aspose.Cells pour Java &#58; protection par mot de passe et chiffrement"
+"title": "Classeurs Excel sécurisés avec Aspose.Cells pour Java: protection par mot de passe et chiffrement"
 "url": "/fr/java/security-protection/aspose-cells-java-secure-excel-workbooks/"
 "weight": 1
 ---

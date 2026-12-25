@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как удалить столбцы из книги Excel с помощью Aspose.Cells для Java. Это полное руководство охватывает загрузку, изменение и сохранение книг с подробными примерами кода."
-"title": "Как удалить столбцы в Excel с помощью Aspose.Cells для Java&#58; Полное руководство"
+"title": "Как удалить столбцы в Excel с помощью Aspose.Cells для Java: Полное руководство"
 "url": "/ru/java/worksheet-management/delete-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

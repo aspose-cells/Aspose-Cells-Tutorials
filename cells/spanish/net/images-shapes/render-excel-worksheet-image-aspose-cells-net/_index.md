@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir una hoja de cálculo de Excel en una imagen con Aspose.Cells para .NET. Esta guía abarca la configuración, las opciones de renderizado y sus aplicaciones prácticas."
-"title": "Convertir una hoja de cálculo de Excel en una imagen con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Convertir una hoja de cálculo de Excel en una imagen con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/"
 "weight": 1
 ---

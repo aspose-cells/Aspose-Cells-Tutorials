@@ -1,5 +1,5 @@
 ---
-title: "Create a Bubble Chart in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Create a Bubble Chart in Excel Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to create and customize bubble charts in Excel using Aspose.Cells for .NET. This guide covers setup, coding with C#, and optimization tips."
 date: "2025-04-05"
 weight: 1

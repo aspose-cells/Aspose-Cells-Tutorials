@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách triển khai bộ lọc tự động trong Aspose.Cells cho Java, hợp lý hóa phân tích dữ liệu và nâng cao năng suất. Thực hiện theo hướng dẫn toàn diện này với các ví dụ thực tế."
-"title": "Cách triển khai Autofilter trong Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách triển khai Autofilter trong Aspose.Cells cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/data-analysis/autofilter-aspose-cells-java-guide/"
 "weight": 1
 ---

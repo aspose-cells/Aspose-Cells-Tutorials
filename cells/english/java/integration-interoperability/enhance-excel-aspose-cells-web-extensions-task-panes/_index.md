@@ -1,5 +1,5 @@
 ---
-title: "Enhance Excel with Aspose.Cells&#58; Integrate Web Extensions and Task Panes using Java"
+title: "Enhance Excel with Aspose.Cells: Integrate Web Extensions and Task Panes using Java"
 description: "Learn how to elevate your Excel workbooks by adding web extensions and task panes with Aspose.Cells for Java, improving productivity and data interaction."
 date: "2025-04-09"
 weight: 1

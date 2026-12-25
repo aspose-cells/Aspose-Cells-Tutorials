@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser les tâches Excel avec Aspose.Cells pour .NET. Ce guide explique comment charger des classeurs et calculer la largeur du texte dans les cellules."
-"title": "Automatisation Excel avec Aspose.Cells pour .NET &#58; Charger un classeur et calculer la largeur du texte"
+"title": "Automatisation Excel avec Aspose.Cells pour .NET: Charger un classeur et calculer la largeur du texte"
 "url": "/fr/net/workbook-operations/excel-automation-aspose-cells-load-workbook-calculate-text-width/"
 "weight": 1
 ---

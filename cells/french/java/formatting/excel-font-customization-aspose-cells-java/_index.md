@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Apprenez à personnaliser les polices Excel avec Aspose.Cells pour Java. Ce guide explique comment accéder, modifier et mettre à jour les paramètres de police dans des sections de cellules spécifiques."
-"title": "Personnalisation des polices Excel à l'aide d'Aspose.Cells Java &#58; accès et mise à jour des portions de cellules"
+"title": "Personnalisation des polices Excel à l'aide d'Aspose.Cells Java: accès et mise à jour des portions de cellules"
 "url": "/fr/java/formatting/excel-font-customization-aspose-cells-java/"
 "weight": 1
 ---

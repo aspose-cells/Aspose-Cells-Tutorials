@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Aprenda a gerenciar planilhas do Excel com eficiência usando o Aspose.Cells para .NET. Domine a abertura, o acesso, a movimentação e o salvamento de arquivos do Excel em seus aplicativos."
-"title": "Gerenciamento de planilhas do Excel em .NET com Aspose.Cells&#58; um guia completo"
+"title": "Gerenciamento de planilhas do Excel em .NET com Aspose.Cells: um guia completo"
 "url": "/pt/net/worksheet-management/excel-worksheet-management-aspose-cells-net/"
 "weight": 1
 ---

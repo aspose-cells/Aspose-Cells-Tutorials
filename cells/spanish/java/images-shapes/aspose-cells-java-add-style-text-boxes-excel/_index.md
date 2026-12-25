@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a agregar y aplicar estilo a cuadros de texto en Excel con Aspose.Cells para Java. Mejore sus informes con anotaciones personalizadas, hipervínculos y más."
-"title": "Tutorial de Java de Aspose.Cells&#58; Agregar y aplicar estilo a cuadros de texto en Excel"
+"title": "Tutorial de Java de Aspose.Cells: Agregar y aplicar estilo a cuadros de texto en Excel"
 "url": "/es/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

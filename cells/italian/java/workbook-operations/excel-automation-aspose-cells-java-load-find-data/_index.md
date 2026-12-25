@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come automatizzare le attività di Excel utilizzando Aspose.Cells per Java. Questa guida illustra come caricare cartelle di lavoro e trovare dati in modo efficiente."
-"title": "Automazione di Excel con Aspose.Cells Java&#58; carica e trova dati nelle cartelle di lavoro"
+"title": "Automazione di Excel con Aspose.Cells Java: carica e trova dati nelle cartelle di lavoro"
 "url": "/it/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/"
 "weight": 1
 ---

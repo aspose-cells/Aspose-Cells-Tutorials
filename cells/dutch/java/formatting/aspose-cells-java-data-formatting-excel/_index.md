@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u getalnotaties en aangepaste datumstijlen kunt toepassen met Aspose.Cells voor Java, waarmee u de presentatie van gegevens in Excel-spreadsheets kunt verbeteren."
-"title": "Gegevenspresentatie in Excel onder de knie krijgen&#58; getallen en aangepaste datumnotatie met Aspose.Cells voor Java"
+"title": "Gegevenspresentatie in Excel onder de knie krijgen: getallen en aangepaste datumnotatie met Aspose.Cells voor Java"
 "url": "/nl/java/formatting/aspose-cells-java-data-formatting-excel/"
 "weight": 1
 ---

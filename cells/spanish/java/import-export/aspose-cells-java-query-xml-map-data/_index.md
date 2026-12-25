@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aprenda a consultar eficientemente datos de mapas XML vinculados a archivos de Excel con Aspose.Cells para Java. Mejore sus habilidades de gestión de datos con nuestra guía completa."
-"title": "Dominar Aspose.Cells Java&#58; Consultar y manipular datos de mapas XML en Excel"
+"title": "Dominar Aspose.Cells Java: Consultar y manipular datos de mapas XML en Excel"
 "url": "/es/java/import-export/aspose-cells-java-query-xml-map-data/"
 "weight": 1
 ---

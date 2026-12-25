@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara mengotomatiskan pemformatan bersyarat di Excel dengan Aspose.Cells untuk Java. Sederhanakan alur kerja Anda dan tingkatkan produktivitas dengan menerapkan aturan dinamis secara efisien."
-"title": "Mengotomatiskan Pemformatan Bersyarat Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Pemformatan Bersyarat Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/"
 "weight": 1
 ---

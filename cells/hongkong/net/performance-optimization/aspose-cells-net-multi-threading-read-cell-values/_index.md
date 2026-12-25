@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "學習透過使用 Aspose.Cells for .NET 中的多執行緒同時讀取單元格值來提高效能。有效地優化您的應用程式。"
-"title": "使用 Aspose.Cells for .NET&#58; 最佳化多執行緒高效讀取單元格值"
+"title": "使用 Aspose.Cells for .NET: 最佳化多執行緒高效讀取單元格值"
 "url": "/zh-hant/net/performance-optimization/aspose-cells-net-multi-threading-read-cell-values/"
 "weight": 1
 ---

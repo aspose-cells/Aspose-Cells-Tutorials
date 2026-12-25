@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak wyodrębnić i zapisać obraz tła ODS za pomocą Aspose.Cells dla .NET dzięki temu kompleksowemu przewodnikowi."
-"title": "Wyodrębnij obraz tła ODS za pomocą Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Wyodrębnij obraz tła ODS za pomocą Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-shapes/extract-ods-background-image-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come unire più fogli di lavoro in uno utilizzando Aspose.Cells per .NET, semplificando la gestione dei dati e automatizzando in modo efficiente le attività di Excel."
-"title": "Come unire fogli di lavoro in Excel utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come unire fogli di lavoro in Excel utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/"
 "weight": 1
 ---

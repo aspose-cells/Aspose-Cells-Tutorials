@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen kunt maken, beheren en bewerken met Aspose.Cells voor .NET. Deze handleiding behandelt directorybeheer, werkmapbewerkingen en stylingtechnieken."
-"title": "Beheer Excel-werkmappen met Aspose.Cells voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheer Excel-werkmappen met Aspose.Cells voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/excel-workbook-management-aspose-cells-net/"
 "weight": 1
 ---

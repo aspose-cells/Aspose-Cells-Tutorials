@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak bezproblemowo renderować arkusze Excela jako obrazy za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, konfigurację i implementację w celu uzyskania atrakcyjnych wizualnie prezentacji."
-"title": "Konwertuj arkusze Excela na obrazy za pomocą Aspose.Cells dla .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj arkusze Excela na obrazy za pomocą Aspose.Cells dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-shapes/render-excel-sheets-images-aspose-cells-dotnet/"
 "weight": 1
 ---

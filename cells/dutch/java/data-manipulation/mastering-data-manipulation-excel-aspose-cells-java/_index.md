@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe je efficiënt gegevens in Excel kunt bewerken met Aspose.Cells voor Java. Deze handleiding behandelt het toevoegen van strings, getallen, datums en meer."
-"title": "Gegevensmanipulatie in Excel onder de knie krijgen met Aspose.Cells Java&#58; een uitgebreide handleiding"
+"title": "Gegevensmanipulatie in Excel onder de knie krijgen met Aspose.Cells Java: een uitgebreide handleiding"
 "url": "/nl/java/data-manipulation/mastering-data-manipulation-excel-aspose-cells-java/"
 "weight": 1
 ---

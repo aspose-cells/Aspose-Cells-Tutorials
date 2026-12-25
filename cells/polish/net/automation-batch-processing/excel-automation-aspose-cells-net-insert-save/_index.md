@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naucz się automatyzować zadania programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje wstawianie wierszy i wydajne zapisywanie skoroszytów, co jest idealne do usprawnienia zarządzania danymi."
-"title": "Zautomatyzuj wstawianie i zapisywanie w programie Excel za pomocą Aspose.Cells .NET&#58; Przewodnik krok po kroku"
+"title": "Zautomatyzuj wstawianie i zapisywanie w programie Excel za pomocą Aspose.Cells .NET: Przewodnik krok po kroku"
 "url": "/pl/net/automation-batch-processing/excel-automation-aspose-cells-net-insert-save/"
 "weight": 1
 ---

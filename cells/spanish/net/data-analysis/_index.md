@@ -1,6 +1,6 @@
 ---
 "description": "Aprenda potentes técnicas de análisis de datos utilizando tablas dinámicas, filtrado, ordenación y funciones avanzadas de Excel con Aspose.Cells .NET."
-"title": "Análisis de datos de Excel&#58; información e informes avanzados"
+"title": "Análisis de datos de Excel: información e informes avanzados"
 "url": "/es/net/data-analysis/"
 "weight": 10
 ---

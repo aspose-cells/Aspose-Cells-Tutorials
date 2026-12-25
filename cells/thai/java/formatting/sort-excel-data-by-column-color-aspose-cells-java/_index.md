@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "เรียนรู้วิธีการเรียงลำดับข้อมูล Excel ตามสีคอลัมน์อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงข้อกำหนดเบื้องต้น ขั้นตอนการใช้งาน และการใช้งานจริง"
-"title": "วิธีการเรียงลำดับข้อมูล Excel ตามสีคอลัมน์โดยใช้ Aspose.Cells Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการเรียงลำดับข้อมูล Excel ตามสีคอลัมน์โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/"
 "weight": 1
 ---

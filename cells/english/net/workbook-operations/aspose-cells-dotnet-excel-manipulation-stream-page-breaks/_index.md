@@ -1,5 +1,5 @@
 ---
-title: "Master .NET Excel File Manipulation with Aspose.Cells&#58; FileStream & Page Breaks Guide"
+title: "Master .NET Excel File Manipulation with Aspose.Cells: FileStream & Page Breaks Guide"
 description: "Learn how to use Aspose.Cells for .NET to open and manipulate Excel files via FileStream, configure page breaks, and enhance your Excel automation skills."
 date: "2025-04-06"
 weight: 1

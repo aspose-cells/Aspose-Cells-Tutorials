@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kuasai otomatisasi manipulasi grafik Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup penyiapan, pembacaan, modifikasi, dan penyimpanan grafik dalam C#."
-"title": "Otomatisasi Manipulasi Bagan Excel dengan Aspose.Cells .NET&#58; Panduan Lengkap"
+"title": "Otomatisasi Manipulasi Bagan Excel dengan Aspose.Cells .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/automate-excel-chart-manipulation-aspose-cells-net/"
 "weight": 1
 ---

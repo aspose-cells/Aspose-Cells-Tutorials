@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 自動將 Excel 表格轉換為範圍。遵循本綜合指南，實現高效率的資料管理。"
-"title": "使用 Aspose.Cells Java&#58; 將 Excel 表格轉換為範圍逐步指南"
+"title": "使用 Aspose.Cells Java: 將 Excel 表格轉換為範圍逐步指南"
 "url": "/zh-hant/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/"
 "weight": 1
 ---

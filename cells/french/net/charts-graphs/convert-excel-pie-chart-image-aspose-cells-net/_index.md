@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir des graphiques à secteurs Excel en fichiers image avec Aspose.Cells pour .NET. Ce guide comprend des instructions étape par étape, des exemples de code et des bonnes pratiques."
-"title": "Convertir un graphique à secteurs Excel en image à l'aide d'Aspose.Cells .NET &#58; un guide étape par étape"
+"title": "Convertir un graphique à secteurs Excel en image à l'aide d'Aspose.Cells .NET: un guide étape par étape"
 "url": "/fr/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/"
 "weight": 1
 ---

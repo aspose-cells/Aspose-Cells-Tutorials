@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Apprenez à verrouiller des cellules dans des classeurs Excel avec Aspose.Cells pour Java. Sécurisez vos données grâce à des instructions détaillées et des bonnes pratiques."
-"title": "Verrouiller des cellules dans Excel avec Aspose.Cells pour Java &#58; un guide complet"
+"title": "Verrouiller des cellules dans Excel avec Aspose.Cells pour Java: un guide complet"
 "url": "/fr/java/security-protection/lock-cells-aspose-cells-java-tutorial/"
 "weight": 1
 ---

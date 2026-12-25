@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как автоматизировать динамическую генерацию отчетов Excel с помощью Aspose.Cells для .NET. Это руководство охватывает установку, обработку шаблонов и практическое применение."
-"title": "Автоматизируйте отчеты Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство"
+"title": "Автоматизируйте отчеты Excel с помощью Aspose.Cells .NET: Пошаговое руководство"
 "url": "/ru/net/automation-batch-processing/automate-excel-reports-aspose-cells-net/"
 "weight": 1
 ---

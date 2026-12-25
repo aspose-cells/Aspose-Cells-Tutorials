@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "透過本綜合指南了解如何使用 Aspose.Cells for .NET 從 Excel 檔案中有效地擷取查詢表結果。"
-"title": "如何使用 Aspose.Cells for .NET&#58; 擷取查詢表格結果綜合指南"
+"title": "如何使用 Aspose.Cells for .NET: 擷取查詢表格結果綜合指南"
 "url": "/zh-hant/net/tables-structured-references/retrieve-query-table-results-aspose-cells-net/"
 "weight": 1
 ---

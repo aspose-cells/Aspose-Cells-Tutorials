@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come copiare in modo efficiente più colonne in Excel utilizzando Aspose.Cells per .NET con questa guida dettagliata. Migliora le tue attività di gestione dei dati e aumenta la produttività."
-"title": "Copiare più colonne in Excel utilizzando Aspose.Cells .NET&#58; una guida completa"
+"title": "Copiare più colonne in Excel utilizzando Aspose.Cells .NET: una guida completa"
 "url": "/it/net/range-management/copy-multiple-columns-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

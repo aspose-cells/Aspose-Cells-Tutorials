@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 在 Excel 中實作進階條件格式。本指南涵蓋建立工作簿、應用程式規則和增強資料呈現。"
-"title": "掌握 Aspose.Cells .NET 的 Excel 條件格式&#58;綜合指南"
+"title": "掌握 Aspose.Cells .NET 的 Excel 條件格式:綜合指南"
 "url": "/zh-hant/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

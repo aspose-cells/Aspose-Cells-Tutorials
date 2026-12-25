@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động điều chỉnh độ rộng cột trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Tự động hóa Chiều rộng Cột Excel&#58; Tự động Điều chỉnh Cột bằng Aspose.Cells cho .NET"
+"title": "Tự động hóa Chiều rộng Cột Excel: Tự động Điều chỉnh Cột bằng Aspose.Cells cho .NET"
 "url": "/vi/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Meistern Sie die Bearbeitung von Arbeitsmappen und das Kopieren von Formen zwischen Blättern mit Aspose.Cells für Java. Erfahren Sie, wie Sie Excel-Aufgaben effizient automatisieren."
-"title": "Aspose.Cells Java&#58; Umfassender Leitfaden zum Kopieren von Arbeitsmappen und Formen"
+"title": "Aspose.Cells Java: Umfassender Leitfaden zum Kopieren von Arbeitsmappen und Formen"
 "url": "/de/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/"
 "weight": 1
 ---

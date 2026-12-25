@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
-"title": "Membuat Diagram Lingkaran di .NET dengan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Membuat Diagram Lingkaran di .NET dengan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/charts-graphs/create-pie-chart-dotnet-aspose-cells-guide/"
 "weight": 1
 ---

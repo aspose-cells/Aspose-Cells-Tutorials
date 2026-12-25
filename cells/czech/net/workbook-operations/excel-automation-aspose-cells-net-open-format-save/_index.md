@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se, jak automatizovat úlohy v Excelu pomocí Aspose.Cells pro .NET. Zefektivněte svůj pracovní postup snadným otevíráním, formátováním a ukládáním souborů Excelu."
-"title": "Automatizace Excelu s Aspose.Cells pro .NET&#58; Efektivní otevírání, formátování, ukládání a správa souborů Excelu"
+"title": "Automatizace Excelu s Aspose.Cells pro .NET: Efektivní otevírání, formátování, ukládání a správa souborů Excelu"
 "url": "/cs/net/workbook-operations/excel-automation-aspose-cells-net-open-format-save/"
 "weight": 1
 ---

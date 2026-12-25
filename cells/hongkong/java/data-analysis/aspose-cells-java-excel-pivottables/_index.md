@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "了解如何使用 Aspose.Cells for Java 建立和操作 Excel 工作簿和資料透視表。輕鬆簡化您的資料分析任務。"
-"title": "掌握 Aspose.Cells for Java&#58;有效率地建立 Excel 工作簿和資料透視表"
+"title": "掌握 Aspose.Cells for Java:有效率地建立 Excel 工作簿和資料透視表"
 "url": "/zh-hant/java/data-analysis/aspose-cells-java-excel-pivottables/"
 "weight": 1
 ---

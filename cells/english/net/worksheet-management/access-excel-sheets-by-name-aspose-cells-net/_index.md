@@ -1,5 +1,5 @@
 ---
-title: "Access Excel Sheets by Name in .NET Using Aspose.Cells&#58; A Comprehensive Guide"
+title: "Access Excel Sheets by Name in .NET Using Aspose.Cells: A Comprehensive Guide"
 description: "Learn how to manage and access Excel worksheets by name with Aspose.Cells for .NET. Streamline your .NET applications with this detailed guide on efficient worksheet management."
 date: "2025-04-06"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u waarschuwingen over lettertypevervanging kunt beheren bij het converteren van Excel-bestanden met Aspose.Cells voor Java. Zo zorgt u voor documentintegriteit en consistente lay-out."
-"title": "Het beheren van waarschuwingen over lettertypevervanging in Aspose.Cells voor Java&#58; een complete handleiding"
+"title": "Het beheren van waarschuwingen over lettertypevervanging in Aspose.Cells voor Java: een complete handleiding"
 "url": "/nl/java/workbook-operations/aspose-cells-java-font-substitution-warnings-guide/"
 "weight": 1
 ---

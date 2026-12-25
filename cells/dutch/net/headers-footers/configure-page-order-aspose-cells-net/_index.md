@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u de paginavolgorde instelt voor het afdrukken van Excel-documenten met Aspose.Cells .NET. Volg deze stapsgewijze handleiding voor nauwkeurige controle over de afdruklayout van uw werkmap."
-"title": "Paginavolgorde configureren in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Paginavolgorde configureren in Excel met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers/configure-page-order-aspose-cells-net/"
 "weight": 1
 ---

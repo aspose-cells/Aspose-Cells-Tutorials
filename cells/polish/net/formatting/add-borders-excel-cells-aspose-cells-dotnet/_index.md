@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak dodawać obramowania do komórek programu Excel za pomocą Aspose.Cells dla platformy .NET przy użyciu języka C#. Zwiększ atrakcyjność wizualną i czytelność swoich arkuszy kalkulacyjnych."
-"title": "Jak dodać obramowania do komórek programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać obramowania do komórek programu Excel za pomocą Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/"
 "weight": 1
 ---

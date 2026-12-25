@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a gestionar eficientemente la manipulación de datos en .NET con Aspose.Cells. Optimice las exportaciones de sus libros de Excel manteniendo el formato."
-"title": "Manipulación de datos maestros en .NET con Aspose.Cells&#58; Exportación y formato de libros de Excel"
+"title": "Manipulación de datos maestros en .NET con Aspose.Cells: Exportación y formato de libros de Excel"
 "url": "/es/net/data-manipulation/mastering-data-manipulation-aspose-cells-net/"
 "weight": 1
 ---

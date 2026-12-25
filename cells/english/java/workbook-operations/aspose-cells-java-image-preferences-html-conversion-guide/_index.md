@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files"
+title: "Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files"
 description: "Learn how to set image preferences in HTML conversion using Aspose.Cells for Java. This guide ensures high-quality visuals when converting complex Excel files."
 date: "2025-04-08"
 weight: 1

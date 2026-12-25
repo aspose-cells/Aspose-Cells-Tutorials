@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách truy cập và thao tác các ô trong Excel theo tên bằng Aspose.Cells cho .NET. Hướng dẫn này cung cấp phương pháp từng bước với các ví dụ về mã."
-"title": "Cách truy cập ô Excel theo tên bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách truy cập ô Excel theo tên bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/cell-operations/access-cell-by-name-aspose-cells-net/"
 "weight": 1
 ---

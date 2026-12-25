@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Tìm hiểu cách bảo mật các ô cụ thể trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, khóa ô và bảo vệ bảng tính bằng mật khẩu."
-"title": "Cách bảo vệ các ô cụ thể trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách bảo vệ các ô cụ thể trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/security-protection/protect-specific-cells-aspose-cells-net/"
 "weight": 1
 ---

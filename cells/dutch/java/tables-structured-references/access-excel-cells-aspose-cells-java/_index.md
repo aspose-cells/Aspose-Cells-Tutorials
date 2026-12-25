@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-cellen op naam kunt benaderen en bewerken met Aspose.Cells voor Java. Dit verbetert de leesbaarheid en het onderhoud van code. Ideaal voor ontwikkelaars die met grote datasets werken."
-"title": "Toegang tot Excel-cellen op naam met Aspose.Cells voor Java&#58; een uitgebreide handleiding"
+"title": "Toegang tot Excel-cellen op naam met Aspose.Cells voor Java: een uitgebreide handleiding"
 "url": "/nl/java/tables-structured-references/access-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

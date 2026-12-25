@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Scopri come estrarre i dettagli OData con Aspose.Cells per .NET utilizzando C#. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come estrarre i dettagli OData utilizzando Aspose.Cells per .NET&#58; una guida completa"
+"title": "Come estrarre i dettagli OData utilizzando Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/import-export/extract-odata-details-aspose-cells-dotnet/"
 "weight": 1
 ---

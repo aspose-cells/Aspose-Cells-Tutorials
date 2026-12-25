@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Узнайте, как настроить файл Excel для формата бумаги A4 с помощью Aspose.Cells Java. В этом руководстве рассматриваются настройка, реализация и передовой опыт."
-"title": "Установка размера бумаги A4 в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Установка размера бумаги A4 в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/headers-footers/set-a4-paper-size-excel-aspose-cells-java/"
 "weight": 1
 ---

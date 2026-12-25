@@ -1,6 +1,6 @@
 ---
 "description": "Aprenda a crear, manipular y optimizar elementos visuales en hojas de cálculo de Excel utilizando Aspose.Cells para .NET."
-"title": "Imágenes y formas de Excel&#58; mejora visual y automatización"
+"title": "Imágenes y formas de Excel: mejora visual y automatización"
 "url": "/es/net/images-shapes/"
 "weight": 12
 ---

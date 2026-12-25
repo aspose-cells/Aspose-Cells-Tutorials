@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come trasformare stringhe HTML in cartelle di lavoro Excel strutturate utilizzando Aspose.Cells Java. Semplifica l'analisi dei dati con semplici passaggi."
-"title": "Convertire HTML in Excel con Aspose.Cells Java&#58; una guida completa"
+"title": "Convertire HTML in Excel con Aspose.Cells Java: una guida completa"
 "url": "/it/java/workbook-operations/convert-html-to-excel-aspose-cells-java/"
 "weight": 1
 ---

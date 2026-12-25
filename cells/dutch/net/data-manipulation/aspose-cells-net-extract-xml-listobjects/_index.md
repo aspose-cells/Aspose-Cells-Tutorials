@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u XML-paden uit Excel ListObjects kunt extraheren met Aspose.Cells voor .NET. Manipulatie en integratie van stamgegevens met deze stapsgewijze tutorial."
-"title": "XML-paden uit Excel ListObjects extraheren met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "XML-paden uit Excel ListObjects extraheren met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/data-manipulation/aspose-cells-net-extract-xml-listobjects/"
 "weight": 1
 ---

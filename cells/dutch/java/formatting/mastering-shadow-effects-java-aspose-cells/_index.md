@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Leer hoe u schaduweffecten op Excel-vormen toepast met Aspose.Cells voor Java. Verbeter uw spreadsheets met professionele visuele styling."
-"title": "Schaduweffecten toepassen in Java met Aspose.Cells&#58; een complete gids"
+"title": "Schaduweffecten toepassen in Java met Aspose.Cells: een complete gids"
 "url": "/nl/java/formatting/mastering-shadow-effects-java-aspose-cells/"
 "weight": 1
 ---

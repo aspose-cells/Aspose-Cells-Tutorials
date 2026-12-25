@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Domina la manipulación de archivos de Excel con Aspose.Cells para .NET. Aprende a cargar, guardar y modificar formas en archivos de Excel sin esfuerzo."
-"title": "Manipulación de archivos de Excel con Aspose.Cells .NET&#58; Cargar, guardar y modificar formas"
+"title": "Manipulación de archivos de Excel con Aspose.Cells .NET: Cargar, guardar y modificar formas"
 "url": "/es/net/data-manipulation/excel-manipulation-aspose-cells-net/"
 "weight": 1
 ---

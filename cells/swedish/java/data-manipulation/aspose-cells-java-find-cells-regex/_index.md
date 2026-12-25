@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Lär dig hur du använder Aspose.Cells för Java för att hitta celler med regex-mönster i Excel. Förbättra dina datahanteringsfärdigheter med den här omfattande guiden."
-"title": "Behärska Aspose.Cells Java&#58; Hitta celler med hjälp av reguljära uttryck i Excel"
+"title": "Behärska Aspose.Cells Java: Hitta celler med hjälp av reguljära uttryck i Excel"
 "url": "/sv/java/data-manipulation/aspose-cells-java-find-cells-regex/"
 "weight": 1
 ---

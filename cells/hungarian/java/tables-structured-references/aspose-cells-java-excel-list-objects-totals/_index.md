@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tanuld meg, hogyan automatizálhatod az Excel listaobjektumokat az Aspose.Cells for Java használatával, lehetővé téve az összegző sorok és számítások zökkenőmentes kiértékelését. Tökéletes adatjelentésekhez és készletgazdálkodáshoz."
-"title": "Aspose.Cells Java&#58; Excel listaobjektumok és összegek automatizálása a továbbfejlesztett adatkezelés érdekében"
+"title": "Aspose.Cells Java: Excel listaobjektumok és összegek automatizálása a továbbfejlesztett adatkezelés érdekében"
 "url": "/hu/java/tables-structured-references/aspose-cells-java-excel-list-objects-totals/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "透過本詳細教學了解如何使用 Aspose.Cells for Java 自動配置 Excel 檔案中的列印順序。有效簡化您的工作流程。"
-"title": "使用 Aspose.Cells for Java 自動化 Excel 列印順序&#58;綜合指南"
+"title": "使用 Aspose.Cells for Java 自動化 Excel 列印順序:綜合指南"
 "url": "/zh-hant/java/headers-footers/automate-excel-print-order-aspose-cells-java/"
 "weight": 1
 ---

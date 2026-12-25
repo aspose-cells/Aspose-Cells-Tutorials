@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come creare e personalizzare grafici a torta in Excel con Aspose.Cells per Java. Segui questa guida passo passo per migliorare le tue competenze di visualizzazione dei dati."
-"title": "Creare grafici a torta in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Creare grafici a torta in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/charts-graphs/master-pie-chart-creation-excel-aspose-cells-java/"
 "weight": 1
 ---

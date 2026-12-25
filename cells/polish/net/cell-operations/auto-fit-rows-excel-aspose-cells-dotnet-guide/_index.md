@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak używać Aspose.Cells dla .NET do automatycznego dopasowywania wierszy w programie Excel. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Automatyczne dopasowywanie wierszy w programie Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Automatyczne dopasowywanie wierszy w programie Excel przy użyciu Aspose.Cells dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/cell-operations/auto-fit-rows-excel-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

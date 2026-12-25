@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come leggere gli effetti di bagliore delle forme in Excel utilizzando Aspose.Cells per .NET. Padroneggia l'arte di manipolare le proprietà visive a livello di codice con questo tutorial dettagliato in C#."
-"title": "Come leggere gli effetti di bagliore delle forme in Excel con Aspose.Cells .NET&#58; una guida completa"
+"title": "Come leggere gli effetti di bagliore delle forme in Excel con Aspose.Cells .NET: una guida completa"
 "url": "/it/net/images-shapes/aspose-cells-net-read-shape-glow-effects/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET を使用してセルを結合し、スタイルを適用する方法を学びます。カスタムフォント、カラー、結合セル機能を使用して、Excel の自動化を強化します。"
-"title": "Aspose.Cells for .NET&#58; Excel ブックのセル結合とスタイル設定をマスターする"
+"title": "Aspose.Cells for .NET: Excel ブックのセル結合とスタイル設定をマスターする"
 "url": "/ja/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

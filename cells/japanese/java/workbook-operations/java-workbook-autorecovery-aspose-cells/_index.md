@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cellsを使用して、JavaでExcelブックの自動回復を管理する方法を学びましょう。データセキュリティを強化し、ワークフローを効率化します。"
-"title": "Java ワークブックの自動回復 &#58; Aspose.Cells による Excel ファイルの管理"
+"title": "Java ワークブックの自動回復: Aspose.Cells による Excel ファイルの管理"
 "url": "/ja/java/workbook-operations/java-workbook-autorecovery-aspose-cells/"
 "weight": 1
 ---

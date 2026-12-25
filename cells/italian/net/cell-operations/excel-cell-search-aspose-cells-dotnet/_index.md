@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come cercare ed estrarre dati in modo efficiente nei file Excel utilizzando Aspose.Cells per .NET. Questa guida illustra la configurazione, l'implementazione e le tecniche avanzate."
-"title": "Padroneggiare le ricerche di celle in Excel con Aspose.Cells per .NET&#58; una guida completa"
+"title": "Padroneggiare le ricerche di celle in Excel con Aspose.Cells per .NET: una guida completa"
 "url": "/it/net/cell-operations/excel-cell-search-aspose-cells-dotnet/"
 "weight": 1
 ---

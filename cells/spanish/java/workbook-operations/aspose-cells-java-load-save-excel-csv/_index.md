@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a convertir archivos de Excel a formato CSV de forma eficiente con Aspose.Cells para Java. Esta guía explica cómo cargar, configurar y guardar libros de trabajo con pasos detallados."
-"title": "Cómo cargar y guardar Excel como CSV con Aspose.Cells para Java&#58; una guía completa"
+"title": "Cómo cargar y guardar Excel como CSV con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/"
 "weight": 1
 ---

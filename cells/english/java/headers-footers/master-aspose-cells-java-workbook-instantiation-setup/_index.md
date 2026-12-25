@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Cells Java&#58; Instantiating and Configuring Excel Workbooks for Effective Page Setup"
+title: "Master Aspose.Cells Java: Instantiating and Configuring Excel Workbooks for Effective Page Setup"
 description: "Learn how to create, save, and customize page setups in Excel workbooks using Aspose.Cells for Java. Perfect for automating reports and data processing."
 date: "2025-04-09"
 weight: 1

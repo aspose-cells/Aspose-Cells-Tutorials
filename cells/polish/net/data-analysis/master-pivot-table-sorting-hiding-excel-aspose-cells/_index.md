@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak sortować i ukrywać wiersze tabeli przestawnej za pomocą Aspose.Cells dla .NET. Popraw swoje umiejętności analizy danych dzięki temu przewodnikowi krok po kroku."
-"title": "Sortowanie i ukrywanie tabeli przestawnej w programie Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Sortowanie i ukrywanie tabeli przestawnej w programie Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/data-analysis/master-pivot-table-sorting-hiding-excel-aspose-cells/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Leer hoe u Excel-werkmappen kunt converteren naar compatibele PDF's met Aspose.Cells voor Java, zodat u voldoet aan industriestandaarden zoals PDF/A. Verbeter uw vaardigheden op het gebied van dataconversie."
-"title": "Converteer Excel naar compatibele PDF met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Converteer Excel naar compatibele PDF met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-"description": "Leer hoe u de breedte van de tabbalk in Excel-werkbladen kunt bepalen met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding vol nuttige voorbeelden."
+"description": "Leer hoe u de breedte van de tabbalk in Excel-werkbladen kunt bepalen met Aspose.Cells voor .NET: een stapsgewijze handleiding vol nuttige voorbeelden."
 "linktitle": "Breedte van tabbladbalk in werkblad bepalen met Aspose.Cells"
 "second_title": "Aspose.Cells .NET Excel-verwerkings-API"
 "title": "Breedte van tabbladbalk in werkblad bepalen met Aspose.Cells"

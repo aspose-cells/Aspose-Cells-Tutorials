@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách tự động hóa và thao tác các hộp văn bản trong Excel bằng Aspose.Cells for Java. Nâng cao kỹ năng tạo báo cáo động và nhập dữ liệu tự động."
-"title": "Chỉnh sửa TextBox trong Excel bằng Aspose.Cells for Java&#58; Hướng dẫn toàn diện"
+"title": "Chỉnh sửa TextBox trong Excel bằng Aspose.Cells for Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-shapes/mastering-excel-textbox-manipulation-aspose-cells-java/"
 "weight": 1
 ---

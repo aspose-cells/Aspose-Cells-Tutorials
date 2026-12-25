@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak grafik verileri olmayan Excel dosyalarını yüklemeyi öğrenin, performansı artırın ve kaynakları koruyun."
-"title": "Verimli Excel Dosya İşleme&#58; Aspose.Cells .NET Kullanarak Grafikler Olmadan Dosyaları Yükleme"
+"title": "Verimli Excel Dosya İşleme: Aspose.Cells .NET Kullanarak Grafikler Olmadan Dosyaları Yükleme"
 "url": "/tr/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/"
 "weight": 1
 ---

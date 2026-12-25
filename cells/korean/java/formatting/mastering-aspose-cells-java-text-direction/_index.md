@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel 셀의 텍스트 방향을 설정하는 방법을 알아보세요. 이 가이드에서는 통합 문서 생성, 셀 값 설정, 파일 저장 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 이용한 Excel 셀의 텍스트 방향 제어 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Cells for Java를 이용한 Excel 셀의 텍스트 방향 제어 마스터하기: 종합 가이드"
 "url": "/ko/java/formatting/mastering-aspose-cells-java-text-direction/"
 "weight": 1
 ---

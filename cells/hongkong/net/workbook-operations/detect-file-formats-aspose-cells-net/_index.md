@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "使用 Aspose.Cells for .NET 掌握 Excel、Word 和 PowerPoint 中的檔案格式偵測。了解如何有效地實現文件處理的自動化。"
-"title": "使用 Aspose.Cells .NET&#58; 偵測檔案格式工作簿操作綜合指南"
+"title": "使用 Aspose.Cells .NET: 偵測檔案格式工作簿操作綜合指南"
 "url": "/zh-hant/net/workbook-operations/detect-file-formats-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Pelajari cara memposisikan grafik secara tepat dalam file Excel menggunakan Aspose.Cells untuk Java. Panduan ini mencakup pengaturan, manipulasi grafik, dan penyimpanan perubahan secara efektif."
-"title": "Mengubah Posisi Grafik Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap"
+"title": "Mengubah Posisi Grafik Excel Menggunakan Aspose.Cells Java: Panduan Lengkap"
 "url": "/id/java/charts-graphs/reposition-excel-charts-aspose-cells-java/"
 "weight": 1
 ---

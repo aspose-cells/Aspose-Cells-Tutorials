@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Ismerje meg, hogyan lehet hatékonyan egyesíteni és formázni a tartományokat Excelben az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
-"title": "Tartományok egyesítése Excelben az Aspose.Cells for .NET segítségével&#58; Átfogó útmutató"
+"title": "Tartományok egyesítése Excelben az Aspose.Cells for .NET segítségével: Átfogó útmutató"
 "url": "/hu/net/range-management/master-union-ranges-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Leer hoe u Excel-werkmappen efficiënt kunt beheren en afdrukken met Aspose.Cells voor .NET. Deze handleiding behandelt het laden, renderen en afdrukken van werkbladen met aangepaste instellingen."
-"title": "Excel-afdrukken in .NET onder de knie krijgen met Aspose.Cells&#58; een uitgebreide handleiding"
+"title": "Excel-afdrukken in .NET onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers/mastering-excel-printing-net-aspose-cells/"
 "weight": 1
 ---

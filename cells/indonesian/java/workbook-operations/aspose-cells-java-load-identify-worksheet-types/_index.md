@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Pelajari cara menggunakan Aspose.Cells untuk Java untuk memuat buku kerja Excel dan mengidentifikasi jenis lembar kerja. Kuasai operasi buku kerja dengan panduan lengkap ini."
-"title": "Aspose.Cells Java&#58; Memuat dan Mengidentifikasi Jenis Lembar Kerja Excel untuk Manajemen Buku Kerja yang Efektif"
+"title": "Aspose.Cells Java: Memuat dan Mengidentifikasi Jenis Lembar Kerja Excel untuk Manajemen Buku Kerja yang Efektif"
 "url": "/id/java/workbook-operations/aspose-cells-java-load-identify-worksheet-types/"
 "weight": 1
 ---

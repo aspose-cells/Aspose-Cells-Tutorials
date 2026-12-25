@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen converteert naar opgemaakte PDF's met Aspose.Cells voor .NET. Behoud lettertypen en stijlen naadloos in uw gegevenspresentaties."
-"title": "Converteer Excel-werkmappen naar PDF met Aspose.Cells .NET&#58; een uitgebreide handleiding"
+"title": "Converteer Excel-werkmappen naar PDF met Aspose.Cells .NET: een uitgebreide handleiding"
 "url": "/nl/net/workbook-operations/convert-excel-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

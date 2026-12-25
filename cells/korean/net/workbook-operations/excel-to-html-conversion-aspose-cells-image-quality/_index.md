@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net에 대한 코드 튜토리얼"
-"title": "Excel에서 HTML로 변환&#58; Aspose.Cells로 이미지 품질 최적화"
+"title": "Excel에서 HTML로 변환: Aspose.Cells로 이미지 품질 최적화"
 "url": "/ko/net/workbook-operations/excel-to-html-conversion-aspose-cells-image-quality/"
 "weight": 1
 ---

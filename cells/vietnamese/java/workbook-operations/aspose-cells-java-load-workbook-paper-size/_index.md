@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách sử dụng Aspose.Cells for Java để quản lý sổ làm việc Excel bằng cách tải tệp, truy cập trang tính và kiểm tra cài đặt kích thước giấy."
-"title": "Quản lý sổ làm việc chính trong Java&#58; Tải và kiểm tra kích thước giấy Excel bằng Aspose.Cells"
+"title": "Quản lý sổ làm việc chính trong Java: Tải và kiểm tra kích thước giấy Excel bằng Aspose.Cells"
 "url": "/vi/java/workbook-operations/aspose-cells-java-load-workbook-paper-size/"
 "weight": 1
 ---

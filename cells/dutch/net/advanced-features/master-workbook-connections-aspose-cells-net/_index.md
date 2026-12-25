@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevens uit Excel-werkmappen kunt beheren en extraheren met Aspose.Cells voor .NET. Deze handleiding behandelt het laden, controleren en afdrukken van details van werkmapverbindingen."
-"title": "Masterwerkmapverbindingen met Aspose.Cells voor .NET&#58; geavanceerde gegevensverwerking in Excel"
+"title": "Masterwerkmapverbindingen met Aspose.Cells voor .NET: geavanceerde gegevensverwerking in Excel"
 "url": "/nl/net/advanced-features/master-workbook-connections-aspose-cells-net/"
 "weight": 1
 ---

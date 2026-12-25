@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mengotomatiskan tugas Excel dengan menambahkan modul VBA menggunakan Aspose.Cells untuk .NET. Tingkatkan produktivitas dan sederhanakan alur kerja dengan panduan lengkap ini."
-"title": "Excel Automation&#58; Menambahkan Modul VBA ke Buku Kerja Excel Menggunakan Aspose.Cells untuk .NET"
+"title": "Excel Automation: Menambahkan Modul VBA ke Buku Kerja Excel Menggunakan Aspose.Cells untuk .NET"
 "url": "/id/net/advanced-features/excel-vba-module-aspose-cells-automation/"
 "weight": 1
 ---

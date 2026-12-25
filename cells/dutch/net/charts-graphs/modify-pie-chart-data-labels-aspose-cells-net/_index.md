@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u gegevenslabels in cirkeldiagrammen in Excel kunt aanpassen met Aspose.Cells voor .NET. Verbeter uw vaardigheden in datavisualisatie en maak uw rapporten duidelijker."
-"title": "Hoe u gegevenslabels in cirkeldiagrammen in Excel kunt wijzigen met Aspose.Cells .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u gegevenslabels in cirkeldiagrammen in Excel kunt wijzigen met Aspose.Cells .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/modify-pie-chart-data-labels-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "學習使用 Aspose.Cells for Java 管理 Excel 形狀和 ActiveX 控制項。自動產生報表、增強電子表格並有效處理複雜文件。"
-"title": "掌握 Java 中的 Excel 操作&#58;使用 Aspose.Cells 管理形狀和 ActiveX 控件"
+"title": "掌握 Java 中的 Excel 操作:使用 Aspose.Cells 管理形狀和 ActiveX 控件"
 "url": "/zh-hant/java/workbook-operations/master-excel-manipulation-java-aspose-cells/"
 "weight": 1
 ---

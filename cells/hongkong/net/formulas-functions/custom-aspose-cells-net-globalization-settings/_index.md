@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "了解如何使用 Aspose.Cells .NET 自訂單元格公式，重點關注多語言應用程式的全球化設定。開發人員的綜合指南。"
-"title": "在 Aspose.Cells .NET&#58; 中自訂單元格公式全球化設定指南"
+"title": "在 Aspose.Cells .NET: 中自訂單元格公式全球化設定指南"
 "url": "/zh-hant/net/formulas-functions/custom-aspose-cells-net-globalization-settings/"
 "weight": 1
 ---

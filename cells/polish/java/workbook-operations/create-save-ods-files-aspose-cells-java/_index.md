@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak łatwo tworzyć i zapisywać pliki ODS za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje wszystko, od konfiguracji po zapisywanie z opcjami schematu."
-"title": "Tworzenie i zapisywanie plików ODS przy użyciu Aspose.Cells dla Java&#58; Podręcznik programisty"
+"title": "Tworzenie i zapisywanie plików ODS przy użyciu Aspose.Cells dla Java: Podręcznik programisty"
 "url": "/pl/java/workbook-operations/create-save-ods-files-aspose-cells-java/"
 "weight": 1
 ---

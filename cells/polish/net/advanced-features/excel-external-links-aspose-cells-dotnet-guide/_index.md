@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zarządzać linkami zewnętrznymi i wyświetlać je w skoroszytach programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację, ładowanie skoroszytów i iterowanie po linkach."
-"title": "Opanowanie łączy zewnętrznych programu Excel za pomocą Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie łączy zewnętrznych programu Excel za pomocą Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/advanced-features/excel-external-links-aspose-cells-dotnet-guide/"
 "weight": 1
 ---

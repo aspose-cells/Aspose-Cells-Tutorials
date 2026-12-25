@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come aggiornare in modo efficace le celle di testo avanzato e le impostazioni dei caratteri utilizzando Aspose.Cells per Java. Migliora la gestione dei file Excel con tecniche di formattazione precise."
-"title": "Aspose.Cells Java&#58; Aggiorna le impostazioni di testo avanzato e carattere nelle celle di Excel"
+"title": "Aspose.Cells Java: Aggiorna le impostazioni di testo avanzato e carattere nelle celle di Excel"
 "url": "/it/java/formatting/aspose-cells-java-update-rich-text-fonts/"
 "weight": 1
 ---

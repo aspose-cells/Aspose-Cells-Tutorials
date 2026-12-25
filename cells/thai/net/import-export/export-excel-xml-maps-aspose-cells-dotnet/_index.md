@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "เรียนรู้วิธีการส่งออกแผนที่ XML จากไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่าสภาพแวดล้อม การเขียนโค้ด และการเพิ่มประสิทธิภาพการทำงาน"
-"title": "การส่งออกแผนที่ Excel XML โดยใช้ Aspose.Cells สำหรับ .NET&#58; คู่มือที่ครอบคลุม"
+"title": "การส่งออกแผนที่ Excel XML โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือที่ครอบคลุม"
 "url": "/th/net/import-export/export-excel-xml-maps-aspose-cells-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come copiare in modo efficiente grafici sparkline in Excel con Aspose.Cells .NET in C#. Padroneggia il processo con questa guida dettagliata, completa di esempi di codice e best practice."
-"title": "Come copiare grafici sparkline in Excel utilizzando Aspose.Cells .NET&#58; una guida completa per gli sviluppatori C#"
+"title": "Come copiare grafici sparkline in Excel utilizzando Aspose.Cells .NET: una guida completa per gli sviluppatori C#"
 "url": "/it/net/charts-graphs/aspose-cells-net-seamlessly-copy-sparklines/"
 "weight": 1
 ---

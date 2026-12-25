@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a acceder y manipular celdas de Excel por nombre con Aspose.Cells para Java, lo que mejora la legibilidad y el mantenimiento del código. Ideal para desarrolladores que trabajan con grandes conjuntos de datos."
-"title": "Acceder a celdas de Excel por nombre con Aspose.Cells para Java&#58; una guía completa"
+"title": "Acceder a celdas de Excel por nombre con Aspose.Cells para Java: una guía completa"
 "url": "/es/java/tables-structured-references/access-excel-cells-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Ontdek hoe u slimme markeringen en formules implementeert in Aspose.Cells voor Java, waarmee u de automatisering van Excel verbetert met robuuste spreadsheetfunctionaliteiten."
-"title": "Aspose.Cells Java onder de knie krijgen&#58; slimme markeringen en formules implementeren voor Excel-automatisering"
+"title": "Aspose.Cells Java onder de knie krijgen: slimme markeringen en formules implementeren voor Excel-automatisering"
 "url": "/nl/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

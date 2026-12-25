@@ -1,5 +1,5 @@
 ---
-title: "How to Combine Excel Workbooks Using Aspose.Cells for .NET&#58; A Step-by-Step Guide"
+title: "How to Combine Excel Workbooks Using Aspose.Cells for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently combine multiple Excel workbooks into one using Aspose.Cells for .NET. Follow this comprehensive guide for seamless integration and automation."
 date: "2025-04-05"
 weight: 1

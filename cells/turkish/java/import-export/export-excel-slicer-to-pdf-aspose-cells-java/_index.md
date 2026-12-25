@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak bir Excel dilimleyici grafiğini PDF'ye nasıl aktaracağınızı öğrenin. Bu kılavuz kurulum, adım adım talimatlar ve pratik uygulamaları içerir."
-"title": "Aspose.Cells for Java Kullanarak Excel Slicer'ı PDF'ye Aktarın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel Slicer'ı PDF'ye Aktarın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/import-export/export-excel-slicer-to-pdf-aspose-cells-java/"
 "weight": 1
 ---

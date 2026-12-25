@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 명명된 범위를 만들고 스타일을 지정하는 방법을 알아보세요. 이 단계별 가이드를 통해 데이터 관리를 더욱 효율적으로 개선하세요."
-"title": "Aspose.Cells for Java를 사용하여 Excel에서 명명된 범위 만들기 및 스타일 지정하기&#58; 완전한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에서 명명된 범위 만들기 및 스타일 지정하기: 완전한 가이드"
 "url": "/ko/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come utilizzare Aspose.Cells per Java per implementare la convalida della lunghezza del testo in Excel, garantendo l'integrità dei dati e riducendo gli errori. Segui questa guida passo passo per un'integrazione perfetta."
-"title": "Come implementare la convalida della lunghezza del testo in Excel utilizzando Aspose.Cells per Java&#58; una guida passo passo"
+"title": "Come implementare la convalida della lunghezza del testo in Excel utilizzando Aspose.Cells per Java: una guida passo passo"
 "url": "/it/java/data-validation/implement-text-length-validation-excel-aspose-cells-java/"
 "weight": 1
 ---

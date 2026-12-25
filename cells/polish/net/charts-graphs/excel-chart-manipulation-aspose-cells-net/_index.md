@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak zautomatyzować manipulację wykresami w programie Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij swój przepływ pracy i zwiększ produktywność dzięki temu kompleksowemu przewodnikowi."
-"title": "Automatyzacja manipulacji wykresami Excela za pomocą Aspose.Cells dla .NET&#58; Kompletny przewodnik"
+"title": "Automatyzacja manipulacji wykresami Excela za pomocą Aspose.Cells dla .NET: Kompletny przewodnik"
 "url": "/pl/net/charts-graphs/excel-chart-manipulation-aspose-cells-net/"
 "weight": 1
 ---

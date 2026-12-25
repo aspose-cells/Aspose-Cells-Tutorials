@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Un tutoriel de code pour Aspose.Cells Net"
-"title": "Maîtriser Aspose.Cells .NET &#58; suppression de feuilles et gestion des flux"
+"title": "Maîtriser Aspose.Cells .NET: suppression de feuilles et gestion des flux"
 "url": "/fr/net/workbook-operations/aspose-cells-net-java-remove-sheets-streams/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Lär dig hur du skyddar dina Excel-arbetsböcker med Aspose.Cells i Java genom att tillämpa skrivskydd och ange en författare. Följ den här steg-för-steg-guiden för förbättrad datasäkerhet."
-"title": "Säkra Excel-arbetsböcker med Aspose.Cells i Java &#5; Använd skrivskydd och författarskap"
+"title": "Säkra Excel-arbetsböcker med Aspose.Cells i Java: Använd skrivskydd och författarskap"
 "url": "/sv/java/security-protection/secure-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

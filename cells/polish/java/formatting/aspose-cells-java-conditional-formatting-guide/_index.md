@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Dowiedz się, jak używać Aspose.Cells for Java do stosowania dynamicznego formatowania warunkowego w programie Excel. Ulepsz swoje arkusze kalkulacyjne za pomocą łatwych do naśladowania samouczków i przykładów kodu."
-"title": "Opanowanie formatowania warunkowego w Aspose.Cells Java&#58; Kompletny przewodnik"
+"title": "Opanowanie formatowania warunkowego w Aspose.Cells Java: Kompletny przewodnik"
 "url": "/pl/java/formatting/aspose-cells-java-conditional-formatting-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menerapkan format angka bawaan menggunakan Aspose.Cells untuk .NET. Panduan ini membahas format tanggal, persentase, dan mata uang dalam file Excel dengan C#, yang memastikan penyajian data yang akurat."
-"title": "Menguasai Format Angka Bawaan di Aspose.Cells untuk .NET&#58; Panduan Lengkap Pemformatan Excel dengan C#"
+"title": "Menguasai Format Angka Bawaan di Aspose.Cells untuk .NET: Panduan Lengkap Pemformatan Excel dengan C#"
 "url": "/id/net/formatting/master-built-in-number-formats-aspose-cells-net/"
 "weight": 1
 ---

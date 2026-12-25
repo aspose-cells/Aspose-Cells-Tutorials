@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Dowiedz się, jak dostosować legendy wykresów za pomocą Aspose.Cells for Java. Ten przewodnik obejmuje ustawianie tekstu legendy, integrację biblioteki i optymalizację wizualizacji danych."
-"title": "Jak ustawić tekst legendy wykresu w Aspose.Cells Java&#58; Kompleksowy przewodnik"
+"title": "Jak ustawić tekst legendy wykresu w Aspose.Cells Java: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/set-chart-legend-text-aspose-cells-java/"
 "weight": 1
 ---

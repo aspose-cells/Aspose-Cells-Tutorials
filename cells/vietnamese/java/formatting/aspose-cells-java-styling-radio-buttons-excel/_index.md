@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách định dạng trang tính Excel và thêm các nút radio tương tác bằng Aspose.Cells for Java. Hoàn hảo để tạo bảng tính động, thân thiện với người dùng."
-"title": "Làm chủ Aspose.Cells Java&#58; Tạo kiểu cho trang tính Excel và thêm nút radio"
+"title": "Làm chủ Aspose.Cells Java: Tạo kiểu cho trang tính Excel và thêm nút radio"
 "url": "/vi/java/formatting/aspose-cells-java-styling-radio-buttons-excel/"
 "weight": 1
 ---

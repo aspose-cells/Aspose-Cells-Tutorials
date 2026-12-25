@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как эффективно читать связанные комментарии из файлов Excel с помощью Aspose.Cells для .NET, улучшая свои навыки управления данными и совместной работы."
-"title": "Чтение связанных комментариев в Excel с помощью Aspose.Cells .NET&#58; Полное руководство"
+"title": "Чтение связанных комментариев в Excel с помощью Aspose.Cells .NET: Полное руководство"
 "url": "/ru/net/comments-annotations/read-threaded-comments-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

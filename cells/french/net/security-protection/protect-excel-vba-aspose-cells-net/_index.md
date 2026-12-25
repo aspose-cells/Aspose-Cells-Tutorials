@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Apprenez à protéger et gérer les projets VBA de votre classeur Excel avec Aspose.Cells pour .NET. Assurez efficacement l'intégrité et la sécurité des données."
-"title": "Sécuriser les projets Excel VBA avec Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Sécuriser les projets Excel VBA avec Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/security-protection/protect-excel-vba-aspose-cells-net/"
 "weight": 1
 ---

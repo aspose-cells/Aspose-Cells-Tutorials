@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Cells Net"
-"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells&#58; การสร้างและผสานช่วง"
+"title": "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells: การสร้างและผสานช่วง"
 "url": "/th/net/range-management/excel-automation-aspose-cells-create-merge-ranges/"
 "weight": 1
 ---

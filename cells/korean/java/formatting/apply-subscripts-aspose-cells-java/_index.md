@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java를 사용하여 Excel에서 아래 첨자와 위 첨자를 적용하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Cells for Java를 사용하여 Excel에 첨자 적용하기&#58; 완벽한 가이드"
+"title": "Aspose.Cells for Java를 사용하여 Excel에 첨자 적용하기: 완벽한 가이드"
 "url": "/ko/java/formatting/apply-subscripts-aspose-cells-java/"
 "weight": 1
 ---

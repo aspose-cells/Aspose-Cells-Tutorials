@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u Excel-werkmappen kunt verbeteren door UDF's te registreren en aan te roepen met Aspose.Cells voor .NET. Leer aangepaste functies en verhoog de efficiëntie van uw gegevensverwerking."
-"title": "Excel uitbreiden met Aspose.Cells&#58; registreer en roep door de gebruiker gedefinieerde functies (UDF's) aan in .NET"
+"title": "Excel uitbreiden met Aspose.Cells: registreer en roep door de gebruiker gedefinieerde functies (UDF's) aan in .NET"
 "url": "/nl/net/formulas-functions/extend-excel-aspose-cells-register-call-udfs/"
 "weight": 1
 ---

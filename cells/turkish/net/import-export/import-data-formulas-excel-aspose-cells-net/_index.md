@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak formüllerle verileri Excel çalışma sayfalarına etkili bir şekilde nasıl aktaracağınızı öğrenin. Bu kılavuz, C#'ta kurulumu, özel nesneleri ve formül entegrasyonunu kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Formüllerle Verileri Excel'e Aktarın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Formüllerle Verileri Excel'e Aktarın Kapsamlı Bir Kılavuz"
 "url": "/tr/net/import-export/import-data-formulas-excel-aspose-cells-net/"
 "weight": 1
 ---

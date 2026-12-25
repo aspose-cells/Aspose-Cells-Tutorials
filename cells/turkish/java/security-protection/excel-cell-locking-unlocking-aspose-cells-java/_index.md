@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Aspose.Cells for Java kullanarak hücreleri kilitleyerek veya kilidini açarak Excel çalışma kitaplarınızı nasıl güvence altına alacağınızı öğrenin. Bu kılavuz, çalışma sayfalarını kolayca oluşturmayı, değiştirmeyi ve korumayı kapsar."
-"title": "Aspose.Cells for Java Kullanarak Excel Hücrelerinin Kilidini Açın ve Kilitleyin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Cells for Java Kullanarak Excel Hücrelerinin Kilidini Açın ve Kilitleyin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/security-protection/excel-cell-locking-unlocking-aspose-cells-java/"
 "weight": 1
 ---

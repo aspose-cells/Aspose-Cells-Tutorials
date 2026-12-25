@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách xóa hiệu quả nhiều hàng khỏi bảng tính Excel bằng Aspose.Cells for Java. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Làm chủ việc xóa hàng Excel trong Java bằng Aspose.Cells&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc xóa hàng Excel trong Java bằng Aspose.Cells: Hướng dẫn toàn diện"
 "url": "/vi/java/data-manipulation/excel-row-deletion-aspose-cells-java-guide/"
 "weight": 1
 ---

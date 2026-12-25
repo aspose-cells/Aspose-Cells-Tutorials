@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 停用 Excel 中的資料透視表功能區，從而增強資料安全性和 UI 簡潔性。"
-"title": "使用 Aspose.Cells for .NET 停用 Excel 中的資料透視表功能區&#58;綜合指南"
+"title": "使用 Aspose.Cells for .NET 停用 Excel 中的資料透視表功能區:綜合指南"
 "url": "/zh-hant/net/data-analysis/disable-pivottable-ribbon-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak tworzyć i implementować niestandardowe funkcje w programie Excel przy użyciu Aspose.Cells dla .NET. Ulepsz swoje arkusze kalkulacyjne za pomocą dostosowanych obliczeń."
-"title": "Jak wdrożyć funkcje niestandardowe w Aspose.Cells dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wdrożyć funkcje niestandardowe w Aspose.Cells dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/formulas-functions/implement-custom-functions-aspose-cells-net/"
 "weight": 1
 ---

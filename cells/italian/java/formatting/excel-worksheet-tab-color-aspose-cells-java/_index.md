@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Scopri come personalizzare i colori delle schede del foglio di lavoro in Excel con Aspose.Cells per Java. Questa guida illustra la configurazione, la codifica e le applicazioni pratiche."
-"title": "Imposta il colore della scheda del foglio di lavoro di Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Imposta il colore della scheda del foglio di lavoro di Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/formatting/excel-worksheet-tab-color-aspose-cells-java/"
 "weight": 1
 ---

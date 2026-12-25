@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Lär dig hur du förbättrar dina Excel-diagram med WordArt-vattenstämplar med Aspose.Cells för .NET. Skydda och varumärkesskydda dina data effektivt."
-"title": "Lägg till WordArt-vattenstämplar i Excel-diagram med hjälp av Aspose.Cells .NET &#58; En steg-för-steg-guide"
+"title": "Lägg till WordArt-vattenstämplar i Excel-diagram med hjälp av Aspose.Cells .NET: En steg-för-steg-guide"
 "url": "/sv/net/charts-graphs/add-wordart-watermarks-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

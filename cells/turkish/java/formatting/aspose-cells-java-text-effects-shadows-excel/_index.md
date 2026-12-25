@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel'deki şekillere ve TextBox'lara metin efektleri gölgeleri eklemeyi öğrenin. Elektronik tablolarınızı dinamik görsel öğelerle geliştirin."
-"title": "Excel'de Aspose.Cells Java&#58;yı Kullanarak Ana Metin Efektleri Gölgeleri Kapsamlı Bir Kılavuz"
+"title": "Excel'de Aspose.Cells Java:yı Kullanarak Ana Metin Efektleri Gölgeleri Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formatting/aspose-cells-java-text-effects-shadows-excel/"
 "weight": 1
 ---

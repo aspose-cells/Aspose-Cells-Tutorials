@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Lernen Sie, Excel-Formen und ActiveX-Steuerelemente mit Aspose.Cells für Java zu verwalten. Automatisieren Sie Berichte, optimieren Sie Tabellenkalkulationen und verarbeiten Sie komplexe Dateien effizient."
-"title": "Meistern Sie die Excel-Manipulation in Java&#58; Verwalten von Formen und ActiveX-Steuerelementen mit Aspose.Cells"
+"title": "Meistern Sie die Excel-Manipulation in Java: Verwalten von Formen und ActiveX-Steuerelementen mit Aspose.Cells"
 "url": "/de/java/workbook-operations/master-excel-manipulation-java-aspose-cells/"
 "weight": 1
 ---

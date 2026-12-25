@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách quản lý sổ làm việc Excel trong .NET bằng Aspose.Cells. Hướng dẫn này bao gồm khởi tạo, sửa đổi ô, thiết lập trang tính đang hoạt động và lưu dưới dạng SVG."
-"title": "Quản lý sổ làm việc Excel chuyên nghiệp với Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Quản lý sổ làm việc Excel chuyên nghiệp với Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/workbook-operations/manage-excel-workbooks-aspose-cells-net/"
 "weight": 1
 ---

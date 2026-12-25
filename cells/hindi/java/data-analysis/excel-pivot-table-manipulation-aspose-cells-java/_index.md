@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके एक्सेल पिवट टेबल में हेरफेर करना सीखें। यह गाइड सेटअप, वर्कबुक लोडिंग और सबटोटल और सॉर्टिंग जैसे उन्नत कॉन्फ़िगरेशन को कवर करता है।"
-"title": "एक्सेल पिवट टेबल मैनिपुलेशन Aspose.Cells Java&#58; के साथ एक व्यापक गाइड"
+"title": "एक्सेल पिवट टेबल मैनिपुलेशन Aspose.Cells Java: के साथ एक व्यापक गाइड"
 "url": "/hi/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/"
 "weight": 1
 ---

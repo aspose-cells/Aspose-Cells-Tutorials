@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách thiết lập hiệu quả các công thức chia sẻ trên nhiều hàng bằng Aspose.Cells cho .NET. Tăng hiệu suất và khả năng bảo trì các hoạt động Excel của bạn."
-"title": "Tối ưu hóa các hoạt động Excel trong .NET với Aspose.Cells&#58; Làm chủ các công thức chung"
+"title": "Tối ưu hóa các hoạt động Excel trong .NET với Aspose.Cells: Làm chủ các công thức chung"
 "url": "/vi/net/performance-optimization/optimize-aspose-cells-net-shared-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "जावा में Aspose.Cells का उपयोग करके Excel PivotTables को लोड, स्टाइल और फ़ॉर्मेट करना सीखें। यह व्यापक गाइड आपके वातावरण को सेट करने से लेकर उन्नत शैलियों को लागू करने तक सब कुछ कवर करती है।"
-"title": "जावा में Aspose.Cells के साथ Excel PivotTables में महारत हासिल करना&#58; डेटा विश्लेषण के लिए एक व्यापक गाइड"
+"title": "जावा में Aspose.Cells के साथ Excel PivotTables में महारत हासिल करना: डेटा विश्लेषण के लिए एक व्यापक गाइड"
 "url": "/hi/java/data-analysis/excel-pivottables-aspose-cells-java-guide/"
 "weight": 1
 ---

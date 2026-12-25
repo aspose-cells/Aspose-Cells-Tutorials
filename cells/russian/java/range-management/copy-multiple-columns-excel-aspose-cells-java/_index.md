@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Узнайте, как автоматизировать копирование нескольких столбцов в листе Excel с помощью Aspose.Cells для Java. В этом руководстве рассматриваются настройка, реализация и устранение неполадок."
-"title": "Как скопировать несколько столбцов в Excel с помощью Aspose.Cells Java&#58; Полное руководство"
+"title": "Как скопировать несколько столбцов в Excel с помощью Aspose.Cells Java: Полное руководство"
 "url": "/ru/java/range-management/copy-multiple-columns-excel-aspose-cells-java/"
 "weight": 1
 ---

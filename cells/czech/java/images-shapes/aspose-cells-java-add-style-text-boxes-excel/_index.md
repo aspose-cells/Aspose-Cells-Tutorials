@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Naučte se, jak přidávat a upravovat textová pole v Excelu pomocí Aspose.Cells pro Javu. Vylepšete své sestavy pomocí vlastních anotací, hypertextových odkazů a dalších prvků."
-"title": "Tutoriál k Aspose.Cells v Javě&#58; Přidání a úprava textových polí v Excelu"
+"title": "Tutoriál k Aspose.Cells v Javě: Přidání a úprava textových polí v Excelu"
 "url": "/cs/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

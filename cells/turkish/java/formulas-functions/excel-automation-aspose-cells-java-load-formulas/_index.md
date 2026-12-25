@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Aspose.Cells for Java kullanarak Excel görevlerinin nasıl otomatikleştirileceğini öğrenin. Bu kılavuz, çalışma kitaplarının yüklenmesini ve paylaşılan formüllerin verimli bir şekilde uygulanmasını kapsar."
-"title": "Java'da Excel Otomasyonu&#58; Aspose.Cells ile Çalışma Kitaplarını Yükleyin ve Paylaşılan Formülleri Uygulayın"
+"title": "Java'da Excel Otomasyonu: Aspose.Cells ile Çalışma Kitaplarını Yükleyin ve Paylaşılan Formülleri Uygulayın"
 "url": "/tr/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/"
 "weight": 1
 ---

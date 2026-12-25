@@ -1,5 +1,5 @@
 ---
-title: "Master Dynamic Excel Reports with Aspose.Cells for .NET&#58; A Complete Guide"
+title: "Master Dynamic Excel Reports with Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to create dynamic Excel reports using Aspose.Cells for .NET. This guide covers workbook initialization, data input, conditional icons, and saving your work effectively."
 date: "2025-04-04"
 weight: 1

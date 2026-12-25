@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Tìm hiểu cách thêm và định dạng hộp văn bản trong Excel bằng Aspose.Cells for Java. Cải thiện báo cáo của bạn bằng chú thích tùy chỉnh, siêu liên kết và nhiều hơn nữa."
-"title": "Hướng dẫn sử dụng Java Aspose.Cells&#58; Thêm & Định dạng Hộp văn bản trong Excel"
+"title": "Hướng dẫn sử dụng Java Aspose.Cells: Thêm & Định dạng Hộp văn bản trong Excel"
 "url": "/vi/java/images-shapes/aspose-cells-java-add-style-text-boxes-excel/"
 "weight": 1
 ---

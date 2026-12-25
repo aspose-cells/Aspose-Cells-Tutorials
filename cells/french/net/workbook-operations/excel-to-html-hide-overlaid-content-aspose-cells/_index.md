@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à convertir des fichiers Excel complexes en formats HTML optimisés pour le Web grâce à Aspose.Cells pour .NET. Ce guide explique comment masquer le contenu superposé avec HtmlSaveOptions, garantissant ainsi des résultats visuellement attrayants et fonctionnels."
-"title": "Comment convertir des fichiers Excel en HTML à l'aide d'Aspose.Cells pour .NET &#58; masquage du contenu superposé"
+"title": "Comment convertir des fichiers Excel en HTML à l'aide d'Aspose.Cells pour .NET: masquage du contenu superposé"
 "url": "/fr/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/"
 "weight": 1
 ---

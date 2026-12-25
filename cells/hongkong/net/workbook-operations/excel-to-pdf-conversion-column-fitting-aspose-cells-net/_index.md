@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells .NET 將 Excel 檔案轉換為具有完美匹配列的、組織良好的 PDF。立即簡化您的資料轉換流程！"
-"title": "掌握 Excel 到 PDF 的轉換&#58; Aspose.Cells .NET 實現完美柱擬合"
+"title": "掌握 Excel 到 PDF 的轉換: Aspose.Cells .NET 實現完美柱擬合"
 "url": "/zh-hant/net/workbook-operations/excel-to-pdf-conversion-column-fitting-aspose-cells-net/"
 "weight": 1
 ---

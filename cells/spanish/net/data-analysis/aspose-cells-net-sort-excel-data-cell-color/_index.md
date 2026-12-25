@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a ordenar datos en Excel por color de celda con Aspose.Cells para .NET. Esta guía abarca la instalación, la implementación y las aplicaciones prácticas."
-"title": "Cómo ordenar datos de Excel por color de celda con Aspose.Cells para .NET&#58; una guía completa"
+"title": "Cómo ordenar datos de Excel por color de celda con Aspose.Cells para .NET: una guía completa"
 "url": "/es/net/data-analysis/aspose-cells-net-sort-excel-data-cell-color/"
 "weight": 1
 ---

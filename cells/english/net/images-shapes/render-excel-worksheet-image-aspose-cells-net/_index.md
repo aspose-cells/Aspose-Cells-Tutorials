@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel Worksheet to Image Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "Convert Excel Worksheet to Image Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to convert an Excel worksheet into an image using Aspose.Cells for .NET. This guide covers setup, rendering options, and practical applications."
 date: "2025-04-05"
 weight: 1

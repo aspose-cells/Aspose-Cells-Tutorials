@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách truy xuất hiệu quả kết quả bảng truy vấn từ tệp Excel bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này."
-"title": "Cách lấy kết quả bảng truy vấn bằng Aspose.Cells cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách lấy kết quả bảng truy vấn bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-structured-references/retrieve-query-table-results-aspose-cells-net/"
 "weight": 1
 ---

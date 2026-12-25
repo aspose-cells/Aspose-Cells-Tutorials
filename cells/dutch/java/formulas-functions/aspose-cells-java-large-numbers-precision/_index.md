@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe je Aspose.Cells voor Java gebruikt om nauwkeurigheid te behouden bij grote getallen in Excel-bestanden. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Precisie behouden voor grote getallen met Aspose.Cells in Java&#58; een uitgebreide handleiding"
+"title": "Precisie behouden voor grote getallen met Aspose.Cells in Java: een uitgebreide handleiding"
 "url": "/nl/java/formulas-functions/aspose-cells-java-large-numbers-precision/"
 "weight": 1
 ---

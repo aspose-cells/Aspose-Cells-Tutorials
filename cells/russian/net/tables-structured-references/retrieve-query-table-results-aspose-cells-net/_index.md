@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как эффективно извлекать результаты таблиц запросов из файлов Excel с помощью Aspose.Cells для .NET с помощью этого подробного руководства."
-"title": "Как получить результаты таблицы запросов с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Как получить результаты таблицы запросов с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/tables-structured-references/retrieve-query-table-results-aspose-cells-net/"
 "weight": 1
 ---

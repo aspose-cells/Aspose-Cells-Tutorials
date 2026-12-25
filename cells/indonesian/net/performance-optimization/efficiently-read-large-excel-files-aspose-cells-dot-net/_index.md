@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membaca file Excel besar secara efisien menggunakan Aspose.Cells untuk .NET, mengoptimalkan penggunaan memori dan meningkatkan kinerja dalam aplikasi Anda."
-"title": "Baca File Excel Besar Secara Efisien dengan Aspose.Cells .NET&#58; Panduan untuk Optimasi Kinerja"
+"title": "Baca File Excel Besar Secara Efisien dengan Aspose.Cells .NET: Panduan untuk Optimasi Kinerja"
 "url": "/id/net/performance-optimization/efficiently-read-large-excel-files-aspose-cells-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aprenda a convertir libros de Excel a PDF con estilos usando Aspose.Cells para .NET. Conserve las fuentes y los estilos sin problemas en sus presentaciones de datos."
-"title": "Convierta libros de Excel a PDF con Aspose.Cells .NET&#58; una guía completa"
+"title": "Convierta libros de Excel a PDF con Aspose.Cells .NET: una guía completa"
 "url": "/es/net/workbook-operations/convert-excel-to-pdf-aspose-cells-net/"
 "weight": 1
 ---

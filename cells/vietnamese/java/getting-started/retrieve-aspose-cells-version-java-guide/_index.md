@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách kiểm tra phiên bản Aspose.Cells trong các dự án Java của bạn với hướng dẫn toàn diện này. Đảm bảo khả năng tương thích và tận dụng các tính năng mới một cách hiệu quả."
-"title": "Cách lấy phiên bản Aspose.Cells trong Java&#58; Hướng dẫn từng bước"
+"title": "Cách lấy phiên bản Aspose.Cells trong Java: Hướng dẫn từng bước"
 "url": "/vi/java/getting-started/retrieve-aspose-cells-version-java-guide/"
 "weight": 1
 ---

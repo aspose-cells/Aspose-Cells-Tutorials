@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách tự động xuất dữ liệu từ Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm việc khởi tạo sổ làm việc, truy cập các phạm vi được đặt tên và xuất dữ liệu với các tùy chọn."
-"title": "Tự động xuất dữ liệu Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tự động xuất dữ liệu Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/"
 "weight": 1
 ---

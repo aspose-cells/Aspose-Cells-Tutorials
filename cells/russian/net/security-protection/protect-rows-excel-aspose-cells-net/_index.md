@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Узнайте, как защитить строки в Excel с помощью Aspose.Cells для .NET. Это руководство охватывает настройку, разблокировку и блокировку методов, защиту листов и реальные приложения."
-"title": "Как защитить строки в Excel с помощью Aspose.Cells для .NET&#58; Полное руководство"
+"title": "Как защитить строки в Excel с помощью Aspose.Cells для .NET: Полное руководство"
 "url": "/ru/net/security-protection/protect-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

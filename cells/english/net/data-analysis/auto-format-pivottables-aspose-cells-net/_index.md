@@ -1,5 +1,5 @@
 ---
-title: "Auto-Format PivotTables in Excel Using Aspose.Cells for .NET&#58; A Complete Guide"
+title: "Auto-Format PivotTables in Excel Using Aspose.Cells for .NET: A Complete Guide"
 description: "Learn how to enhance your Excel reports by auto-formatting PivotTables using Aspose.Cells for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-05"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-04"
 "description": "Aspose.Cells Net에 대한 코드 튜토리얼"
-"title": "Aspose.Cells .NET&#58; 통합 문서 및 PDF 조작"
+"title": "Aspose.Cells .NET: 통합 문서 및 PDF 조작"
 "url": "/ko/net/workbook-operations/aspose-cells-dotnet-manipulate-workbooks-pdfs/"
 "weight": 1
 ---

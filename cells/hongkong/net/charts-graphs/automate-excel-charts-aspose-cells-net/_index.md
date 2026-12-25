@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "了解如何使用 Aspose.Cells for .NET 自動執行 Excel 圖表操作。本指南涵蓋如何有效地載入、修改和儲存圖表。"
-"title": "使用 Aspose.Cells .NET&#58; 自動化 Excel 圖表操作綜合指南"
+"title": "使用 Aspose.Cells .NET: 自動化 Excel 圖表操作綜合指南"
 "url": "/zh-hant/net/charts-graphs/automate-excel-charts-aspose-cells-net/"
 "weight": 1
 ---

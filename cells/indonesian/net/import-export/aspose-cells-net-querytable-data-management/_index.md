@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Kód oktatóanyag az Aspose.Cells Nethez"
-"title": "Aspose.Cells .NET&#58; Mengelola Data QueryTable di Excel"
+"title": "Aspose.Cells .NET: Mengelola Data QueryTable di Excel"
 "url": "/id/net/import-export/aspose-cells-net-querytable-data-management/"
 "weight": 1
 ---

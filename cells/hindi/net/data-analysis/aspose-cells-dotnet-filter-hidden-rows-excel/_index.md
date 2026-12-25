@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells Net के लिए एक कोड ट्यूटोरियल"
-"title": "Aspose.Cells .NET&#58; Excel में छिपी हुई पंक्तियों को फ़िल्टर करें"
+"title": "Aspose.Cells .NET: Excel में छिपी हुई पंक्तियों को फ़िल्टर करें"
 "url": "/hi/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

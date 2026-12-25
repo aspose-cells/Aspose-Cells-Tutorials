@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Découvrez comment implémenter et valider en toute sécurité des signatures numériques dans .NET avec Aspose.Cells. Ce guide couvre la configuration, la signature, la validation et les bonnes pratiques."
-"title": "Implémenter et valider les signatures numériques dans .NET à l'aide d'Aspose.Cells &#58; un guide complet"
+"title": "Implémenter et valider les signatures numériques dans .NET à l'aide d'Aspose.Cells: un guide complet"
 "url": "/fr/net/security-protection/implement-validate-digital-signatures-aspose-cells-net/"
 "weight": 1
 ---

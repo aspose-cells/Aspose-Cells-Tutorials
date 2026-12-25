@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "了解如何使用 Aspose.Cells for Java 應用程式條件格式來增強資料視覺化並建立專業的 Excel 報表。"
-"title": "掌握 Aspose.Cells Java 中的條件格式&#58;完整指南"
+"title": "掌握 Aspose.Cells Java 中的條件格式:完整指南"
 "url": "/zh-hant/java/formatting/aspose-cells-java-conditional-formatting-tutorial/"
 "weight": 1
 ---

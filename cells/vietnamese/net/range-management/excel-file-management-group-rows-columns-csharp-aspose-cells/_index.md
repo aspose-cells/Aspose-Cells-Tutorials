@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách nhóm và quản lý hiệu quả các hàng/cột trong tệp Excel bằng C# với Aspose.Cells. Nâng cao kỹ năng phân tích dữ liệu của bạn ngay hôm nay."
-"title": "Nhóm các hàng và cột trong tệp Excel bằng C#&#58; Hướng dẫn toàn diện với Aspose.Cells"
+"title": "Nhóm các hàng và cột trong tệp Excel bằng C#: Hướng dẫn toàn diện với Aspose.Cells"
 "url": "/vi/net/range-management/excel-file-management-group-rows-columns-csharp-aspose-cells/"
 "weight": 1
 ---

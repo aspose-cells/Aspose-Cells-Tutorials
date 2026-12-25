@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Узнайте, как легко добавлять зарегистрированные ссылки в проекты Excel VBA с помощью Aspose.Cells для .NET. Оптимизируйте свои задачи автоматизации с помощью этого подробного руководства."
-"title": "Добавление ссылок в проекты VBA с помощью Aspose.Cells для .NET&#58; Подробное руководство"
+"title": "Добавление ссылок в проекты VBA с помощью Aspose.Cells для .NET: Подробное руководство"
 "url": "/ru/net/integration-interoperability/add-references-vba-aspose-cells-dotnet/"
 "weight": 1
 ---

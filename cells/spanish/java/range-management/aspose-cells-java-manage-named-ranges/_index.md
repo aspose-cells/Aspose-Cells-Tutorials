@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aprenda a crear, administrar y manipular rangos con nombre usando Aspose.Cells para Java. Este tutorial le guiará en la configuración de su entorno y le enseñará a dominar las funciones clave con ejemplos de código."
-"title": "Aspose.Cells Java&#58; Crear y administrar rangos con nombre en archivos de Excel"
+"title": "Aspose.Cells Java: Crear y administrar rangos con nombre en archivos de Excel"
 "url": "/es/java/range-management/aspose-cells-java-manage-named-ranges/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET ile Excel dosyalarını XLSB formatında nasıl kaydedeceğinizi öğrenin. Bu kılavuz kurulum, kod örnekleri ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells .NET&#58;i Kullanarak Excel Dosyalarını XLSB Formatında Kaydetme Tam Bir Kılavuz"
+"title": "Aspose.Cells .NET:i Kullanarak Excel Dosyalarını XLSB Formatında Kaydetme Tam Bir Kılavuz"
 "url": "/tr/net/workbook-operations/save-excel-files-as-xlsb-with-aspose-cells-net/"
 "weight": 1
 ---

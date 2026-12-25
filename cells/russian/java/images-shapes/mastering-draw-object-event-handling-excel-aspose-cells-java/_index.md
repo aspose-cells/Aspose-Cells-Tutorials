@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Мастер обработки событий объектов рисования в Excel с помощью Aspose.Cells для Java. Научитесь манипулировать фигурами и конвертировать рабочие книги в PDF."
-"title": "Обработка событий объекта Excel Draw с помощью Aspose.Cells в Java&#58; Полное руководство"
+"title": "Обработка событий объекта Excel Draw с помощью Aspose.Cells в Java: Полное руководство"
 "url": "/ru/java/images-shapes/mastering-draw-object-event-handling-excel-aspose-cells-java/"
 "weight": 1
 ---

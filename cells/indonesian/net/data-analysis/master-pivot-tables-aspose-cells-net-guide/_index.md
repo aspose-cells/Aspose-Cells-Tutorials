@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara membuat dan mengonfigurasi tabel pivot dengan Aspose.Cells untuk .NET. Ikuti panduan praktis ini untuk menganalisis data secara efisien."
-"title": "Menguasai Tabel Pivot di .NET Menggunakan Aspose.Cells&#58; Panduan Lengkap"
+"title": "Menguasai Tabel Pivot di .NET Menggunakan Aspose.Cells: Panduan Lengkap"
 "url": "/id/net/data-analysis/master-pivot-tables-aspose-cells-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Hướng dẫn mã cho Aspose.Cells Net"
-"title": "Aspose.Cells .NET&#58; Lọc các hàng ẩn trong Excel"
+"title": "Aspose.Cells .NET: Lọc các hàng ẩn trong Excel"
 "url": "/vi/net/data-analysis/aspose-cells-dotnet-filter-hidden-rows-excel/"
 "weight": 1
 ---

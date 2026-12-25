@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Scopri come unire celle e applicare stili utilizzando Aspose.Cells per .NET. Migliora l'automazione di Excel con font, colori e funzionalità di unione celle personalizzate."
-"title": "Aspose.Cells per .NET&#58; Padroneggiare l'unione e l'applicazione di stili alle celle nelle cartelle di lavoro di Excel"
+"title": "Aspose.Cells per .NET: Padroneggiare l'unione e l'applicazione di stili alle celle nelle cartelle di lavoro di Excel"
 "url": "/it/net/formatting/aspose-cells-dotnet-cell-merging-styling-guide/"
 "weight": 1
 ---

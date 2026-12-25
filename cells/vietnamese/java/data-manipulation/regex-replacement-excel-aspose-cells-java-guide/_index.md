@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-09"
 "description": "Tìm hiểu cách tự động thay thế văn bản trong tệp Excel bằng regex với Aspose.Cells for Java. Hướng dẫn từng bước này bao gồm khởi tạo, cấu hình và ứng dụng thực tế."
-"title": "Cách thực hiện thay thế Regex trong Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thực hiện thay thế Regex trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/data-manipulation/regex-replacement-excel-aspose-cells-java-guide/"
 "weight": 1
 ---

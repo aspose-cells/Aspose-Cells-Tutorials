@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Aspose.Cells for .NET kullanarak ok uçları ekleyerek Excel belgelerinizi nasıl geliştireceğinizi öğrenin. Bu kılavuz kurulum, kod uygulaması ve pratik uygulamaları kapsar."
-"title": "Aspose.Cells for .NET ile Excel'de Ok Uçları Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Cells for .NET ile Excel'de Ok Uçları Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/images-shapes/add-arrowheads-excel-aspose-cells-net/"
 "weight": 1
 ---

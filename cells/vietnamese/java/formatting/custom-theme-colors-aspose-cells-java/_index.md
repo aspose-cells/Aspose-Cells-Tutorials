@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách cải thiện báo cáo Excel bằng màu chủ đề tùy chỉnh bằng Aspose.Cells for Java. Thực hiện theo hướng dẫn toàn diện này để áp dụng các lược đồ màu tùy chỉnh một cách hiệu quả."
-"title": "Làm chủ màu chủ đề tùy chỉnh trong Aspose.Cells Java&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ màu chủ đề tùy chỉnh trong Aspose.Cells Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

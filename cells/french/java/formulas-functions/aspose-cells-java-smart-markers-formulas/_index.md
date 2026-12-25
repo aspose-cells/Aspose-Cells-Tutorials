@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Découvrez comment implémenter des marqueurs et des formules intelligents dans Aspose.Cells pour Java, améliorant l'automatisation d'Excel avec des fonctionnalités de feuille de calcul robustes."
-"title": "Maîtriser Aspose.Cells Java &#58; Implémenter des marqueurs et des formules intelligents pour l'automatisation d'Excel"
+"title": "Maîtriser Aspose.Cells Java: Implémenter des marqueurs et des formules intelligents pour l'automatisation d'Excel"
 "url": "/fr/java/formulas-functions/aspose-cells-java-smart-markers-formulas/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Tìm hiểu cách chuyển đổi các tệp Excel thành các tệp PDF được sắp xếp hợp lý với các cột được sắp xếp hoàn hảo bằng Aspose.Cells .NET. Tối ưu hóa quy trình chuyển đổi dữ liệu của bạn ngay hôm nay!"
-"title": "Làm chủ chuyển đổi Excel sang PDF&#58; Aspose.Cells .NET để sắp xếp cột hoàn hảo"
+"title": "Làm chủ chuyển đổi Excel sang PDF: Aspose.Cells .NET để sắp xếp cột hoàn hảo"
 "url": "/vi/net/workbook-operations/excel-to-pdf-conversion-column-fitting-aspose-cells-net/"
 "weight": 1
 ---

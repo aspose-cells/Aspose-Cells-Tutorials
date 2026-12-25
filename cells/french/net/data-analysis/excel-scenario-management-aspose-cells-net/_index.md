@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à gérer des scénarios Excel par programmation à l'aide d'Aspose.Cells pour .NET, améliorant ainsi vos compétences en analyse de données et en automatisation."
-"title": "Maîtrisez la gestion des scénarios Excel avec Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Maîtrisez la gestion des scénarios Excel avec Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/data-analysis/excel-scenario-management-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Excel फ़ाइलों में सेल ढूँढ़ने और उनकी गणना करने के लिए Aspose.Cells for .NET का उपयोग करना सीखें। यह मार्गदर्शिका वर्कबुक लोड करना, सेल मान खोजना और फ़ॉर्मूला गणनाएँ कवर करती है।"
-"title": ".NET&#58; Excel के लिए मास्टर Aspose.Cells संचालन आसान बना दिया"
+"title": ".NET: Excel के लिए मास्टर Aspose.Cells संचालन आसान बना दिया"
 "url": "/hi/net/getting-started/aspose-cells-dotnet-excel-operations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Tìm hiểu cách tự động tạo và tùy chỉnh sổ làm việc Excel bằng Aspose.Cells for Java. Nâng cao năng suất bằng cách thành thạo các thao tác trên sổ làm việc."
-"title": "Tạo và tùy chỉnh sổ làm việc Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước"
+"title": "Tạo và tùy chỉnh sổ làm việc Excel bằng Aspose.Cells Java: Hướng dẫn từng bước"
 "url": "/vi/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/"
 "weight": 1
 ---

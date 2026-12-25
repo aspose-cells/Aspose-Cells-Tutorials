@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Naučte se vytvářet a používat styly v Excelu pomocí Aspose.Cells pro .NET. Spravujte adresáře souborů efektivně s touto podrobnou příručkou, která je určena pro začátečníky i pokročilé uživatele."
-"title": "Zvládnutí stylingu a správy v Excelu s Aspose.Cells pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí stylingu a správy v Excelu s Aspose.Cells pro .NET: Komplexní průvodce"
 "url": "/cs/net/formatting/excel-styling-management-aspose-cells-net/"
 "weight": 1
 ---

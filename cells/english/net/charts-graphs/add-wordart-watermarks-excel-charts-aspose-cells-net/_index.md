@@ -1,5 +1,5 @@
 ---
-title: "Add WordArt Watermarks to Excel Charts Using Aspose.Cells .NET&#58; A Step-by-Step Guide"
+title: "Add WordArt Watermarks to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your Excel charts with WordArt watermarks using Aspose.Cells for .NET. Secure and brand your data effectively."
 date: "2025-04-05"
 weight: 1

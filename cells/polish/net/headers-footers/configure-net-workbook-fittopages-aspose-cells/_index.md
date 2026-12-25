@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-06"
 "description": "Dowiedz się, jak skonfigurować skoroszyty .NET z Aspose.Cells, aby uzyskać optymalny układ strony, dzięki czemu arkusze kalkulacyjne będą gotowe do druku. Idealne do generowania raportów i zarządzania danymi."
-"title": "Jak skonfigurować i zapisać skoroszyt .NET do wydruku przy użyciu Aspose.Cells&#58; Przewodnik FitToPages"
+"title": "Jak skonfigurować i zapisać skoroszyt .NET do wydruku przy użyciu Aspose.Cells: Przewodnik FitToPages"
 "url": "/pl/net/headers-footers/configure-net-workbook-fittopages-aspose-cells/"
 "weight": 1
 ---

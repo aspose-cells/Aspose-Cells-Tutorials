@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u efficiënt meerdere rijen uit een Excel-bestand verwijdert met Aspose.Cells .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Meerdere rijen verwijderen in Excel met Aspose.Cells .NET&#58; een uitgebreide handleiding voor gegevensmanipulatie"
+"title": "Meerdere rijen verwijderen in Excel met Aspose.Cells .NET: een uitgebreide handleiding voor gegevensmanipulatie"
 "url": "/nl/net/data-manipulation/delete-rows-excel-aspose-cells-net/"
 "weight": 1
 ---

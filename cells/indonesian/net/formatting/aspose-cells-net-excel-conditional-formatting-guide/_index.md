@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara menggunakan Aspose.Cells for .NET untuk menerapkan pemformatan bersyarat tingkat lanjut di Excel. Panduan ini mencakup pembuatan buku kerja, penerapan aturan, dan penyempurnaan penyajian data."
-"title": "Menguasai Aspose.Cells .NET untuk Pemformatan Bersyarat Excel&#58; Panduan Lengkap"
+"title": "Menguasai Aspose.Cells .NET untuk Pemformatan Bersyarat Excel: Panduan Lengkap"
 "url": "/id/net/formatting/aspose-cells-net-excel-conditional-formatting-guide/"
 "weight": 1
 ---

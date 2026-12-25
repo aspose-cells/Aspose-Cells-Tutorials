@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak automatyzować i opanować tabele przestawne programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje ładowanie skoroszytów, konfigurowanie sum, opcje sortowania i efektywne zapisywanie zmian."
-"title": "Opanuj tabele przestawne programu Excel z Aspose.Cells w .NET&#58; Ładowanie, sortowanie i zapisywanie"
+"title": "Opanuj tabele przestawne programu Excel z Aspose.Cells w .NET: Ładowanie, sortowanie i zapisywanie"
 "url": "/pl/net/data-analysis/excel-pivottable-aspose-cells-net-tutorial/"
 "weight": 1
 ---

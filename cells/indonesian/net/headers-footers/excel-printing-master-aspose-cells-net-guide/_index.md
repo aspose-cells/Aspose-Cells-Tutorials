@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Pelajari cara mencetak halaman tertentu dari buku kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup teknik, pengaturan konfigurasi, dan kiat pemecahan masalah."
-"title": "Kuasai Pencetakan Excel dengan Aspose.Cells untuk .NET&#58; Panduan untuk Mencetak Halaman Buku Kerja dan Lembar Kerja Tertentu"
+"title": "Kuasai Pencetakan Excel dengan Aspose.Cells untuk .NET: Panduan untuk Mencetak Halaman Buku Kerja dan Lembar Kerja Tertentu"
 "url": "/id/net/headers-footers/excel-printing-master-aspose-cells-net-guide/"
 "weight": 1
 ---

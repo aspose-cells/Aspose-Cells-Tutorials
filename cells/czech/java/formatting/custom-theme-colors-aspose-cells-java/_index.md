@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Naučte se, jak vylepšit excelové sestavy pomocí vlastních barev motivů pomocí Aspose.Cells pro Javu. Postupujte podle tohoto komplexního průvodce a efektivně aplikujte přizpůsobená barevná schémata."
-"title": "Zvládnutí vlastních barev motivů v Aspose.Cells v Javě&#58; Kompletní průvodce"
+"title": "Zvládnutí vlastních barev motivů v Aspose.Cells v Javě: Kompletní průvodce"
 "url": "/cs/java/formatting/custom-theme-colors-aspose-cells-java/"
 "weight": 1
 ---

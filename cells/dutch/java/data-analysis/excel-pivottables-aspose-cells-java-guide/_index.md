@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-08"
 "description": "Leer hoe u draaitabellen in Excel kunt laden, opmaken en formatteren met Aspose.Cells in Java. Deze uitgebreide handleiding behandelt alles, van het instellen van uw omgeving tot het toepassen van geavanceerde stijlen."
-"title": "Excel-draaitabellen onder de knie krijgen met Aspose.Cells in Java&#58; een uitgebreide handleiding voor gegevensanalyse"
+"title": "Excel-draaitabellen onder de knie krijgen met Aspose.Cells in Java: een uitgebreide handleiding voor gegevensanalyse"
 "url": "/nl/java/data-analysis/excel-pivottables-aspose-cells-java-guide/"
 "weight": 1
 ---

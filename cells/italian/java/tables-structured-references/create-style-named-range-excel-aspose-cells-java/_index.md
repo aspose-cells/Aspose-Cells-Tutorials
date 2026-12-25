@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Scopri come creare e definire lo stile degli intervalli denominati in Excel utilizzando Aspose.Cells per Java. Migliora la gestione dei dati con questa guida passo passo."
-"title": "Creare e definire intervalli denominati in Excel utilizzando Aspose.Cells per Java&#58; una guida completa"
+"title": "Creare e definire intervalli denominati in Excel utilizzando Aspose.Cells per Java: una guida completa"
 "url": "/it/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/"
 "weight": 1
 ---

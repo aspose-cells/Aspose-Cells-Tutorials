@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों को XPS प्रारूप में परिवर्तित करना सीखें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और प्रदर्शन युक्तियों को कवर करती है।"
-"title": "Java के लिए Aspose.Cells का उपयोग करके Excel को XPS में बदलें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.Cells का उपयोग करके Excel को XPS में बदलें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/"
 "weight": 1
 ---

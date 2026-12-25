@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-07"
 "description": "Aspose.Cells for Java kullanarak Excel'de stil oluşturmayı otomatikleştirmeyi öğrenin. Stilleri nasıl uygulayacağınızı, renkleri ve desenleri nasıl ayarlayacağınızı ve dosyaları programatik olarak nasıl kaydedeceğinizi keşfedin."
-"title": "Java için Aspose.Cells ile Excel Stilini Ustalaştırın&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.Cells ile Excel Stilini Ustalaştırın: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/formatting/excel-styling-aspose-cells-java/"
 "weight": 1
 ---

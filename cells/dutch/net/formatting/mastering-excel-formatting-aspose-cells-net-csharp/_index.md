@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u uw Excel-spreadsheets kunt automatiseren en verbeteren met Aspose.Cells voor .NET. Deze stapsgewijze handleiding behandelt opmaak, voorwaardelijke styling en prestatietips."
-"title": "Gegevenspresentatie onder de knie krijgen met Aspose.Cells .NET&#58; een stapsgewijze handleiding voor het opmaken van Excel-cellen in C#"
+"title": "Gegevenspresentatie onder de knie krijgen met Aspose.Cells .NET: een stapsgewijze handleiding voor het opmaken van Excel-cellen in C#"
 "url": "/nl/net/formatting/mastering-excel-formatting-aspose-cells-net-csharp/"
 "weight": 1
 ---

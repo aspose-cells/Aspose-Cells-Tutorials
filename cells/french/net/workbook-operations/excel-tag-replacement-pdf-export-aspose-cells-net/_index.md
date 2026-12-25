@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à automatiser le remplacement des balises Excel et à exporter des classeurs au format PDF haute qualité avec Aspose.Cells pour .NET. Optimisez efficacement vos flux de travail documentaires."
-"title": "Remplacement des balises Excel et exportation PDF avec Aspose.Cells pour .NET &#58; un guide complet"
+"title": "Remplacement des balises Excel et exportation PDF avec Aspose.Cells pour .NET: un guide complet"
 "url": "/fr/net/workbook-operations/excel-tag-replacement-pdf-export-aspose-cells-net/"
 "weight": 1
 ---

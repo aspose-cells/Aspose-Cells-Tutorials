@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Dowiedz się, jak importować niestandardowe obiekty do programu Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij zarządzanie danymi i udoskonal swoje aplikacje."
-"title": "Importowanie danych głównych do programu Excel przy użyciu Aspose.Cells dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Importowanie danych głównych do programu Excel przy użyciu Aspose.Cells dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/import-export/master-data-import-excel-aspose-cells-net-guide/"
 "weight": 1
 ---

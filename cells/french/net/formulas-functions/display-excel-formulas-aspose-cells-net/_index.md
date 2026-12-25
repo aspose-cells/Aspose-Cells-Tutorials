@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Apprenez à utiliser Aspose.Cells .NET pour afficher efficacement des formules dans des classeurs Excel. Ce guide couvre la configuration, la manipulation des classeurs et des applications pratiques."
-"title": "Afficher des formules dans Excel à l'aide d'Aspose.Cells .NET&#58; Un guide complet pour une gestion efficace des classeurs"
+"title": "Afficher des formules dans Excel à l'aide d'Aspose.Cells .NET: Un guide complet pour une gestion efficace des classeurs"
 "url": "/fr/net/formulas-functions/display-excel-formulas-aspose-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-05"
 "description": "Leer hoe u dynamische lijndiagrammen maakt in Excel met Aspose.Cells voor .NET. Deze stapsgewijze handleiding behandelt de installatie, het vullen van gegevens, het aanpassen van diagrammen en het opslaan van uw werk."
-"title": "Dynamische lijndiagrammen maken in Excel met Aspose.Cells voor .NET&#58; een stapsgewijze handleiding"
+"title": "Dynamische lijndiagrammen maken in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/"
 "weight": 1
 ---

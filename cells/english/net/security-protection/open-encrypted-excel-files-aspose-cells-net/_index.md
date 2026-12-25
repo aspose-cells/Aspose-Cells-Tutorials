@@ -1,5 +1,5 @@
 ---
-title: "How to Open Encrypted Excel Files Using Aspose.Cells for .NET&#58; A Secure Guide"
+title: "How to Open Encrypted Excel Files Using Aspose.Cells for .NET: A Secure Guide"
 description: "Learn how to securely open encrypted Excel files with Aspose.Cells for .NET. This step-by-step guide covers setup, implementation, and performance tips."
 date: "2025-04-05"
 weight: 1
